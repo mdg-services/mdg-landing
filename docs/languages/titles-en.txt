@@ -1,0 +1,336 @@
+guide/hub | Marketing Discipline Guidelines 2024 (MDG 2024): the rules for petrol pump dealers
+guide/official-pdf-and-updates | Marketing Discipline Guidelines 2024 (MDG 2024) PDF: where to read it, version and updates
+guide/glossary | Marketing Discipline Guidelines 2024 (MDG 2024) glossary: terms and full forms
+guide/disclaimer | Disclaimer and how we write these guides
+guide/mdg-2012-vs-2024 | Marketing Discipline Guidelines 2024 (MDG 2024) vs MDG 2012: what changed for dealers
+guide/penalties | Penalties under the Marketing Discipline Guidelines 2024 (MDG 2024): what each irregularity costs
+guide/penalties-classes | MDG irregularities: is my lapse critical, major or minor?
+guide/penalties-repeat-and-unpaid | Repeat offences under MDG 2024: how a second or third instance is counted
+guide/penalties-unpaid-fines | Petrol pump fine not paid in 30 days: what MDG 2024 says
+guide/penalties-branded-fuel-overcharging | Overcharging and selling normal fuel as branded: MDG penalties
+guide/inspection | Petrol pump inspection: who checks, what they check, what follows
+guide/inspection-minimum-service-obligations | Petrol pump inspection checklist: 20 service obligations
+guide/inspection-records-to-keep | Petrol pump records to keep under Marketing Discipline Guidelines 2024 (MDG 2024), and for how long
+guide/inspection-show-cause-notice | Petrol pump show cause notice under Marketing Discipline Guidelines 2024 (MDG 2024): the timeline
+guide/inspection-appeal | Petrol pump dealership termination under Marketing Discipline Guidelines 2024 (MDG 2024): the appeal
+guide/density | Petrol pump density: what MDG 2024 asks a dealer to measure
+guide/density-range | Petrol and diesel density range in India: 720–775 and 810–845 kg/m³ (MDG 2024)
+guide/density-reference-10am | Morning density by 10 AM: the reference density rule
+guide/density-invoice-check | Tanker density check against the invoice density, step by step
+guide/density-filter-paper | Filter paper test for petrol: what MDG 2024 requires a dealer
+guide/density-register | Density register format for a petrol pump: what MDG 2024 expects
+guide/stock-variation | Petrol pump stock variation: the permissible limit (MDG 2024)
+guide/stock-positive-negative | Positive vs negative stock variation at a petrol pump
+guide/stock-daily-register | Petrol pump daily stock register: what MDG 2024 requires
+guide/stock-shrinkage-tva | Shrinkage allowance and TVA at a petrol pump explained
+guide/quantity | Petrol pump checking, meters and short delivery under MDG 2024
+guide/quantity-5-litre-test | The 5 litre test at a petrol pump: daily nozzle checks under MDG 2024
+guide/quantity-seals | Totalizer seal and W&M seal at a petrol pump: MDG 2024 rules
+guide/quantity-zero-before-delivery | How to check a petrol pump for cheating: zero, filter paper, complaint book
+guide/receiving-a-tanker | Tanker decantation at a petrol pump: the MDG 2024 checklist
+guide/tanker-short-dip-water | Short dip or water in a tanker: what MDG 2024 says to do
+guide/tanker-water-finding-paste | Water finding paste for petrol, diesel and ethanol blends
+guide/tanker-vts | Tank lorry VTS and route deviation: the dealer's duty under MDG
+guide/sampling | 3-tier sampling at a petrol pump: who holds which sample
+guide/sampling-inspector-samples | Inspector samples at a petrol pump: who, when, how many
+guide/sampling-retention | Tank lorry retention sample: how to draw, label and keep it
+guide/sampling-failed | Fuel sample failed at a petrol pump: what happens next
+guide/sampling-adulteration | Adulteration at a petrol pump: meaning, penalty, who pays
+guide/sampling-mobile-lab | Mobile lab at a petrol pump: what it tests and what follows
+guide/customer-service | What a petrol pump must provide to customers under MDG 2024
+guide/service-toilet-rules | Petrol pump toilet rules in India under MDG 2024
+guide/service-display-boards | Boards required at a petrol pump: stock, density and price boards
+guide/service-first-aid-box | Petrol pump first aid box: the MDG 2024 rule and what to keep
+guide/service-complaint-book | Petrol pump complaint book and how to complain (MDG 2024)
+guide/service-staff-wages-uniform | Petrol pump staff: minimum wages, PMSBY, PMJJBY and uniform rules
+guide/automation | NANO and automated petrol pumps: the MDG 2024 rules for dealers
+guide/automation-manual-mode | Automation fails at a petrol pump: what to do about manual mode
+guide/oil-company-duties | Oil company duties under MDG: what a dealer can expect
+guide/company-breakdowns-leaks | Pump breakdown or leak: who fixes what
+guide/company-water-in-tank | Water in the underground tank of a petrol pump: what to do
+guide/sko-dealers | Kerosene (SKO) dealer rules under MDG 2024: duties and penalties
+guide/tools-density-at-15 | Density at 15°C calculator for petrol and diesel (Table 53B)
+guide/tools-stock-variation | Stock variation calculator for petrol pumps (MDG 2024)
+guide/tools-self-inspection | Petrol pump self-inspection checklist (MDG 2024)
+guide/tools-litres-to-kg | 1 litre diesel in kg: about 0.83 kg (petrol about 0.75 kg), litres to kg calculator
+guide/tools-5-litre-test | 5 litre test calculator for petrol pump nozzles: is the gap within the limit?
+guide/tools-dip-chart | Dip chart calculator for petrol pump tanks: read litres between two lines
+guide/tools-dealer-margin | Petrol pump dealer margin calculator: monthly margin and profit per litre
+guide/tools-density-chart | Diesel and petrol density chart by temperature: 15°C, 30°C, 35°C and 40°C
+guide/tools-registers | Density register and daily stock register format: PDF and Excel
+guide/density-high-or-low | Diesel and petrol density: is high or low better?
+guide/density-temperature | Why density changes with temperature, and why 15°C
+guide/density-e20 | E20 petrol density range: 720–775 kg/m³ at 15°C, and what changes at the pump
+guide/density-kit | Hydrometer and density kit a petrol pump must keep
+guide/density-board | What is density at a petrol pump? Meaning and range
+guide/service-customer-checks | How to check density and quantity at a petrol pump: what a customer can ask
+guide/mdg-every-oil-company | MDG 2024 for IndianOil, BPCL and HPCL dealers: is it the same?
+guide/inspection-who | Who can inspect a petrol pump under MDG 2024, and what the dealer is given
+guide/mdg-questions-answers | MDG 2024 questions and answers: stock, nozzle, density and penalty limits
+guide/stock-what-is-dip | What is dip at a petrol pump: dip rod, dip chart and water dip
+guide/product-names | HSD, MS and other product names at a petrol pump: full forms and meanings
+guide/density-petrol | Petrol density range in India: minimum, maximum and limit at 15°C
+guide/density-diesel | Diesel density range in India: 810–845 kg/m³ limit at 15°C (HSD, up to B7)
+guide/tools-density-check | Is my density good? Check a petrol or diesel density against MDG 2024
+guide/density-premium-petrol | Power petrol vs normal petrol density: MDG 2024 has one petrol range, 720–775
+guide/density-by-company | Petrol and diesel density at IndianOil, BPCL and HP pumps: is it different?
+guide/density-by-state | Petrol and diesel density in Assam, Punjab, Rajasthan and other states (MDG 2024)
+guide/tools-litres-kg-table | Diesel litres to kg table (and petrol): 1, 5, 10, 20, 100 and 1000 litre diesel in kg
+guide/mdg-summary | MDG guidelines for a petrol pump: MDG 2024 in ten points
+guide/mdg-qa-density | MDG 2024 questions and answers, part 2: density, samples and quality
+guide/mdg-qa-records | MDG 2024 questions and answers, part 3: records, inspections and penalties
+guide/inspection-qrc-team-visit | QRC team visit at a petrol pump: what the dealer and manager should do
+guide/inspection-night-before-checklist | What to keep ready the night before a petrol pump inspection
+guide/inspection-morning-of-checks | The morning of an inspection: the checks to finish and write down, and the 10 AM density deadline
+guide/inspection-samples-though-tests-pass | Inspector took samples even though density and filter paper tests passed: is that allowed?
+guide/inspection-government-officer-visit | Government officer inspects a petrol pump: what it means under MDG 2024
+guide/inspection-dealer-absent-who-signs | Dealer not at the pump during an inspection: can the manager or staff sign for the dealer?
+guide/inspection-report-has-remarks | Inspection report has remarks or deficiencies: what to do next under MDG 2024
+guide/inspection-show-cause-notice-first-checks | Show cause notice received: what to check on the notice first (MDG 2024)
+guide/inspection-refusing-or-obstructing | Refusing or obstructing an inspection or sample at a petrol pump: what MDG 2024 says
+guide/inspection-after-customer-complaint | Company team visits after a customer complaint: what happens at the pump
+guide/tanker-while-unloading-checks | Tanker unloading at a petrol pump: what to check before, during and after
+guide/tanker-documents-do-not-match | Tanker and invoice do not match: what to check and who to call
+guide/tanker-seal-or-lock-mismatch | Tanker seal or lock number does not match the invoice: what MDG 2024 says
+guide/tanker-dip-rod-and-certificate | Tanker dip rod and calibration certificate: how to check them before taking dips
+guide/tanker-master-valve-before-dip | Why the master valve is released before taking tanker dips
+guide/tanker-two-products-two-compartments | Tanker with petrol and diesel in different compartments: how to receive it
+guide/tanker-unauthorised-product-found | Tanker carrying unauthorised product: what MDG 2024 says and which checks protect the dealer
+guide/tanker-selling-during-decant | Can the pump keep selling while a tanker is being unloaded? What MDG 2024 says
+guide/sampling-label-and-custody | Sample drawn from your pump: what to check on the label and how to keep your set
+guide/sampling-result-waiting-time | How long does a petrol pump sample result take? MDG 2024 timelines
+guide/sampling-retention-seal-or-leak | Tank lorry retention sample with a broken seal or a leaking container: what MDG 2024 says
+guide/sampling-more-than-one-tank | Pump with two petrol or two diesel tanks: tank-wise samples, labels and density records
+guide/density-out-of-range-what-happens | Density out of range or different from the invoice: what happens at each stage
+guide/density-2t-premix-nozzle | Density sample from a 2T premixed petrol nozzle: which nozzle to use
+guide/density-missing-on-invoice | Invoice has no density (or tank number) written on it: what to do before unloading
+guide/stock-book-and-dip-do-not-match | Book stock and dip stock do not match: what to check first
+guide/stock-four-percent-of-what | Stock variation 4%: four percent of what, and how the check is made
+guide/stock-600-kl-slab | Evaporation and handling loss allowance: what the 600 KL annual average means
+guide/quantity-broken-seal-first-steps | W&M seal broken, missing or different on a dispenser: first steps for the dealer
+guide/quantity-short-nozzle-or-whole-unit | Nozzle giving short delivery: does only that nozzle stop, or the whole dispenser?
+guide/quantity-dispenser-repair-record | Dispenser repair or part replaced: what counts as tampering and what the job report records
+guide/quantity-dispenser-inspection-checklist | Dispenser checks under MDG 2024: seals, 5 litre test, fittings and stickers
+guide/quantity-lube-measures-stamp | Lube oil measures at the pump island and service bay: the W&M stamp rule
+guide/service-customer-complaint-steps | Customer complains about quantity, quality or price: what the dealer and staff should do
+guide/service-air-and-telephone | Air and telephone facility at a petrol pump: what MDG 2024 requires
+guide/service-hours-and-holiday-notice | Working hours, holiday notice and manned nozzles: what MDG 2024 asks of a pump
+guide/service-digital-payment-enabled | Digital payment at a petrol pump: what the minimum service obligations require
+guide/service-forecourt-housekeeping | Forecourt, driveway and sales room housekeeping checklist under MDG 2024
+guide/service-safety-equipment-and-signs | Safety equipment, trained staff and safety signs at a petrol pump: what MDG 2024 asks
+guide/service-product-not-available | Product not available at the pump (dry out): what the MDG 2024 service obligations say
+guide/penalties-minor-ladder | Minor irregularity at a petrol pump: warning letter, Rs 10,000 and Rs 25,000 explained
+guide/penalties-beyond-the-table | Is the MDG penalty table the limit? Higher action and irregularities not on the list
+guide/penalties-unauthorised-purchase-sale | Unauthorised purchase, sale or storage at a petrol pump: what MDG 2024 counts as critical
+guide/penalties-sales-stopped-on-the-spot | When can sales be stopped on the spot at a petrol pump? The triggers named in MDG 2024
+guide/automation-power-cut-backup | Power cut at an automated petrol pump: generator, UPS and what to report
+guide/automation-atg-not-working | ATG switched off or not working at an automated pump: what MDG 2024 says
+guide/company-sample-containers-and-seals | Who supplies sample containers, seals and labels, and when to ask for more
+guide/company-maintenance-job-report | Fitter's maintenance job report: what to check before the dealer signs
+guide/company-depot-reference-sample | Depot reference sample is kept at least 30 days: why a quality doubt should be raised early
+guide/sko-inspection-checklist | Kerosene (SKO) wholesale dealer: what to keep ready for an oil company inspection
+pump-guide/hub | Petrol pump guide for India: open, license and run a pump
+pump-guide/disclaimer | About these pages: who writes them and how we check facts
+pump-guide/dealership | How to open a petrol pump in India: the real route to a dealership
+pump-guide/dealership-eligibility | Who can apply for a petrol pump dealership: age, education, land
+pump-guide/dealership-process | How an oil company picks a petrol pump dealer: the selection process
+pump-guide/money | What a petrol pump costs to start: the money oil companies ask for
+pump-guide/money-commission | Petrol pump dealer commission: how it works and the latest rate
+pump-guide/licences | Licences, NOCs and approvals a petrol pump needs in India
+pump-guide/licences-peso | PESO licence for a petrol pump (Form XIV): steps and documents
+pump-guide/licences-pollution | Pollution consent for a petrol pump: is it needed?
+pump-guide/site | Land needed for a petrol pump: size, lease and distance rules
+pump-guide/safety | Petrol pump safety rules: fire, earthing and daily checks
+pump-guide/equipment | How a petrol pump works: tanks, dispensers and nozzles
+pump-guide/equipment-metrology | Legal Metrology verification of petrol pump dispensers
+pump-guide/equipment-vrs | Vapour recovery system at petrol pumps: where it is required
+pump-guide/equipment-tanks | Underground tanks at a petrol pump: how they are built and tested
+pump-guide/running | Petrol pump staff and daily running: who does what
+pump-guide/running-gst | GST at a petrol pump: petrol, diesel and other sales
+pump-guide/fuels | What is E20 petrol? Meaning, rules and what dealers check
+pump-guide/fuels-cng-ev | CNG and EV charging at a petrol pump: what is needed
+pump-guide/customers | Petrol pump complaint: where to complain and what the dealer must keep
+pump-guide/dealership-hpcl | How to apply for a Hindustan Petroleum (HPCL) petrol pump dealership
+pump-guide/dealership-bpcl | How to apply for a Bharat Petroleum (BPCL) petrol pump dealership
+pump-guide/dealership-nayara | Nayara Energy petrol pump dealership: how to apply, in the company's own words
+pump-guide/licences-renewal | Petrol pump licence renewal: validity, deadline and late fee (PESO Form XIV)
+pump-guide/money-running-costs | Petrol pump running costs: what a pump spends on, head by head
+pump-guide/money-working-capital | Petrol pump working capital: why cash is needed before sales come in
+pump-guide/site-lease | Petrol pump land lease: what the lease must do
+pump-guide/site-layout | Petrol pump layout plan: parts of the site and who approves it
+pump-guide/dealership-jio-bp | Jio-bp petrol pump dealership: how to apply, in the company's own words
+pump-guide/dealership-company-owned-vs-dealer-owned | CODO, DODO and COCO petrol pumps explained: company-owned versus dealer-owned
+pump-guide/site-highway-access | Petrol pump on a national highway: access permission from MoRTH, fees and distance norms
+pump-guide/safety-fire-extinguishers | Fire extinguishers at a petrol pump: types, number per pump and checks
+pump-guide/safety-earthing | Earthing and bonding at a petrol pump and when a tanker unloads
+pump-guide/safety-signage | Safety signs a petrol pump must show: rules and what is practice
+pump-guide/safety-spill | What to do in a fuel spill or a leak at a petrol pump
+pump-guide/equipment-nozzles | Petrol pump nozzle: how the auto cut-off works and how petrol and diesel nozzles differ
+pump-guide/equipment-dispenser | Inside a fuel dispenser: pump, meter, pulser and display
+pump-guide/equipment-automation | Outlet automation at a petrol pump: what it is and what it records
+pump-guide/equipment-tank-gauge | Tank level gauges at a petrol pump: dip rod and automatic gauge
+pump-guide/running-attendant-duties | Petrol attendant duties: what a nozzle attendant does in a shift
+pump-guide/running-manager-duties | What a petrol pump manager does in a day
+pump-guide/fuels-premium-petrol | Premium petrol: what is different and what the rules say
+pump-guide/fuels-diesel-grades | Diesel at the pump: BS VI and blends
+pump-guide/customers-short-delivery | Short delivery of fuel: how to check and where to complain
+pump-guide/money-price-build-up | How a litre of petrol is priced: what the dealer and the taxes add
+pump-guide/fuels-ethanol-100 | Flex-fuel vehicles and E100 at the pump: what E20, E85 and E100 are
+pump-guide/customers-quality-complaint | A fuel quality complaint: what a customer can do
+pump-guide/customers-free-services | Free air, drinking water and toilet at a petrol pump: what is required
+pump-guide/customers-refund | Refund and consumer court for a fuel complaint
+pump-guide/safety-mobile-phone | Mobile phone at a petrol pump: what the rules say
+pump-guide/running-marketing-discipline | MS and HSD Control Order and marketing discipline guidelines: what applies to a dealer
+pump-guide/site-land-size | Land size for a petrol pump: frontage and depth the oil companies ask
+pump-guide/licences-petroleum-classes | Petroleum Class A, B and C: what the classes mean at a petrol pump
+pump-guide/customers-digital-payments | Paying for petrol by UPI or card: extra charges and failed payments
+pump-guide/customers-bill-gst | Petrol bill and GST: is there GST on petrol and what the bill shows
+pump-guide/safety-tanker-unloading | Tanker unloading at a petrol pump: the safety steps
+pump-guide/equipment-cctv | CCTV cameras at a petrol pump: is any camera required by rule?
+pump-guide/running-density-check | Density at a petrol pump: what it is and how it is checked
+pump-guide/fuels-biofuel-outlets | Biodiesel and biofuel at a petrol pump: what the policy says
+pump-guide/dealership-chayan-portal | Petrol Pump Dealer Chayan: the official portal, its advertisements and how to register
+pump-guide/dealership-fuel-companies | Which companies run petrol pumps in India and how many pumps each has
+pump-guide/dealership-transfer | Can a petrol pump dealership be transferred or sold? Reconstitution and legal heirs
+pump-guide/licences-peso-status-check | How to check a PESO licence and its status online
+pump-guide/licences-petroleum-rules-2002 | Petroleum Rules 2002: the parts that apply to a petrol pump
+pump-guide/running-inspections | Who can inspect a petrol pump and what they check
+pump-guide/site-agricultural-land | Can a petrol pump be built on agricultural land? Land conversion explained
+pump-guide/fuels-adblue | AdBlue (diesel exhaust fluid) at petrol pumps: what it is and why BS-VI diesels need it
+pump-guide/dealership-ex-servicemen | Petrol pump dealership for ex-servicemen: the defence category explained
+pump-guide/dealership-rural-outlet | Rural petrol pump dealership: how it differs from a regular one
+pump-guide/customers-petrol-in-bottle | Can you buy petrol in a bottle? What the rules say
+pump-guide/customers-no-helmet-no-petrol | No helmet, no petrol: where the rule comes from and which places have it
+pump-guide/running-opening-hours | Petrol pump timings: what the rules say about opening hours
+pump-guide/running-staff-uniform | Petrol pump staff uniform: what the oil companies' guidelines ask
+pump-guide/fuels-cbg-satat | Compressed biogas (CBG) at petrol pumps and the SATAT scheme
+pump-guide/fuels-lng-trucks | LNG for trucks at fuel stations in India
+pump-guide/customers-diesel-in-drum | Can a petrol pump fill diesel in a drum, jerry can or bottle? What the rules say
+pump-guide/customers-check-fuel-price | How to check today's petrol and diesel price at your pump, and when it changes
+pump-guide/customers-pump-locator | Finding a petrol pump near you: the oil companies' own locators
+pump-guide/running-dry-out | When a petrol pump runs dry or shuts: what the dealer guidelines say
+pump-guide/running-display-boards | What a petrol pump must display: prices, density, timings and other boards
+pump-guide/equipment-solar | Solar panels at petrol pumps: how many outlets run on solar
+pump-guide/fuels-hydrogen | Hydrogen at fuel stations in India: where it is sold and what the rules say
+pump-guide/money-fleet-cards | Fleet cards at petrol pumps: how transport companies pay for fuel
+pump-guide/dealership-shell | Shell petrol pump dealership in India: what the company publishes
+pump-guide/dealership-agreement-termination | Petrol pump dealership agreement and termination: what the guideline says
+pump-guide/running-dealer-grievance | Petrol pump dealer complaint against the oil company: what the guideline offers
+pump-guide/running-dealer-records | Records and registers a petrol pump dealer must keep: what the guideline lists
+pump-guide/safety-oisd-standards | OISD standards for petrol pumps: what they are and which ones apply
+pump-guide/equipment-flameproof-fittings | Electrical fittings at a petrol pump: hazardous areas and flameproof equipment
+pump-guide/licences-cng-station | CNG station licence in India: who gives it and what it covers
+pump-guide/customers-wrong-fuel | Wrong fuel in your vehicle at a petrol pump: who is responsible and where to complain
+pump-guide/money-price-differs-by-state | Why petrol and diesel prices differ from state to state: VAT and other levies
+pump-guide/safety-smoking | Smoking at a petrol pump: what the rules say
+pump-guide/running-non-fuel-retail | Shops, ATMs and other non-fuel business at a petrol pump: what the oil companies allow
+pump-guide/running-water-in-fuel | Water in petrol or diesel at a pump: how it is checked and what the dealer does
+pump-guide/customers-dispenser-tampering | Petrol pump chip and pulsar fraud: what the law and oil companies say
+pump-guide/dealership-pumps-by-state | How many petrol pumps are there in India, state by state
+pump-guide/fuels-ethanol-free-petrol | Is ethanol-free petrol sold in India? What the government has said
+pump-guide/customers-no-puc-no-fuel | No PUC, no fuel: where the rule applies and what a pump must do
+pump-guide/customers-doorstep-diesel | Doorstep diesel delivery: is it legal and who can do it
+pump-guide/customers-cash-withdrawal | Cash withdrawal at a petrol pump: can you take cash on a card?
+pump-guide/fuels-ev-charging-guidelines | EV charging station guidelines in India: who can set one up, including at a petrol pump
+pump-guide/dealership-apply-as-firm | Can a company, partnership or trust apply for a petrol pump dealership?
+pump-guide/licences-licence-amendment | Adding a tank or dispenser to a licensed petrol pump: when PESO approval is needed
+pump-guide/safety-emergency-response-plan | Emergency plan at a petrol pump: what to do in a fire or leak, and what to display
+pump-guide/dealership-reservation | Reservation in petrol pump dealerships: SC, ST, OBC and other categories
+pump-guide/money-petrol-outside-gst | Why petrol and diesel are outside GST, and who decides when they come in
+pump-guide/licences-apply-online | How to apply for a PESO licence for a petrol pump online
+pump-guide/safety-hot-work-permit | Hot work and repairs at a petrol pump: what the rules say about a work permit
+pump-guide/running-stock-loss | Stock loss and evaporation at a petrol pump: what is allowed
+pump-guide/fuels-bharat-stage-vi | BS-VI petrol and diesel: what changed and what the standard says
+pump-guide/customers-loyalty-programmes | Fuel loyalty and reward programmes: how HPCL and BPCL schemes work
+pump-guide/dealership-reading-advertisement | Petrol pump dealership advertisement (tender): how to read the location list, site type, category and fees
+pump-guide/dealership-application-form | Petrol pump dealership application form: filling it online, the affidavit and the fee
+pump-guide/dealership-land-groups | Group 1 and Group 2 land in a petrol pump application: own land, family land and a firm offer
+pump-guide/dealership-without-land | Petrol pump dealership without your own land: company-owned (CC) sites and how they are allotted
+pump-guide/dealership-corpus-fund-scheme | Corpus Fund scheme (CFS) petrol pumps for SC/ST applicants: what it is and how to apply
+pump-guide/money-loan-schemes | Petrol pump loan subsidy and government schemes: what Mudra, Stand-Up India and the Corpus Fund say
+pump-guide/dealership-interview | Is there an interview for a petrol pump dealership? How selection works now
+pump-guide/dealership-draw-result | Petrol pump draw of lots and result: where the draw is held and where the result appears
+pump-guide/dealership-bidding-process | Bidding for a petrol pump dealership: how a bid works, the minimum bid and ties
+pump-guide/dealership-field-verification | Land check and field verification (FVC) after selection: what the oil company checks
+pump-guide/dealership-letter-of-intent | Letter of intent (LOI) for a petrol pump: what it is, its deadlines, and when it is withdrawn
+pump-guide/dealership-appointment-and-commissioning | From LOI to opening day: building a petrol pump, the letter of appointment and commissioning
+pump-guide/dealership-cng-pump | CNG pump dealership: how city gas companies pick dealers, and the land and money they ask for
+pump-guide/dealership-mini-petrol-pump | Mini petrol pump: what the rules allow, and the 'government scheme' offers to check
+pump-guide/dealership-private-petrol-pump | Can you open a private petrol pump of your own brand? Who may sell petrol and diesel in India
+pump-guide/site-offer-land-to-oil-company | Offering your land to an oil company for a petrol pump: land notices, sale or lease
+pump-guide/site-nhai-wayside-amenities | NHAI wayside amenities: fuel stations on highway land, the lease and the tenders
+pump-guide/licences-tanker-licence | Petroleum tanker licence: the PESO licence to carry petrol and diesel by road
+pump-guide/licences-diesel-storage | Diesel storage licence: how much diesel can be stored without a PESO licence
+pump-guide/fuels-lubricants | Engine oil and lubricants at a petrol pump: brands, standards, MRP and GST
+pump-guide/fuels-kerosene | Kerosene and petrol pumps: who sells kerosene in India now
+pump-guide/dealership-consumer-pump | Consumer pump: buying diesel in bulk for a factory, fleet or site
+pump-guide/customers-refusal-to-sell | Can a petrol pump refuse to sell petrol or diesel? What the rules say
+pump-guide/money-cng-dealer-margin | Dealer margin on CNG: how a CNG station dealer is paid
+kk-guide/hub | Giving diesel on credit to regular customers: guides for petrol pump owners
+kk-guide/disclaimer | Disclaimer and how we write these pages
+kk-guide/credit | Giving diesel on credit (udhar) to regular customers: a plain guide for petrol pump owners
+kk-guide/credit-without-stress | Seven habits that make credit easier to see and control
+kk-guide/credit-limit | How to set a credit limit for a regular customer: a rule of thumb with examples
+kk-guide/tool-khata-format | Udhar khata format: a free Excel sheet and a printable page
+kk-guide/tool-credit-limit | Credit limit calculator: how much udhar to give a customer
+kk-guide/counter | Credit at the nozzle: who decides, who records and who sees
+kk-guide/counter-over-limit | Customer over the credit limit at the nozzle: what the nozzle man should do
+kk-guide/counter-slips | Paper credit slips (parchi) at a petrol pump: how they work and where they stop helping
+kk-guide/getting-paid | Getting paid for diesel on credit: the steps from first reminder to last resort
+kk-guide/paid-udhar-wapas | Udhar vasuli ke upay: seven steps for a petrol pump to ask for its udhar and keep the transporter
+kk-guide/paid-reminder-messages | Payment reminder messages for a pump's credit customers: 7 texts to copy, in English and Hinglish
+kk-guide/trades | Credit app for petrol pumps: who Khata Kavach fits, and who it does not
+kk-guide/trade-petrol-pump | Petrol pump credit management: diesel on credit to transporters
+kk-guide/trade-transporter | Transport hisab kitab: see what your drivers take on credit from pumps that use Khata Kavach
+kk-guide/compare | Khata app comparison for petrol pumps: paper, ledger apps and Khata Kavach
+kk-guide/compare-khatabook-okcredit | Khatabook vs OkCredit: side by side, and where Khata Kavach fits
+kk-guide/compare-choose-app | Udhar khata app: how to choose one, in nine questions
+kk-guide/features | Khata Kavach features: what the pump owner gets, what the transporter sees
+kk-guide/feature-requests | Transporter requests: the transporter asks before the truck fills
+kk-guide/examples | Khata Kavach worked examples: made-up pumps, real situations
+kk-guide/example-pump-month | A month of diesel credit: a worked example with figures
+kk-guide/glossary | Credit and khata words in English and Hindi: a plain glossary
+kk-guide/credit-who | Who to give credit to: six checks before you say yes to a customer
+kk-guide/credit-policy | Credit policy for a petrol pump: a one-page template to copy
+kk-guide/credit-khata | How to keep an udhar khata: a format to copy, on paper or phone
+kk-guide/credit-bills | Kachcha bill, pakka bill and GST tax invoice: what each one means
+kk-guide/counter-driver | A driver fills on your customer's credit: what the pump needs
+kk-guide/counter-disputes | A customer disputes a credit fill: how to settle it calmly
+kk-guide/counter-daily-check | The owner's daily credit check: what to look at each day
+kk-guide/paid-ageing | How old is your udhar? Ageing in plain words, with a worked example
+kk-guide/paid-stop-credit | When to stop giving diesel on credit to a transporter, and how to do it without a fight
+kk-guide/compare-khatabook | Khatabook and Khata Kavach compared: what each does
+kk-guide/compare-okcredit | OkCredit and Khata Kavach compared: what each does
+kk-guide/compare-billing-apps | Vyapar and myBillBook vs Khata Kavach: billing app or credit book?
+kk-guide/compare-paper | Paper khata, register or Excel vs a shared credit app: which fits?
+kk-guide/feature-counter-light | The light at the nozzle and the credit limit: green, amber or red before fuel goes in
+kk-guide/feature-photo | An optional photo with a credit fill: what it is and what it does
+kk-guide/feature-bills | Numbered bills, with a UPI QR when you add a UPI ID, sent from your own WhatsApp
+kk-guide/paid-proof | Is a khata entry proof? What to keep and what to get signed
+kk-guide/paid-time-limit | Time limit to recover money for diesel sold on credit in India
+kk-guide/paid-legal-steps | Legal notice, mediation and suit for unpaid dues: the steps
+kk-guide/paid-cheque-bounce | Cheque bounced by a customer who owes your pump: steps and time limits
+kk-guide/paid-msme | MSME 45-day payment rule: who it protects, and who it may not
+kk-guide/paid-gst | GST when a customer has not paid: what it means for a petrol pump
+kk-guide/compare-ledger-vs-shared | Ledger app or shared credit book: what is the difference?
+kk-guide/compare-pump-software | Petrol pump software vs Khata Kavach: full system or credit book?
+kk-guide/compare-fuel-credit | Own credit, a fleet card or a fuel credit network: who carries the risk?
+kk-guide/feature-no-signal | Works with no signal at the nozzle: what still works and what does not
+kk-guide/feature-corrections | How a wrong entry is corrected: a new line, not an edit
+kk-guide/feature-today | The owner's Today screen: your credit in one look
+kk-guide/feature-customer-app | What your transporter sees in the Khata Kavach Transporter app
+kk-guide/example-dispute | A disputed fill: 150 litres or 200? An example
+kk-guide/example-bill-payment | A bill and a part payment: a worked example
+kk-guide/tool-late-interest | Late payment interest calculator for a petrol pump: interest on an overdue payment
+kk-guide/tool-debtor-days | Debtor days calculator: how long your transporters really take to pay
+kk-guide/tool-reminder-maker | Payment reminder maker: a ready WhatsApp message for a transporter on credit
+kk-guide/tool-udhar-poster | Udhar band hai poster PDF: 6 printable A4 posters for your petrol pump
+kk-guide/tool-statement | Customer statement format for a petrol pump: Excel sheet and printable PDF
+kk-guide/paid-outstanding-letter | Outstanding payment letter format: 3 letters to copy for a pump's credit customer
+kk-guide/credit-agreement | Udhar agreement format: a one-page customer credit form to copy
+kk-guide/paid-outstanding-overdue | Outstanding vs overdue: what the two words mean for your udhar
+kk-guide/credit-deposit-pdc | Security deposit or post-dated cheque before giving udhar
+kk-guide/paid-bad-debt | Bad debt in udhar: when to write it off, and what to try first
+kk-guide/paid-kal-dunga | Customer keeps saying kal dunga: what a pump should do, step by step
+kk-guide/credit-say-no | How to refuse udhar politely: ready words for you and your staff
+kk-guide/paid-interest | Interest on late payment: can you charge it on udhar?
