@@ -50,21 +50,30 @@ Same shape as the English file: a JSON header between `---json` and `---`, then 
 - Names of laws, standards and documents the English page writes in Latin letters
   (`Marketing Discipline Guidelines 2024 (MDG 2024)`, `IS 2796`, `ASTM Table 53B`).
 
-## 4. English words stay in English letters
+## 4. English words stay in English letters (a short list), everything else is the language
 
-The owner's rule: English words are written in English letters, never spelled out in the native script.
+The owner's rule: English words are written in English letters, never spelled out in the native
+script. It is a short list, not a licence to leave sentences half in English. A page must read as
+{language} with a few English words in it: at least 75 % of its letters are in the language's script
+(the checker fails a page below that).
 
-- Always Latin: acronyms and codes (MDG, OMC, PESO, GST, UPI, HSD, MS, KL, OTP, DSR ...), names of
-  companies, apps and products (WhatsApp, Play Store, Dealer Kavach, Khata Kavach, Kavach Shuruaat, MDG
-  Services), names of documents and standards, units.
-- Also Latin: the English words a dealer says in English and the glossary lists as kept (app, chat,
-  report, button, tanker, nozzle, density, dip, stock, register, invoice ...). Do not transliterate them.
-- Everything else is written in the target language, in the everyday word. Do not use a heavy,
-  bookish word where a plain one is in use.
-- Joining a case ending or suffix to a Latin word: follow the glossary (usually a hyphen: `tanker-ல்`).
+- **Always Latin:** acronyms and codes (MDG, OMC, PESO, GST, UPI, HSD, MS, KL, OTP, NOC, QR ...),
+  names of companies, apps and products (WhatsApp, Play Store, Dealer Kavach, Khata Kavach, Kavach
+  Shuruaat, MDG Services), the names of documents and standards, units.
+- **Also Latin, and only these** (the core list, the same for every language): app, chat, report, button,
+  tanker, nozzle, dispenser, density, hydrometer, thermometer, dip, stock, register (the book), invoice,
+  sample, seal, tank, lab, meter, calibration, dealer, dealership, outlet. A glossary may add at most 12
+  more English words, and only when no everyday word exists in the language and dealers really say
+  the English one. Do not transliterate any of them into the native script.
+- **Everything else is written in the language, with the everyday word**: irregularity, penalty, fine,
+  suspension, termination, inspection, notice, appeal, warning, critical / major / minor, agreement,
+  oil company, licence, permission, customer, record, deadline, and the rest of the vocabulary.
+  A word that looks technical is still translated if the language has a word dealers understand.
+  Do not use a heavy, bookish word where a plain one is in use.
+- Joining a case ending or suffix to a Latin word: follow the glossary (usually a hyphen: `tanker-ల్`).
 - A short exception list in the glossary names the few words people also search in native script
   (for example "petrol pump"); use the native-script form where the glossary says so.
-- The `AVOID:` lines in the glossary list spellings you must not write (a transliteration of a kept word).
+- The `AVOID:` lines in the glossary list spellings you must not write.
 
 ## 5. Titles, descriptions and questions are written for search
 

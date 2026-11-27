@@ -239,7 +239,7 @@ export function checkPage(code, dir, id, manifestEntry) {
   const lat = (counted.match(/[A-Za-z]/g) || []).length;
   if (!L.script.test(tr.body)) bad(`${L.name} page has no ${L.name} letters in its body`);
   const natRatio = nat / Math.max(1, nat + lat);
-  if (natRatio < 0.45) bad(`only ${(natRatio * 100).toFixed(0)}% of the letters are ${L.name}; too much is left in English letters (keep acronyms, brand names and the glossary's English terms only)`);
+  if (natRatio < 0.75) bad(`only ${(natRatio * 100).toFixed(0)}% of the letters are ${L.name}; too much is left in English letters (keep acronyms, names and the charter's short list of English words only; write everything else in the language)`);
   // English text units with no native letters at all (a sentence left untranslated, not a name or a label)
   const FN = new Set(["the", "a", "an", "of", "to", "in", "for", "and", "or", "is", "are", "be", "you", "your", "with", "on", "at", "by", "from", "that", "this", "it", "as", "if", "not", "can", "must", "will", "when", "what", "how", "which", "do", "does", "have", "has"]);
   const sentenceLike = (ws) => ws.filter((w) => FN.has(w)).length >= 2;
