@@ -6,10 +6,19 @@
  */
 import { en } from "./en";
 import { hi } from "./hi";
+import { bn } from "./bn";
+import { mr } from "./mr";
+import { te } from "./te";
+import { ta } from "./ta";
+import { gu } from "./gu";
+import { ur } from "./ur";
+import { kn } from "./kn";
 import { or } from "./or";
+import { ml } from "./ml";
+import { pa } from "./pa";
 import type { CommonDict, Dict, Lang } from "./lang";
 
-const DICTS: Record<Lang, Dict> = { en, hi, or };
+const DICTS: Record<Lang, Dict> = { en, hi, bn, mr, te, ta, gu, ur, kn, or, ml, pa };
 
 export function getT(lang: Lang): Dict {
   return DICTS[lang];

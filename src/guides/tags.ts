@@ -11,11 +11,25 @@
  * Pure string work: no React, no Node APIs.
  */
 import type { Lang } from "./collection";
+import { fillLangs, type PerLang } from "../i18n/languages.ts";
 
 export const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 /** The word "circular" in each language, for {{circular}}. */
-const CIRCULAR: Record<Lang, string> = { en: "Circular", hi: "सर्कुलर", or: "ସର୍କୁଲର" };
+const CIRCULAR: Record<Lang, string> = {
+  en: "Circular",
+  hi: "सर्कुलर",
+  bn: "সার্কুলার",
+  mr: "परिपत्रक",
+  te: "సర్క్యులర్",
+  ta: "சுற்றறிக்கை",
+  gu: "પરિપત્ર",
+  ur: "سرکلر",
+  kn: "ಸುತ್ತೋಲೆ",
+  or: "ସର୍କୁଲର",
+  ml: "സർക്കുലർ",
+  pa: "ਸਰਕੂਲਰ",
+};
 
 /** {{5.1.9}} -> a clause tag. */
 export function mdgClauseTags(html: string, lang: Lang): string {
@@ -43,11 +57,13 @@ export function mdgTagOk(tag: string): boolean {
  * so they draw as clause chips like every other reference (the words are the
  * content owner's, as shipped in the static pages on main).
  */
-export const PENALTY_NOTE: Record<Lang, string> = {
+/** A language with no words here reads English (`fillLangs`) until its translation is added. */
+const PENALTY_NOTE_WORDS: PerLang<string> = {
   en: "These amounts are the minimum: the oil company may take higher action, up to termination {{8.5.1}}. An irregularity must be established first {{8.5.2}}. Instances are counted over five years, including the previous guideline {{8.5.5}}.",
   hi: "ये रकम कम से कम की कार्रवाई हैं: तेल कंपनी इससे ज़्यादा कार्रवाई कर सकती है, टर्मिनेशन तक {{8.5.1}}। कार्रवाई से पहले अनियमितता साबित होनी चाहिए {{8.5.2}}। गिनती पाँच साल की होती है, पिछली गाइडलाइन समेत {{8.5.5}}।",
   or: "ଏହି ପରିମାଣ ସର୍ବନିମ୍ନ: ତେଲ କମ୍ପାନୀ ଏହାଠାରୁ ଅଧିକ କାର୍ଯ୍ୟାନୁଷ୍ଠାନ ନେଇପାରେ, ଟର୍ମିନେସନ ପର୍ଯ୍ୟନ୍ତ {{8.5.1}}। କାର୍ଯ୍ୟାନୁଷ୍ଠାନ ପୂର୍ବରୁ ଅନିୟମିତତା ପ୍ରମାଣିତ ହେବା ଆବଶ୍ୟକ {{8.5.2}}। ଗଣତି ପାଞ୍ଚ ବର୍ଷର ହୁଏ, ପୂର୍ବ ଗାଇଡଲାଇନ ସହିତ {{8.5.5}}।",
 };
+export const PENALTY_NOTE: Record<Lang, string> = fillLangs(PENALTY_NOTE_WORDS);
 
 export function mdgPenaltyNotes(md: string, lang: Lang): string {
   const box = `<aside class="penalty-note" lang="${lang}"><p>${esc(PENALTY_NOTE[lang])}</p></aside>`;

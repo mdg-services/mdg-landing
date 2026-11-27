@@ -23,7 +23,16 @@ import path from "node:path";
 import { LANGUAGES, OTHER_LANGS, prefixOf, type Lang } from "../src/i18n/languages.ts";
 import { en } from "../src/i18n/en/index.ts";
 import { hi } from "../src/i18n/hi/index.ts";
+import { bn } from "../src/i18n/bn/index.ts";
+import { mr } from "../src/i18n/mr/index.ts";
+import { te } from "../src/i18n/te/index.ts";
+import { ta } from "../src/i18n/ta/index.ts";
+import { gu } from "../src/i18n/gu/index.ts";
+import { ur } from "../src/i18n/ur/index.ts";
+import { kn } from "../src/i18n/kn/index.ts";
 import { or } from "../src/i18n/or/index.ts";
+import { ml } from "../src/i18n/ml/index.ts";
+import { pa } from "../src/i18n/pa/index.ts";
 import { checkParity } from "../src/i18n/parity.ts";
 import { ALL } from "../src/guides/collections.ts";
 import { pageLangs } from "../guide/calendar.ts";
@@ -35,7 +44,7 @@ const problems: string[] = [];
 const notes: string[] = [];
 const fail = (msg: string) => problems.push(msg);
 
-const DICTS: Partial<Record<Lang, unknown>> = { hi, or };
+const DICTS: Partial<Record<Lang, unknown>> = { hi, bn, mr, te, ta, gu, ur, kn, or, ml, pa };
 const read = (rel: string) => (existsSync(path.join(root, rel)) ? readFileSync(path.join(root, rel), "utf8") : "");
 
 /** Every string of a dictionary with its path. */
