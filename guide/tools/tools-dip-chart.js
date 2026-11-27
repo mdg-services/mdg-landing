@@ -7,7 +7,7 @@
   // (cm or mm) as long as all three dip boxes use the same one.
   // Everything happens in the reader's browser; nothing is stored or sent.
   var hi = (document.documentElement.lang || "en").slice(0, 2) === "hi";
-  var T = hi ? {
+  var T = window.MDG_TOOL_T || (hi ? {
     need: "दोनों पंक्तियों का डिप और लीटर, और अपना डिप भरें। सब सादी संख्या में, जैसे 120.5 या 9,060।",
     same: "दोनों पंक्तियों का डिप अलग-अलग होना चाहिए।",
     up: "डिप बढ़ने पर लीटर भी बढ़ने चाहिए। दोनों पंक्तियाँ अपने चार्ट से दोबारा मिलाएँ।",
@@ -37,7 +37,7 @@
     water: function (w, p, k) { return "Less " + w + " litres of water, the product is " + p + " litres (" + k + " KL)."; },
     exact: "Your dip is exactly on a row, so this is the chart's own figure.",
     foot: "Only your own tank's calibrated chart counts: every tank has its own, and no chart is held here. Reading in a straight line between two rows is general practice, not an MDG rule. The closer the two rows, the closer the result to the chart."
-  };
+  });
   var out = document.getElementById("dp-out");
   var BIG = 1e9;
 

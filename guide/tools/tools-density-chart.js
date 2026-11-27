@@ -5,7 +5,7 @@
   // by bisection, the hydrometer reading that to15 turns back into that density, at each temperature.
   // Everything happens in the reader's browser; nothing is stored or sent.
   var hi = (document.documentElement.lang || "en").slice(0, 2) === "hi";
-  var T = hi ? {
+  var T = window.MDG_TOOL_T || (hi ? {
     bad: "15°C की डेंसिटी 653 से 1075 kg/m³ के बीच भरें, जैसे 830। इससे बाहर के लिए छपी टेबल देखें।",
     badT: "दूसरा तापमान −18 से 95 °C के बीच भरें, या खाना ख़ाली छोड़ें।",
     head: function (d, f) { return "15°C पर डेंसिटी " + d + " kg/m³ (" + f + ")। हाइड्रोमीटर ये पढ़ेगा:"; },
@@ -29,7 +29,7 @@
     rngD: "diesel 810-845, biodiesel blends 820-860",
     rngP: "petrol 720-775",
     foot: "A helper only: the ASTM Table 53B working of the density-at-15 calculator, run backwards. The printed table, or your oil company's figure, decides. The reading is for the sample's own temperature, not the tank's or the air's. Shown to one decimal."
-  };
+  });
   var out = document.getElementById("dh-out");
   var TEMPS = [10, 15, 20, 25, 30, 35, 40, 45];
 

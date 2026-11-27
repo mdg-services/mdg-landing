@@ -1,6 +1,6 @@
 (function () {
   var hi = (document.documentElement.lang || "en").slice(0, 2) === "hi";
-  var T = hi ? {
+  var T = window.MDG_TOOL_T || (hi ? {
     bad: "डेंसिटी 653 से 1075 kg/m³ के बीच और तापमान −18 से 95 °C के बीच भरें। इससे बाहर की रीडिंग के लिए छपी टेबल देखें।",
     res: "15°C पर डेंसिटी: ", glass: "हाइड्रोमीटर के काँच का सुधार: ",
     b: ["इस्तेमाल की गई रेंज: पेट्रोल", "इस्तेमाल की गई रेंज: बीच का ट्रांज़िशन ज़ोन (लगभग 770 से 787.5)", "इस्तेमाल की गई रेंज: केरोसिन और हल्का डीज़ल (787.5 से 838.5)", "इस्तेमाल की गई रेंज: भारी डीज़ल और फ़्यूल ऑयल (838.5 से ऊपर)"],
@@ -18,7 +18,7 @@
     near: " The difference is within 0.3 of the limit, so confirm it in the printed table.",
     rng: "This figure is outside the ranges MDG 7.6 prints (petrol 720-775, diesel 810-845, biodiesel blends 820-860). Check the hydrometer and thermometer readings again.",
     foot: "A helper only. If this and the printed ASTM Table 53B differ, the table (or your oil company's figure) decides. The printed table shows one decimal, so the last digit can differ."
-  };
+  });
   var out = document.getElementById("dt-out");
   function val(id) {
     var s = document.getElementById(id).value.replace(/\s/g, "");

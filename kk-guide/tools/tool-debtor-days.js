@@ -4,7 +4,7 @@
   // days x those days. Compared only with the credit days the reader gives: no industry figure.
   // Everything happens in the reader's browser; nothing is stored or sent.
   var hi = (document.documentElement.lang || "en").slice(0, 2) === "hi";
-  var T = hi ? {
+  var T = window.MDG_TOOL_T || (hi ? {
     needO: "आज कुल कितना उधार बाकी है, रुपये में भरें, जैसे 4,50,000 या 4.5 लाख। कुछ बाकी न हो तो 0 भरें।",
     needS: "चुने हुए दिनों की उधार की बिक्री रुपये में भरें, जैसे 9,00,000 या 9 लाख। यह 0 से ऊपर होनी चाहिए।",
     badC: "उधार के दिन पूरी संख्या में भरें, जैसे 15, या ख़ाली छोड़ दें।",
@@ -34,7 +34,7 @@
     expect: function (c, e, o, w) { return "With " + c + " days' credit you would expect about " + e + " outstanding. You have " + o + ", so about " + w + " is waiting longer than agreed."; },
     longer: function (p) { return "Debtor days came out longer than the " + p + " days you picked, so some of what is outstanding is older than the sales you counted. " + (p < 365 ? "Try 365 days, or check the figures." : "Check the figures."); },
     foot: "Debtor days is an average over all transporters: one big late transporter can hide behind many on-time ones, so look at each transporter's ageing too. It is rough when your sales rise or fall a lot from month to month. Compare it only with your own credit days; no single figure suits every pump."
-  };
+  });
 
   var out = document.getElementById("dd-out");
 

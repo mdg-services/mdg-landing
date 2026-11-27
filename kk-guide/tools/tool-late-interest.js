@@ -7,7 +7,7 @@
   // Optionally it also shows what the late money costs the reader at their own borrowing rate.
   // Everything happens in the reader's browser; nothing is stored or sent.
   var hi = (document.documentElement.lang || "en").slice(0, 2) === "hi";
-  var T = hi ? {
+  var T = window.MDG_TOOL_T || (hi ? {
     needAmt: "बाकी रकम रुपये में भरें, जैसे 80,000 या 80 हज़ार।",
     needRate: "ट्रांसपोर्टर से तय की हुई सालाना ब्याज दर भरें। दर 0 से ऊपर होनी चाहिए।",
     badRate: "सालाना दर अंकों में भरें, % के साथ या उसके बिना।",
@@ -55,7 +55,7 @@
     vsSimple: function (x) { return "For comparison, simple interest on the same would be " + x + "."; },
     cost: function (a, b, d, c) { return "What the late money costs you, at your own borrowing rate: " + a + " × " + b + "% × " + d + (d === 1 ? " day" : " days") + " ÷ 365 = " + c + ". You pay this whether or not you charge the transporter."; },
     foot: "The clearest case for charging interest is when the transporter agreed to it in writing before the first credit fill: on the bill, in your terms or on your credit form. Where nothing was agreed, a court decides. This is a sum, not legal advice. A supplier with Udyam registration has a separate rule, which this tool does not work out."
-  };
+  });
 
   var out = document.getElementById("li-out");
 

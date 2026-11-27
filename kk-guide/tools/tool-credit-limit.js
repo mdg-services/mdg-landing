@@ -5,7 +5,7 @@
   // above what the owner says they could carry if the customer paid a month late.
   // Everything happens in the reader's browser; nothing is stored or sent.
   var hi = (document.documentElement.lang || "en").slice(0, 2) === "hi";
-  var T = hi ? {
+  var T = window.MDG_TOOL_T || (hi ? {
     need: "महीने की उधार ख़रीद रुपये में भरें, जैसे 3,00,000 या 3 लाख।",
     badCap: "आख़िरी खाने में रुपये की रकम भरें, या उसे ख़ाली छोड़ दें।",
     tooBig: "यह रकम बहुत बड़ी लग रही है। शून्य गिनकर फिर देखें।",
@@ -33,7 +33,7 @@
     foot: "A rule of thumb to start from, not advice: the final figure is your own decision. Raise it after a few months of on-time payment; lower it if payments slip. Keep the limit in rupees, not litres or bags.",
     zero: "This works out to a limit of Rs 0. Check the monthly purchase and the credit days.",
     capZero: "Your own cap is Rs 0: for now, sell to this customer for cash, not on credit."
-  };
+  });
 
   var out = document.getElementById("cl-out");
 

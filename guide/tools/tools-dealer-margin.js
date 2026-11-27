@@ -8,7 +8,7 @@
   // Everything happens in the reader's browser; nothing is stored or sent.
   var hi = (document.documentElement.lang || "en").slice(0, 2) === "hi";
   var R = hi ? "₹" : "Rs ";
-  var T = hi ? {
+  var T = window.MDG_TOOL_T || (hi ? {
     names: ["पेट्रोल (MS)", "डीज़ल (HSD)"],
     short: ["पेट्रोल", "डीज़ल"],
     costs: ["तनख़्वाह", "बिजली", "किराया", "ब्याज", "बाकी ख़र्च"],
@@ -50,7 +50,7 @@
     noCost: "No costs typed, so what is left equals the gross margin.",
     litres: function (kl, l, g, n) { return "Total sales " + kl + " KL, or " + l + " litres. Per litre: gross margin " + g + (n ? ", left after costs " + n : "") + "."; },
     foot: "This tool holds no margin figure of its own: it uses only what you type. Margins are set and revised by the oil company and differ by company and product, so use your latest margin letter. The result is before income tax and leaves out any lubricant or shop income."
-  };
+  });
   var out = document.getElementById("dm-out");
   var BIG = 1e12;
 

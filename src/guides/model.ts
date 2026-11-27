@@ -56,11 +56,24 @@ export function loadContent(col: Collection): Map<string, PageContent> {
   return content;
 }
 
-/** The page's script, for a tool page ("" for any other page or a tool with no script). */
-export function toolScript(col: Collection, page: AnyPage): string {
+/**
+ * The page's script, for a tool page ("" for any other page or a tool with no script).
+ * The script carries its English and Hindi words itself; a further language's words are a file,
+ * <toolsDir>/i18n/<id>.<code>.js (one object literal with the same keys), put in front as
+ * `window.MDG_TOOL_T`. It is always set, to null for English and Hindi, so a tool page opened
+ * after another language's tool page in the same visit does not read the old words.
+ */
+export function toolScript(col: Collection, page: AnyPage, lang?: string): string {
   if (page.type !== "Tool") return "";
   const file = path.join(process.cwd(), col.toolsDir, `${page.id}.js`);
-  return existsSync(file) ? readFileSync(file, "utf8") : "";
+  if (!existsSync(file)) return "";
+  const base = readFileSync(file, "utf8");
+  let table = "null";
+  if (lang && lang !== "en" && lang !== "hi") {
+    const words = path.join(process.cwd(), col.toolsDir, "i18n", `${page.id}.${lang}.js`);
+    if (existsSync(words)) table = `(${readFileSync(words, "utf8").trim().replace(/;$/, "")})`;
+  }
+  return `window.MDG_TOOL_T = ${table};\n${base}`;
 }
 
 // ── Which pages are live ────────────────────────────────────────────────
@@ -349,7 +362,7 @@ export function buildPageModel(ctx: Ctx, r: AnyRelease): PageModel {
     .filter((v) => col.videos[v])
     // the explainers live on this site now: /videos/<slug>, in the page's own language
     // (the explainers are in Hindi and English: any other language reads the Hindi one)
-    .map((v) => ({ href: videoPath(slugOfSource(v), lang), title: col.videos[v][lang === "en" ? "en" : "hi"] }));
+    .map((v) => ({ href: videoPath(slugOfSource(v), lang), title: col.videoTitles?.[lang]?.[v] || col.videos[v][lang === "en" ? "en" : "hi"] }));
 
   const pillarLinks: PageModel["pillarLinks"] = [];
   for (const k of topics(col)) {
