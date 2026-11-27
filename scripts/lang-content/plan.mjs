@@ -18,6 +18,7 @@ const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, "../..");
 const work = path.resolve(root, "../work");
 const manifest = JSON.parse(readFileSync(path.join(root, "docs/languages/content-manifest.json"), "utf8"));
+const LEGACY_OR = new Set(["guide/hub","guide/disclaimer","guide/density-petrol","guide/density-diesel","guide/density-by-state","guide/mdg-summary","guide/mdg-questions-answers","guide/penalties","guide/inspection","guide/stock-variation","guide/receiving-a-tanker","pump-guide/hub","pump-guide/disclaimer","pump-guide/dealership","pump-guide/dealership-eligibility","pump-guide/dealership-process","pump-guide/dealership-rural-outlet","pump-guide/licences","pump-guide/money"]);
 const CODES = ["bn", "mr", "te", "ta", "gu", "ur", "kn", "ml", "pa", "or"];
 
 // What Search Console showed us for (memory: guides-double-down-oct31, petrol-pump-guide, mdg-situation-pages-nov24):
@@ -94,7 +95,7 @@ if (pilot) {
 } else {
   for (const code of CODES) {
     // pages that already exist in the language and passed (Odia's first 19) are skipped: they are re-checked, not rewritten
-    const have = (p) => existsSync(path.join(root, p.dir, "content", code, `${p.id}.md`)) && existsSync(path.join(work, "results", code, `${p.dir}__${p.id}.json`)) && JSON.parse(readFileSync(path.join(work, "results", code, `${p.dir}__${p.id}.json`), "utf8")).verdict === "pass";
+    const have = (p) => (code === "or" && LEGACY_OR.has(`${p.dir}/${p.id}`)) || existsSync(path.join(root, p.dir, "content", code, `${p.id}.md`)) && existsSync(path.join(work, "results", code, `${p.dir}__${p.id}.json`)) && JSON.parse(readFileSync(path.join(work, "results", code, `${p.dir}__${p.id}.json`), "utf8")).verdict === "pass";
     const todo = ranked.filter((p) => !have(p));
     const batches = batchesOf(todo);
     writeFileSync(path.join(work, "plan", `${code}.json`), JSON.stringify(batches, null, 1));
