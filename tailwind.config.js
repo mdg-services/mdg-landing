@@ -85,11 +85,14 @@ export default {
         // components/LateFonts.tsx), so each use carries a fallback.
         // Each further script's variable falls back to Inter when its page does not load it, so the
         // stack never ends at system-ui before a face that is there (the fallback would swallow the rest).
-        sans: ["var(--font-inter)", "var(--font-noto-deva, system-ui)", "var(--font-noto-odia, var(--font-inter))", "system-ui", "ui-sans-serif", "sans-serif"],
-        display: ["var(--font-grotesk)", "var(--font-inter)", "var(--font-noto-deva, system-ui)", "var(--font-noto-odia, var(--font-inter))", "system-ui", "sans-serif"],
+        // One page loads one script's face (src/fonts/<code>.ts): Odia, Bengali, Telugu, Tamil, Gujarati,
+        // Kannada, Malayalam, Gurmukhi (Punjabi) or Naskh (Urdu); the Devanagari one, which serves Hindi
+        // and Marathi, goes last because its fallback is system-ui.
+        sans: ["var(--font-inter)", "var(--font-noto-odia, var(--font-inter))", "var(--font-noto-bengali, var(--font-inter))", "var(--font-noto-telugu, var(--font-inter))", "var(--font-noto-tamil, var(--font-inter))", "var(--font-noto-gujarati, var(--font-inter))", "var(--font-noto-kannada, var(--font-inter))", "var(--font-noto-malayalam, var(--font-inter))", "var(--font-noto-gurmukhi, var(--font-inter))", "var(--font-noto-naskh, var(--font-inter))", "var(--font-noto-deva, system-ui)", "system-ui", "ui-sans-serif", "sans-serif"],
+        display: ["var(--font-grotesk)", "var(--font-inter)", "var(--font-noto-odia, var(--font-inter))", "var(--font-noto-bengali, var(--font-inter))", "var(--font-noto-telugu, var(--font-inter))", "var(--font-noto-tamil, var(--font-inter))", "var(--font-noto-gujarati, var(--font-inter))", "var(--font-noto-kannada, var(--font-inter))", "var(--font-noto-malayalam, var(--font-inter))", "var(--font-noto-gurmukhi, var(--font-inter))", "var(--font-noto-naskh, var(--font-inter))", "var(--font-noto-deva, system-ui)", "system-ui", "sans-serif"],
         // The brand's own Devanagari face, for the कवच marks only.
         deva: ["var(--font-tiro, serif)", "var(--font-noto-deva, system-ui)", "var(--font-grotesk)", "serif"],
-        mono: ["var(--font-space-mono)", "var(--font-noto-deva, system-ui)", "var(--font-noto-odia, var(--font-inter))", "ui-monospace", "SFMono-Regular", "monospace"],
+        mono: ["var(--font-space-mono)", "var(--font-noto-odia, var(--font-inter))", "var(--font-noto-bengali, var(--font-inter))", "var(--font-noto-telugu, var(--font-inter))", "var(--font-noto-tamil, var(--font-inter))", "var(--font-noto-gujarati, var(--font-inter))", "var(--font-noto-kannada, var(--font-inter))", "var(--font-noto-malayalam, var(--font-inter))", "var(--font-noto-gurmukhi, var(--font-inter))", "var(--font-noto-naskh, var(--font-inter))", "var(--font-noto-deva, system-ui)", "ui-monospace", "SFMono-Regular", "monospace"],
       },
       letterSpacing: {
         tightest: "-0.04em",

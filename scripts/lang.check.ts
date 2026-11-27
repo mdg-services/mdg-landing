@@ -12,9 +12,8 @@ import { fillLangs, langOfPath, stripPrefix } from "../src/i18n/languages.ts";
 import { PUMP, PUMP_CTA_ALL } from "../src/guides/collections.ts";
 import { FORBIDDEN } from "../src/guides/content.ts";
 import { funnelHref } from "../src/lib/funnel.ts";
-import { en } from "../src/i18n/en/index.ts";
-import { hi } from "../src/i18n/hi/index.ts";
-import { or } from "../src/i18n/or/index.ts";
+import { getT } from "../src/i18n/server.ts";
+import type { Lang } from "../src/i18n/languages.ts";
 
 const go = (path: string, cookie: string | null = null, accept: string | null = null) => langRedirect(new URL(`https://x.test${path}`), cookie, accept);
 
@@ -39,7 +38,8 @@ describe("addresses", () => {
   });
   it("know Kavach Shuruaat's page in every language", () => {
     for (const l of LANGS) assert.deepEqual(siteRoute(pathFor(l, "/new-pump")), { lang: l, route: "/new-pump" });
-    assert.deepEqual(versionsOf("/new-pump"), { en: "/new-pump", hi: "/hi/new-pump", or: "/or/new-pump" });
+    assert.equal(versionsOf("/new-pump").hi, "/hi/new-pump");
+    assert.equal(versionsOf("/new-pump").or, "/or/new-pump");
     assert.equal(go("/new-pump", null, "hi-IN")?.location, "/hi/new-pump");
   });
 });
@@ -49,7 +49,7 @@ describe("where a visitor is sent", () => {
     assert.equal(firstAcceptedLanguage("or-IN,en;q=0.8"), "or");
     assert.equal(firstAcceptedLanguage("ory"), "or");
     assert.equal(firstAcceptedLanguage("hi-IN,hi;q=0.9,en;q=0.8"), "hi");
-    assert.equal(firstAcceptedLanguage("mr-IN,hi;q=0.8"), "hi");
+    assert.equal(firstAcceptedLanguage("mr-IN,hi;q=0.8"), "mr");
     assert.equal(firstAcceptedLanguage("hi;q=0.3,en;q=0.9"), "en");
     assert.equal(firstAcceptedLanguage("fr-FR"), null);
     assert.equal(firstAcceptedLanguage(null), null);
@@ -118,28 +118,29 @@ describe("the Petrol pump guide's closing box (Kavach Shuruaat)", () => {
 });
 
 describe("the Kavach Shuruaat blocks on other pages (ADR 0059 §6)", () => {
-  const DICTS = { en, hi, or };
   /** Every word a block can show, with its price placeholder still in. */
-  const words = (l: keyof typeof DICTS) => {
-    const w = DICTS[l].shuruaat;
+  const words = (l: Lang) => {
+    const w = getT(l).shuruaat;
     return [w.ad, w.strip.text, w.strip.link, w.box.title, w.box.text, w.box.link, w.line.text, w.line.link, w.card.kicker, w.card.title, w.card.text, w.card.link, w.card.more].join("\n");
   };
   it("pass the Petrol pump guide's forbidden words in every language, since they sit on its pages", () => {
     for (const l of LANGS) for (const bad of [...FORBIDDEN, ...PUMP.forbidden]) assert.ok(!bad.test(words(l)), `${l}: ${bad}`);
   });
   it("never offer a free month and never name the reader's gender", () => {
-    for (const l of LANGS) assert.doesNotMatch(words(l), /\bfree\b|मुफ़्त|मुफ्त|फ्री|ମାଗଣା/i, l);
+    // "free" in every language's own words (Hindi/Marathi, Odia, Bengali, Telugu, Tamil, Gujarati, Urdu, Kannada, Malayalam, Punjabi)
+    const FREE = /\bfree\b|मुफ़्त|मुफ्त|फ्री|मोफत|ମାଗଣା|বিনামূল্যে|ফ্রি|ఉచిత|ఫ్రీ|இலவச|ஃப்ரீ|મફત|ફ્રી|مفت|فری|ಉಚಿತ|ಫ್ರೀ|സൗജന്യ|ഫ്രീ|ਮੁਫ਼ਤ|ਮੁਫ਼ਤ|ਫ੍ਰੀ/i;
+    for (const l of LANGS) assert.doesNotMatch(words(l), FREE, l);
     assert.doesNotMatch(words("hi"), /चाहता|चाहती|\bSir\b|(^|\s)सर(\s|,|।|$)/);
   });
   it("take the price from NEW_PUMP, never a typed figure", () => {
     for (const l of LANGS) {
       assert.doesNotMatch(words(l), /₹|\bRs\b/, l);
-      assert.ok(DICTS[l].shuruaat.box.text.includes("{newPumpPrice}"), l);
-      assert.ok(DICTS[l].shuruaat.card.text.includes("{newPumpPrice}"), l);
+      assert.ok(getT(l).shuruaat.box.text.includes("{newPumpPrice}"), l);
+      assert.ok(getT(l).shuruaat.card.text.includes("{newPumpPrice}"), l);
     }
   });
   it("carry their label in the page's own script", () => {
-    assert.equal(hi.shuruaat.ad, "विज्ञापन");
-    assert.equal(or.shuruaat.ad, "ବିଜ୍ଞାପନ");
+    assert.equal(getT("hi").shuruaat.ad, "विज्ञापन");
+    assert.equal(getT("or").shuruaat.ad, "ବିଜ୍ଞାପନ");
   });
 });

@@ -18,7 +18,7 @@ const SECURITY_HEADERS = [
  * Spelled out here because this file runs before the project's own modules can be
  * imported; `npm run lang:check` fails if the two lists differ.
  */
-const LANG_PREFIXES = ["/hi", "/or"];
+const LANG_PREFIXES = ["/hi", "/bn", "/mr", "/te", "/ta", "/gu", "/ur", "/kn", "/or", "/ml", "/pa"];
 
 const nextConfig: NextConfig = {
   // A second build can sit beside the normal one (NEXT_DIST_DIR=.next-fake,

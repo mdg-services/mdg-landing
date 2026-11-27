@@ -27,6 +27,22 @@ export interface Language {
   switchTitle: string;
   /** "language", in this language: the switch's group label. */
   languageWord: string;
+  /**
+   * Which way the text runs. Urdu is "rtl": the page gets `dir="rtl"` and the
+   * style sheet mirrors itself with logical properties (see LANGUAGES.md, "Right to left").
+   */
+  dir: "ltr" | "rtl";
+  /**
+   * Where the language is in its release (see "Release in waves" in LANGUAGES.md):
+   *  - "staged": built and checked, but not on the site. Its addresses are a 404 and
+   *    nothing else mentions it. This is where a new language starts.
+   *  - "noindex": reachable and in the language menu, but tells search engines to stay
+   *    away: no sitemap entry, no hreflang from other pages, `noindex` on its own pages.
+   *    For a language that is open to readers while it waits for a native reader's check.
+   *  - "live": everything on.
+   * To look at staged languages on a local build, set NEXT_PUBLIC_MDG_LANGS=all.
+   */
+  status: "staged" | "noindex" | "live";
   /** IETF tag for `inLanguage` and the like. */
   bcp47: string;
   /** Open Graph locale. */
@@ -61,6 +77,8 @@ export const LANGUAGES = {
     short: "EN",
     switchTitle: "Read this page in English",
     languageWord: "Language",
+    dir: "ltr",
+    status: "live",
     bcp47: "en-IN",
     ogLocale: "en_IN",
     accept: ["en"],
@@ -79,6 +97,8 @@ export const LANGUAGES = {
     short: "हिंदी",
     switchTitle: "इस पेज को हिंदी में पढ़ें",
     languageWord: "भाषा",
+    dir: "ltr",
+    status: "live",
     bcp47: "hi-IN",
     ogLocale: "hi_IN",
     accept: ["hi"],
@@ -90,6 +110,146 @@ export const LANGUAGES = {
     tableWord: "तालिका",
     breadcrumb: "नेविगेशन पथ",
   },
+  bn: {
+    prefix: "/bn",
+    native: "বাংলা",
+    english: "Bengali",
+    short: "বাংলা",
+    switchTitle: "এই পেজটি বাংলায় পড়ুন",
+    languageWord: "ভাষা",
+    dir: "ltr",
+    status: "staged",
+    bcp47: "bn-IN",
+    ogLocale: "bn_IN",
+    accept: ["bn"],
+    indic: true,
+    script: /[ঀ-৿]/,
+    stop: "।",
+    wordFactor: 1.2,
+    months: ["জানুয়ারি", "ফেব্রুয়ারি", "মার্চ", "এপ্রিল", "মে", "জুন", "জুলাই", "আগস্ট", "সেপ্টেম্বর", "অক্টোবর", "নভেম্বর", "ডিসেম্বর"],
+    tableWord: "সারণি",
+    breadcrumb: "নেভিগেশন পথ",
+  },
+  mr: {
+    prefix: "/mr",
+    native: "मराठी",
+    english: "Marathi",
+    short: "मराठी",
+    switchTitle: "हे पान मराठीत वाचा",
+    languageWord: "भाषा",
+    dir: "ltr",
+    status: "staged",
+    bcp47: "mr-IN",
+    ogLocale: "mr_IN",
+    accept: ["mr"],
+    indic: true,
+    script: /[ऀ-ॿ]/,
+    stop: ".",
+    wordFactor: 1.3,
+    months: ["जानेवारी", "फेब्रुवारी", "मार्च", "एप्रिल", "मे", "जून", "जुलै", "ऑगस्ट", "सप्टेंबर", "ऑक्टोबर", "नोव्हेंबर", "डिसेंबर"],
+    tableWord: "तक्ता",
+    breadcrumb: "नेव्हिगेशन मार्ग",
+  },
+  te: {
+    prefix: "/te",
+    native: "తెలుగు",
+    english: "Telugu",
+    short: "తెలుగు",
+    switchTitle: "ఈ పేజీని తెలుగులో చదవండి",
+    languageWord: "భాష",
+    dir: "ltr",
+    status: "staged",
+    bcp47: "te-IN",
+    ogLocale: "te_IN",
+    accept: ["te"],
+    indic: true,
+    script: /[ఀ-౿]/,
+    stop: ".",
+    wordFactor: 1.0,
+    months: ["జనవరి", "ఫిబ్రవరి", "మార్చి", "ఏప్రిల్", "మే", "జూన్", "జూలై", "ఆగస్టు", "సెప్టెంబర్", "అక్టోబర్", "నవంబర్", "డిసెంబర్"],
+    tableWord: "పట్టిక",
+    breadcrumb: "నావిగేషన్ మార్గం",
+  },
+  ta: {
+    prefix: "/ta",
+    native: "தமிழ்",
+    english: "Tamil",
+    short: "தமிழ்",
+    switchTitle: "இந்தப் பக்கத்தைத் தமிழில் படியுங்கள்",
+    languageWord: "மொழி",
+    dir: "ltr",
+    status: "staged",
+    bcp47: "ta-IN",
+    ogLocale: "ta_IN",
+    accept: ["ta"],
+    indic: true,
+    script: /[஀-௿]/,
+    stop: ".",
+    wordFactor: 1.0,
+    months: ["ஜனவரி", "பிப்ரவரி", "மார்ச்", "ஏப்ரல்", "மே", "ஜூன்", "ஜூலை", "ஆகஸ்ட்", "செப்டம்பர்", "அக்டோபர்", "நவம்பர்", "டிசம்பர்"],
+    tableWord: "அட்டவணை",
+    breadcrumb: "வழிசெலுத்தல் பாதை",
+  },
+  gu: {
+    prefix: "/gu",
+    native: "ગુજરાતી",
+    english: "Gujarati",
+    short: "ગુજરાતી",
+    switchTitle: "આ પાનું ગુજરાતીમાં વાંચો",
+    languageWord: "ભાષા",
+    dir: "ltr",
+    status: "staged",
+    bcp47: "gu-IN",
+    ogLocale: "gu_IN",
+    accept: ["gu"],
+    indic: true,
+    script: /[઀-૿]/,
+    stop: ".",
+    wordFactor: 1.4,
+    months: ["જાન્યુઆરી", "ફેબ્રુઆરી", "માર્ચ", "એપ્રિલ", "મે", "જૂન", "જુલાઈ", "ઑગસ્ટ", "સપ્ટેમ્બર", "ઑક્ટોબર", "નવેમ્બર", "ડિસેમ્બર"],
+    tableWord: "કોષ્ટક",
+    breadcrumb: "નેવિગેશન પથ",
+  },
+  ur: {
+    prefix: "/ur",
+    native: "اردو",
+    english: "Urdu",
+    short: "اردو",
+    switchTitle: "یہ صفحہ اردو میں پڑھیں",
+    languageWord: "زبان",
+    dir: "rtl",
+    status: "staged",
+    bcp47: "ur-IN",
+    ogLocale: "ur_IN",
+    accept: ["ur"],
+    indic: true,
+    script: /[؀-ۿ]/,
+    stop: "۔",
+    wordFactor: 1.5,
+    months: ["جنوری", "فروری", "مارچ", "اپریل", "مئی", "جون", "جولائی", "اگست", "ستمبر", "اکتوبر", "نومبر", "دسمبر"],
+    tableWord: "جدول",
+    breadcrumb: "نیویگیشن راستہ",
+  },
+  kn: {
+    prefix: "/kn",
+    native: "ಕನ್ನಡ",
+    english: "Kannada",
+    short: "ಕನ್ನಡ",
+    switchTitle: "ಈ ಪುಟವನ್ನು ಕನ್ನಡದಲ್ಲಿ ಓದಿ",
+    languageWord: "ಭಾಷೆ",
+    dir: "ltr",
+    status: "staged",
+    bcp47: "kn-IN",
+    ogLocale: "kn_IN",
+    accept: ["kn"],
+    indic: true,
+    script: /[ಀ-೿]/,
+    stop: ".",
+    wordFactor: 1.0,
+    months: ["ಜನವರಿ", "ಫೆಬ್ರವರಿ", "ಮಾರ್ಚ್", "ಏಪ್ರಿಲ್", "ಮೇ", "ಜೂನ್", "ಜುಲೈ", "ಆಗಸ್ಟ್", "ಸೆಪ್ಟೆಂಬರ್", "ಅಕ್ಟೋಬರ್", "ನವೆಂಬರ್", "ಡಿಸೆಂಬರ್"],
+    tableWord: "ಕೋಷ್ಟಕ",
+    breadcrumb: "ನ್ಯಾವಿಗೇಶನ್ ಮಾರ್ಗ",
+  },
   or: {
     prefix: "/or",
     native: "ଓଡ଼ିଆ",
@@ -97,6 +257,8 @@ export const LANGUAGES = {
     short: "ଓଡ଼ିଆ",
     switchTitle: "ଏହି ପୃଷ୍ଠାକୁ ଓଡ଼ିଆରେ ପଢ଼ନ୍ତୁ",
     languageWord: "ଭାଷା",
+    dir: "ltr",
+    status: "live",
     bcp47: "or-IN",
     ogLocale: "or_IN",
     // "ory" is the code some phones send for Odia (Oriya, macrolanguage "or")
@@ -109,6 +271,46 @@ export const LANGUAGES = {
     tableWord: "ତାଲିକା",
     breadcrumb: "ନେଭିଗେସନ ପଥ",
   },
+  ml: {
+    prefix: "/ml",
+    native: "മലയാളം",
+    english: "Malayalam",
+    short: "മലയാളം",
+    switchTitle: "ഈ പേജ് മലയാളത്തിൽ വായിക്കുക",
+    languageWord: "ഭാഷ",
+    dir: "ltr",
+    status: "staged",
+    bcp47: "ml-IN",
+    ogLocale: "ml_IN",
+    accept: ["ml"],
+    indic: true,
+    script: /[ഀ-ൿ]/,
+    stop: ".",
+    wordFactor: 0.9,
+    months: ["ജനുവരി", "ഫെബ്രുവരി", "മാർച്ച്", "ഏപ്രിൽ", "മേയ്", "ജൂൺ", "ജൂലൈ", "ഓഗസ്റ്റ്", "സെപ്റ്റംബർ", "ഒക്ടോബർ", "നവംബർ", "ഡിസംബർ"],
+    tableWord: "പട്ടിക",
+    breadcrumb: "നാവിഗേഷൻ പാത",
+  },
+  pa: {
+    prefix: "/pa",
+    native: "ਪੰਜਾਬੀ",
+    english: "Punjabi",
+    short: "ਪੰਜਾਬੀ",
+    switchTitle: "ਇਹ ਪੰਨਾ ਪੰਜਾਬੀ ਵਿੱਚ ਪੜ੍ਹੋ",
+    languageWord: "ਭਾਸ਼ਾ",
+    dir: "ltr",
+    status: "staged",
+    bcp47: "pa-IN",
+    ogLocale: "pa_IN",
+    accept: ["pa"],
+    indic: true,
+    script: /[਀-੿]/,
+    stop: "।",
+    wordFactor: 1.5,
+    months: ["ਜਨਵਰੀ", "ਫ਼ਰਵਰੀ", "ਮਾਰਚ", "ਅਪ੍ਰੈਲ", "ਮਈ", "ਜੂਨ", "ਜੁਲਾਈ", "ਅਗਸਤ", "ਸਤੰਬਰ", "ਅਕਤੂਬਰ", "ਨਵੰਬਰ", "ਦਸੰਬਰ"],
+    tableWord: "ਸਾਰਣੀ",
+    breadcrumb: "ਨੈਵੀਗੇਸ਼ਨ ਮਾਰਗ",
+  },
 } as const satisfies Record<string, Language>;
 
 export type Lang = keyof typeof LANGUAGES;
@@ -119,8 +321,39 @@ export const LANGS = Object.keys(LANGUAGES) as Lang[];
 /** The language of the bare address (`/`, `/register`, …). */
 export const DEFAULT_LANG: Lang = "en";
 
-/** The languages that live under a prefix. */
+/** The languages that live under a prefix (every one in the list, staged or not: an address is read the same way either way). */
 export const OTHER_LANGS = LANGS.filter((l) => l !== DEFAULT_LANG);
+
+/**
+ * Looking at staged languages on a local build: NEXT_PUBLIC_MDG_LANGS=all turns every
+ * registered language fully on (routes, menu, sitemap, hreflang). Next reads the name
+ * as plain text at build time, in the browser bundle and the proxy as well.
+ */
+const PREVIEW_ALL = process.env.NEXT_PUBLIC_MDG_LANGS === "all";
+
+/** Where a language is in its release (see `Language.status`). */
+export function statusOf(lang: Lang): Language["status"] {
+  return PREVIEW_ALL ? "live" : LANGUAGES[lang].status;
+}
+
+/** A reader can open its pages (status "noindex" or "live"): it has routes and shows in the language menu. */
+export function isReachable(lang: Lang): boolean {
+  return statusOf(lang) !== "staged";
+}
+
+/** Search engines are told about it (status "live"): sitemap, hreflang, llms.txt, structured data. */
+export function isIndexed(lang: Lang): boolean {
+  return statusOf(lang) === "live";
+}
+
+/** The languages a reader can open, the default first. Everything a visitor sees reads this one. */
+export const REACHABLE_LANGS = LANGS.filter(isReachable);
+
+/** The languages search engines are told about, the default first. Sitemaps, hreflang and structured data read this one. */
+export const INDEXED_LANGS = LANGS.filter(isIndexed);
+
+/** Reachable languages that live under a prefix (what `generateStaticParams` builds). */
+export const REACHABLE_OTHER_LANGS = REACHABLE_LANGS.filter((l) => l !== DEFAULT_LANG);
 
 export function isLang(v: unknown): v is Lang {
   return typeof v === "string" && Object.prototype.hasOwnProperty.call(LANGUAGES, v);

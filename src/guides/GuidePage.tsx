@@ -25,7 +25,20 @@ import { LANGS, LANGUAGES, homeHref, type Versions } from "../i18n/lang";
 import { guideNav } from "./nav";
 
 /** The jump-link list on a page with several sections. */
-const ON_THIS_PAGE: Record<Lang, string> = { en: "On this page", hi: "इस पेज पर", or: "ଏହି ପୃଷ୍ଠାରେ" };
+const ON_THIS_PAGE: Record<Lang, string> = {
+  en: "On this page",
+  hi: "इस पेज पर",
+  bn: "এই পেজে",
+  mr: "या पानावर",
+  te: "ఈ పేజీలో",
+  ta: "இந்தப் பக்கத்தில்",
+  gu: "આ પાના પર",
+  ur: "اس صفحے پر",
+  kn: "ಈ ಪುಟದಲ್ಲಿ",
+  or: "ଏହି ପୃଷ୍ଠାରେ",
+  ml: "ഈ പേജിൽ",
+  pa: "ਇਸ ਪੰਨੇ ਉੱਤੇ",
+};
 
 /** Four or more sections: worth a row of jump links. */
 const TOC_FROM = 4;

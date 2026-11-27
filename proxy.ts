@@ -5,7 +5,7 @@
  * 1. Language. `/`, `/register`, `/grievance`, `/grievances`, `/khata-kavach`, `/new-pump`,
  *    `/new-pump/questions` and the
  *    company pages (`/about`, `/contact`, `/pricing`, `/terms`, `/refund-policy`,
- *    `/shipping`) are English, `/hi…` is Hindi and `/or…` is Odia; a `?lang=` choice,
+ *    `/shipping`) are English, `/hi…` is Hindi, `/or…` is Odia and so on for every language in src/i18n/languages.ts; a `?lang=` choice,
  *    the `mdg_lang` cookie or the browser's language can send a visitor of an English
  *    address to its twin (src/routing/site.ts). The matcher below must name every
  *    prefix, because Next reads it as literal text: `npm run lang:check` fails when a
@@ -65,21 +65,21 @@ export const config = {
     "/videos/:slug",
     "/guides",
     "/guides/:path*",
-    "/:lang(hi|or)/guides",
-    "/:lang(hi|or)/guides/:path*",
+    "/:lang(hi|bn|mr|te|ta|gu|ur|kn|or|ml|pa)/guides",
+    "/:lang(hi|bn|mr|te|ta|gu|ur|kn|or|ml|pa)/guides/:path*",
     "/tools/:path*",
-    "/:lang(hi|or)/tools/:path*",
+    "/:lang(hi|bn|mr|te|ta|gu|ur|kn|or|ml|pa)/tools/:path*",
     // the Khata Kavach pages below the product page (one or more parts after it)
     "/khata-kavach/:path+",
-    "/:lang(hi|or)/khata-kavach/:path+",
+    "/:lang(hi|bn|mr|te|ta|gu|ur|kn|or|ml|pa)/khata-kavach/:path+",
     // the Petrol pump guide: its front door and every page below it
     "/petrol-pump",
     "/petrol-pump/:path*",
-    "/:lang(hi|or)/petrol-pump",
-    "/:lang(hi|or)/petrol-pump/:path*",
+    "/:lang(hi|bn|mr|te|ta|gu|ur|kn|or|ml|pa)/petrol-pump",
+    "/:lang(hi|bn|mr|te|ta|gu|ur|kn|or|ml|pa)/petrol-pump/:path*",
     // a ?lang= on an address of another language is a choice too
-    { source: "/:lang(hi|or)/:path*", has: [{ type: "query", key: "lang" }] },
-    { source: "/:lang(hi|or)", has: [{ type: "query", key: "lang" }] },
+    { source: "/:lang(hi|bn|mr|te|ta|gu|ur|kn|or|ml|pa)/:path*", has: [{ type: "query", key: "lang" }] },
+    { source: "/:lang(hi|bn|mr|te|ta|gu|ur|kn|or|ml|pa)", has: [{ type: "query", key: "lang" }] },
   ],
 };
 
