@@ -35,19 +35,19 @@ export const LANG = {
   pa: { name: "Punjabi", script: /[਀-੿]/u, factor: 1.6, ratio: [0.5, 1.9] },
   or: { name: "Odia", script: /[଀-୿]/u, factor: 1.3, ratio: [0.5, 1.8] },
 };
-const NATIVE_DIGITS = /[०-९০-৯੦-੯૦-૯୦-୯௦-௯౦-౯೦-೯൦-൯٠-٩۰-۹]/u;
+export const NATIVE_DIGITS = /[०-९০-৯੦-੯૦-૯୦-୯௦-௯౦-౯೦-೯൦-൯٠-٩۰-۹]/u;
 // Hindi function words that do not belong in Marathi (Marathi says आहे, नाही, आणि, मध्ये, साठी, पाहिजे ...)
-const HINDI_MARKERS = ["है", "हैं", "नहीं", "और", "में", "लिए", "चाहिए", "करें", "सकते", "सकता", "सकती", "वाला", "वाले", "वाली", "जाता", "जाती", "जाते", "होता", "होती", "होते", "कीजिए", "किया", "करना", "रहा", "रही", "तथा", "अपना", "अपनी", "आपका", "आपकी", "आपके", "क्योंकि"];
+export const HINDI_MARKERS = ["है", "हैं", "नहीं", "और", "में", "लिए", "चाहिए", "करें", "सकते", "सकता", "सकती", "वाला", "वाले", "वाली", "जाता", "जाती", "जाते", "होता", "होती", "होते", "कीजिए", "किया", "करना", "रहा", "रही", "तथा", "अपना", "अपनी", "आपका", "आपकी", "आपके", "क्योंकि"];
 
 /** Words that describe how the service works or overclaim (src/guides/content.ts and the three collections). */
-const FORBIDDEN = [/complete guide/i, /\bwe guarantee\b|\bguaranteed? (compliance|accuracy|results?)\b/i, /100\s?%\s?accurate/i, /admin (panel|portal)/i, /\bour AI\b/i, /artificial intelligence/i, /ChatGPT/i, /\bClaude\b/i, /\bLLM\b/, /\bAI\b/, /\]\(https?:\/\/(www\.)?iocl\.com/i];
+export const FORBIDDEN = [/complete guide/i, /\bwe guarantee\b|\bguaranteed? (compliance|accuracy|results?)\b/i, /100\s?%\s?accurate/i, /admin (panel|portal)/i, /\bour AI\b/i, /artificial intelligence/i, /ChatGPT/i, /\bClaude\b/i, /\bLLM\b/, /\bAI\b/, /\]\(https?:\/\/(www\.)?iocl\.com/i];
 const FORBIDDEN_BY_COLLECTION = {
   "guide": [/\bSDMS\b/i, /\bIRAS\b/i, /\bOCR\b/, /captcha/i, /scrap(e|ing|er)/i],
   "pump-guide": [],
   "kk-guide": [],
 };
 
-const stripNoise = (s) =>
+export const stripNoise = (s) =>
   s
     .replace(/<[^>]+>/g, " ")
     .replace(/\{\{[^}]*\}\}/g, " ")
@@ -75,7 +75,7 @@ function multiset(arr) {
   for (const x of arr) m.set(x, (m.get(x) || 0) + 1);
   return m;
 }
-function diffSets(a, b) {
+export function diffSets(a, b) {
   // returns [onlyInA, onlyInB] as strings with counts
   const A = multiset(a), B = multiset(b);
   const onlyA = [], onlyB = [];
@@ -108,7 +108,7 @@ function htmlSkeleton(body) {
   return out;
 }
 
-function numbersOf(text) {
+export function numbersOf(text) {
   const t = stripNoise(text).replace(/^\s*\d+\.\s/gm, "");
   return (t.match(/\d[\d,]*(?:\.\d+)?/g) || []).map((x) => x.replace(/[,.]$/, "").replace(/,/g, ""));
 }
@@ -127,7 +127,7 @@ function textUnits(head, body) {
   return units;
 }
 
-const latinWords = (s) => stripNoise(s).match(/[A-Za-z][A-Za-z'’-]*/g) || [];
+export const latinWords = (s) => stripNoise(s).match(/[A-Za-z][A-Za-z'’-]*/g) || [];
 
 export function glossaryAvoid(code) {
   const out = [];
@@ -222,7 +222,7 @@ export function checkPage(code, dir, id, manifestEntry) {
   { const [a, b] = diffSets(links(allEn), links(allTr)); if (a.length || b.length) bad(`page links (@id) differ: missing ${a.join(", ") || "-"}; extra ${b.join(", ") || "-"}`); }
   const urls = (s) => [...s.matchAll(/(?:https?:\/\/[^\s)>"]+|mailto:[^\s)>"]+|tel:[^\s)>"]+)/g)].map((m) => m[0].replace(/[.,;]+$/, ""));
   { const [a, b] = diffSets(urls(allEn), urls(allTr)); if (a.length || b.length) bad(`web addresses differ: missing ${a.join(" ") || "-"}; extra ${b.join(" ") || "-"}`); }
-  const emails = (s) => [...s.matchAll(/[\w.+-]+@[\w-]+\.[\w.-]+/g)].map((m) => m[0]);
+  const emails = (s) => [...s.matchAll(/[\w.+-]+@[\w-]+\.[\w.-]+/g)].map((m) => m[0].replace(/[.,;]+$/, ""));
   { const [a, b] = diffSets(emails(allEn), emails(allTr)); if (a.length || b.length) bad(`e-mail addresses differ: missing ${a.join(" ") || "-"}; extra ${b.join(" ") || "-"}`); }
   if (/<[a-zA-Z]/.test(en.body)) {
     const se = htmlSkeleton(en.body), st = htmlSkeleton(tr.body);
@@ -352,4 +352,4 @@ function main() {
   process.exit(failed ? 1 : 0);
 }
 
-if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main();
+if (process.argv[1] && path.basename(process.argv[1]) === "check.mjs") main();

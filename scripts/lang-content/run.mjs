@@ -20,7 +20,17 @@ if (cmd === "manifest") {
   const out = path.resolve(root, "../work/cache/manifest.mjs");
   bundle("scripts/lang-content/manifest.ts", out);
   execFileSync("node", [out], { cwd: root, stdio: "inherit" });
+} else if (cmd === "copy-check") {
+  const code = process.argv[3];
+  if (!code) throw new Error("usage: run.mjs copy-check <code>");
+  const out = path.resolve(root, `../work/cache/copycheck-${code}.mjs`);
+  const entry = path.resolve(root, `../work/cache/copycheck-${code}.ts`);
+  execFileSync("node", [path.join(here, "copy-index.mjs")], { cwd: root, stdio: "ignore" });
+  const { writeFileSync } = await import("node:fs");
+  writeFileSync(entry, `import { MORE_MDG } from "${root}/guide/copy-more.ts";\nimport { MORE_PUMP } from "${root}/pump-guide/copy-more.ts";\nimport { MORE_KK } from "${root}/kk-guide/copy-more.ts";\nimport { runCopyCheck } from "${root}/scripts/lang-content/copy-check.ts";\nrunCopyCheck(${JSON.stringify(code)}, { mdg: MORE_MDG[${JSON.stringify(code)}], pump: MORE_PUMP[${JSON.stringify(code)}], kk: MORE_KK[${JSON.stringify(code)}] });\n`);
+  bundle(entry, out);
+  try { execFileSync("node", [out], { cwd: root, stdio: "inherit" }); } catch { process.exit(1); }
 } else {
-  console.log("commands: manifest");
+  console.log("commands: manifest | copy-check <code>");
   process.exit(1);
 }
