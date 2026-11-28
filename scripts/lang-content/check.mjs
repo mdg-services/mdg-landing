@@ -277,7 +277,7 @@ export function checkPage(code, dir, id, manifestEntry) {
     if (re.test(allTr) && !re.test(allEn)) bad(`contains a forbidden word (${re}); say what the reader gets, never how the work is done`);
   }
   for (const form of glossaryAvoid(code)) {
-    if (allTr.includes(form)) bad(`uses the glossary's avoided form "${form}"`);
+    if (allTr.replace(/\]\(@[^)]*\)/g, "] ").includes(form)) bad(`uses the glossary's avoided form "${form}"`);
   }
 
   // length

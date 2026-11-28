@@ -3,8 +3,26 @@
  * Add a language by writing its copy file, then run the script again.
  */
 import type { PumpCopy } from "../guide/copy-types.ts";
+import { COPY_PUMP as bn } from "./copy.bn.ts";
+import { COPY_PUMP as mr } from "./copy.mr.ts";
+import { COPY_PUMP as te } from "./copy.te.ts";
+import { COPY_PUMP as ta } from "./copy.ta.ts";
+import { COPY_PUMP as gu } from "./copy.gu.ts";
+import { COPY_PUMP as ur } from "./copy.ur.ts";
+import { COPY_PUMP as kn } from "./copy.kn.ts";
+import { COPY_PUMP as ml } from "./copy.ml.ts";
+import { COPY_PUMP as pa } from "./copy.pa.ts";
 import * as orOld from "./copy.or.ts";
 
 export const MORE_PUMP: Record<string, PumpCopy> = {
+  bn,
+  mr,
+  te,
+  ta,
+  gu,
+  ur,
+  kn,
+  ml,
+  pa,
   or: { ui: orOld.PUMP_UI_OR, cta: orOld.PUMP_CTA_OR, notice: orOld.PUMP_NOTICE_OR, disclaimer: orOld.PUMP_DISCLAIMER_OR, blurb: orOld.PUMP_TOPIC_BLURB_OR, pillarNames: orOld.PUMP_PILLAR_NAMES_OR },
 };
