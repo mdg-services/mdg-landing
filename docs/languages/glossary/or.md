@@ -1,398 +1,382 @@
 # Odia (or) glossary and style sheet
 
-Binding for every Odia guide page. Home market: Odisha (Bhubaneswar, Cuttack, Rourkela, Berhampur, Sambalpur). Where a word here differs from the older src/i18n/or/GLOSSARY.md, this sheet wins for guide pages.
+Binding for every Odia guide page. Home market: Odisha (Bhubaneswar, Cuttack, Rourkela, Berhampur, Sambalpur).
 
 ## Register and spelling
 
-**Politeness.** Always ଆପଣ. Possessive: ଆପଣଙ୍କ (ଆପଣଙ୍କ pump୍ is wrong; write ଆପଣଙ୍କ ପେଟ୍ରୋଲ ପମ୍ପ). Never ସାର୍, ମହୋଦୟ, ସାହେବ. Commands to the reader end in -ନ୍ତୁ (ଦେଖନ୍ତୁ, ମିଳାନ୍ତୁ, ଲେଖନ୍ତୁ). A person in the third person takes the honorific: ଡିଲର ଲେଖନ୍ତି, ମ୍ୟାନେଜର ଦେଖନ୍ତି.
+**Politeness.** Always ଆପଣ, possessive ଆପଣଙ୍କ. Never ସାର୍, never ସାହେବ. Commands to the reader end in -ନ୍ତୁ (ଦେଖନ୍ତୁ, ମିଳାନ୍ତୁ, ଲେଖନ୍ତୁ). A person in the third person takes the honorific verb (dealer ଲେଖନ୍ତି, manager ଦେଖନ୍ତି, ଯାଞ୍ଚ ଅଧିକାରୀ ନିଅନ୍ତି); a thing takes the plain verb (ସାରଣୀ ଦେଖାଏ, ନିୟମ କହେ). "We" is ଆମେ, "our team" is ଆମ ଟିମ.
 
 **Duties, permissions, advice.**
 
 | English | Odia pattern | Example |
 |---|---|---|
-| must (duty) | ... କରିବାକୁ ହେବ | dealer-ଙ୍କୁ 10 AM ସୁଦ୍ଧା density ଲେଖିବାକୁ ହେବ |
-| must be (a thing) | ... ହେବା ଦରକାର | density 720 ରୁ 775 ମଧ୍ୟରେ ହେବା ଦରକାର |
-| must not | ... କରିବେ ନାହିଁ | ବିକ୍ରି ଚାଲୁ ରଖିବେ ନାହିଁ |
-| may | ... କରିପାରିବେ | dealer ଆପିଲ କରିପାରିବେ |
-| may not | ... କରିପାରିବେ ନାହିଁ | |
-| should | ... କରିବା ଉଚିତ | |
-| is advised to | ... କରିବାକୁ ପରାମର୍ଶ ଦିଆଯାଏ | dealer-ଙ୍କୁ ପୁଣି ମାପିବାକୁ ପରାମର୍ଶ ଦିଆଯାଏ |
-| preferably | ସମ୍ଭବ ହେଲେ | ସମ୍ଭବ ହେଲେ 45 ଦିନ ମଧ୍ୟରେ |
+| must (duty of a person) | ...କରିବାକୁ ହେବ | dealer-ଙ୍କୁ 10 AM ସୁଦ୍ଧା density ଲେଖିବାକୁ ହେବ |
+| must be (requirement of a thing) | ...ହେବା ଦରକାର | density 720 ରୁ 775 ମଧ୍ୟରେ ହେବା ଦରକାର |
+| must not | ...କରିବା ମନା | ବିକ୍ରି ଚାଲୁ ରଖିବା ମନା |
+| may | ...କରିପାରିବେ | dealer ଆପିଲ କରିପାରିବେ |
+| may not | ...କରିପାରିବେ ନାହିଁ | |
+| should | ...କରିବା ଉଚିତ | |
+| is advised to | ...କରିବାକୁ ପରାମର୍ଶ ଦିଆଯାଇଛି | |
+| preferably | ...କଲେ ଭଲ ହେବ | 15 ଦିନ ମଧ୍ୟରେ କଲେ ଭଲ ହେବ |
 | usually | ସାଧାରଣତଃ | |
-| in practice | ବ୍ୟବହାରରେ | |
+| in practice | ବାସ୍ତବରେ | |
+| can happen | ...ହୋଇପାରେ | |
 
-A hedge stays a hedge: never turn ପରାମର୍ଶ into ହେବ, never turn ପାରିବେ into ହେବ. A rule about a thing may drop the honorific: ସିଲ ଠିକ୍ ଥିବା ଦରକାର.
+A hedge stays a hedge, a "must" stays a "must", never turn advice into a duty. Do not use ଆବଶ୍ୟକ or ଜରୁରୀ for "must".
 
-**Dialect.** Written standard of Bhubaneswar and Cuttack, plain, short sentences. No Sambalpuri or Ganjam forms, no heavy Sanskrit where a spoken word exists. Question word: କଣ (never କ'ଣ). Writing: ଠିକ୍, ହେଉଛି, ଅଛି, ନାହିଁ (is not / has not), ନୁହେଁ (is not a thing), ନ before a verb.
+**Dialect.** Plain spoken Bhubaneswar/Cuttack Odia in writing: କେମିତି (how), କଣ (what, no apostrophe), କାହିଁକି, ଏବେ, ସବୁ, ଓ (and), ବା (or), କିନ୍ତୁ, ତାପରେ (no apostrophe). No Sambalpuri, Ganjami or Hindi forms. "ନ" before a verb is a separate word (ନ ଥିଲେ, ନ ମିଳିଲେ), ନାହିଁ comes after. Write full conjuncts, ଡ଼ ଢ଼ with the dot (ବଡ଼, ଛାଡ଼, ଗାଡ଼ି), ଓଡ଼ିଶା, and never put a zero-width character inside a word.
 
-**Marks.** Sentence end is the danda । (U+0964), never a full stop and never ॥. Comma is `,`. Question mark is `?`, no space before it. Colon `:` as in English. Quotation marks are straight "like this". Brackets are `( )`. One space after a danda, comma or colon. Headings and table cells take no final danda; a question heading ends in `?`. A list item ends with a danda only if the English item ends with a full stop.
+**Marks.** Sentence end is the danda । (U+0964) straight after the last word, no space before it, never ॥. Comma and question mark are the Latin , and ?. Colon is : with no space before. A danda after a Latin word or a digit also sits straight after it, with no space and no hyphen: density 720। Quotation marks are curly “ ” (they need no escaping in the JSON header). Headings and table cells take no danda; a heading that asks ends in ?. A list item that is a full sentence ends in a danda, a fragment takes none.
 
-**Letters.** Write nukta letters in the decomposed form the live pages use (ଡ + ଼ gives ଡ଼, ଢ + ଼ gives ଢ଼): ବଡ଼, ଗୁଡ଼ିକ, ପଢ଼ନ୍ତୁ. Wa is ୱ, ya is ୟ, ja is ଯ. Keep ବିଲ୍ (a bill, with halant); ବିଲ without halant is a paddy field.
+**Case endings on Latin words and digits.** A case ending is fused with a hyphen to the last character, no space: tanker-ର density, tanker-ରେ ପାଣି, invoice-ରେ density ନ ଥିଲେ, GST-ରୁ ଛାଡ଼, dealer-ଙ୍କୁ (person, honorific), MDG 2024-ର ଧାରା 8.4, ଅଧ୍ୟାୟ 5-ର. A definite ending is fused too: tank-ଟି. From a person: dealer-ଙ୍କ ଠାରୁ is written dealer-ଙ୍କଠାରୁ. Verbs are always Odia: never "check କରିବା" or "test କରିବା", write ମିଳାଇ ଦେଖିବା, ପରୀକ୍ଷା କରିବା. A separate postposition stays a separate word: tank ଭିତରେ, density ପାଇଁ, sample ସହ, lab ବାହାରେ. In a range, ରୁ is its own word: 720 ରୁ 775 ମଧ୍ୟରେ.
 
-**A suffix on a Latin word.** Join with a hyphen. After a digit, a unit or a closing bracket write a space, not a hyphen. Suffixes: ର (of), ରେ (in, at), କୁ (to), ରୁ (from), ଙ୍କ / ଙ୍କୁ (honorific of / to a person), ଟି (the one). Separate words stay separate: ସହ, ପାଇଁ, ଭିତରେ, ଉପରେ.
+**Plural of a Latin word.** Never add s. Things take -ଗୁଡ଼ିକ (nozzle-ଗୁଡ଼ିକ, sample-ଗୁଡ଼ିକ), people take -ମାନେ, genitive -ମାନଙ୍କ (dealer-ମାନଙ୍କ ପାଇଁ). After a number or ସବୁ the word stays single: 2ଟି nozzle, ସବୁ tank. One is ଗୋଟିଏ tank.
 
-1. tanker-ର density (density of the tanker)
-2. tanker-ରେ ପାଣି ମିଳିଲେ (if water is found in the tanker)
-3. invoice-ର density ସହ ମିଳାନ୍ତୁ (match with the invoice density)
-4. invoice-କୁ ଦେଖନ୍ତୁ (look at the invoice)
-5. GST-ରେ ଛାଡ଼ ନାହିଁ (no relief in GST); GST-ରୁ ଅଲଗା (apart from GST)
-6. dealer-ଙ୍କ ପାଇଁ ନିୟମ (rule for the dealer); dealer-ଙ୍କୁ ଜଣାନ୍ତୁ (tell the dealer)
-7. 720 ରୁ 775 ମଧ୍ୟରେ; 15°C ରେ; (MDG 2024) ଅନୁସାରେ (digit, unit and bracket: space)
-8. A verb with a Latin noun is a separate word: report କରନ୍ତୁ, seal କରନ୍ତୁ, stock ଲେଖନ୍ତୁ.
+**Numbers.** Latin digits only, never ୦-୯ or ०-९. Copy the English grouping and unit style: Rs 10,000, Rs 1,00,000, Rs 5 ଲକ୍ଷ where English says lakh, 4%, 3.0, 720–775, 15°C, kg/m³, 10 AM. "Rs" stays before the number with a space, never ₹ and never ଟଙ୍କା in page text. Litre is a unit and stays Latin: 5 litre, ପ୍ରତି litre. Duration: 15 ଦିନ, 3 ମାସ, 5 ବର୍ଷ; "within 15 days" 15 ଦିନ ମଧ୍ୟରେ; "every 3 months" ପ୍ରତି 3 ମାସରେ; "from the date of the notice" notice-ର ତାରିଖରୁ; "per irregularity" ପ୍ରତି ଅନିୟମିତତା.
 
-**Plural of a Latin word.** Things: -ଗୁଡ଼ିକ (tanker-ଗୁଡ଼ିକ, sample-ଗୁଡ଼ିକ). People: -ମାନେ, -ମାନଙ୍କ, -ମାନଙ୍କୁ (dealer-ମାନେ, dealer-ମାନଙ୍କ). After a number or ସବୁ, ଦୁଇ, ଅନେକ no plural mark: 3ଟି tanker, ସବୁ nozzle, ଅନେକ outlet. One: ଗୋଟିଏ tanker. The classifier ଟି joins the digit: 3ଟି, 5ଟି. Odia words add -ମାନେ / -ମାନଙ୍କ directly: ତେଲ କମ୍ପାନୀମାନଙ୍କ ନିୟମ.
+**Months, in order.** ଜାନୁଆରୀ, ଫେବୃଆରୀ, ମାର୍ଚ୍ଚ, ଏପ୍ରିଲ, ମେ, ଜୁନ, ଜୁଲାଇ, ଅଗଷ୍ଟ, ସେପ୍ଟେମ୍ବର, ଅକ୍ଟୋବର, ନଭେମ୍ବର, ଡିସେମ୍ବର. A date is day, month, year with no comma: 15 ନଭେମ୍ବର 2026. A numeric date stays as English writes it: 24.10.2024 ତାରିଖରୁ.
 
-**Numbers.** Latin digits only, never ୦୧୨୩୪୫୬୭୮୯. Grouping exactly as the English page: Rs 10,000; Rs 1,00,000; Rs 25,000. Write `Rs` before the figure with a space, never ₹ or ଟଙ୍କା as a sign: Rs 10,000 ଜରିମାନା. Units stay Latin and singular: 100 litre, 5 litre test, 850 kL, 0.83 kg, 15°C, 720–775 kg/m³, 4%, 10 AM. Words: ଲକ୍ଷ (lakh), କୋଟି (crore), ହଜାର (thousand) only where the English writes the word. Ranges keep the English dash. "within 15 days" is 15 ଦିନ ମଧ୍ୟରେ; "every 3 months" is ପ୍ରତି 3 ମାସରେ.
+**Ordinals.** 1 to 6: ପ୍ରଥମ, ଦ୍ୱିତୀୟ, ତୃତୀୟ, ଚତୁର୍ଥ, ପଞ୍ଚମ, ଷଷ୍ଠ; instances are ପ୍ରଥମ ଥର, ଦ୍ୱିତୀୟ ଥର, ତୃତୀୟ ଥର. 7 to 10: ସପ୍ତମ, ଅଷ୍ଟମ, ନବମ, ଦଶମ. From 11: digit plus ତମ, 31ତମ ଦିନ.
 
-**Months, in order.** ଜାନୁଆରୀ, ଫେବୃଆରୀ, ମାର୍ଚ୍ଚ, ଏପ୍ରିଲ, ମଇ, ଜୁନ, ଜୁଲାଇ, ଅଗଷ୍ଟ, ସେପ୍ଟେମ୍ବର, ଅକ୍ଟୋବର, ନଭେମ୍ବର, ଡିସେମ୍ବର.
+**First mention of the guideline.** Keep the name Latin, then say what it is: Marketing Discipline Guidelines 2024 (MDG 2024), ତେଲ କମ୍ପାନୀମାନଙ୍କର ନିଜ dealer-ମାନଙ୍କ ପାଇଁ ନିୟମ. Afterwards only MDG 2024 or MDG. Never spell it letter by letter in Odia.
 
-**Dates.** Day, month word, year: 15 ଅକ୍ଟୋବର 2026; ଅକ୍ଟୋବର 2024 ରେ; ଅକ୍ଟୋବର ମାସରେ. No comma. A date written as digits (24.10.2024) is copied unchanged. "from the date of receipt" is ପାଇବା ତାରିଖରୁ.
+**First mention of an acronym.** Give the plain Odia meaning once, then the acronym: ଆପତ୍ତି ନାହିଁ ପ୍ରମାଣପତ୍ର (NOC), then NOC. A spelled-out unit stays Latin as the English writes it: 50 kilolitres becomes 50 kilolitre, kL stays kL.
 
-**Ordinals.** First, second, third time: ପ୍ରଥମ ଥର, ଦ୍ୱିତୀୟ ଥର, ତୃତୀୟ ଥର; then ଚତୁର୍ଥ, ପଞ୍ଚମ. First/second/third (a list): ପ୍ରଥମ, ଦ୍ୱିତୀୟ, ତୃତୀୟ. From six up, digit plus ତମ, joined: 31ତମ ଦିନ (31st day). "third instance onward" is ତୃତୀୟ ଥରରୁ.
-
-**First mention of the rulebook.** Copy the Latin name exactly: Marketing Discipline Guidelines 2024 (MDG 2024). Follow it with a space and the Odia word or ending: Marketing Discipline Guidelines 2024 (MDG 2024) ଅନୁସାରେ. Never put an Odia name or Odia letters inside it, and never gloss it unless the English page does. After that, MDG 2024 (with a space before any ending: MDG 2024 ର ନିୟମ); MDG alone takes a hyphen: MDG-ର.
-
-**Headings and list items.** A heading is a noun phrase or a dealer's question, never a sentence ending in a verb of command. Verbs in headings are the -ିବା noun: tanker ଖାଲି କରିବା, ଯାଞ୍ଚ ପାଇଁ ପ୍ରସ୍ତୁତ ରହିବା. Steps in a numbered list are commands in -ନ୍ତୁ. Table column heads are nouns. Keep the English page's colon in a title: "ପେଟ୍ରୋଲ density: 15°C ରେ 720–775 kg/m³".
+**Headings and items.** A heading is a noun phrase or the question a dealer asks. Steps start with the -ନ୍ତୁ form; other items start with the thing, short, one idea each.
 
 ## Kept in Latin letters
 
-(a) The charter's core list, as it stands: app, chat, report, button, tanker, nozzle, dispenser, density, hydrometer, thermometer, dip, stock, register (the book), invoice, sample, seal, tank, lab, meter, calibration, dealer, dealership, outlet
+(a) Charter core list: app, chat, report, button, tanker, nozzle, dispenser, density, hydrometer, thermometer, dip, stock, register (the book), invoice, sample, seal, tank, lab, meter, calibration, dealer, dealership, outlet
 
-(b) Additions (10): filter paper (a named test with no Odia name), dip rod (dealers say it as one English word), totalizer (no Odia word in use), compartment (the tanker's section; no spoken Odia word), valve (as in master valve; ଭଲଭ looks odd), paste (water finding paste is a product), generator (no spoken Odia word), fire extinguisher (the Odia word is not spoken), earthing (no spoken Odia word), automation (the system's name in the rules)
+(b) Additions (12): manager (no everyday Odia word dealers use), commission (no native word, dealers say it), calculator (no everyday word), filter paper (no Odia name exists), ethanol (no native word), totalizer (no native word), valve (no everyday word), rod (only as dip rod), brand (no native word), lease (no everyday word for the term), uniform (no everyday word), label (no everyday word)
 
-(c) Always Latin as well: acronyms and codes (MDG, OMC, PESO, GST, UPI, HSD, MS, SKO, KL, kL, NOC, OISD, W&M, ATG, DU, UPS, LOI, FVC, CNG, LNG, EV, E20, BS VI, SC, ST, OBC, PDF, QR, OTP, SMS), names (WhatsApp, Play Store, Dealer Kavach, Khata Kavach, Kavach Shuruaat, MDG Services, IndianOil, BPCL, HPCL, Nayara, Jio-bp, Shell), the names of documents and standards (Form XIV, IS 2796, ASTM Table 53B, Petroleum Rules 2002), units (litre, kL, kg, ml, m, °C, kg/m³, %, AM, PM) and Rs. Odia-script loanwords listed in the table below (ଲାଇସେନ୍ସ, ନୋଟିସ, ରେକର୍ଡ, କମ୍ପାନୀ, ଫର୍ମ, ଫୋନ ...) are the everyday Odia word, not a spelling of a kept word. ଘନତ୍ୱ is a real Odia word but density stays Latin.
+(c) Always Latin as well: acronyms and codes (MDG, OMC, PESO, GST, UPI, HSD, MS, KL, OTP, NOC, QR, E20, BS VI, ATG, DU, W&M, UPS), names of companies, apps and products (WhatsApp, Play Store, Dealer Kavach, Khata Kavach, Kavach Shuruaat, MDG Services), names of documents and standards (Form XIV, IS 2796, ASTM Table 53B), units (kL, kg, kg/m³, °C, ml, litre), Rs, AM, clause tags. Nothing else is Latin. A loanword already everyday in Odia (ଲାଇସେନ୍ସ, ପେଟ୍ରୋଲ, ଫୋନ) is written in Odia script and appears in the tables below; do not add other loans.
 
 ## Terms
-
-English | Odia | Note. Loanwords in script are the everyday word where Odia has no plain native one.
 
 | English | Odia | Note |
 |---|---|---|
 | irregularity | ଅନିୟମିତତା | |
-| critical (irregularity) | ଅତି ଗୁରୁତର | not କ୍ରିଟିକାଲ |
-| major | ବଡ଼ | not ମେଜର |
-| minor | ଛୋଟ | not ମାଇନର |
-| class (of irregularity) | ଶ୍ରେଣୀ | not କ୍ଲାସ |
-| instance (first, second) | ଥର | ପ୍ରଥମ ଥର |
-| penalty | ଦଣ୍ଡ | not ପେନାଲ୍ଟି |
-| fine | ଜରିମାନା | not ଜୁର୍ମାନା |
-| action (against a dealer) | କାର୍ଯ୍ୟାନୁଷ୍ଠାନ | |
-| warning letter | ଚେତାବନୀ ପତ୍ର | |
-| warning-cum-guidance letter | ଚେତାବନୀ-ସହ-ମାର୍ଗଦର୍ଶନ ପତ୍ର | |
-| suspension of sales and supplies | ବିକ୍ରି ଓ ଯୋଗାଣ ବନ୍ଦ | 15 ଦିନ ବିକ୍ରି ଓ ଯୋଗାଣ ବନ୍ଦ |
-| suspend, stop (a nozzle or unit) | ବନ୍ଦ କରିବା | |
-| termination (of dealership) | ବାତିଲ | dealership ବାତିଲ |
-| show cause notice | କାରଣ ଦର୍ଶାଅ ନୋଟିସ | not ଶୋ-କଜ |
-| notice | ନୋଟିସ | |
-| reply (to a notice) | ଉତ୍ତର | |
-| order (a written decision) | ଆଦେଶ | |
-| speaking order | କାରଣ ସହ ଆଦେଶ | |
-| appeal | ଆପିଲ | ଆପିଲ କରିବା |
+| critical | ଅତି ଗୁରୁତର | not କ୍ରିଟିକାଲ; the top grade, so it reads clearly above ଗୁରୁତର |
+| major | ଗୁରୁତର | not ମେଜର; ବଡ଼ alone only means big in size and does not rank against critical |
+| minor | ସାମାନ୍ୟ | not ମାଇନର |
+| class (of irregularity) | ଶ୍ରେଣୀ | |
+| penalty | ଦଣ୍ଡ | all actions together |
+| fine | ଜରିମାନା | the Rs amount |
+| action taken | କାର୍ଯ୍ୟାନୁଷ୍ଠାନ | |
+| warning letter | ଚେତାବନୀ ଚିଠି | ଚିଠି is the everyday word for a letter |
+| warning-cum-guidance letter | ଚେତାବନୀ ଓ ମାର୍ଗଦର୍ଶନ ଚିଠି | "-cum-" is rendered with ଓ, never with ସହ |
+| suspension | ସାମୟିକ ବନ୍ଦ | |
+| suspension of sales and supplies | ବିକ୍ରି ଓ ଯୋଗାଣ ବନ୍ଦ | |
+| stop sales | ବିକ୍ରି ବନ୍ଦ କରିବା | |
+| termination | ବାତିଲ | of the agreement |
+| terminate the dealership | dealership ବାତିଲ କରିବା | |
+| show cause notice | କାରଣ ଦର୍ଶାଅ ନୋଟିସ | |
+| appeal | ଆପିଲ | |
 | inspection | ଯାଞ୍ଚ | not ଇନ୍ସପେକ୍ସନ |
 | inspector | ଯାଞ୍ଚ ଅଧିକାରୀ | |
-| officer | ଅଧିକାରୀ | |
-| government officer | ସରକାରୀ ଅଧିକାରୀ | |
-| oil company | ତେଲ କମ୍ପାନୀ | |
-| licence | ଲାଇସେନ୍ସ | |
+| team visit | ଟିମ ପରିଦର୍ଶନ | |
+| instance (first, second) | ଥର | ପ୍ରଥମ ଥର |
+| repeat irregularity | ପୁଣି ଘଟିଥିବା ଅନିୟମିତତା | ବାରମ୍ବାର = again and again, only where English says repeatedly |
+| established (proved) | ପ୍ରମାଣିତ | |
+| oil company | ତେଲ କମ୍ପାନୀ | never name one |
+| public sector | ସରକାରୀ | ସରକାରୀ ତେଲ କମ୍ପାନୀ |
+| licence | ଲାଇସେନ୍ସ | loanword, not ଅନୁମତିପତ୍ର |
 | permission | ଅନୁମତି | |
-| approval | ମଞ୍ଜୁରୀ | |
-| certificate | ପ୍ରମାଣପତ୍ର | |
-| renewal | ନବୀକରଣ | |
-| validity period | ମିଆଦ | |
+| work permit | କାମ ଅନୁମତିପତ୍ର | |
+| certificate | ପ୍ରମାଣପତ୍ର | not ସର୍ଟିଫିକେଟ |
 | customer | ଗ୍ରାହକ | |
-| consumer | ଉପଭୋକ୍ତା | consumer court only |
-| record | ରେକର୍ଡ | records to keep: ରଖିବାକୁ ଥିବା ରେକର୍ଡ |
-| documents, papers | କାଗଜପତ୍ର | |
-| deadline | ଶେଷ ତାରିଖ | |
-| time limit | ସମୟସୀମା | |
-| allowance (loss allowed) | ଛାଡ଼ | କ୍ଷତି ଛାଡ଼ |
-| tolerance | ଫରକର ସୀମା | |
-| permissible limit | ଅନୁମତି ଥିବା ସୀମା | |
-| limit | ସୀମା | |
-| range | ପରିସର | not ରେଞ୍ଜ |
-| minimum | ସର୍ବନିମ୍ନ | |
-| maximum | ସର୍ବାଧିକ | |
-| stock variation | stock ଫରକ | ଫରକ is difference |
-| plus (stock variation) | ବେଶି | stock ବେଶି ଫରକ; not ପ୍ଲସ |
-| minus (stock variation) | କମ | stock କମ ଫରକ; not ମାଇନସ |
-| book stock | ବହିର stock | |
-| dip stock | dip ମାପର stock | |
-| shrinkage | କ୍ଷୟ | |
-| evaporation | ବାଷ୍ପ ହେବା | |
-| loss | କ୍ଷତି | |
-| handling loss | ସମ୍ଭାଳିବା ବେଳର କ୍ଷତି | |
-| petrol | ପେଟ୍ରୋଲ | |
-| diesel | ଡିଜେଲ | |
-| kerosene | ମାଟିତେଲ | not କିରୋସିନ |
-| ethanol blend petrol | ଇଥାନଲ ମିଶା ପେଟ୍ରୋଲ | |
-| premium petrol | ପ୍ରିମିୟମ ପେଟ୍ରୋଲ | |
-| normal petrol | ସାଧାରଣ ପେଟ୍ରୋଲ | |
+| record(s) | ଖାତାପତ୍ର | not ରେକର୍ଡ |
+| deadline (time limit) | ସମୟସୀମା | |
+| last date | ଶେଷ ତାରିଖ | |
+| allowance | ଛାଡ଼ | |
+| tolerance | ଅନୁମୋଦିତ ଫରକ | |
+| stock variation | stock ଫରକ | |
+| plus (stock) | ବଢ଼ତି | stock ବଢ଼ତି ଫରକ |
+| minus (stock) | ଘାଟିତି | stock ଘାଟିତି ଫରକ |
+| book stock | ଖାତାର stock | |
+| shrinkage | କମିଯିବା | |
+| shrinkage allowance | କମିଯିବା ପାଇଁ ଛାଡ଼ | |
+| evaporation loss | ଉଡ଼ିଯିବା କ୍ଷତି | |
+| petrol | ପେଟ୍ରୋଲ | loanword |
+| diesel | ଡିଜେଲ | loanword |
+| kerosene | କିରୋସିନ | SKO stays Latin |
+| ethanol blend | ethanol ମିଶା ପେଟ୍ରୋଲ | |
+| premium petrol | ପ୍ରିମିୟମ ପେଟ୍ରୋଲ | brand names stay Latin |
 | fuel | ଇନ୍ଧନ | |
-| branded fuel | ବ୍ରାଣ୍ଡ ଇନ୍ଧନ | |
-| adulteration | ଭେଜାଲ | |
-| water | ପାଣି | |
-| drinking water | ପିଇବା ପାଣି | |
-| air (for tyres) | ପବନ | ଚକରେ ପବନ |
+| product not available (dry out) | ତେଲ ଶେଷ ହୋଇଯିବା | |
 | toilet | ଶୌଚାଳୟ | |
+| drinking water | ପିଇବା ପାଣି | |
+| air (for tyres) | ଚକରେ ପବନ | |
 | first aid box | ପ୍ରାଥମିକ ଚିକିତ୍ସା ବାକ୍ସ | |
+| complaint | ଅଭିଯୋଗ | not କମ୍ପ୍ଲେଣ୍ଟ |
 | complaint book | ଅଭିଯୋଗ ବହି | |
-| complaint | ଅଭିଯୋଗ | ଅଭିଯୋଗ କରିବା; not ଶିକାୟତ |
-| board (price, stock) | ବୋର୍ଡ | |
-| facility | ସୁବିଧା | |
-| service | ସେବା | |
-| duty, obligation | ଦାୟିତ୍ୱ | |
+| display board | ସୂଚନା ଫଳକ | |
+| free | ମାଗଣା | |
 | staff | କର୍ମଚାରୀ | |
-| manager | ମ୍ୟାନେଜର | |
-| nozzle attendant | nozzle କର୍ମଚାରୀ | |
-| driver | ଡ୍ରାଇଭର | |
-| uniform | ୟୁନିଫର୍ମ | |
-| wage | ମଜୁରି | ସର୍ବନିମ୍ନ ମଜୁରି |
-| salary | ଦରମା | |
-| insurance | ବୀମା | |
-| unloading, decanting | ଖାଲି କରିବା | tanker ଖାଲି କରିବା |
-| before, during, after unloading | ଖାଲି କରିବା ଆଗରୁ, ବେଳେ, ପରେ | |
-| match | ମେଳ ଖାଇବା | ମେଳ ନ ଖାଇଲେ for a mismatch |
-| compare, match up | ମିଳାଇବା | |
-| convert (to 15°C) | ବଦଳାଇବା | |
-| reading (an instrument shows) | ମାପ | not ରିଡିଂ |
-| measure | ମାପିବା | |
-| temperature | ତାପମାତ୍ରା | |
-| reference density | ଆଧାର density | |
-| composite density | ମିଶ୍ରିତ density | |
-| test | ପରୀକ୍ଷା | |
-| check | ଯାଞ୍ଚ | ଯାଞ୍ଚ କରିବା |
-| pass, fail (a test) | ପାସ ହେବା, ଫେଲ ହେବା | |
-| result | ଫଳାଫଳ | |
-| quality | ଗୁଣବତ୍ତା | |
-| quantity | ପରିମାଣ | |
-| short delivery | କମ ତେଲ ଦେବା | |
-| retention sample | ରଖିବା sample | |
-| 3-tier sampling | 3 ସ୍ତରର sample ନେବା | |
-| label | ଲେବଲ | |
-| stamp | ମୋହର | re-stamping: ପୁଣି ମୋହର |
-| tampering | ଅନୁମତି ବିନା ବଦଳାଇବା | |
-| unauthorised | ଅନୁମତି ବିନା | |
-| cheating, fraud | ଠକେଇ | |
-| overcharging | ଅଧିକ ଦାମ ନେବା | |
-| product not available | ତେଲ ମିଳୁନାହିଁ | |
-| mobile lab | ମୋବାଇଲ lab | |
-| fitter | ମିସ୍ତ୍ରୀ | |
-| repair | ମରାମତି | |
-| leak | ଝରିବା | ତେଲ ଝରିବା |
-| spill | ଢଳିଯିବା | |
-| fire | ନିଆଁ | ଅଗ୍ନି in compounds: ଅଗ୍ନି ସୁରକ୍ଷା |
-| safety | ସୁରକ୍ଷା | |
-| emergency | ଜରୁରୀକାଳୀନ | |
-| power cut | ବିଜୁଳି ବନ୍ଦ ହେବା | |
-| manual | ହାତରେ | |
-| system | ବ୍ୟବସ୍ଥା | |
-| Legal Metrology, weights and measures department | ମାପତୌଲ ବିଭାଗ | W&M stays Latin on its own |
-| pollution | ପ୍ରଦୂଷଣ | |
-| fire and pollution permission | ଅଗ୍ନି ସୁରକ୍ଷା ଓ ପ୍ରଦୂଷଣ ଅନୁମତି | |
-| land | ଜମି | |
-| lease | ପଟ୍ଟା | not ଲିଜ |
-| agreement | ଚୁକ୍ତି | not ଏଗ୍ରିମେଣ୍ଟ |
-| affidavit | ହଲଫନାମା | |
-| application | ଆବେଦନ | |
-| applicant | ଆବେଦନକାରୀ | |
-| form (paper) | ଫର୍ମ | Form XIV stays Latin |
-| eligibility | ଯୋଗ୍ୟତା | |
 | owner | ମାଲିକ | |
-| underground | ମାଟି ତଳେ | |
-| national highway | ଜାତୀୟ ରାଜପଥ | |
-| distance | ଦୂରତା | |
+| minimum wages | ସର୍ବନିମ୍ନ ମଜୁରି | |
+| duty (dealer's) | କର୍ତ୍ତବ୍ୟ | |
+| insurance | ବୀମା | |
+| unloading (tanker) | ଖାଲି କରିବା | not ଢାଳିବା |
+| before, during, after | ପୂର୍ବରୁ, ସମୟରେ, ପରେ | |
+| supply, delivery | ଯୋଗାଣ | |
+| compartment | ଭାଗ | tanker-ର ଭାଗ |
+| earthing | ମାଟି ସଂଯୋଗ | not ଅର୍ଥିଂ |
+| leak | ଝରିବା | |
+| spill | ଢଳିପଡ଼ିବା | |
+| overflow (tank) | ଉଛୁଳି ପଡ଼ିବା | |
+| generator | ଜେନେରେଟର | loanword |
+| quality | ମାନ | |
+| quantity | ପରିମାଣ | |
+| check (an official check) | ଯାଞ୍ଚ କରିବା | |
+| check (read a figure and compare) | ମିଳାଇ ଦେଖିବା | never "check କରିବା" |
+| test | ପରୀକ୍ଷା | |
+| pass (a test) | ସଫଳ ହେବା | |
+| fail (a test) | ଅସଫଳ ହେବା | |
+| reference density | ଆଧାର density | |
+| short delivery | ମାପରେ କମ ଦେବା | |
+| adulteration | ଭେଜାଲ | |
+| water in fuel | ତେଲରେ ପାଣି | |
+| tampering | ହେରଫେର | |
+| cheating | ଠକିବା | |
+| fraud | ଠକାମି | |
+| does not match | ମିଳୁ ନାହିଁ | |
+| retention (sample) | ସାଇତି ରଖିବା | ସାଇତି ରଖାଯାଉଥିବା sample |
+| mobile lab | ଚଳନ୍ତା lab | |
+| Legal Metrology, weights and measures | ଓଜନ ଓ ମାପ ବିଭାଗ | not ମାପତୌଲ (Hindi नापतौल) |
+| fire extinguisher | ନିଆଁ ଲିଭାଇବା ଯନ୍ତ୍ର | |
+| fire department | ଅଗ୍ନିଶମ ବିଭାଗ | |
+| pollution | ପ୍ରଦୂଷଣ | |
+| pollution consent | ପ୍ରଦୂଷଣ ସମ୍ମତି | |
+| safety | ସୁରକ୍ଷା | |
+| smoking | ଧୂମପାନ | |
+| emergency | ଜରୁରୀକାଳୀନ | |
+| land | ଜମି | |
+| agricultural land | ଚାଷ ଜମି | |
+| agreement | ଚୁକ୍ତି | not ଏଗ୍ରିମେଣ୍ଟ |
 | layout plan | ନକ୍ସା | |
-| commission | କମିସନ | |
-| margin | ମାର୍ଜିନ | |
-| profit | ଲାଭ | |
+| approval | ଅନୁମୋଦନ | |
+| national highway | ଜାତୀୟ ରାଜପଥ | |
+| application | ଆବେଦନ | |
+| eligibility | ଯୋଗ୍ୟତା | |
+| draw of lots | ଚିଠା ଟାଣି ବାଛିବା | |
+| bid | ଦର ଦାଖଲ | |
+| reservation (category) | ସଂରକ୍ଷଣ | |
+| margin (per litre) | ଲାଭ | ପ୍ରତି litre ଲାଭ |
 | working capital | ଚଳନ୍ତି ପୁଞ୍ଜି | |
-| cost | ଖର୍ଚ୍ଚ | |
-| deposit (security) | ଜମାନତ | |
-| fee | ଫି | late fee: ଡେରି ଫି |
-| tax | ଟିକସ | |
+| running cost | ଚଳାଇବା ଖର୍ଚ୍ଚ | |
 | loan | ଋଣ | |
-| bank | ବ୍ୟାଙ୍କ | |
-| subsidy | ସବସିଡି | |
-| scheme | ଯୋଜନା | |
-| government | ସରକାର | |
+| subsidy | ଭର୍ତ୍ତୁକି | |
+| deposit | ଜମା | |
+| fee | ଶୁଳ୍କ | |
+| late fee | ବିଳମ୍ବ ଶୁଳ୍କ | |
+| tax | ଟିକସ | GST stays Latin; ଟିକସ is the everyday word, କର also means hand |
+| price | ଦାମ | |
+| payment | ପୈଠ | |
+| bank | ବ୍ୟାଙ୍କ | loanword |
+| credit (udhar) | ଉଧାର | |
+| debtor | ବକେୟା ଥିବା ଗ୍ରାହକ | |
+| ledger, khata | ଖାତା | |
+| bill | ବିଲ | |
+| statement (of account) | ଖାତାର ବିବରଣୀ | |
+| interest | ସୁଧ | |
+| late interest | ଡେରି ପାଇଁ ସୁଧ | |
+| reminder | ମନେ ପକାଇବା | ମନେ ପକାଇବା message |
+| limit | ସୀମା | not ଲିମିଟ |
+| credit limit | ଉଧାର ସୀମା | |
+| outstanding | ବକେୟା | not ବକାୟା |
+| overdue | ମିଆଦ ପାର ହୋଇଥିବା | |
+| part payment | ଆଂଶିକ ପୈଠ | |
+| recovery | ଆଦାୟ | |
+| transporter | ପରିବହନକାରୀ | ଗାଡ଼ି ମାଲିକ only means the owner of a vehicle |
+| legal notice | ଆଇନି ନୋଟିସ | |
+| advocate | ଓକିଲ | |
+| consumer court | ଉପଭୋକ୍ତା ଅଦାଲତ | |
 | law | ଆଇନ | |
 | rule | ନିୟମ | |
-| guideline | ନିର୍ଦ୍ଦେଶିକା | |
-| circular | ପରିପତ୍ର | |
+| guidelines (generic) | ନିର୍ଦ୍ଦେଶାବଳୀ | |
 | clause | ଧାରା | |
 | chapter | ଅଧ୍ୟାୟ | |
-| court | ଅଦାଲତ | |
-| advocate | ଓକିଲ | |
-| legal advice | ଆଇନି ପରାମର୍ଶ | |
-| legal notice | ଆଇନି ନୋଟିସ | |
-| refund | ଟଙ୍କା ଫେରସ୍ତ | not ରିଫଣ୍ଡ |
-| credit (on credit) | ଧାର | ଧାରରେ ଦେବା |
-| credit limit | ଧାର ସୀମା | |
-| credit customer | ଧାର ଗ୍ରାହକ | |
-| debtor (who owes) | ବକେୟା ଥିବା ଗ୍ରାହକ | |
-| ledger, khata | ଖାତା | ଧାର ଖାତା |
-| bill | ବିଲ୍ | |
-| statement | ହିସାବ ବିବରଣୀ | |
-| balance | ବାକି | |
-| outstanding | ବକେୟା | |
-| overdue | ସମୟ ପାରି ହୋଇଥିବା | |
-| payment | ଦେୟ | |
-| pay | ଟଙ୍କା ଦେବା | |
-| part payment | ଆଂଶିକ ଦେୟ | |
-| cash | ନଗଦ | |
-| cheque | ଚେକ | |
-| receipt | ରସିଦ | |
-| slip | ଚିରକୁଟ | |
-| interest | ସୁଧ | |
-| interest on late payment | ଡେରିର ସୁଧ | |
-| reminder | ମନେ ପକାଇବା ବାର୍ତ୍ତା | |
-| message | ବାର୍ତ୍ତା | |
-| recover (dues) | ଆଦାୟ କରିବା | |
-| write off | ଖାତାରୁ କାଟିବା | |
-| bad debt | ଡୁବିଯାଇଥିବା ବକେୟା | |
-| dispute | ବିବାଦ | |
-| ageing of dues | ବକେୟା କେତେ ପୁରୁଣା | |
-| sign | ସହି କରିବା | |
-| photo | ଫଟୋ | |
-| phone | ଫୋନ | |
-| mobile phone | ମୋବାଇଲ ଫୋନ | |
-| number (ID, phone) | ନମ୍ବର | count: ସଂଖ୍ୟା |
-| our team | ଆମ ଟିମ | |
+| annexure | ପରିଶିଷ୍ଟ | |
+| step | ଧାପ | |
+| checklist | ଯାଞ୍ଚ ତାଲିକା | |
+| format | ଢାଞ୍ଚା | |
+| table, chart | ସାରଣୀ | |
 | day | ଦିନ | |
-| week | ସପ୍ତାହ | not ହପ୍ତା |
-| month | ମାସ | not ମହୀନା |
+| month | ମାସ | |
 | year | ବର୍ଷ | |
 | hour | ଘଣ୍ଟା | |
-| daily | ପ୍ରତିଦିନ | |
-| monthly | ପ୍ରତି ମାସ | |
-| date | ତାରିଖ | |
-| morning | ସକାଳ | |
 | within 15 days | 15 ଦିନ ମଧ୍ୟରେ | |
 | every 3 months | ପ୍ରତି 3 ମାସରେ | |
-| from the date of | ... ତାରିଖରୁ | |
-| per | ପ୍ରତି | ପ୍ରତି litre |
+| from the date of | ତାରିଖରୁ | |
+| per | ପ୍ରତି | |
 | at least | ଅତିକମରେ | |
-| not more than | ... ରୁ ଅଧିକ ନୁହେଁ | |
-| at most | ଅଧିକରୁ ଅଧିକ | |
-| must, may, should | see Register | |
-| permitted, allowed | ଅନୁମତି ଅଛି | |
-| prohibited | ମନା | |
-| compulsory | ବାଧ୍ୟତାମୂଳକ | |
-| table | ସାରଣୀ | |
-| list, checklist | ତାଲିକା, ଯାଞ୍ଚ ତାଲିକା | |
-| format, template | ଢାଞ୍ଚା | |
-| step | ଧାପ | |
-| example | ଉଦାହରଣ | |
-| difference | ଫରକ | |
-| calculator | କ୍ୟାଲକୁଲେଟର | |
-| district, state | ଜିଲ୍ଲା, ରାଜ୍ୟ | |
+| at most | ବେଶିରୁ ବେଶି | |
+| not more than | ...ଠାରୁ ଅଧିକ ନୁହେଁ | |
+| not less than | ...ଠାରୁ କମ ନୁହେଁ | |
+| lowest | ସବୁଠୁ କମ | |
+| highest | ସବୁଠୁ ଅଧିକ | |
+| range | ସୀମା | or X ରୁ Y ମଧ୍ୟରେ; ପରିସର is kept for premises |
+| within the limit | ସୀମା ଭିତରେ | |
+| out of range | ସୀମା ବାହାରେ | |
+| preferably | ...କଲେ ଭଲ ହେବ | |
+| usually | ସାଧାରଣତଃ | |
+| premises, campus | ପରିସର | |
+| letter of intent | ଅଭିପ୍ରାୟ ପତ୍ର | never ଇଚ୍ଛାପତ୍ର (that means a will) |
+| No Objection Certificate | ଆପତ୍ତି ନାହିଁ ପ୍ରମାଣପତ୍ର (NOC) | give this once at first mention, then NOC |
+| central government | କେନ୍ଦ୍ର ସରକାର | |
+| state (government) | ରାଜ୍ୟ / ରାଜ୍ୟ ସରକାର | |
+| district | ଜିଲ୍ଲା | |
+| District Authority | ଜିଲ୍ଲା କର୍ତ୍ତୃପକ୍ଷ | |
+| District Magistrate | ଜିଲ୍ଲାପାଳ | the Collector |
+| Commissioner of Police | ପୁଲିସ ଆୟୁକ୍ତ | not କମିସନର (clashes with the commission AVOID line) |
+| Deputy Commissioner of Police | ଉପ-ପୁଲିସ ଆୟୁକ୍ତ | |
+| office | ଅଫିସ | loanword, see the native-script table |
+| board (e.g. Pollution Control Board) | ପର୍ଷଦ | ପ୍ରଦୂଷଣ ନିୟନ୍ତ୍ରଣ ପର୍ଷଦ |
+| fire service | ଅଗ୍ନିଶମ ସେବା | |
+| valid, validity | ବୈଧ / ମିଆଦ | 3 ବର୍ଷ ବୈଧ ରହେ |
+| renewal | ନବୀକରଣ | |
+| expire | ମିଆଦ ଶେଷ ହେବା | |
+| depends on | ...ଉପରେ ନିର୍ଭର କରେ | ଆପଣଙ୍କ ରାଜ୍ୟ ଉପରେ ନିର୍ଭର କରେ |
+| may differ | ଭିନ୍ନ ହୋଇପାରେ | |
+| in order (a sequence) | କ୍ରମରେ | |
+| as on (a date) | ...ସୁଦ୍ଧା | 9 ନଭେମ୍ବର 2026 ସୁଦ୍ଧା |
+| a year, per year | ବର୍ଷକୁ / ପ୍ରତି ବର୍ଷ | |
+| calendar year | ଜାନୁଆରୀରୁ ଡିସେମ୍ବର ବର୍ଷ | |
+| each extra | ଅତିରିକ୍ତ ପ୍ରତି | ଅତିରିକ୍ତ ପ୍ରତି kL ପାଇଁ Rs 50 |
+| dispensing unit | dispenser | core word, never ଡିସ୍ପେନ୍ସିଂ ୟୁନିଟ |
+| temperature | ତାପମାତ୍ରା | |
+| decision | ସିଦ୍ଧାନ୍ତ | |
+| who gives it | କିଏ ଦିଏ / କିଏ ଦିଅନ୍ତି | a body takes the plain verb, a person the honorific |
 
 ## Written in native script (searched that way)
 
 | English | Native form | Why |
 |---|---|---|
-| petrol pump | ପେଟ୍ରୋଲ ପମ୍ପ | only way it is typed |
+| petrol pump | ପେଟ୍ରୋଲ ପମ୍ପ | the phrase people type; Latin would look odd |
+| petrol | ପେଟ୍ରୋଲ | no native word |
+| diesel | ଡିଜେଲ | no native word |
 | pump | ପମ୍ପ | same |
-| petrol | ପେଟ୍ରୋଲ | no one types it in Latin |
-| diesel | ଡିଜେଲ | same |
-| premium petrol | ପ୍ରିମିୟମ ପେଟ୍ରୋଲ | a brand word, typed this way |
-| oil company | ତେଲ କମ୍ପାନୀ | spoken whole |
-| licence | ଲାଇସେନ୍ସ | the spoken word |
-| notice | ନୋଟିସ | the spoken word |
-| form | ଫର୍ମ | the spoken word |
-| bank | ବ୍ୟାଙ୍କ | the spoken word |
-| phone | ଫୋନ | the spoken word |
-| mobile | ମୋବାଇଲ | the spoken word |
-| online | ଅନଲାଇନ | no Odia word in use |
-| commission | କମିସନ | the spoken word |
-| manager | ମ୍ୟାନେଜର | the spoken word |
+| kerosene | କିରୋସିନ | typed this way, SKO stays Latin |
+| licence | ଲାଇସେନ୍ସ | everyday word in Odia |
+| company | କମ୍ପାନୀ | in ତେଲ କମ୍ପାନୀ |
+| notice | ନୋଟିସ | everyday word |
+| phone | ଫୋନ | everyday word |
+| driver | ଡ୍ରାଇଭର | everyday word |
+| bill | ବିଲ | everyday word |
+| cheque | ଚେକ | everyday word |
+| online | ଅନଲାଇନ | typed this way |
+| team | ଟିମ | in ଆମ ଟିମ |
+| message | ମେସେଜ | everyday word |
+| office | ଅଫିସ | everyday word |
+| police | ପୁଲିସ | everyday word |
+| petroleum | ପେଟ୍ରୋଲିୟମ | in Petroleum Rules |
 
 ## How people search
 
-**Eight patterns.** Typed on a phone, usually short, often with a Latin word inside.
+Eight question patterns a dealer types in Odia:
 
-1. Topic plus କଣ or ମାନେ କଣ (what is it): "density ମାନେ କଣ".
-2. Topic plus କେତେ (how much, how many, what limit): "stock ଫରକ କେତେ".
-3. କେମିତି or କିପରି plus a verb in -ିବେ or -ିବା (how do I): "କେମିତି ଖୋଲିବେ", "କିପରି କରିବା".
-4. Topic plus କାହିଁକି (why): "density ତାପମାତ୍ରା ସହ କାହିଁକି ବଦଳେ".
-5. କେବେ or କେତେ ଦିନରେ (when, within how long): "ଲାଇସେନ୍ସ ମିଆଦ କେବେ ସରେ".
-6. କେଉଁ or କେଉଁଠି (which, where): "କେଉଁ କାଗଜପତ୍ର ଦରକାର", "କେଉଁଠି ଅଭିଯୋଗ କରିବେ".
-7. A situation plus ହେଲେ କଣ କରିବେ or କଣ ହୁଏ (what to do, what happens if): "sample ଫେଲ ହେଲେ କଣ ହୁଏ".
-8. A bare topic plus ନିୟମ, ସୀମା, ଢାଞ୍ଚା, PDF, Excel, calculator (rule, limit, format, file): "ଧାର ଖାତା ଢାଞ୍ଚା Excel".
+| Pattern | Example |
+|---|---|
+| X ମାନେ କଣ (meaning) | MDG ମାନେ କଣ |
+| X କେତେ, X କେତେ ହେବା ଦରକାର (amount, limit) | stock ଫରକ କେତେ |
+| X କେମିତି କରିବେ, also written କିପରି (how) | ପେଟ୍ରୋଲ ପମ୍ପ କେମିତି ଖୋଲିବେ |
+| X କେବେ, କେତେ ଦିନ ମଧ୍ୟରେ (when, how long) | ଜରିମାନା କେତେ ଦିନ ମଧ୍ୟରେ ଦେବାକୁ ହେବ |
+| X କାହିଁକି (why) | ପମ୍ପରେ ବିକ୍ରି କାହିଁକି ବନ୍ଦ ହୁଏ |
+| X ଲାଗେ କି, ହୁଏ କି, ଅଛି କି (yes or no) | PESO ଲାଇସେନ୍ସ ଲାଗେ କି |
+| X ହେଲେ କଣ କରିବେ (what to do if) | density ସୀମା ବାହାରେ ଆସିଲେ କଣ କରିବେ |
+| କେଉଁ X, X କେଉଁଠି, କାହାକୁ (which, where, whom) | ଅଭିଯୋଗ କାହାକୁ କରିବେ |
 
-People keep these in Latin inside a query: MDG, PESO, GST, UPI, PDF, Excel, calculator, format, density, stock, licence (often spelt "license"), dealership, tanker, nozzle, E20, Khata Kavach, show cause (often whole in English). They type in script: ପେଟ୍ରୋଲ, ଡିଜେଲ, ପମ୍ପ, ଡିଲର (see reviewer note 6).
+Twelve search phrases. Words in English letters inside the query are the core-list and addition words only (density, stock, tanker, commission); everything else is typed in Odia script.
 
-**Twelve phrases.**
-
-| # | Query | What stays Latin |
-|---|---|---|
-| 1 | ପେଟ୍ରୋଲର density କେତେ ହେବା ଦରକାର | density; many type "petrol density range" |
-| 2 | ଛୋଟ ଅନିୟମିତତାରେ ଜରିମାନା କେତେ | MDG added; "minor irregularity penalty" typed in English by many |
-| 3 | stock ଫରକର ସୀମା କେତେ | stock; "stock variation limit" |
-| 4 | କାରଣ ଦର୍ଶାଅ ନୋଟିସ ଆସିଲେ କଣ କରିବେ | "show cause notice" is usually typed whole in English |
-| 5 | ପେଟ୍ରୋଲ ପମ୍ପ କେମିତି ଖୋଲିବେ | none; "petrol pump kaise" mixes |
-| 6 | ପେଟ୍ରୋଲ ପମ୍ପ ପାଇଁ କେଉଁ ଲାଇସେନ୍ସ ଦରକାର | PESO added; "license" in English |
-| 7 | ଧାର ସୀମା କେମିତି ଠିକ୍ କରିବେ | "credit limit" often English |
-| 8 | ବିଲ୍ ଡେରିରେ ଦେଲେ ସୁଧ କେତେ | "late payment interest" often English |
-| 9 | ଗ୍ରାହକ ଧାର ଦେଇ ଟଙ୍କା ଦେଉନାହାନ୍ତି କଣ କରିବେ | Khata Kavach added |
-| 10 | tanker ଆସିଲେ density କେମିତି ଯାଞ୍ଚ କରିବେ | tanker, density |
-| 11 | ଯାଞ୍ଚ ଆସିବା ଆଗରୁ କଣ ପ୍ରସ୍ତୁତ ରଖିବେ | none; "inspection checklist" in English |
-| 12 | petrol pump dealership ପାଇଁ କେମିତି ଆବେଦନ କରିବେ | dealership; often the whole phrase in English |
+1. ପେଟ୍ରୋଲର density ସୀମା କେତେ (density)
+2. ଡିଜେଲର density କେତେ ହେବା ଦରକାର (density)
+3. ସାମାନ୍ୟ ଅନିୟମିତତା ପାଇଁ ଜରିମାନା କେତେ (nothing in English)
+4. stock ଫରକର ସୀମା କେତେ (stock)
+5. କାରଣ ଦର୍ଶାଅ ନୋଟିସ ପାଇଲେ କଣ କରିବେ (nothing in English)
+6. ପେଟ୍ରୋଲ ପମ୍ପ କେମିତି ଖୋଲିବେ (nothing in English)
+7. ପେଟ୍ରୋଲ ପମ୍ପ ପାଇଁ କେଉଁ କେଉଁ ଲାଇସେନ୍ସ ଲାଗେ (nothing in English)
+8. ଗ୍ରାହକଙ୍କୁ ଉଧାର ଦେବାର ସୀମା କେମିତି ଠିକ କରିବେ (nothing in English)
+9. ବିଲ ଡେରିରେ ଦେଲେ ସୁଧ ଲାଗେ କି (nothing in English)
+10. ପେଟ୍ରୋଲ ପମ୍ପ commission କେତେ ମିଳେ (commission)
+11. ପେଟ୍ରୋଲ ପମ୍ପ ପାଇଁ କେତେ ଜମି ଦରକାର (nothing in English)
+12. tanker ଆସିଲେ କଣ କଣ ଦେଖିବେ (tanker)
 
 ## Avoid
 
-AVOID: ଆପ୍ଲିକେସନ | ଏପ୍ଲିକେସନ | ଆପ୍ପ
-AVOID: ଚ୍ୟାଟ | ଚ୍ୟାଟିଂ | ଚାଟିଂ
-AVOID: ରିପୋର୍ଟ | ରେପୋର୍ଟ | ରିପୋଟ୍ | ରିପୋର୍ଟର
-AVOID: ବଟନ | ବଟନ୍ | ବଟୁନ
-AVOID: ଟ୍ୟାଙ୍କର | ଟ୍ୟାଙ୍କାର | ଟାଙ୍କର | ଟେଙ୍କର
-AVOID: ନୋଜଲ | ନୋଜଲ୍ | ନୋଜଲା | ନୋଜ଼ଲ
-AVOID: ଡିସ୍ପେନ୍ସର | ଡିସପେନସର | ଡିସ୍ପେନ୍ସାର | ଡିସ୍ପେନସର
+AVOID: ଆପ୍ପ | ଆପ୍ସ | ଏପ୍ସ | ଆପ୍ | ଏପ୍
+AVOID: ଚ୍ୟାଟ | ଚାଟ୍ | ଚ୍ୟାଟିଂ | ଚ୍ୟାଟ୍ | ଚାଟିଂ
+AVOID: ରିପୋର୍ଟ | ରିପୋର୍ଟ୍ | ରିପୋଟ | ରିପର୍ଟ | ରେପୋର୍ଟ
+AVOID: ବଟନ୍ | ବଟନ୍ସ | ବଟାନ
+AVOID: ଟ୍ୟାଙ୍କର | ଟ୍ୟାଙ୍କାର | ଟାଙ୍କର | ଟାଙ୍କାର | ଟ୍ୟାଙ୍କର୍
+AVOID: ନୋଜଲ | ନୋଜେଲ | ନୋଜଲ୍ | ନୋଜ୍ଲ
+AVOID: ଡିସପେନ୍ସର | ଡିସ୍ପେନ୍ସର | ଡିସପେନସର | ଡିସ୍ପେନ୍ସାର | ଡିସ୍ପେନ୍ସିଂ ୟୁନିଟ | ଡିସପେନ୍ସିଂ ୟୁନିଟ
 AVOID: ଡେନସିଟି | ଡେନ୍ସିଟି | ଡେନସିଟୀ | ଡେନ୍ସିଟୀ
-AVOID: ହାଇଡ୍ରୋମିଟର | ହାଇଡ୍ରୋମିଟାର | ହାଇଡ୍ରୋମିଟର୍ | ହାଇଡ୍ରୋମିଟାର୍
-AVOID: ଥର୍ମୋମିଟର | ଥରମୋମିଟର | ଥର୍ମୋମିଟାର | ଥର୍ମୋମିଟର୍
-AVOID: ଡିପ ଚାର୍ଟ | ଡିପ ରଡ | ଡିପ ରଡ୍ | ଡିପ ରିଡିଂ | ଡିପ ନେବା | ଡିପ୍ ଚାର୍ଟ | ଡିପ୍ ରଡ
-AVOID: ଷ୍ଟକ | ଷ୍ଟକ୍ | ଷ୍ଟୋକ | ଷ୍ଟକ ଭେରିଏସନ
-AVOID: ରେଜିଷ୍ଟର | ରେଜିଷ୍ଟାର | ରେଜିଷ୍ଟର୍ | ରେଜିଷ୍ଟାର୍
-AVOID: ଇନଭଏସ | ଇନ୍ଭଏସ | ଇନଭୟସ | ଇନ୍ଭୋଇସ | ଇନଭଏସ୍
-AVOID: ସାମ୍ପଲ | ସାମ୍ପୁଲ | ସେମ୍ପଲ | ସାମ୍ପଲ୍
-AVOID: ସିଲ ନମ୍ବର | ସିଲ ଭାଙ୍ଗ | ସିଲ ଲଗା | ସିଲ କରି | ସିଲ୍ | ସୀଲ | ସୀଲ୍
-AVOID: ଟ୍ୟାଙ୍କ | ଟ୍ୟାଙ୍କି | ଟାଙ୍କି | ଟ୍ୟାଂକ
-AVOID: ଲ୍ୟାବ | ଲ୍ୟାବ୍ | ଲ୍ୟାବୋରେଟୋରୀ | ଲ୍ୟାବରେଟରୀ
-AVOID: ମିଟାର | ମିଟାର୍ | ମିଟର୍
-AVOID: କ୍ୟାଲିବ୍ରେସନ | କ୍ୟାଲିବ୍ରେଶନ | କ୍ୟାଲିବ୍ରେସନ୍ | କେଲିବ୍ରେସନ | କ୍ୟାଲିବ୍ରେସାନ
-AVOID: ଡିଲର | ଡିଲାର | ଡୀଲର | ଡିଲର୍
-AVOID: ଡିଲରସିପ | ଡୀଲରସିପ | ଡିଲାରସିପ | ଡିଲରସିପ୍
-AVOID: ଆଉଟଲେଟ | ଆଉଟଲେଟ୍ | ଆଉଟ୍ଲେଟ | ଆଉଟଲେଟ୍
-AVOID: ଫିଲ୍ଟର ପେପର | ଫିଲଟର ପେପର | ଫିଲ୍ଟର ପେପାର | ଫିଲ୍ଟର ପେପର୍
+AVOID: ହାଇଡ୍ରୋମିଟର | ହାଇଡ୍ରୋମିଟାର | ହାଇଡ୍ରୋମିଟେର | ହାଇଡ୍ରୋମିଟର୍
+AVOID: ଥର୍ମୋମିଟର | ଥର୍ମୋମିଟାର | ଥରମୋମିଟର | ଥର୍ମୋମିଟେର
+AVOID: ଡିପ୍ | ଡିପ ରଡ | ଡିପ୍ ରଡ | ଡିପ ଚାର୍ଟ
+AVOID: ଷ୍ଟକ | ଷ୍ଟକ୍ | ଷ୍ଟୋକ | ଷ୍ଟକ ଭେରିଏସନ | ଷ୍ଟକ୍ ଭେରିଏସନ
+AVOID: ରେଜିଷ୍ଟର | ରେଜିଷ୍ଟାର | ରେଜିସ୍ଟର | ରେଜିଷ୍ଟର୍
+AVOID: ଇନଭଏସ | ଇନଭଏସ୍ | ଇନଭୋଇସ | ଇନ୍ଭଏସ
+AVOID: ସାମ୍ପଲ | ସାମ୍ପଲ୍ | ସ୍ୟାମ୍ପଲ | ସ୍ୟାମ୍ପଲ୍ | ସାମ୍ପୁଲ
+AVOID: ସୀଲ | ସିଲ୍ | ସୀଲ୍
+AVOID: ଟ୍ୟାଙ୍କ | ଟ୍ୟାଙ୍କି | ଟ୍ୟାଙ୍କ୍
+AVOID: ଲ୍ୟାବ | ଲ୍ୟାବ୍ | ଲ୍ୟାବୋରେଟୋରୀ | ଲାବୋରେଟରୀ
+AVOID: ମିଟେର | ମିଟାର୍ | ମିଟର୍
+AVOID: କ୍ୟାଲିବ୍ରେସନ | କ୍ୟାଲିବ୍ରେଶନ | କାଲିବ୍ରେସନ | କାଲିବ୍ରେଶନ
+AVOID: ଡିଲର | ଡୀଲର | ଡିଲାର | ଡୀଲାର | ଡିଲର୍
+AVOID: ଡିଲରସିପ | ଡିଲରଶିପ | ଡିଲରସିପ୍ | ଡିଲରଶିପ୍
+AVOID: ଆଉଟଲେଟ | ଆଉଟଲେଟ୍ | ଆଉଟଲେଟର
+AVOID: ମ୍ୟାନେଜର | ମ୍ୟାନେଜାର | ମେନେଜର | ମ୍ୟାନେଜର୍
+AVOID: କମିସନ | କମିଶନ | କମିଶନ୍ | କମିସନ୍
+AVOID: କ୍ୟାଲକୁଲେଟର | କାଲକୁଲେଟର | କ୍ୟାଲକ୍ୟୁଲେଟର | କ୍ୟାଲକୁଲେଟର୍
+AVOID: ଫିଲ୍ଟର ପେପର | ଫିଲ୍ଟର୍ ପେପର୍ | ଫିଲ୍ଟର ପେପାର | ଫିଲଟର ପେପର
+AVOID: ଇଥାନଲ | ଇଥାନୋଲ | ଏଥାନଲ | ଇଥାନଲ୍
 AVOID: ଟୋଟାଲାଇଜର | ଟୋଟାଲାଇଜାର | ଟୋଟାଲିଜର | ଟୋଟାଲାଇଜର୍
-AVOID: କମ୍ପାର୍ଟମେଣ୍ଟ | କମ୍ପାର୍ଟମେଣ୍ଟ୍ | କମ୍ପାର୍ଟମେଂଟ
-AVOID: ଭାଲଭ | ଭାଲ୍ଭ | ଭାଲଭ୍
-AVOID: ପେଷ୍ଟ | ପେଷ୍ଟ୍ | ପେସ୍ଟ
-AVOID: ଜେନେରେଟର | ଜେନେରେଟାର | ଜେନେରେଟର୍ | ଜେନରେଟର
-AVOID: ଫାୟାର ଏକ୍ସଟିଙ୍ଗୁଇସର | ଫାୟାର ଏକ୍ସଟିଙ୍ଗୁଶର | ଫାୟାର ଏକ୍ସଟିଙ୍ଗୁଇଶର | ଫାୟାର ଏକ୍ସଟିଂଗୁଇଶର
-AVOID: ଅର୍ଥିଂ | ଆର୍ଥିଂ | ଅର୍ଥିଙ୍ଗ | ଆର୍ଥିଙ୍ଗ
-AVOID: ଅଟୋମେସନ | ଅଟୋମେଶନ | ଅଟୋମେସନ୍ | ଅଟୋମାସନ
-AVOID: ଲିଟର | ଲିଟାର | ଲିଟର୍ | ଲିଟରେ
-AVOID: ପ୍ଲସ | ମାଇନସ | ପେନାଲ୍ଟି | ରିଫଣ୍ଡ
-AVOID: କ୍ରିଟିକାଲ | ମେଜର | ମାଇନର | କ୍ଲାସ
-AVOID: ଇନ୍ସପେକ୍ସନ | ଇନ୍ସପେକ୍ଟର | ରିଡିଂ | ରେଞ୍ଜ
-AVOID: ଶୋ-କଜ | ଶୋ କଜ | ଏଗ୍ରିମେଣ୍ଟ | ଡିକ୍ଲାରେସନ
-AVOID: ଜୁର୍ମାନା | ଇଜାଜତ | ମୁଆଇନା | ଶିକାୟତ | ଦୁକାନ
-AVOID: ମହୀନା | ହପ୍ତା | ହଫ୍ତା | ପୈସା
-AVOID: ଲେକିନ | ଅଗର | ଜ୍ୟାଦା | ଚାହିଏ | କେ ଲିଏ
-AVOID: ଆପନି | ଆପନାକେ | କରୁନ | ନହୀଁ
-AVOID: ଜାନୁୟାରୀ | ଜାନୁଆରି | ଫେବୃୟାରୀ | ଫେବ୍ରୁଆରୀ | ଫେବ୍ରୁୟାରୀ | ଅଗସ୍ଟ | ସେପ୍ଟମ୍ବର
+AVOID: ଭାଲ୍ଭ | ଭାଲଭ | ଭାଲ୍ବ
+AVOID: ରଡ୍
+AVOID: ବ୍ରାଣ୍ଡ | ବ୍ରାଣ୍ଡେଡ | ବ୍ରାଣ୍ଡ୍
+AVOID: ଲିଜ୍ | ଲୀଜ୍ | ଲିଜ
+AVOID: ୟୁନିଫର୍ମ | ୟୁନିଫାର୍ମ | ୟୁନିଫରମ | ୟୁନିଫର୍ମ୍
+AVOID: ଲେବଲ | ଲେବେଲ | ଲେବଲ୍ | ଲେବେଲ୍
+AVOID: ପେନାଲ୍ଟି | ପେନାଲଟି | ପେନାଲ୍ଟୀ | ପେନାଲ୍ଟିସ
+AVOID: ସସ୍ପେନସନ | ସସପେନସନ | ସସ୍ପେଣ୍ଡ | ସସପେଣ୍ଡ | ସସ୍ପେଣ୍ସନ
+AVOID: ଟର୍ମିନେସନ | ଟର୍ମିନେଶନ | ଟର୍ମିନେଟ | ଟର୍ମିନେସନ୍
+AVOID: ଇନ୍ସପେକ୍ସନ | ଇନସପେକ୍ସନ | ଇନ୍ସପେକ୍ଶନ | ଇନସପେକସନ
+AVOID: ଇନ୍ସପେକ୍ଟର | ଇନସପେକ୍ଟର | ଇନସ୍ପେକ୍ଟର | ଇନ୍ସପେକ୍ଟର୍
+AVOID: କ୍ରିଟିକାଲ | କ୍ରିଟିକଲ | ମାଇନର | ମାଇନର୍ | ମେଜର | ମେଜର୍
+AVOID: କମ୍ପ୍ଲେଣ୍ଟ | କମ୍ପ୍ଲେନ୍ଟ | କମପ୍ଲେଣ୍ଟ | କମ୍ପ୍ଲେନ
+AVOID: ଏଗ୍ରିମେଣ୍ଟ | ଆଗ୍ରିମେଣ୍ଟ | ଏଗ୍ରିମେଣ୍ଟ୍ | ଅଗ୍ରିମେଣ୍ଟ
+AVOID: ସର୍ଟିଫିକେଟ | ସାର୍ଟିଫିକେଟ | ସାର୍ଟିଫିକେଟ୍ | ସର୍ଟିଫିକେଟ୍
+AVOID: ରେକର୍ଡ | ରେକର୍ଡସ | ରେକର୍ଡ୍ | ରେକର୍ଡିଂ
+AVOID: କଷ୍ଟମର | କଷ୍ଟୋମର | କଷ୍ଟମର୍
+AVOID: ସୋ-କଜ | ଶୋ-କଜ | ଶୋ କଜ | ସୋ କଜ
+AVOID: ୱାର୍ନିଂ | ୱର୍ନିଂ | ୱାର୍ଣ୍ଣିଂ
+AVOID: ଡେଡଲାଇନ | ଡେଡଲାଇନ୍
+AVOID: ଲିମିଟ | ଲିମିଟ୍
+AVOID: କ୍ରେଡିଟ | କ୍ରେଡିଟ୍ | ରିମାଇଣ୍ଡର | ରିମାଇଣ୍ଡାର | ଷ୍ଟେଟମେଣ୍ଟ
+AVOID: ଟାଇମ | ଟାଇମ୍
+AVOID: ଅର୍ଥିଂ | ଆର୍ଥିଂ | ଅର୍ଥିଙ୍ଗ
+AVOID: ପେଟ୍ରଲ | ପେଟ୍ରୋଲ୍ | ପେଟ୍ରୋଲ ପାମ୍ପ | ପେଟ୍ରୋଲ ପଂପ | ପେଟ୍ରୋଲ ପମପ
+AVOID: ଡିଜିଲ | ଡିଜେଲ୍ | ଡିଜେଲ ପାମ୍ପ
+AVOID: ପାମ୍ପ | ପଂପ | ପମପ | ପମ୍ପ୍
+AVOID: ଓଡିଶା | ଓଡ଼ିସା | ଉଡିଶା | ଉଡ଼ିଷା
+AVOID: ଜାନୁୟାରୀ | ଜାନୁୟାରି | ଜନବରୀ | ଫରବରୀ | ଫେବ୍ରୁୟାରୀ | ସିତମ୍ବର | ସେପ୍ଟମ୍ବର | ଅକ୍ଟୁବର | ଅକ୍ତୁବର | ନବମ୍ବର | ନଭମ୍ବର | ଦିସମ୍ବର | ଡିସମ୍ବର | ଅପ୍ରେଲ | ଜୁଲୈ
+AVOID: ଆପକା | ଆପକେ | ଆପକୀ | ଆପଜୀ
+AVOID: ହୈଁ | ମେଁ | ନହୀଂ | ନହୀଁ | ଲେକିନ | ଜାନକାରୀ | ଜୁର୍ମାନା | ଜାଂଚ | ଜାଁଚ | ବକାୟା | ପୈସା | ମାପତୌଲ | ବେଚନା
+AVOID: ଆପନି | ଆପନାର | ଟାକା | ହବେ | ଯାବେ | କରବେନ | କରବେ
 AVOID: ୦ | ୧ | ୨ | ୩ | ୪ | ୫ | ୬ | ୭ | ୮ | ୯
-AVOID: ₹ | Rs. | INR | ॥
+AVOID: ० | १ | २ | ३ | ४ | ५ | ६ | ७ | ८ | ९
+AVOID: ০ | ১ | ২ | ৩ | ৪ | ৫ | ৬ | ৭ | ৮ | ৯
+AVOID: ₹ | ॥
 
 ## Notes for a native reviewer
 
-- Naturalised loanwords written in script (ଲାଇସେନ୍ସ, ନୋଟିସ, ରେକର୍ଡ, କମ୍ପାନୀ, ଫର୍ମ, ଫୋନ, ବୋର୍ଡ, ମ୍ୟାନେଜର, କମିସନ, ମାର୍ଜିନ, ସବସିଡି, କ୍ୟାଲକୁଲେଟର): confirm each is what a pump owner says, or give the plain Odia word to use instead.
-- ଯାଞ୍ଚ for inspection (and also for check) against ପରିଦର୍ଶନ; and the three grades ଅତି ଗୁରୁତର, ବଡ଼, ଛୋଟ against any word dealers really use for critical, major, minor.
-- କାରଣ ଦର୍ଶାଅ ନୋଟିସ and ମାପତୌଲ ବିଭାଗ (the second is a calque of the Hindi; check the department's Odia name in Odisha, perhaps ବୈଧ ମାପ ବିଜ୍ଞାନ ବିଭାଗ).
-- Words I am least sure of: ଛାଡ଼ (allowed loss), କ୍ଷୟ (shrinkage), ପଟ୍ଟା (lease), ଚିରକୁଟ (slip), ଡୁବିଯାଇଥିବା ବକେୟା (bad debt), ପରିବହନକାରୀ and ଶୌଚାଳୟ, ଧାର ସୀମା, ମିଆଦ.
-- Hyphen before a suffix (tanker-ରେ, dealer-ଙ୍କ) and ଙ୍କ standing after a hyphen: check it reads and renders cleanly on a phone.
-- Search: many people type ଡିଲର, ଟ୍ୟାଙ୍କର, ଡେନସିଟି in script, while the charter keeps them Latin; the page words and the Latin queries then miss each other. Decide whether titles may repeat the script form.
-- ମାଟିତେଲ for kerosene and ଧାର for credit (not Hindi ଉଧାର): confirm these are the spoken words in all five cities.
-- The checker should match whole words for short forms I could not list because they sit inside ordinary words: ଆପ (inside ଆପଣ), ଡିପ (inside ଡିପୋ, ଡିପ୍ଲୋମା), ସିଲ (inside ସିଲିଣ୍ଡର), ଚାଟ, ଭଲଭ (inside ଭଲଭାବେ). ଘନତ୍ୱ and ମିଟର are real Odia words and also must not be used.
+- Critical, major and minor are written ଅତି ଗୁରୁତର, ଗୁରୁତର, ସାମାନ୍ୟ because the charter wants a native word and these three rank clearly as top, middle and lowest. The 19 live pages use the loans କ୍ରିଟିକାଲ, ମେଜର, ମାଇନର, so those pages need the same swap. Unverified guesses to confirm: ଚିଠା ଟାଣି ବାଛିବା (draw of lots; dealers may say the lottery word), ଅଭିପ୍ରାୟ ପତ୍ର (letter of intent; dealers may say LOI), ମାଟି ସଂଯୋଗ (earthing).
+- Penalty is ଦଣ୍ଡ (all actions), fine is ଜରିମାନା (money), suspension is ସାମୟିକ ବନ୍ଦ, termination is ବାତିଲ. Confirm none sounds like a court sentence.
+- ଲାଇସେନ୍ସ, ପେଟ୍ରୋଲ, ଡିଜେଲ, ଫୋନ, ବିଲ, ବ୍ୟାଙ୍କ, ଜେନେରେଟର, ପ୍ରିମିୟମ and the other script loanwords are kept because they are the everyday Odia words. Confirm none has a plain native word dealers prefer.
+- Questions use କେମିତି (spoken) in page text and both କେମିତି and କିପରି in search. Confirm which a pump owner types more.
+- Check ମାଟି ସଂଯୋଗ (earthing), ଝରିବା (leak), ଚିଠା ପକାଇ ବାଛିବା (draw of lots), ଦର ଦାଖଲ (bid) and ଯାଞ୍ଚ for both inspection and check: natural, or is there a better everyday word?
+- Spellings left out of Avoid on purpose because they are real Odia words or sit inside them: ସିଲ (grinding stone), ଆପ, ଚାଟ, ମିଟର (metre), ଟାଙ୍କି, ଲେଜର, ଘନତ୍ୱ, ମହୋଦୟ, ଲାବ. Confirm each is right to leave out.
+- Rs before the number and Latin digits throughout, litre as a Latin unit, and no ଟଙ୍କା in page text are charter choices. Confirm they do not read oddly in Odia sentences.

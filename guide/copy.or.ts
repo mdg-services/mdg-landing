@@ -104,3 +104,22 @@ export const PUMP_CROSS_OR: { heading: string; cards: { path: string; title: str
     { path: "/petrol-pump/equipment/", title: "ପେଟ୍ରୋଲ ପମ୍ପ କିପରି କାମ କରେ: ଟ୍ୟାଙ୍କ ଓ ଡିସ୍ପେନ୍ସର", description: "ଟ୍ୟାଙ୍କ, ଡିସ୍ପେନ୍ସର, ନୋଜଲ ଓ ଭେପର ରିକଭରି, ଏବଂ ପ୍ରତ୍ୟେକର ଯାଞ୍ଚ କିପରି ହୁଏ।" },
   ],
 };
+
+/** The title of each explainer video card (VIDEOS in guide/inventory.ts), in Odia. */
+export const COPY_VIDEOS_OR: Record<string, string> = {
+  "gen-daily-books": "10 AM ସୁଦ୍ଧା ତିନୋଟି ବହି",
+  "gen-density-15": "invoice-ରେ ଲେଖାଥିବା density",
+  "gen-stock-variation": "ଛାଡ଼ ଗୋଟିଏ ନୁହେଁ, ଦୁଇଟି",
+  "gen-plus-vs-minus": "ବଢ଼ତି ଓ ଘାଟିତି",
+  "gen-inspection-window": "ଗଣତି ପୁଣି ଆରମ୍ଭ ହୁଏ",
+  "gen-cumulative-column": "ଏହି ମାସର ବିକ୍ରି",
+  "gen-tanker-day": "tanker କେଉଁ ଦିନର ଗଣାଯିବ?",
+  "gen-testing-litres": "ପରୀକ୍ଷାର litre",
+  "gen-du-seals": "seal ଓ ପ୍ରମାଣପତ୍ର",
+  "gen-prove-the-meter": "ରସିଦ ଦେଖାଇ ପ୍ରମାଣ କରନ୍ତୁ",
+  "gen-decantation": "tanker ଠିକ ଭାବେ ଖାଲି କରନ୍ତୁ",
+  "gen-dip-settle": "tank-କୁ ସ୍ଥିର ହେବାକୁ ଦିଅନ୍ତୁ",
+  "gen-invoice-vs-decant": "invoice-ର litre, dip-ର litre",
+  "gen-water-dip": "ପାଣିର dip",
+  "gen-wall-papers": "ବହି ପୂର୍ବରୁ କାନ୍ଥ",
+};
