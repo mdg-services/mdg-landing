@@ -346,3 +346,4 @@ AVOID: ভুগতান | ভুক্তান
 - **West Bengal words.** দমকল, দূষণ নিয়ন্ত্রণ পর্ষদ, পরিষেবা, নবীকরণ, বিমা, ওজন ও মাপ বিভাগ. Confirm these are the forms used on state notices.
 - **AVOID limits.** নবায়ন is kept as a Bangladeshi-only form. Left out on purpose because they are real words a page may need or collide with real words: পানি (পানিহাটি, পানিফল), অর্থদণ্ড (used in West Bengal legal Bengali), ভালভ (inside ভালভাবে), মিটার (metre), bare সিল and সীল (সিলিন্ডার, সীলমোহর), ডিপ (ডিপার্টমেন্ট), হোস (হোসেন), রড, বোতাম, নমুনা, ঘনত্ব.
 - **Suffix and plural rules.** -গুলো (not -গুলি) and the hyphen with -এর, -এ, -র, -তে after Latin words. Confirm they look natural in a long sentence.
+- **official (site, portal, source).** অফিসিয়াল, never সরকারি: the sources, sites and portals can belong to an oil company, not the government. Use সরকারি only where the English says government.

@@ -4,5 +4,103 @@ No native reader has checked this text. Every page below went through: writer, b
 
 ## Held pages (0): not released, failed four rounds
 
-## Minor points the judge noted on released pages (0)
+## Minor points the judge noted on released pages (98)
 
+- guide/hub: "চালানো" alone reads like "driving"; machine-sounding.
+- guide/hub: Back-translator read it as adulteration; "কারচুপি" suggests tampering, narrower than malpractice.
+- guide/hub: Clumsy, double noun phrase.
+- guide/disclaimer: MDG alone can be read as MDG Services (the publisher), not the 2024 guidelines. The blind back-translation read it as 'government text/document', so the 'official' qualifier came across as 'government', not as 'the guidelines' own text'. The legal point (this page is not the official text) is still kept.
+- guide/disclaimer: দায়মুক্তি means freedom from liability and sounds like a stronger legal claim than a disclaimer. Not a search phrase a dealer would use; 'দাবিত্যাগ' or 'দায় অস্বীকার' is closer.
+- guide/disclaimer: 'বদলে যাওয়া' reads as 'changed', not 'replaced by a newer version'. Slightly literal.
+- guide/disclaimer: Passive and long, with two 'থেকে' endings in one sentence. Meaning is correct.
+- guide/disclaimer: outlet is on the glossary core list; guide and circular are not named there. Description says 'সহজ ভাষার guide' while the body uses 'নির্দেশিকা' for the guidelines, which is consistent with the glossary but mixes two words for similar things.
+- guide/disclaimer: The body text has no section on reporting an error or sending a notice (same in the English), so the description promises content the page lacks. Not a translation fault.
+- guide/penalties: 'সাধারণ' here means ordinary fuel but the row above uses 'সাধারণ ধাপ' for the standard ladder, so the two read alike; 'ইচ্ছে করে' is colloquial.
+- guide/penalties: 'ভুল' (mistake) is softer than an irregularity and slightly off in a legal context; same word is used in the link title.
+- guide/penalties: Passive, stiff sentence; 'ছাপ দেওয়ানো' is awkward and the new-stamp term in the glossary is 'নতুন করে ছাপ'.
+- guide/penalties: 'তেল' is used for all fuel; petrol/diesel are not 'oil' for some readers, though acceptable.
+- guide/penalties: Ethanol outside range is not really a repair; the English is loose too, and the translation adds 'যেখানে' clause that is long. Minor readability.
+- guide/inspection: 'Refusing' became only 'obstructing' in the summary (the FAQ below covers refusing fully). The description promises 'why a dealer cannot refuse'.
+- guide/inspection: 'মানা করা' can also mean 'to forbid'; 'আপত্তি করা / অস্বীকার করা' is clearer for a legal duty.
+- guide/inspection: Literal calque; dealers know it as 'joint industry team'.
+- guide/inspection: Glossary date style is month then year.
+- guide/inspection: Fine in meaning; 'জোড়া' reads oddly.
+- guide/density: প্রমাণ is bookish and can read as proof.
+- guide/density: সকাল and AM are redundant.
+- guide/density: Clumsy hyphen suffix on a Bengali word.
+- guide/density: Machine-sounding verb phrase.
+- guide/density-range: Adds a "must" to a plain label.
+- guide/density-range: Back-translation lost the subject ("it must be written"); sentence is a little loose and adds "must".
+- guide/stock-variation: Glossary says first to tenth are written in words.
+- guide/stock-variation: Both 'handling loss' and 'shrinkage' are rendered with 'ক্ষয়'; the blind back-translation blurred them ('allowance for loss'). A dealer may think they are one allowance, and in the 4% answer they are listed separately.
+- guide/stock-variation: Stiff, literal.
+- guide/stock-variation: Compressed; easy to misread what is lower.
+- guide/stock-variation: Matches glossary; noted only that the quoted clause wording is a back-formation, fine.
+- guide/tools-litres-to-kg: "চালান" can also mean an invoice or challan, which is confusing next to "invoice-এর density" in the same sentence.
+- guide/tools-litres-to-kg: Sentence added that is not in the English (harmless, but not in the source).
+- guide/tools-litres-to-kg: Reads oddly (the blind back-translation came out as "comes close to a guess").
+- guide/tools-litres-to-kg: "হাতের" is a literal carry-over and not natural.
+- guide/tools-litres-to-kg: "ফোলে" is a loose word for expanding.
+- guide/tools-litres-to-kg: Range and limit are not told apart (glossary: range = পরিসর).
+- guide/tools-litres-to-kg: Page 1 writes biodiesel in Latin; inconsistent.
+- guide/tools-density-chart: Glossary keeps "sample" in Latin; pages 1 and 3 of this set use sample, this page uses নমুনা.
+- guide/tools-density-chart: "ফুলে ওঠে" (swells) is a loose word for expanding.
+- guide/tools-density-chart: "চলে উল্টো দিকে" is a literal, slightly odd phrase.
+- guide/tools-density-chart: "বানানো" reads like "manufactured".
+- guide/tools-density-chart: "ASTM" dropped before Table 53B (rest of page says ASTM Table 53B). Same table, no change of meaning.
+- guide/density-petrol: Table cell is a statement; translation adds "must" (back-translation shows "must be written"). Cited clauses probably support it, but it is an addition.
+- guide/density-petrol: Colloquial English-Bengali mix, not formal.
+- guide/density-petrol: Both spellings used; glossary uses উপর.
+- guide/density-diesel: Textbook words a dealer would not use.
+- guide/density-diesel: Colloquial mix.
+- guide/density-diesel: Both spellings used.
+- guide/tools-density-check: Glossary says range = পরিসর and limit = সীমা; the page uses সীমা for both, so "range" and "limit" are not told apart.
+- guide/tools-density-check: "টুল" is a transliterated English word that is not in the glossary; a plainer Bengali word would read more naturally.
+- guide/tools-density-check: Page 3 writes বায়োডিজেল; the two spellings are inconsistent.
+- guide/tools-density-check: "বানানো" reads slightly like "manufactured".
+- guide/tools-density-check: "সবাই" (everyone) overstates "people".
+- guide/tools-density-check: "নিজেদের" is slightly awkward.
+- guide/tools-litres-kg-table: Stilted, slightly machine-like.
+- guide/tools-litres-kg-table: Clumsy fragment with no verb; the table headers also lost the (kg) unit.
+- guide/tools-litres-kg-table: Fine, but reads as a close copy of the English.
+- guide/mdg-summary: Soft 'expected' (back-translation says expected) where English states a deadline for the oil company.
+- guide/mdg-summary: Allowances 'ছাড়' is ambiguous in the answer sentence; ক্ষয় was back-translated as evaporation (matches glossary, but unclear).
+- guide/mdg-summary: Glossary reserves সরকারি for government; public-sector is close but not identical.
+- guide/mdg-summary: সর্বোচ্চ means at most (quantity); odd for a time.
+- pump-guide/hub: The blind back-translator read অফিসিয়াল as 'government'. The glossary requires অফিসিয়াল (sources can belong to an oil company), so the translation is correct, but a reader may take it as government.
+- pump-guide/hub: Slightly clipped; reads a little literal.
+- pump-guide/disclaimer: The blind back-translator read অফিসিয়াল as 'government'. The glossary requires অফিসিয়াল (sources can belong to an oil company), so the translation is correct, but a reader may take it as government.
+- pump-guide/disclaimer: 'দাবিত্যাগ' is stiff legal register and not in the glossary; a dealer may not recognise it.
+- pump-guide/dealership: The blind back-translator read অফিসিয়াল as 'government'. The glossary requires অফিসিয়াল (sources can belong to an oil company), so the translation is correct, but a reader may take it as government.
+- pump-guide/dealership: The back-translation says 'lottery or auction'; bidding in the brochure is a sealed-bid tender, nilam suggests an open auction. Meaning is close enough.
+- pump-guide/money-commission: Literal ('billable'); an ordinary reader may not know what 'বিলযোগ্য' means.
+- pump-guide/money-commission: 'বানানো' can read as fake or forged.
+- pump-guide/money-commission: Transliterated English word; not in glossary.
+- pump-guide/money-commission: Could read as financial loss; glossary uses ক্ষয় for shrinkage. English is ambiguous too.
+- pump-guide/money-commission: Literal question form.
+- pump-guide/money-commission: Glossary form is 'জুন 2023'.
+- kk-guide/hub: "বাকি নেই" can also be read as "nothing is owed"; it does not clearly say credit is not given.
+- kk-guide/hub: "নকল" suggests cheating or exam copying in Bengali.
+- kk-guide/hub: Literal: reads as the truck bringing the driver.
+- kk-guide/hub: Literal, machine-sounding.
+- kk-guide/hub: Glossary uses নির্দেশিকা for guidelines; নির্দেশ reads as an order. Understandable, but a guide page is better as গাইড or নির্দেশিকা.
+- kk-guide/hub: "অন্য কথা" is a loose idiom for a rule sentence.
+- kk-guide/disclaimer: "অফিসিয়াল পাঠ" is stiff and half-English.
+- kk-guide/disclaimer: Adds the number two; harmless (the product has two apps) but not in the English.
+- kk-guide/disclaimer: Legal-sounding word; West Bengal sites do use it, but a plainer title may help.
+- kk-guide/credit: "আসে না জানা থেকে" can be read as "does not come from knowing", the opposite of the meaning.
+- kk-guide/credit: "Who gave the fuel" fits the nozzle man only; English "who filled" is open. The back-translation read it as who gave fuel.
+- kk-guide/credit: "By default" (a setting) became "usually" (a habit); it loses that the owner can change it.
+- kk-guide/credit: Two relative clauses with different pronouns (যারা, যাঁরা) side by side; unclear who is who.
+- kk-guide/credit: Amber rendered as yellow; harmless but amber is the usual traffic-light word.
+- kk-guide/credit: "সীমার বেশি শেষ তেলটা" is clumsy.
+- kk-guide/credit: "নির্দেশ" means an order; glossary uses নির্দেশিকা for guidelines.
+- kk-guide/features: "By default" (a setting the owner can change) rendered as "usually" (a habit); for the PIN rule and the request rule this blurs that the owner controls it.
+- kk-guide/features: "তাদের" and "সে" are less polite for people; the rest of the page uses তিনি/তাঁর.
+- kk-guide/features: "সকাল" next to "AM" says the same thing twice; glossary keeps clock times as "9 AM".
+- kk-guide/features: Reads as "decides staff's and bill's numbering"; the staff part is unclear.
+- kk-guide/features: Stronger than the English label (credit not available vs credit may not be given). Harmless if the app label matches.
+- kk-guide/features: "shared" dropped from the heading; "লাইন" for a ledger entry is a loose loan word.
+- kk-guide/features: "ফুল" is a loan word; mixes scripts oddly.
+- kk-guide/features: "এটি" could mean the price or Khata Kavach.
+- kk-guide/features: Formal; dealers in Kolkata say "মেসেজ".
