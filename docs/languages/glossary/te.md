@@ -11,7 +11,7 @@ Readers: petrol pump dealers, managers and people planning a pump in Telangana a
 - Permission (may): "... చేయవచ్చు".
 - Advice (should, is advised to): "... చేయడం మంచిది" or "... చేయాలని సూచించారు". Never turn advice into a "must".
 - "The rule asks for X": "నియమం ప్రకారం X చేయాలి". Never "నియమం కోరుతోంది".
-- if: "-తే" (వస్తే, ఉంటే, చేస్తే); if not: "-కపోతే" (సరిపోకపోతే, రాకపోతే); depends on: "... బట్టి ఉంటుంది" (రాష్ట్రాన్ని బట్టి).
+- if: "-తే" (వస్తే, ఉంటే, చేస్తే); if not: "-కపోతే" (సరిపోలకపోతే, రాకపోతే); depends on: "... బట్టి ఉంటుంది" (రాష్ట్రాన్ని బట్టి).
 - preferably "వీలైతే"; usually "సాధారణంగా"; in practice "ఆచరణలో".
 - Facts: ఉంటుంది, చేస్తారు; things in the plural take "-ాయి" (ఉన్నాయి), people "-ారు".
 - Dialect: modern standard written Telugu (వ్యావహారిక భాష) of the Hyderabad and Vijayawada newspapers; no bookish endings, no one-region words.
@@ -33,6 +33,7 @@ Readers: petrol pump dealers, managers and people planning a pump in Telangana a
 | -ను | object | tanker-ను సమతలంగా నిలపండి; invoice-ను ముందు చూడండి |
 | -కు / -కి | to, for | dealer-కు తెలియజేయండి; outlet-కు నోటీసు వస్తుంది; GST-కి నమోదు చేయండి |
 | -లో | in | density-లో తేడా వస్తే; register-లో నమోదు చేయండి; GST-లో పెట్రోల్, డీజిల్ లేవు |
+| -లోకి | into | tank-లోకి దించడం |
 | -లోని | that is in | tank-లోని నీరు |
 | -తో | with | invoice-తో tanker వివరాలు సరిపోలాలి; UPI-తో చెల్లించవచ్చు |
 | -పై | on, about | invoice-పై density రాయలేదు |
@@ -43,7 +44,7 @@ Readers: petrol pump dealers, managers and people planning a pump in Telangana a
 - "Of": the Latin noun goes straight before the Telugu noun, no ending: "dealer సంతకం", "tanker seal".
 - Write a Latin word in lowercase unless it is an acronym or a name, even at the start of a heading: "density అంటే ఏమిటి?". Never add "-s".
 
-**Plural of a Latin word:** add "-లు": tanker-లు, sample-లు, nozzle-లు, dealer-లు. With an ending: -లను, -లకు, -లలో, -లతో, -లపై; "of the dealers" is "dealer-ల" (dealer-ల కోసం). After a number the noun still takes "-లు" ("2 sample-లు"); a unit never does ("50 litre", "18 kL").
+**Plural of a Latin word:** add "-లు": tanker-లు, sample-లు, nozzle-లు, dealer-లు. With an ending: -లను, -లకు, -లలో, -లతో, -లపై; "of the dealers" is "dealer-ల" (dealer-ల కోసం, dealer-ల సంతకాలు). After a number the noun still takes "-లు" ("2 sample-లు"); a unit never does ("50 litre", "18 kL").
 
 **Telugu-letter words that end in a consonant** (పెట్రోల్, డీజిల్, కిరోసిన్, బంక్, కమీషన్, ఫోన్, ఆటోమేషన్, సర్క్యులర్, వెబ్సైట్, కమిషనర్): written bare when no ending follows. Before an ending or plural they take "ు" first: పెట్రోలులో, డీజిలుకు, బంకులు, కమీషనును, ఫోనులో, వెబ్సైటులో, కమిషనరుకు. Words ending in ు or ీ (బిల్లు, లైసెన్సు, కంపెనీ, లారీ) take "-కు" or "-కి" as Telugu does (బిల్లుకు, లారీకి); plural: బిల్లులు, కంపెనీలు.
 
@@ -70,9 +71,9 @@ Readers: petrol pump dealers, managers and people planning a pump in Telangana a
 
 (a) The charter's core list: app, chat, report, button, tanker, nozzle, dispenser, density, hydrometer, thermometer, dip, stock, register (the book), invoice, sample, seal, tank, lab, meter, calibration, dealer, dealership, outlet.
 
-(b) Additions (11): show cause notice (a named legal notice), plus (said as "plus stock variation"), minus (same), ethanol (always beside E20, E10 and the like), manager (no plain Telugu word), driver (same), transporter (also the app name), totalizer (a meter part, no Telugu name), valve (no plain Telugu word), margin (no Telugu word), calculator (tool pages name it so).
+(b) Additions (12): show cause notice (a named legal notice), plus (said as "plus stock variation"), minus (same), ethanol (always beside E20, E10 and the like), manager (no plain Telugu word), driver (same), transporter (also the app name), totalizer (a meter part, no Telugu name), valve (no plain Telugu word), margin (no Telugu word), calculator (tool pages name it so), filter paper (dealers say it in English; no Telugu name in use).
 
-(c) Always Latin as well: acronyms and codes (MDG, OMC, PESO, GST, UPI, HSD, MS, KL, NOC, QR, W&M, E20, PDF, CA, LOI, NSWS, LSDA, SOP and the rest), names (WhatsApp, Play Store, Dealer Kavach, Khata Kavach, Kavach Shuruaat, MDG Services, IndianOil), documents and standards (Marketing Discipline Guidelines 2024, Petroleum Rules 2002, Petroleum Amendment Rules 2024, IS 2796, ASTM Table 53B, Form XIV, every clause tag), units and symbols (kL, kg, kg/m³, °C, ml, litre, metre, Rs, %). Nothing else is Latin.
+(c) Always Latin as well: acronyms and codes (MDG, OMC, PESO, GST, UPI, HSD, MS, KL, NOC, QR, W&M, E20, PDF, CA, LOI, NSWS, LSDA, SOP and the rest), names (WhatsApp, Play Store, Dealer Kavach, Khata Kavach, Kavach Shuruaat, MDG Services, IndianOil), documents and standards (Marketing Discipline Guidelines 2024, Petroleum Rules 2002, Petroleum Amendment Rules 2024, IS 2796, ASTM Table 53B, Form XIV, every clause tag), units and symbols (kL, kg, kg/m³, °C, ml, litre, metre, Rs, %). A full name that the English page spells out beside an acronym (Petroleum and Explosives Safety Organisation, High Speed Diesel) is copied in Latin exactly. "Kilolitre" written in words becomes "kL" after the figure ("50 kL"). Nothing else is Latin.
 
 ## Terms
 
@@ -124,7 +125,7 @@ Telugu words, plus a few loans at home in Telugu letters where no other word exi
 | approval | ఆమోదం | prior approval of plans: ప్లానుల ముందస్తు ఆమోదం |
 | certificate | ధ్రువపత్రం | |
 | No Objection Certificate | నిరభ్యంతర పత్రం (NOC) | first mention with the bracket; later "NOC" |
-| letter of intent | ఉద్దేశ లేఖ (LOI) | the oil company's letter; later "LOI" |
+| letter of intent | ఉద్దేశ పత్రం (LOI) | the oil company's letter; later "LOI" |
 | grant, issue (a licence) | మంజూరు చేయడం, జారీ చేయడం | |
 | renew, renewal, validity | పునరుద్ధరించడం, పునరుద్ధరణ, చెల్లుబాటు | |
 | registration | నమోదు | GST నమోదు |
@@ -162,7 +163,7 @@ Telugu words, plus a few loans at home in Telugu letters where no other word exi
 | retention sample | భద్రపరచిన sample | |
 | reference density | ఆధార density | |
 | composite density | మిశ్రమ density | |
-| filter paper | వడపోత కాగితం | |
+| filter paper | filter paper | kept (12th addition) |
 | tank lorry | tank లారీ | |
 | dip rod | dip కడ్డీ | |
 | water dip | నీటి dip | |
@@ -193,6 +194,7 @@ Telugu words, plus a few loans at home in Telugu letters where no other word exi
 | premises | ప్రాంగణం | |
 | plan (drawing) | ప్లాన్ | before an ending ప్లాను; plural ప్లానులు |
 | layout | లేఅవుట్ | |
+| circular | సర్క్యులర్ | before an ending సర్క్యులరు; a clause tag stays as written |
 | circle office, sub-circle office | సర్కిల్ కార్యాలయం, సబ్-సర్కిల్ కార్యాలయం | PESO's offices |
 | petroleum | పెట్రోలియం | |
 | agricultural land | వ్యవసాయ భూమి | |
@@ -249,7 +251,23 @@ Telugu words, plus a few loans at home in Telugu letters where no other word exi
 | comments, views | అభిప్రాయాలు | |
 | sell, sale | అమ్మడం, అమ్మకం | |
 | online | ఇంటర్నెట్ ద్వారా | "NSWS ద్వారా ఇంటర్నెట్లో దరఖాస్తు చేయండి"; never ఆన్లైన్ |
-| website | వెబ్సైట్ | before an ending వెబ్సైటు |
+| verification (of a dispenser) | సరిచూసి ముద్ర వేయడం | W&M work |
+| advertisement | ప్రకటన | ప్రకటనల ద్వారా |
+| only | మాత్రమే | |
+| document | పత్రం | plural పత్రాలు |
+| step | దశ | plural దశలు |
+| store (fuel), storage | నిల్వ చేయడం, నిల్వ | tank-లలో నిల్వ చేయడం |
+| apply (a rule applies) | వర్తించడం | రాష్ట్రాలన్నింటికీ వర్తిస్తాయి |
+| make (rules) | రూపొందించడం | |
+| give, issue | ఇవ్వడం | |
+| ask (a person) | అడగడం | జిల్లా అగ్నిమాపక అధికారిని అడగండి |
+| practice (how it is done) | ఆచరణ | రాష్ట్రాన్ని బట్టి ఆచరణ మారుతుంది |
+| if your state asks | మీ రాష్ట్రంలో అవసరమైతే | |
+| every state | ప్రతి రాష్ట్రంలో | |
+| source (where it comes from) | ఆధారం | heading: ఈ వివరాల ఆధారాలు |
+| covers (what it covers) | దేనికి సంబంధించినది | |
+| extra | అదనపు | ప్రతి అదనపు kL-కు |
+| pump (short, the business) | బంక్ | before an ending బంకు |
 | handle, look after | చూసుకోవడం | "రాష్ట్ర కార్యాలయాలు చూసుకుంటాయి" |
 | first (of all) | ముందుగా | "ముందుగా LOI వస్తుంది" |
 | elsewhere | ఇతర చోట్ల | |
@@ -291,7 +309,7 @@ Any other English-origin word in Telugu letters must be a Terms row.
 | lease | లీజు | the plain word for land |
 | phone, mobile phone | ఫోన్, సెల్ ఫోన్ | Latin would feel odd |
 | engine oil | ఇంజిన్ ఆయిల్ | the shop name of the product |
-| plan, layout | ప్లాన్, లేఅవుట్ | the word for a site drawing |
+| internet | ఇంటర్నెట్ | read daily in Telugu letters |
 | calendar | క్యాలెండర్ | క్యాలెండర్ సంవత్సరం |
 | website | వెబ్సైట్ | read daily in Telugu letters |
 
@@ -309,7 +327,7 @@ Pages use the Terms table; a title takes no Latin word that is not on the Kept l
 | 4 | ఎందుకు (why) | density ఎందుకు మారుతుంది | density |
 | 5 | ఎక్కడ (where) | MDG 2024 PDF ఎక్కడ దొరుకుతుంది | MDG 2024, PDF |
 | 6 | ఎన్ని రోజుల్లో, ఎప్పుడు (how many days, when) | నోటీసుకు ఎన్ని రోజుల్లో సమాధానం ఇవ్వాలి | notice, reply |
-| 7 | వస్తే ఏం చేయాలి (what to do if) | tanker density invoice తో సరిపోకపోతే ఏం చేయాలి | tanker, density, invoice |
+| 7 | వస్తే ఏం చేయాలి (what to do if) | tanker density invoice తో సరిపోలకపోతే ఏం చేయాలి | tanker, density, invoice |
 | 8 | -ా ending (yes or no) | manager సంతకం చేయవచ్చా | manager, sign |
 
 **Fourteen realistic phrases**
@@ -318,14 +336,14 @@ Pages use the Terms table; a title takes no Latin word that is not on the Kept l
 |---|---|---|
 | 1 | పెట్రోల్ density ఎంత ఉండాలి | density |
 | 2 | డీజిల్ density ఎంత ఉండాలి | density |
-| 3 | చిన్న ఉల్లంఘనకు జరిమానా ఎంత | minor, irregularity |
-| 4 | stock తేడా పరిమితి ఎంత | stock variation, limit |
+| 3 | చిన్న ఉల్లంఘనకు జరిమానా ఎంత | minor irregularity, usually typed in English |
+| 4 | stock తేడా ఎంత వరకు ఉండవచ్చు | stock variation, limit |
 | 5 | show cause notice వస్తే ఏం చేయాలి | show cause notice |
 | 6 | పెట్రోల్ బంక్ ఎలా పెట్టాలి | none; some type "petrol bunk" |
 | 7 | పెట్రోల్ బంక్ కు ఏ లైసెన్సులు కావాలి | licence, often "license" |
-| 8 | పెట్రోల్ బంక్ dealership కు ఎలా దరఖాస్తు చేయాలి | dealership, "apply" |
+| 8 | పెట్రోల్ బంక్ dealership ఎలా తీసుకోవాలి | dealership, "apply" |
 | 9 | పెట్రోల్ బంక్ కు ఎంత స్థలం కావాలి | "land", "space" |
-| 10 | ఉద్దెర పరిమితి ఎంత పెట్టాలి | credit, limit |
+| 10 | ఉద్దెర ఎంత వరకు ఇవ్వాలి | credit, limit |
 | 11 | బిల్లు ఆలస్యంగా చెల్లిస్తే వడ్డీ వేయవచ్చా | "bill", "interest" |
 | 12 | ఉద్దెర బాకీ ఎలా వసూలు చేయాలి | "udhar", "recovery" |
 | 13 | పెట్రోల్ బంక్ కు NOC ఎవరు ఇస్తారు | NOC |
@@ -343,7 +361,7 @@ AVOID: డిస్పెన్సర్ | డిస్పెన్సరు | �
 AVOID: డెన్సిటీ | డెన్సిటి | డెన్సీటీ | డెన్సిటీలు
 AVOID: హైడ్రోమీటర్ | హైడ్రోమీటరు | హైడ్రొమీటర్ | హైడ్రో మీటర్
 AVOID: థర్మామీటర్ | థర్మోమీటర్ | థర్మామీటరు | థెర్మామీటర్ | థర్మో మీటర్
-AVOID: డిప్ రాడ్ | డిప్ చార్ట్ | డిప్స్ | డిప్పు
+AVOID: డిప్ రాడ్ | డిప్‌రాడ్ | డిప్ చార్ట్ | డిప్స్ | డిప్పు
 AVOID: స్టాక్ | స్టాకు | స్టాక్స్ | స్టాక్లు
 AVOID: రిజిస్టర్ | రిజిస్టరు | రెజిస్టర్ | రిజిష్టర్ | రిజిస్టర్లు
 AVOID: ఇన్వాయిస్ | ఇన్వాయిసు | ఇన్వాయీస్ | ఇన్ వాయిస్ | ఇన్వాయీసు | ఇన్వాయిస్లు | ఇన్వోయిస్
@@ -354,27 +372,28 @@ AVOID: ల్యాబ్ | ల్యాబు | లాబ్ | ల్యాబ�
 AVOID: మీటర్ | మీటరు | మీటర్లు
 AVOID: క్యాలిబ్రేషన్ | కాలిబ్రేషన్ | కేలిబ్రేషన్ | క్యాలిబ్రేట్ | కాలిబ్రేట్
 AVOID: డీలర్ | డీలరు | డీలర్లు | డిలర్
-AVOID: డీలర్షిప్ | డీలర్ షిప్ | డీలరుషిప్ | డీలర్షిప్లు
-AVOID: అవుట్లెట్ | ఔట్లెట్ | అవుట్ లెట్ | ఔట్ లెట్ | అవుట్లెట్లు
-AVOID: షోకాజ్ | షో కాజ్ | షో-కాజ్
+AVOID: డీలర్షిప్ | డీలర్‌షిప్ | డీలర్ షిప్ | డీలరుషిప్ | డీలర్షిప్లు
+AVOID: అవుట్లెట్ | అవుట్‌లెట్ | ఔట్లెట్ | ఔట్‌లెట్ | అవుట్ లెట్ | ఔట్ లెట్ | అవుట్లెట్లు
+AVOID: షోకాజ్ | షో కాజ్ | షో-కాజ్ | షోకాజ్ నోటీస్
 AVOID: ప్లస్ | ప్లస్సు
 AVOID: మైనస్ | మైనసు
 AVOID: ఇథనాల్ | ఎథనాల్ | ఇథనోల్ | ఇథనాలు
 AVOID: మేనేజర్ | మేనేజరు | మానేజర్ | మేనేజర్లు
 AVOID: డ్రైవర్ | డ్రైవరు | డ్రైవర్లు
-AVOID: ట్రాన్స్పోర్టర్ | ట్రాన్స్పోర్టరు | ట్రాన్స్ పోర్టర్ | ట్రాన్స్పోర్టర్లు
+AVOID: ట్రాన్స్పోర్టర్ | ట్రాన్స్‌పోర్టర్ | ట్రాన్స్పోర్టరు | ట్రాన్స్ పోర్టర్ | ట్రాన్స్పోర్టర్లు
 AVOID: టోటలైజర్ | టోటలైజరు | టోటలైసర్ | టోటలైజర్లు
-AVOID: ఫిల్టర్ పేపర్ | ఫిల్టర్ పేపరు | ఫిల్టరు పేపరు
+AVOID: ఫిల్టర్ పేపర్ | ఫిల్టర్ పేపరు | ఫిల్టరు పేపరు | వడపోత కాగితం | ఫిల్టర్ కాగితం
 AVOID: వాల్వ్ | వాల్వు | వాల్వులు
 AVOID: మార్జిన్ | మార్జిను
 AVOID: కాలిక్యులేటర్ | క్యాలిక్యులేటర్ | కాల్క్యులేటర్
-AVOID: ఫైన్ | ఫైను | పెనాల్టీ | వార్నింగ్
+AVOID: ఫైన్ | ఫైను | పెనాల్టీ | వార్నింగ్ | వేరియేషన్ | వేరియషన్
 AVOID: సస్పెన్షన్ | సస్పెండ్ | టెర్మినేషన్ | టర్మినేషన్
 AVOID: ఇన్స్పెక్షన్ | ఇన్స్పెక్టర్ | ఇర్రెగ్యులారిటీ | క్రిటికల్
 AVOID: కస్టమర్ | కస్టమరు | కస్టమర్లు | ఓనర్ | ఓనరు | స్టాఫ్
 AVOID: ఆయిల్ కంపెనీ | ఆయిల్ కంపెనీలు
 AVOID: పెట్రోల్ పంప్ | పెట్రోల్ పంపు | ఫ్యూయల్ స్టేషన్ | పెట్రోల్ స్టేషన్
-AVOID: కాపీ | పేమెంట్ | ఇంట్రెస్ట్ | ట్యాక్స్ | ఆన్లైన్ | సర్టిఫికెట్ | సర్టిఫికేట్ | ఫీజు
+AVOID: కాపీ | పేమెంట్ | ఇంట్రెస్ట్ | ట్యాక్స్ | ఆన్లైన్ | ఆన్‌లైన్ | సర్టిఫికెట్ | సర్టిఫికేట్ | ఫీజు
+AVOID: నోటీస్ | నోటిస్ | లైసెన్స్ | లైసన్స్ | బ్యాంక్ | కమిషన్ | వెబ్‌సైట్
 AVOID: ఉధార్ | ఉధారీ | ఉద్ధార్
 AVOID: పర్చీ | జల్దీ | హమేషా | కృపయా | లేకిన్ | క్యోంకి | మాలిక్ | గ్రాహక్ | జుర్మానా | వసూలీ | నహీ
 AVOID: చేయవలెను | ఉండవలెను | ఇవ్వవలెను | చేయవలయును
@@ -395,4 +414,6 @@ AVOID: ₹ | రూ.
 - "జిల్లా కలెక్టర్" stands for District Magistrate. Confirm that matches how the NOC office is named in your state.
 - Telugu-letter words ending in a consonant take "ు" before an ending (పెట్రోలులో, బంకులో, వెబ్సైటులో) because invisible joiners are banned. Confirm it reads naturally.
 - The Avoid line for "meter" also catches the unit "metre" in Telugu letters, which the charter keeps Latin.
+- Dealers also say "ఆన్‌లైన్", "ఫీజు" and "ఆయిల్ కంపెనీ" aloud; the sheet still writes ఇంటర్నెట్ ద్వారా, రుసుము and చమురు కంపెనీ because the charter allows no other transliterations. Confirm.
+- "filter paper" is the 12th and last Latin addition.
 - "చాట్", "ధందా" and "హిసాబ్ కితాబ్" were taken off the Avoid list because they are ordinary Telugu words too.
