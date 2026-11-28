@@ -4,5 +4,82 @@ No native reader has checked this text. Every page below went through: writer, b
 
 ## Held pages (0): not released, failed four rounds
 
-## Minor points the judge noted on released pages (0)
+## Minor points the judge noted on released pages (77)
 
+- guide/hub: 'ઉપરાંત પણ' is doubled and 'ઘણું' is vaguer than the English.
+- guide/hub: 'ગણાય છે' means 'is considered'; the English says graded. Meaning survives.
+- guide/hub: Literal; a Gujarat reader may not recognise the body (PESO).
+- guide/hub: Mirrors the English double-phrase; nobody searches with a colon; repeats 'પેટ્રોલ પંપ' twice.
+- guide/hub: Glossary writes 'before' as 'પહેલાં'.
+- guide/disclaimer: 'છેલ્લે' can read as 'at the end'; the blind back-translation says the date is shown 'at the end' of the page.
+- guide/disclaimer: Bookish; some readers type 'ડિસ્ક્લેમર'.
+- guide/disclaimer: 'ઉલ્લેખ' is slightly formal.
+- guide/penalties: 'વધુ ઓછો' (more less) reads clumsy and literal.
+- guide/penalties: The word 'miscellaneous' is dropped; the back-translation also loses it.
+- guide/penalties: 'finding' became 'inspection'; the clock may start from the finding date, not the inspection.
+- guide/penalties: Matches glossary (રદ કરવું); back-translator read 'cancelled', fine. Heading 'Dealership રદ થાય તો' capitalises Dealership unlike the rest.
+- guide/penalties: Hyphen after a number follows the glossary; no change needed, noted only for the editor.
+- guide/inspection: 'Random' became 'surprise'; adds an idea of unannounced visits not in the English.
+- guide/inspection: Elliptical; the noun (records) is missing so it is easy to misread who is missing what.
+- guide/inspection: 'morning' added; harmless but 'સવારના 10 AM' is redundant.
+- guide/inspection: 'મળતો' (received) is vague; the test is what the nozzle delivers.
+- guide/inspection: Capitalised 'Seal' mid-table is fine; totalizer left Latin per glossary line 61. No change.
+- guide/density: ધોરણ can read as standard or norm; the sense is what the inspector compares against.
+- guide/density: Slightly clipped; reads like a note.
+- guide/density-range: 'dispensed' became 'sold'; back-translation says sold. Threshold and 'at least' kept.
+- guide/density-range: Back-translator read it as 'density register'; reads ambiguous.
+- guide/density-range: Literal; reads machine-like.
+- guide/density-range: Gender/agreement slightly off for 'પ્રોડક્ટ'; clumsy.
+- guide/stock-variation: The Gujarati FAQ adds the supply stop that the English FAQ leaves out. It is true per the English body text, so it is not invented, but the two FAQs no longer match. The blind back-translation also lacks it, so it was probably added after the back-translation was made.
+- guide/stock-variation: "પહેલા" can be read as "before" instead of "first time". "dealership રદ છે" is not the glossary form (dealership રદ કરવી).
+- guide/stock-variation: Glossary requires words for first, second, third (પહેલી, બીજી, ત્રીજી). The table also mixes styles with "પહેલી વખત" in the next rows.
+- guide/stock-variation: Literal copy. It reads as a price, not as the action and penalty a dealer faces.
+- guide/stock-variation: Two "ત્યારે" in one sentence; clumsy. Same chain in the FAQ 3 sentence.
+- guide/stock-variation: "તે તે" is clumsy.
+- guide/stock-variation: Stiff, translated-sounding.
+- guide/tools-litres-to-kg: 'લિટરના kg' / 'kg-ના લિટર' is a literal, slightly cryptic rendering of 'litres to kg / kg to litres'; a Gujarati searcher would say 'લિટરમાંથી kg' / 'kgમાંથી લિટર'.
+- guide/tools-litres-to-kg: Spelling alternates between 'litre' (Latin) and 'લિટર' (Gujarati script).
+- guide/tools-litres-to-kg: 'લિટરના kg ગણતરી' in the title reads machine-like.
+- guide/tools-density-chart: 'density ચાર્ટ' and 'deg C' left in Latin script.
+- guide/tools-density-chart: 'ગણતરી' used for 'calculator' (a tool), reads like 'calculation'.
+- guide/tools-density-chart: 'ગરમ સ્થિતિમાં લીધેલું રીડિંગ' is slightly stiff for 'a reading taken warm'.
+- guide/density-petrol: Glossary wants a hyphen after a unit before a case ending.
+- guide/density-petrol: 'સવારે' and 'AM' say the same thing twice.
+- guide/density-petrol: 'decides' became 'is considered valid'; the back-translation shows the same. Meaning close but weaker.
+- guide/density-petrol: Glossary writes 'before' as 'પહેલાં'.
+- guide/density-diesel: Matches glossary but narrows 'location' to 'depot' (back-translation says depot).
+- guide/density-diesel: 'માર્ગદર્શિત થઈ શકે' is stiff, office-language.
+- guide/density-diesel: 'ફેરવવું' for converting is colloquial and slightly vague; ok in context (glossary-consistent).
+- guide/tools-density-check: 'density' and 'invoice', 'sample', 'button', 'tanker', 'dealer' are left in English script mixed with Gujarati hyphen suffixes (density-ની, dealer-ઓ); acceptable if glossary keeps them, but heavy on a plain-reader page.
+- guide/tools-density-check: 'ચકાસણી' used for 'checker' (the tool) and for 'tanker check'; and 'રેન્જ' is a loanword.
+- guide/tools-density-check: 'ચાલે?' is colloquial for 'okay?' in a title-like question.
+- guide/tools-litres-kg-table: Word order is reversed and reads oddly.
+- guide/tools-litres-kg-table: The word density is lost; back-translation read 'figure point'.
+- guide/tools-litres-kg-table: જથ્થો means quantity; the column is a volume in litres.
+- guide/tools-litres-kg-table: Glossary keeps units as kg.
+- guide/mdg-summary: જથ્થો means quantity; back-translation read 'last two quantities'. A tanker load is meant.
+- guide/mdg-summary: ટેસ્ટ means a product test in the glossary; here quiz or exam questions are meant.
+- guide/mdg-summary: Literal image of ladder; not natural.
+- pump-guide/hub: Glossary requires a hyphen before a case ending after a Latin word.
+- pump-guide/disclaimer: The English 'never' is softened to a plain negative in the meta description.
+- pump-guide/money-commission: Stiff, literal phrase; the blind back-translation read it as 'billed price', which is close but not the same as the price the bill is based on.
+- pump-guide/money-commission: Back-translation read it as 'shortage'; the word is ambiguous for a dealer (stock loss vs shortfall).
+- kk-guide/hub: Glossary: after a Latin word the Gujarati case ending is joined with a hyphen (Khata Kavach-ની, app-માં, browser-માં); here a space is used.
+- kk-guide/hub: "browser" and "fleet" are not on the glossary list of words kept in Latin ("Nothing else is Latin"); they should be in Gujarati script.
+- kk-guide/hub: ખાતાવહી is a bookish accounting word; the glossary itself asks to confirm it is everyday speech. Elsewhere on the page the book is ચોપડું.
+- kk-guide/disclaimer: Glossary: after a Latin word the Gujarati case ending is joined with a hyphen (Khata Kavach-ની, app-માં, browser-માં); here a space is used.
+- kk-guide/disclaimer: Clumsy: "અમે" sits inside the sentence whose subject is the page; reads like a literal copy.
+- kk-guide/disclaimer: English word "કેસ" where plain Gujarati exists; legal qualifier itself is kept correctly.
+- kk-guide/disclaimer: Singular "app" while English says apps; also "app store" left lowercase Latin without being on the glossary list.
+- kk-guide/disclaimer: Future-imperative form is slightly casual for a disclaimer.
+- kk-guide/credit: Glossary: after a Latin word the Gujarati case ending is joined with a hyphen (Khata Kavach-ની, app-માં, browser-માં); here a space is used.
+- kk-guide/credit: The emphatic "જ" makes "should" read like "must" (the back-translation says "Must you give credit at all"). Glossary: never turn should into must.
+- kk-guide/credit: "યાદદાસ્ત" is the Hindi word (याददाश्त); Gujarati says યાદશક્તિ or યાદ.
+- kk-guide/credit: "તણાવ" is stiff for a pump owner; ચિંતા is used in the next paragraph.
+- kk-guide/credit: Literal; the target page title in the glossary style would be મર્યાદા વટાવાય ત્યારે.
+- kk-guide/features: Glossary: after a Latin word the Gujarati case ending is joined with a hyphen (Khata Kavach-ની, app-માં, browser-માં); here a space is used.
+- kk-guide/features: "browser" and "fleet" are not on the glossary list of words kept in Latin ("Nothing else is Latin"); they should be in Gujarati script.
+- kk-guide/features: "letterhead" is not on the list of words kept in Latin.
+- kk-guide/features: "UPI થી" should be "UPI-થી" (hyphen after Latin acronym); sentence reads dense.
+- kk-guide/features: "તૈયાર સાથે" is a literal, unnatural phrasing.
+- kk-guide/features: Fine, but EN is plural "requests"; Gujarati singular loses the many-trucks idea.
