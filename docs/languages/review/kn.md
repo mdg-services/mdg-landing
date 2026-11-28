@@ -4,5 +4,96 @@ No native reader has checked this text. Every page below went through: writer, b
 
 ## Held pages (0): not released, failed four rounds
 
-## Minor points the judge noted on released pages (0)
+## Minor points the judge noted on released pages (91)
 
+- guide/hub: ದುರಾಚಾರ means bad moral conduct and is heavy Sanskrit; it is not the plain word a Karnataka dealer uses for fuel malpractice and is not in the glossary.
+- guide/hub: Fine as a Kannada search question; the Hindi search phrase is dropped, which is correct for kn.
+- guide/hub: ನಿಯಮ ಹಾಕು is colloquial; written standard prefers ರೂಪಿಸಿರುವ / ನಿಗದಿಪಡಿಸಿರುವ ನಿಯಮಗಳು.
+- guide/hub: "has come" instead of "is at your pump"; negligible.
+- guide/disclaimer: ಬದಲಾದ reads as "changed" (the blind back-translation says "changed"), not "replaced by the new edition"; the hub page uses ಸ್ಥಾನ ಪಡೆಯಿತು for the same idea.
+- guide/disclaimer: Uses ಮಾರ್ಗಸೂಚಿಗಳು for "the guidelines" where other pages say MDG; acceptable, but keep one term.
+- guide/penalties: Blind back-translation read it as "more or less fuel"; the Kannada does not say who delivers and "ಬಂದರೆ" is vague.
+- guide/penalties: Matches the glossary ("is advised to" = ಸೂಚಿಸಲಾಗಿದೆ) but the blind reader took it as "instructed", so some readers may hear a duty. No change needed to follow the glossary; optionally add ಸಲಹೆ.
+- guide/penalties: "ಶಿಕ್ಷೆ" (punishment) is harsher than "costs".
+- guide/penalties: Back-translator used "lapse"; term is glossary-correct, so no change.
+- guide/inspection: Blind reader got "joint venture teams"; meaning is acceptable but could be clearer.
+- guide/inspection: "cannot" (fact) became "must not" (advice); and "show cause notice" shortened to "ನೋಟಿಸ್".
+- guide/inspection: Which records are meant is not stated; could be read as "absent since the last inspection".
+- guide/inspection: "ಅದು" can refer to the notice instead of the irregularity.
+- guide/inspection: Literal "has not printed".
+- guide/inspection: "ಮುಟ್ಟುವ" (touch) is literal.
+- guide/inspection: English word "ಆಫ್" where a Kannada word exists.
+- guide/inspection: Stiff, bookish word.
+- guide/density: Case endings attached directly to units are malformed or inconsistent with the glossary.
+- guide/density: English table cell is descriptive; Kannada adds 'must' (same in filter-paper cell: ಕೊಡಬೇಕು). Consistent with the clause but slightly stronger wording.
+- guide/density: Latin word where ಲಾರಿ is the everyday word; tanker is used elsewhere on the page.
+- guide/density-range: Literal "goes in"; a dealer would write ಬರೆಯಬೇಕು/ದಾಖಲಿಸಿ. The duty is not clear as phrased.
+- guide/density-range: Left in Latin; not in the glossary core list. Understandable to dealers but inconsistent.
+- guide/density-range: Slightly stiff.
+- guide/stock-variation: Back-translation said "leaves out the natural gap", so the sentence may read oddly; meaning in Kannada is correct (permits).
+- guide/stock-variation: Literal; "ಬೆಲೆ" means price and sounds odd for a penalty table.
+- guide/stock-variation: Literal and sounds like an instruction.
+- guide/stock-variation: "ಸಹಜ" is used both here and in "ಸಹಜ ನಷ್ಟ ಭತ್ಯೆ" (shrinkage), so two different allowances sound alike.
+- guide/tools-litres-to-kg: The unit '(kg/m³)' after density is dropped in the formula (answer field); noscript and body also omit it though the body explains it.
+- guide/tools-litres-to-kg: 'ಗಾತ್ರ' means size; the proper word for volume is ಪರಿಮಾಣ.
+- guide/tools-litres-to-kg: Latin word plus ending separated by a space: Latin word plus ending written with a space, not joined with a hyphen as the glossary requires (density ends in an i sound, so -ಯ-forms)
+- guide/tools-litres-to-kg: Glossary lists 'calculator' as a word kept in English on tool pages; 'ಲೆಕ್ಕ ಸಾಧನ' sounds literal.
+- guide/tools-litres-to-kg: Fine; but 'ಕಲ್ಪಿತ ಸಾಗಣೆ' (made-up load) is slightly formal.
+- guide/tools-density-chart: 'ಉಲ್ಟಾ' is a Hindi/Urdu-origin colloquial word and 'ಓಡಿಸು' is a literal copy of 'run'.
+- guide/tools-density-chart: Same Hindi-origin word 'ಉಲ್ಟಾ'.
+- guide/tools-density-chart: Latin word plus ending without hyphen: Latin word plus ending written with a space, not joined with a hyphen as the glossary requires (density ends in an i sound, so -ಯ-forms)
+- guide/tools-density-chart: 'tool' as ಸಾಧನ is understandable but the English 'calculator' term is kept elsewhere; inconsistent naming (calculator/ಸಾಧನ).
+- guide/density-petrol: ನಿಯಮ ಹಾಕು is colloquial.
+- guide/density-petrol: Literal; a dealer would say ಅಂಕಿ ಅನಿರೀಕ್ಷಿತವಾಗಿ ಕಂಡರೆ / ಅಂಕಿ ಸರಿ ಅನಿಸದಿದ್ದರೆ.
+- guide/density-petrol: Meaning kept; slightly clipped.
+- guide/density-petrol: Correct per glossary; passive leaves out who acts, as in English.
+- guide/density-diesel: "ಆವಿ" (vapour) is added although the English says only "distillation"; ಬಟ್ಟಿಇಳಿಕೆ is written as one run-together word and is not the usual form.
+- guide/density-diesel: ನಿಯಮ ಹಾಕು is colloquial.
+- guide/density-diesel: Literal.
+- guide/density-diesel: Natural enough; fine.
+- guide/tools-density-check: 'ಸರಿಯೇ' means 'correct/OK', English asks 'good or bad'; the answer then says MDG calls none better or worse. Slight shift but harmless.
+- guide/tools-density-check: Blind back-translation read it as 'field officer of the supply location or region'; the phrase can be read two ways.
+- guide/tools-density-check: 'Checker' rendered as ಪರಿಶೀಲನೆ (the act of checking) rather than the tool; reads slightly odd ('ಪರಿಶೀಲನೆ ಹೇಳುತ್ತದೆ').
+- guide/tools-density-check: Spacing/hyphen convention for Latin word plus ending is not applied consistently (e.g. 'density ಟೈಪ್', 'ASTM ಟೇಬಲ್ ಅನ್ನು').
+- guide/tools-litres-kg-table: ಸಾಮಾನ್ಯ reads as ordinary/general (back-translation says ordinary); 'typical' is lost.
+- guide/tools-litres-kg-table: Ending glued to the unit is malformed; also B7ವರೆಗಿನ is joined without a space.
+- guide/tools-litres-kg-table: Fine in meaning; ZWNJ join is inconsistent with the hyphen rule used elsewhere on the page.
+- guide/mdg-summary: ಗರಿಷ್ಠ is the glossary word for a money ceiling; for a clock deadline it reads slightly off. Meaning is still right (back-translation: at the latest).
+- guide/mdg-summary: Glossary gives ಸಹಜ ನಷ್ಟ ಭತ್ಯೆ for shrinkage allowance; 'shrinkage' was left in English.
+- guide/mdg-summary: Drops 'petrol pump', so the search title is less specific.
+- guide/mdg-summary: Formal; dealers say 'phone'.
+- guide/mdg-summary: The paths in the task contained a literal 'undefined' directory and did not exist. I judged the real files for the same page: guide/content/en and kn/mdg-summary.md, back-translation work/back/kn/guide__mdg-summary.md, checker target guide/mdg-summary. Result saved as guide__mdg-summary.json.
+- pump-guide/hub: Suffix attached with a plain space and no hyphen, unlike dealership-ಗಳು elsewhere; reads oddly.
+- pump-guide/hub: English word left untranslated in a list a dealer's staff may read.
+- pump-guide/hub: docs/languages/glossary/kn.md was not found at that path, so glossary consistency could not be checked; English terms (dealer, dealership, brochure, outlet, Rs) left in Latin script were judged on readability only.
+- pump-guide/disclaimer: Formal word; fine but heavy for a plain-language page.
+- pump-guide/disclaimer: docs/languages/glossary/kn.md was not found at that path, so glossary consistency could not be checked; English terms (dealer, dealership, brochure, outlet, Rs) left in Latin script were judged on readability only.
+- pump-guide/dealership: In Karnataka 'lottery' carries a gambling sense; the source means a computerised draw of lots among eligible applicants.
+- pump-guide/dealership: 'newest' became 'new'; back-translation says 'new'. Meaning close but weaker.
+- pump-guide/dealership: English words left in the Kannada text.
+- pump-guide/dealership: docs/languages/glossary/kn.md was not found at that path, so glossary consistency could not be checked; English terms (dealer, dealership, brochure, outlet, Rs) left in Latin script were judged on readability only.
+- pump-guide/money-commission: 'ಗುಣಿಸು' is an unnatural, ungrammatical use.
+- pump-guide/money-commission: 'ಹಂತ' (step) is a loose rendering of slab; the back-translation says slab-based so meaning survives.
+- pump-guide/money-commission: English word left, hard for a dealer to follow.
+- pump-guide/money-commission: docs/languages/glossary/kn.md was not found at that path, so glossary consistency could not be checked; English terms (dealer, dealership, brochure, outlet, Rs) left in Latin script were judged on readability only.
+- kk-guide/hub: English says "by default", which means a setting the owner can change. "Usually" is a slightly weaker hedge; meaning is close.
+- kk-guide/hub: Glossary says join a Latin word and its ending with a hyphen. "nozzle ನಲ್ಲಿ" can also be misread as ನಲ್ಲಿ (a water tap). Page itself mixes "app-ಗಳು" with a hyphen and "app ನಲ್ಲಿ" without.
+- kk-guide/hub: Hindi phrase in brackets; a Kannada reader does not say this.
+- kk-guide/hub: Amber is rendered as yellow; the blind back-translation said yellow. Harmless but not exact.
+- kk-guide/hub: Fine in meaning; "ಮಾಲೀಕರಿಲ್ಲದೆ" is a little stiff.
+- kk-guide/disclaimer: Literal. Reads as "truths"; a Kannada reader would say ಮಾಹಿತಿ.
+- kk-guide/disclaimer: ತಪ್ಪಿದ್ದರೆ can read as "if missing/missed". Back-translation still got it right.
+- kk-guide/disclaimer: Glossary says join a Latin word and its ending with a hyphen. "nozzle ನಲ್ಲಿ" can also be misread as ನಲ್ಲಿ (a water tap). Page itself mixes "app-ಗಳು" with a hyphen and "app ನಲ್ಲಿ" without.
+- kk-guide/credit: Task named the directory as 'undefined' (undefined/kk-guide/credit). Those paths do not exist; the real files are kk-guide/content/{en,kn}/credit.md and work/back/kn/kk-guide__credit.md. Judged those. Checker run as 'kk-guide/credit': ok, 555 words, ratio 0.78.
+- kk-guide/credit: The English quotes a Hindi search phrase; the Kannada replaces it with a Kannada phrase. The back-translation shows the Hindi phrase, which the current Kannada does not contain, so the back-translation may have been made from an older version. The Kannada phrase is reasonable and more useful to a Kannada reader.
+- kk-guide/credit: 'ಖರ್ಚು ಮತ್ತು ನಷ್ಟ' (cost and loss) adds 'loss'. The English only says money stays with the customer. Same in the answer: 'ಇದರಿಂದ ಆಗುವ ನಷ್ಟ'.
+- kk-guide/credit: 'By default' (a setting) becomes 'usually'. Slightly weaker, meaning mostly kept.
+- kk-guide/credit: Literal word order, awkward comma after 'ಈ ಪುಟ', long colon list ending in a bare noun. Reads like a translation. 'ವಾಹನ ಸಮೂಹದ ಮಾಲೀಕ' for fleet owner is stiff.
+- kk-guide/credit: One very long stacked sentence, hard to read aloud. Meaning is correct.
+- kk-guide/features: English says "by default", which means a setting the owner can change. "Usually" is a slightly weaker hedge; meaning is close.
+- kk-guide/features: Glossary says join a Latin word and its ending with a hyphen. "nozzle ನಲ್ಲಿ" can also be misread as ನಲ್ಲಿ (a water tap). Page itself mixes "app-ಗಳು" with a hyphen and "app ನಲ್ಲಿ" without.
+- kk-guide/features: "letterhead" is not on the glossary list of words kept in Latin.
+- kk-guide/features: ತುಂಬು is also the word used for filling fuel in a vehicle; a quick reader may think the fuel fills by itself. The meaning is that the litres figure is worked out and shown.
+- kk-guide/features: Participle "ಹಾಕಿ" followed by "ಮತ್ತು" is broken grammar.
+- kk-guide/features: "ತಾನಾಗಿ" can read as "automatically"; English means the pump can start by itself, without a transporter.
+- kk-guide/features: Glossary clock form is ಬೆಳಿಗ್ಗೆ 9 ಗಂಟೆ ... ರಾತ್ರಿ 9 ಗಂಟೆ.

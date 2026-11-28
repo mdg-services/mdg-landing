@@ -4,7 +4,7 @@ Home market: Karnataka (Bengaluru, Mysuru, Hubballi-Dharwad, Mangaluru, Belagavi
 
 ## Register and spelling
 
-**Voice.** Speak to the reader as ನೀವು. Never ನೀನು, never "ಸರ್". "We" is ನಾವು, "our team" is ನಮ್ಮ ತಂಡ. People other than the reader take the polite ending (ಮಾಡುತ್ತಾರೆ); things take ಮಾಡುತ್ತದೆ / ಇರುತ್ತದೆ. Steps and checklists use the polite command: ಪರಿಶೀಲಿಸಿ, ಬರೆಯಿರಿ, ಇಡಿ.
+**Voice.** Speak to the reader as ನೀವು. Never ನೀನು, never "ಸರ್". "We" is ನಾವು, "our team" is ನಮ್ಮ ತಂಡ. People other than the reader take the polite ending (ಮಾಡುತ್ತಾರೆ); one thing or one office or company takes ಮಾಡುತ್ತದೆ / ಇರುತ್ತದೆ; several things or offices take ಮಾಡುತ್ತವೆ / ಇರುತ್ತವೆ (ಜಿಲ್ಲಾ ಕಚೇರಿಗಳು ನೀಡುತ್ತವೆ). Steps and checklists use the polite command: ಪರಿಶೀಲಿಸಿ, ಬರೆಯಿರಿ, ಇಡಿ.
 
 **Dialect.** Modern written standard of Bengaluru and Mysuru: plain finite verbs (ಇದೆ, ಇಲ್ಲ, ಆಗುತ್ತದೆ). No Dharwad, Mangaluru or Kodava forms (ಐತಿ, ಉಂಟು), no heavy Sanskrit. Write ಇಲ್ಲ, not ಇಲ್ಲಾ.
 
@@ -31,13 +31,16 @@ Never use ಬೇಕು for advice, never ಒಳ್ಳೆಯದು or ಸೂಚ�
 - Ends in an i or e sound (density, GST, MDG, OMC, UPI): -ಯನ್ನು, -ಯ, -ಯಲ್ಲಿ, -ಗೆ, -ಯಿಂದ.
 - Ends in an a, u or o sound (PESO): -ವನ್ನು, -ದ, -ದಲ್ಲಿ, -ಗೆ, -ದಿಂದ.
 - "For" is -ಗಾಗಿ after any Latin word (dealership-ಗಾಗಿ, density-ಗಾಗಿ).
-- Letters at the end of a code, by how the letter is said: ends in a consonant = F, H, L, M, N, R, S, X (MS, QR, KL, W&M); ends in an i or e sound = B, C, D, E, G, P, T, V, A, K, J, and the digits-words "twenty" (HSD, GST, MDG, OMC, OTP, NOC, E20); ends in ಐ = I, Y (UPI) and takes the i/e endings (UPI-ಯನ್ನು); ends in a u sound = Q, U, W (use the a/u/o endings).
+- Letters at the end of a code, by how the letter is said: ends in a consonant = F, H, L, M, N, R, S, X (MS, QR, KL, W&M); ends in an i or e sound = A, B, C, D, E, G, J, K, P, T, V, Z, and the digits-word "twenty" (HSD, GST, MDG, OMC, OTP, NOC, E20); ends in ಐ = I, Y (UPI) and takes the i/e endings (UPI-ಯನ್ನು); ends in an o or u sound = O, Q, U, W (use the a/u/o endings).
 - A word that stands apart is written with a space, not a hyphen: "ವರೆಗೆ", "ಪ್ರಕಾರ", "ಬಗ್ಗೆ", "ಕುರಿತು", "ಮೂಲಕ", "ಮೊದಲು", "ನಂತರ" (PESO ಬಗ್ಗೆ, 31 ಡಿಸೆಂಬರ್ ವರೆಗೆ, ಆನ್ಲೈನ್ ಮೂಲಕ). Use these whenever a hyphen would look odd.
 
 Real examples: tanker-ಅನ್ನು ಇಳಿಸುವ ಮೊದಲು | density-ಯ ಮಿತಿ | invoice-ನಲ್ಲಿ density ಬರೆದಿಲ್ಲ | stock-ನ ವ್ಯತ್ಯಾಸ | GST-ಗೆ | tanker-ಗಳಲ್ಲಿ.
 With a Latin name or document, prefer a word that stands alone: MDG 2024 ಪ್ರಕಾರ, PESO ಬಗ್ಗೆ, Form XIV ಕುರಿತು.
 A Latin noun plus an action: no hyphen, a space: report ಮಾಡಿ, calibration ಮಾಡಿಸಿ.
-After a digit or %, write the ending directly, no hyphen, in the form of the spoken number: -ಕ್ಕೆ (to), -ರ (of), -ರಲ್ಲಿ (in), -ರಿಂದ (from): 31ನೇ ದಿನ, 4%ಕ್ಕಿಂತ, Rs 10,000ಕ್ಕೆ, 2026ರ ಪ್ರಕಾರ, 2026ರಲ್ಲಿ, 15ರಿಂದ. A word like ದಿನಗಳೊಳಗೆ stays joined to its noun: 15 ದಿನಗಳೊಳಗೆ, 3 ತಿಂಗಳೊಳಗೆ.
+After a digit or %, write the ending directly, no hyphen, in the form of the spoken number: -ಕ್ಕೆ (to), -ರ (of), -ರಲ್ಲಿ (in), -ರಿಂದ (from): 31ನೇ ದಿನ, 4%ಕ್ಕಿಂತ, Rs 10,000ಕ್ಕೆ, 2026ರ ಪ್ರಕಾರ, 2026ರಲ್ಲಿ, 15ರಿಂದ. A figure ending in ಸಾವಿರ, ಲಕ್ಷ or ಕೋಟಿ takes the noun forms instead: Rs 10,000ದ, Rs 10,000ದಲ್ಲಿ, Rs 5 ಲಕ್ಷದ, Rs 1 ಕೋಟಿಯ. A word like ದಿನಗಳೊಳಗೆ stays joined to its noun: 15 ದಿನಗಳೊಳಗೆ, 3 ತಿಂಗಳೊಳಗೆ.
+A rule or section number takes the same ending: ನಿಯಮ 144ರ ಅಡಿಯಲ್ಲಿ (under rule 144). Never attach an ending to a closing bracket: ನಿಯಮ 144(5) ಪ್ರಕಾರ.
+A Latin name used as a describing word goes straight before its noun with no ending: Form XIV ಪರವಾನಗಿ (licence in Form XIV), NSWS ಮೂಲಕ.
+A number the English page writes in words ("three years", "three months") is written in Kannada words: ಮೂರು ವರ್ಷ, ಮೂರು ತಿಂಗಳೊಳಗೆ. A number the English writes in digits stays a digit. After a number the noun stays singular or takes -ಗಳು as in the examples above; keep one form on a page.
 
 **Plural of a Latin word.** -ಗಳು after the hyphen, never an English "s": tanker-ಗಳು, invoice-ಗಳು, OMC-ಗಳು. With a case: tanker-ಗಳನ್ನು, tanker-ಗಳ.
 
@@ -118,7 +121,7 @@ After a digit or %, write the ending directly, no hyphen, in the form of the spo
 | court | ನ್ಯಾಯಾಲಯ | |
 | consumer court | ಗ್ರಾಹಕ ನ್ಯಾಯಾಲಯ | |
 | advocate | ವಕೀಲ | |
-| accountant | ಲೆಕ್ಕಿಗ | CA stays Latin |
+| accountant | ಲೆಕ್ಕ ನೋಡಿಕೊಳ್ಳುವವರು | not ಲೆಕ್ಕಿಗ (the village accountant of the revenue office); CA stays Latin |
 | licence | ಪರವಾನಗಿ | |
 | permission | ಅನುಮತಿ | |
 | certificate | ಪ್ರಮಾಣಪತ್ರ | |
@@ -271,6 +274,22 @@ After a digit or %, write the ending directly, no hyphen, in the form of the spo
 | safety | ಸುರಕ್ಷತೆ | |
 | uniform | ಸಮವಸ್ತ್ರ | |
 | town / city | ಪಟ್ಟಣ / ನಗರ | |
+| and / or | ಮತ್ತು / ಅಥವಾ | |
+| under (a rule) | ಅಡಿಯಲ್ಲಿ | ನಿಯಮ 144ರ ಅಡಿಯಲ್ಲಿ |
+| according to / as per | ಪ್ರಕಾರ | |
+| depends on | ಅವಲಂಬಿಸಿದೆ / ಅವಲಂಬಿಸಿರುತ್ತದೆ | ನಿಮ್ಮ ರಾಜ್ಯವನ್ನು ಅವಲಂಬಿಸಿರುತ್ತದೆ |
+| differs by state | ರಾಜ್ಯದಿಂದ ರಾಜ್ಯಕ್ಕೆ ಬೇರೆಯಾಗಿರುತ್ತದೆ | |
+| information / facts | ಮಾಹಿತಿ | facts checked as on 9 November 2026: 9 ನವೆಂಬರ್ 2026ರ ಪ್ರಕಾರ ಪರಿಶೀಲಿಸಿದ ಮಾಹಿತಿ |
+| ask (an office) | ವಿಚಾರಿಸಿ | ಜಿಲ್ಲಾ ಕಚೇರಿಯಲ್ಲಿ ವಿಚಾರಿಸಿ |
+| store (verb) | ಸಂಗ್ರಹಿಸು | tank-ಗಳಲ್ಲಿ ಪೆಟ್ರೋಲ್ ಸಂಗ್ರಹಿಸಲು |
+| take a decision | ನಿರ್ಧಾರ ತೆಗೆದುಕೊಳ್ಳು | |
+| select (a dealer) | ಆಯ್ಕೆ ಮಾಡು | ತೈಲ ಕಂಪನಿ ನಿಮ್ಮನ್ನು ಆಯ್ಕೆ ಮಾಡಿದ ನಂತರ |
+| up to (a ceiling) | ಗರಿಷ್ಠ | Rs 50,000 ಗರಿಷ್ಠ |
+| first (the first 50 kL) | ಮೊದಲ | |
+| for each extra | ಹೆಚ್ಚುವರಿ ಪ್ರತಿ | ಹೆಚ್ಚುವರಿ ಪ್ರತಿ kL-ಗೆ |
+| comes first (in order) | ಮೊದಲು ಬೇಕು | the letter of intent comes first: ಉದ್ದೇಶ ಪತ್ರ ಮೊದಲು ಬೇಕು |
+| covers (what it covers) | ಯಾವುದಕ್ಕೆ ಅನ್ವಯ | table column heading |
+| who gives it | ಯಾರು ನೀಡುತ್ತಾರೆ | table column heading |
 
 ## Written in native script (searched that way)
 
@@ -293,6 +312,8 @@ After a digit or %, write the ending directly, no hyphen, in the form of the spo
 | commission | ಕಮಿಷನ್ | the dealer's own word |
 | website | ವೆಬ್‌ಸೈಟ್ | PESO ವೆಬ್‌ಸೈಟ್ |
 | petroleum | ಪೆಟ್ರೋಲಿಯಂ | |
+| calendar (in "calendar year") | ಕ್ಯಾಲೆಂಡರ್ | ಕ್ಯಾಲೆಂಡರ್ ವರ್ಷ |
+| bounced (cheque) | ಬೌನ್ಸ್ | ಬೌನ್ಸ್ ಆದ ಚೆಕ್ |
 
 ## How people search
 
@@ -302,7 +323,7 @@ After a digit or %, write the ending directly, no hyphen, in the form of the spo
 2. ... ಹೇಗೆ? (how): ಪೆಟ್ರೋಲ್ ಬಂಕ್ ತೆರೆಯುವುದು ಹೇಗೆ?
 3. ... ಎಷ್ಟು? (how much or how many): ಮಿತಿ ಎಷ್ಟು?
 4. ... ಯಾವುದು / ಯಾವುವು? (which): ಬೇಕಾದ ಪರವಾನಗಿಗಳು ಯಾವುವು?
-5. ... ಯಾಕೆ? (why, spoken form; ಏಕೆ is written): ಅಮಾನತು ಯಾಕೆ ಆಗುತ್ತದೆ?
+5. ... ಯಾಕೆ? (why; people type ಯಾಕೆ, so titles and FAQ questions use it, body text may use ಏಕೆ): ಅಮಾನತು ಯಾಕೆ ಆಗುತ್ತದೆ?
 6. ... ಮಾಡಬಹುದೇ? (can one): ಉದ್ರಿಗೆ ಬಡ್ಡಿ ಹಾಕಬಹುದೇ?
 7. ... ಬೇಕೇ? (is it needed): ಮಾಲಿನ್ಯ ನಿಯಂತ್ರಣ ಮಂಡಳಿಯ ಒಪ್ಪಿಗೆ ಬೇಕೇ?
 8. ... ಬಂದರೆ ಏನು ಮಾಡಬೇಕು? (if X comes, what to do): ನೋಟಿಸ್ ಬಂದರೆ ಏನು ಮಾಡಬೇಕು?
@@ -319,15 +340,15 @@ Spoken forms ಮಾಡಬಹುದಾ? ಬೇಕಾ? are what people type; the p
 4. stock ವ್ಯತ್ಯಾಸ ಮಿತಿ ಎಷ್ಟು ಶೇಕಡಾ? (stock)
 5. ಕಾರಣ ಕೇಳುವ ನೋಟಿಸ್ ಬಂದರೆ ಏನು ಮಾಡಬೇಕು? (people also type "show cause notice"; the page still writes it in Kannada)
 6. ಪೆಟ್ರೋಲ್ ಬಂಕ್ ಹಾಕುವುದು ಹೇಗೆ? (none; ತೆರೆಯುವುದು and ಪಂಪ್ are also typed)
-13. ಪೆಟ್ರೋಲ್ ಬಂಕ್ ಪರವಾನಗಿ ಹೇಗೆ ಪಡೆಯುವುದು? (licence sometimes)
-14. ಪೆಟ್ರೋಲ್ ಬಂಕ್‌ಗೆ NOC ಯಾರು ಕೊಡುತ್ತಾರೆ? (NOC)
-15. ಪೆಟ್ರೋಲ್ ಬಂಕ್ ಪರವಾನಗಿ ಶುಲ್ಕ ಎಷ್ಟು? (none)
-7. ಪೆಟ್ರೋಲ್ ಬಂಕ್ ಆರಂಭಿಸಲು ಯಾವ ಪರವಾನಗಿ ಬೇಕು? (licence sometimes)
+7. ಪೆಟ್ರೋಲ್ ಬಂಕ್ ಹಾಕಲು ಯಾವ ಪರವಾನಗಿ ಬೇಕು? (licence sometimes)
 8. ಉದ್ರಿ ಮಿತಿ ಹೇಗೆ ನಿಗದಿ ಮಾಡುವುದು? (credit limit sometimes)
 9. ಬಿಲ್ ತಡವಾದರೆ ಬಡ್ಡಿ ಎಷ್ಟು ಹಾಕಬಹುದು? (none)
 10. ಪೆಟ್ರೋಲ್ ಬಂಕ್ ಕಮಿಷನ್ ಎಷ್ಟು? (none)
 11. ಪೆಟ್ರೋಲ್ ಬಂಕ್ ಮಾಡಲು ಎಷ್ಟು ಜಾಗ ಬೇಕು? (none)
 12. ಪೆಟ್ರೋಲ್ ಬಂಕ್ ತಪಾಸಣೆಯಲ್ಲಿ ಏನು ನೋಡುತ್ತಾರೆ? (inspection often typed in English)
+13. ಪೆಟ್ರೋಲ್ ಬಂಕ್ ಪರವಾನಗಿ ಹೇಗೆ ಪಡೆಯುವುದು? (licence sometimes)
+14. ಪೆಟ್ರೋಲ್ ಬಂಕ್‌ಗೆ NOC ಯಾರು ಕೊಡುತ್ತಾರೆ? (NOC)
+15. ಪೆಟ್ರೋಲ್ ಬಂಕ್ ಪರವಾನಗಿ ಶುಲ್ಕ ಎಷ್ಟು? (none)
 
 Searchers write a space before an ending (ಬಂಕ್ ಗೆ); the page still uses the hyphen rule.
 
@@ -414,6 +435,8 @@ AVOID: ಮುನಾಫಾ | ಮುನಾಫೆ
 AVOID: ಖರ್ಚೆ
 AVOID: ರೆಜಿಸ್ಟರ್ | ರೆಜಿಸ್ಟರು | ರೆಗಿಸ್ಟರ್
 AVOID: ಆ್ಯಪ್ಸ್ | ಆಪ್ಲಿಕೇಶನ್
+AVOID: ಡಿಸ್ಪೆನ್ಸರ್ಸ್ | ನಾಜಲ್ಸ್ | ನೋಜಲ್ಸ್ | ಟ್ಯಾಂಕ್ಸ್ | ಸೀಲ್ಸ್ | ಮೀಟರ್ಸ್ | ಲ್ಯಾಬ್ಸ್ | ಬಟನ್ಸ್ | ರಿಜಿಸ್ಟರ್ಸ್ | ಡೀಲರ್‌ಗಳು
+AVOID: ಫಿಲ್ಟರ್‌ ಪೇಪರ್ | ಟ್ಯಾಂಕರ್‌ಗಳು | ಇನ್ವಾಯ್ಸ್‌ಗಳು | ಸ್ಯಾಂಪಲ್‌ಗಳು
 AVOID: ರಿಪೋರ್ಟ್ಸ್ | ಇನ್ವಾಯ್ಸ್ಗಳು | ಸ್ಯಾಂಪಲ್ಸ್ | ಟ್ಯಾಂಕರ್ಸ್
 AVOID: ಜಿಎಸ್ಟಿ | ಜಿಎಸ್‌ಟಿ | ಯುಪಿಐ | ಒಟಿಪಿ | ಎನ್ಒಸಿ | ಎನ್‌ಒಸಿ | ಎಂಡಿಜಿ | ಒಎಂಸಿ | ಪೆಸೊ | ಪೆಸೋ
 AVOID: ವಾಟ್ಸ್ಆ್ಯಪ್ | ವಾಟ್ಸಾಪ್ | ವಾಟ್ಸಪ್ | ಪ್ಲೇ ಸ್ಟೋರ್
@@ -422,10 +445,11 @@ AVOID: ವಾಟ್ಸ್ಆ್ಯಪ್ | ವಾಟ್ಸಾಪ್ | ವಾಟ�
 
 - **Petrol pump word.** The sheet uses ಪೆಟ್ರೋಲ್ ಬಂಕ್ everywhere, because "bunk" is what Karnataka says and types. ಪೆಟ್ರೋಲ್ ಪಂಪ್ is also searched. Please confirm one word for the whole site; it is not on the AVOID list because it is valid Kannada.
 - **Loan nouns in Kannada script.** ನೋಟಿಸ್, ಕಂಪನಿ, ಬಿಲ್, ಕಮಿಷನ್ and the rest of the native list are naturalised words I judged to be the only everyday ones. Confirm that ನೋಟಿಸ್ reads better than ಸೂಚನಾಪತ್ರ, and ಕಮಿಷನ್ against ಕಮೀಷನ್ (I list ಕಮೀಷನ್ as the spelling to avoid).
-- **Reviewer changes (this pass).** ಖರ್ಚಾ removed from AVOID: it sits inside the ordinary verb ಖರ್ಚಾಗುತ್ತದೆ ("it costs"). Shrinkage allowance changed to ಸಹಜ ನಷ್ಟ ಭತ್ಯೆ. Dishonoured cheque changed to ಬೌನ್ಸ್ ಆದ ಚೆಕ್. NOC is written ನಿರಾಕ್ಷೇಪಣಾ ಪ್ರಮಾಣಪತ್ರ (NOC) once, then NOC. ಕಂಪೆನಿ stays on AVOID only as a spelling variant of ಕಂಪನಿ. ಲೆಕ್ಕಿಗ (accountant) is old-fashioned but understood; "accountant" in speech is often the English word, so confirm.
+- **Reviewer changes (this pass).** ಖರ್ಚಾ removed from AVOID: it sits inside the ordinary verb ಖರ್ಚಾಗುತ್ತದೆ ("it costs"). Shrinkage allowance changed to ಸಹಜ ನಷ್ಟ ಭತ್ಯೆ. Dishonoured cheque changed to ಬೌನ್ಸ್ ಆದ ಚೆಕ್. NOC is written ನಿರಾಕ್ಷೇಪಣಾ ಪ್ರಮಾಣಪತ್ರ (NOC) once, then NOC. ಕಂಪೆನಿ stays on AVOID only as a spelling variant of ಕಂಪನಿ. ಲೆಕ್ಕಿಗ was replaced by ಲೆಕ್ಕ ನೋಡಿಕೊಳ್ಳುವವರು because ಲೆಕ್ಕಿಗ is the village accountant of the revenue office; dealers often say "accountant" in English, so confirm.
 - **Hedges.** "Preferably" is ಸಾಧ್ಯವಾದರೆ, "should" is ಒಳ್ಳೆಯದು, "is advised to" is ಸೂಚಿಸಲಾಗಿದೆ. Check that none of the three reads as a duty and that ಬೇಕು still reads as a firm duty.
 - **Class names.** ಅತಿ ಗಂಭೀರ / ಗಂಭೀರ / ಸಣ್ಣ for critical / major / minor, and ಲೋಪ for irregularity. Check these sound like a notice from an oil company, not a court.
 - **Credit words.** ಉದ್ರಿ for udhar (not ಸಾಲ), ಬಾಕಿದಾರ for debtor, ಲಾರಿ ಮಾಲೀಕ for transporter, ಚೀಟಿ for both a sample label and a credit slip, ಶಪಥಪತ್ರ for affidavit.
 - **Suffix rule.** Hyphen after Latin letters, no hyphen after digits (31ನೇ, 4%ಕ್ಕಿಂತ). Confirm this looks right on a phone screen.
 - **Left off the AVOID list on purpose,** because each is also a real Kannada word: ಚಾಟ್ (the snack), ಮೀಟರ್ (the unit metre), ಸಾಂದ್ರತೆ (the plain Kannada word for density, so the page must still keep "density" Latin), ಆಪ್ (inside ಆಪ್ತ), ಬಿಲ್ಲು. ಡಿಪ್ is listed but sits inside ಡಿಪ್ಲೊಮಾ; if the script matches parts of words and a page needs "diploma", drop it.
-- **Wording to confirm.** ಮತ್ತೆ ಆದ ಲೋಪ (repeat offence), ಕುಗ್ಗುವಿಕೆ ಭತ್ಯೆ (shrinkage allowance), stock ಹೆಚ್ಚಳ / ಕೊರತೆ (plus / minus), ಕಮಿಷನ್ used for both commission and margin.
+- **Wording to confirm.** ಮತ್ತೆ ಆದ ಲೋಪ (repeat offence), ಸಹಜ ನಷ್ಟ ಭತ್ಯೆ (shrinkage allowance), stock ಹೆಚ್ಚಳ / ಕೊರತೆ (plus / minus), ಕಮಿಷನ್ used for both commission and margin.
+- **Second pass (stress test on the licences page).** Added the small joining words the page needed (and/or, under, as per, depends on, differs by state, store, ask, information), plural verb for several offices, number endings for ಸಾವಿರ/ಲಕ್ಷ/ಕೋಟಿ and rule numbers, letters Z and O in the code-ending rule, Latin name as a describing word (Form XIV ಪರವಾನಗಿ), and numbers the English writes in words. Search phrases renumbered 1 to 15. Open: ಉದ್ದೇಶ ಪತ್ರ for letter of intent is understood but formal; dealers may say "LOI".  ಆಪ್ and ಚಾಟ್ stay off AVOID, ಡಿಪ್ stays on it: if the checker matches parts of words, ಡಿಪ್ also hits ಡಿಪ್ಲೊಮಾ and ಡಿಪ್ಯುಟಿ.
