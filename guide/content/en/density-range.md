@@ -1,8 +1,8 @@
 ---json
 {
   "title": "Petrol and diesel density range in India: 720–775 and 810–845 kg/m³ (MDG 2024)",
-  "metaTitle": "Petrol & diesel density range: 720–775, 810–845",
-  "description": "Diesel density range is 810–845 kg/m³ at 15°C (820–860 for B8–B20 blends) and petrol 720–775 kg/m³, as MDG 2024 lists. What your pump reading means.",
+  "metaTitle": "Petrol vs diesel density range: table at 15°C",
+  "description": "Density limits at 15°C in one table (MDG 2024): petrol 720–775, diesel 810–845, B8–B20 blends 820–860 kg/m³, with the test standard for each.",
   "answer": "The Marketing Discipline Guidelines 2024 (MDG 2024) give these density limits at 15°C: petrol (motor spirit) 720–775 kg/m³, diesel (HSD, BS VI up to B7) 810–845 kg/m³ and biodiesel blends B8–B20 820–860 kg/m³ {{7.6}}. A lab tests samples against these limits. Your own daily checks are different: the tanker reading against the invoice density (within ±3.0 kg/m³) and your recorded reference density {{1.2(iv)}} {{5.1.9}}.",
   "faq": [
     { "q": "Petrol pump me density kitni honi chahiye?", "a": "Petrol 720 to 775 kg/m³ at 15°C. Diesel has two ranges, 810 to 845 and 820 to 860, depending on the blend, as the table shows {{7.6}}." },

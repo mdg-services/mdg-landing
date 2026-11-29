@@ -1,8 +1,8 @@
 ---json
 {
   "title": "Petrol density range in India: minimum, maximum and limit at 15°C",
-  "metaTitle": "Petrol density limit: 720–775 kg/m³ at 15°C",
-  "description": "Petrol density at a pump: 720 kg/m³ minimum and 775 maximum at 15°C under MDG 2024, why a hot-afternoon reading looks lower, and what to do about a reading outside.",
+  "metaTitle": "Petrol density range 720–775: check your reading",
+  "description": "Petrol must read 720–775 kg/m³ at 15°C (MDG 2024). A hot-day reading of 715 can still be inside: see the 15°C table and what to do if it is outside.",
   "answer": "Petrol (MS) at a pump should read 720–775 kg/m³ at 15°C: 720 is the minimum and 775 the maximum {{7.6}}. The Marketing Discipline Guidelines 2024 (MDG 2024), the oil companies' rules for their dealers, give this one range for every BS VI petrol grade they name, E20 included {{7.6}}, and a lab tests samples against it {{7.4}}. A tanker's density, converted to 15°C, must also be within ±3.0 kg/m³ of its invoice density {{1.2(iv)}}.",
   "faq": [
     { "q": "What is the petrol density range in India?", "a": "720–775 kg/m³ at 15°C for BS VI petrol, E20 included {{7.6}}. MDG states it at 15°C only, so a reading taken at any other temperature is converted first {{1.2(iv)}}." },
