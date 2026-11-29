@@ -740,6 +740,46 @@ export const PUMP_PAGES: PumpPage[] = [
     queries: ["dealer margin on cng", "dealer margin in cng pump", "cng pump commission per kg", "cng pump profit", "cng dealer commission"],
     brief: "Scope: Dealer margin on CNG: how a CNG station dealer is paid. Sources: City gas companies' DODO CNG station EOI documents (igl.co.in / mahanagargas.com / mngl.in / adanigas.com / gailgas.com); PNGRB (pngrb.gov.in); Parliament answers on CNG dealer commission.",
   },
+  {
+    id: "fuels-cng-cylinder-testing", pillar: "fuels", path: `${P}/fuels/cng-cylinder-testing/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["cng cylinder testing", "cng cylinder hydro test", "cng cylinder validity", "cng cylinder expiry 3 years", "cng kit cylinder retest"],
+    brief: "Scope: CNG cylinder in a vehicle: retesting, validity and the rules. Sources: PESO Gas Cylinders Rules 2016 (peso.gov.in / indiacode.nic.in); Motor Vehicles rules on CNG kits (morth.nic.in); PIB / Parliament answers on CNG cylinder testing.",
+  },
+  {
+    id: "fuels-e20-petrol", pillar: "fuels", path: `${P}/fuels/e20-petrol/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["e20 petrol meaning", "e20 petrol kya hai", "e20 petrol mileage", "e20 petrol india", "e20 petrol vehicles"],
+    brief: "Scope: E20 petrol: what it is, where it is sold and what the government says. Sources: PIB releases and MoPNG / PPAC ethanol blending data (pib.gov.in, ppac.gov.in); Parliament answers on E20; BIS fuel specifications (bis.gov.in).",
+  },
+  {
+    id: "customers-daily-price-revision", pillar: "customers", path: `${P}/customers/why-fuel-price-changes-daily/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol price change daily", "petrol price kab change hota hai", "daily price revision petrol", "petrol diesel price 6 am", "dynamic fuel pricing india"],
+    brief: "Scope: Why petrol and diesel prices are revised every day: daily price revision. Sources: PIB and Parliament answers on daily price revision since June 2017 (pib.gov.in, sansad.in); PPAC price pages (ppac.gov.in); MoPNG statements.",
+  },
+  {
+    id: "licences-storing-petrol-at-home", pillar: "licences", path: `${P}/licences/storing-petrol-at-home/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["how much petrol can i store at home", "petrol storage limit without licence", "can i store diesel at home", "petrol storage in shop licence", "petrol rakhna kitna allowed"],
+    brief: "Scope: How much petrol or diesel can you store at home or in a shop without a licence. Sources: Petroleum Rules 2002 and Petroleum Act 1934 (indiacode.nic.in, peso.gov.in); PESO circulars and FAQs on exempt quantities.",
+  },
+  {
+    id: "safety-accident-reporting", pillar: "safety", path: `${P}/safety/accident-reporting/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump accident reporting", "petroleum rules accident report", "peso accident intimation", "petrol pump fire report who to inform"],
+    brief: "Scope: Reporting a fire, spill or accident at a petrol pump: who must be told and how soon. Sources: Petroleum Rules 2002 accident-reporting rule (indiacode.nic.in, peso.gov.in); Petroleum Act 1934; OISD standards (oisd.gov.in).",
+  },
+  {
+    id: "running-udyam-msme", pillar: "running", path: `${P}/running/is-a-petrol-pump-an-msme/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump udyam registration", "is petrol pump msme", "petrol pump msme loan", "petrol pump udyam certificate", "retail trade msme"],
+    brief: "Scope: Is a petrol pump an MSME? Udyam registration for a petrol pump. Sources: MSME ministry notifications and Udyam portal FAQs on retail trade (msme.gov.in, udyamregistration.gov.in); RBI master direction on priority sector lending (rbi.org.in).",
+  },
+  {
+    id: "money-diesel-vs-petrol-price", pillar: "money", path: `${P}/money/why-diesel-is-cheaper-than-petrol/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["why diesel cheaper than petrol", "diesel petrol price difference", "diesel price vs petrol india", "petrol se diesel sasta kyu"],
+    brief: "Scope: Why diesel costs less than petrol in India. Sources: PPAC price build-up and tax tables (ppac.gov.in); PIB and Parliament answers on central excise on petrol and diesel (pib.gov.in, sansad.in).",
+  },
+  {
+    id: "dealership-nri-foreign-applicant", pillar: "dealership", path: `${P}/dealership/nri-and-foreign-applicants/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["nri petrol pump dealership", "can nri apply petrol pump", "foreign citizen petrol pump india", "oci petrol pump dealership"],
+    brief: "Scope: Can an NRI or a foreign citizen get a petrol pump dealership?. Sources: MDG 2024 eligibility (OMC dealership pages, e.g. hindustanpetroleum.com / bharatpetroleum.in); Parliament answers on eligibility.",
+  },
 ];
 
 applyTranslations(PUMP_PAGES, PUMP_TRANSLATIONS);
