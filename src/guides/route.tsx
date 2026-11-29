@@ -29,14 +29,26 @@ function slugs(col: Collection, lang: Lang, root: string): string[][] {
     .map((r) => r.path.slice(prefix.length, -1).split("/"));
 }
 
+/**
+ * A list is never empty. The [lang] layer does not allow addresses it did not list
+ * (dynamicParams = false), and a route whose list is empty for even one language
+ * (Odia has no tool pages and no Khata Kavach pages) is then answered with 404 for
+ * every language, Hindi included: on 21 Nov 2026 the Odia pack turned every Hindi
+ * tool and Khata Kavach page into a 404. A placeholder that is no page keeps the
+ * route working: it renders the site's 404, as any address that is not a page does.
+ */
+const NO_PAGE = "_no-page";
+
 /** `generateStaticParams` for a [...slug] route: every page under the root except the root's own page. */
 export function guideParams(col: Collection, lang: Lang, root: string): { slug: string[] }[] {
-  return slugs(col, lang, root).map((slug) => ({ slug }));
+  const list = slugs(col, lang, root).map((slug) => ({ slug }));
+  return list.length ? list : [{ slug: [NO_PAGE] }];
 }
 
 /** `generateStaticParams` for /tools/[slug]. */
 export function toolParams(col: Collection, lang: Lang): { slug: string }[] {
-  return slugs(col, lang, "tools").map((slug) => ({ slug: slug[0] }));
+  const list = slugs(col, lang, "tools").map((slug) => ({ slug: slug[0] }));
+  return list.length ? list : [{ slug: NO_PAGE }];
 }
 
 /** The page behind a route, or the site's 404 when there is none. */
