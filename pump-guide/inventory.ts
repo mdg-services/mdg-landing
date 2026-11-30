@@ -780,6 +780,46 @@ export const PUMP_PAGES: PumpPage[] = [
     queries: ["nri petrol pump dealership", "can nri apply petrol pump", "foreign citizen petrol pump india", "oci petrol pump dealership"],
     brief: "Scope: Can an NRI or a foreign citizen get a petrol pump dealership?. Sources: MDG 2024 eligibility (OMC dealership pages, e.g. hindustanpetroleum.com / bharatpetroleum.in); Parliament answers on eligibility.",
   },
+  {
+    id: "safety-engine-off-refuelling", pillar: "safety", path: `${P}/safety/engine-off-while-refuelling/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump engine off", "switch off engine at petrol pump", "engine on while filling petrol", "petrol pump engine off rule", "petrol pump me engine band"],
+    brief: "Scope: Why you must switch the engine off while refuelling: what the rules say. Sources: OISD standards for retail outlets (oisd.gov.in); Petroleum Rules 2002 (indiacode.nic.in, peso.gov.in); oil company customer safety notices.",
+  },
+  {
+    id: "running-pf-esi-staff", pillar: "running", path: `${P}/running/pf-and-esi-for-staff/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump pf esi", "pf for petrol pump workers", "esi petrol pump employees", "pf registration petrol pump"],
+    brief: "Scope: PF and ESI for petrol pump staff: when they apply. Sources: EPFO and ESIC official pages (epfindia.gov.in, esic.gov.in); Employees' Provident Funds Act 1952 and ESI Act 1948 (indiacode.nic.in).",
+  },
+  {
+    id: "money-tds-dealer-commission", pillar: "money", path: `${P}/money/tds-on-dealer-commission/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump tds", "tds on dealer commission", "section 194h petrol pump", "tds on petrol pump commission rate"],
+    brief: "Scope: TDS on petrol pump dealer commission: what the Income Tax Act says. Sources: Income Tax Act 1961 section 194H (incometax.gov.in, indiacode.nic.in); CBDT circulars on commission and brokerage.",
+  },
+  {
+    id: "licences-petroleum-act-1934", pillar: "licences", path: `${P}/licences/petroleum-act-1934/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petroleum act 1934", "petroleum act 1934 and petroleum rules 2002", "petroleum act 1934 in hindi", "petroleum act 1934 latest amendment"],
+    brief: "Scope: The Petroleum Act 1934 in plain words: what it covers and how it relates to the 2002 Rules. Sources: Petroleum Act 1934 (indiacode.nic.in); PESO pages (peso.gov.in).",
+  },
+  {
+    id: "site-environmental-clearance", pillar: "site", path: `${P}/site/environmental-clearance/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump environmental clearance", "petrol pump eia", "petrol pump moef clearance", "petrol pump environment rules"],
+    brief: "Scope: Does a petrol pump need environmental clearance? What the EIA rules say. Sources: EIA Notification 2006 and its schedule (parivesh.nic.in, moef.gov.in, egazette.gov.in); CPCB siting guidance (cpcb.nic.in).",
+  },
+  {
+    id: "fuels-methanol-blending", pillar: "fuels", path: `${P}/fuels/methanol-blending/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["methanol petrol", "methanol petrol mix", "methanol blended petrol india", "methanol petroleum class"],
+    brief: "Scope: Methanol-blended petrol in India: what the government has said. Sources: PIB and Parliament answers on methanol blending (pib.gov.in, sansad.in); MoPNG; BIS standard for M15 (bis.gov.in); PESO classification.",
+  },
+  {
+    id: "customers-overcharging-at-pump", pillar: "customers", path: `${P}/customers/overcharging-at-petrol-pump/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump overcharging", "petrol pump charged extra", "petrol pump price above rsp", "petrol pump complaint overcharging"],
+    brief: "Scope: Charged more than the displayed price at a petrol pump: your rights and where to complain. Sources: Legal Metrology Act 2009 (indiacode.nic.in); Consumer Protection Act 2019 (consumeraffairs.nic.in); OMC dealer guidelines on pricing; PPAC.",
+  },
+  {
+    id: "dealership-dealer-death-succession", pillar: "dealership", path: `${P}/dealership/dealer-death-and-succession/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump dealer death", "dealership after death of dealer", "petrol pump legal heir", "petrol pump dealership succession"],
+    brief: "Scope: What happens to a petrol pump dealership when the dealer dies. Sources: MDG 2024 and OMC dealership guidelines on death of dealer and nominee (oil company sites, e.g. hindustanpetroleum.com / bharatpetroleum.in); Parliament answers.",
+  },
 ];
 
 applyTranslations(PUMP_PAGES, PUMP_TRANSLATIONS);
