@@ -8,7 +8,7 @@ import { describe, it } from "node:test";
 import { firstAcceptedLanguage, langRedirect, siteRoute } from "../src/routing/site.ts";
 import { guideGate, isGuidePath } from "../src/routing/guides.ts";
 import { LANGS, localPath, pathFor, versionsOf } from "../src/i18n/lang.ts";
-import { fillLangs, langOfPath, stripPrefix } from "../src/i18n/languages.ts";
+import { fillLangs, isReachable, langOfPath, stripPrefix } from "../src/i18n/languages.ts";
 import { PUMP, PUMP_CTA_ALL } from "../src/guides/collections.ts";
 import { FORBIDDEN } from "../src/guides/content.ts";
 import { funnelHref } from "../src/lib/funnel.ts";
@@ -49,7 +49,8 @@ describe("where a visitor is sent", () => {
     assert.equal(firstAcceptedLanguage("or-IN,en;q=0.8"), "or");
     assert.equal(firstAcceptedLanguage("ory"), "or");
     assert.equal(firstAcceptedLanguage("hi-IN,hi;q=0.9,en;q=0.8"), "hi");
-    assert.equal(firstAcceptedLanguage("mr-IN,hi;q=0.8"), "mr");
+    // Marathi is chosen once it is open to readers; while staged, a Marathi phone that lists Hindi next gets Hindi
+    assert.equal(firstAcceptedLanguage("mr-IN,hi;q=0.8"), isReachable("mr") ? "mr" : "hi");
     assert.equal(firstAcceptedLanguage("hi;q=0.3,en;q=0.9"), "en");
     assert.equal(firstAcceptedLanguage("fr-FR"), null);
     assert.equal(firstAcceptedLanguage(null), null);
