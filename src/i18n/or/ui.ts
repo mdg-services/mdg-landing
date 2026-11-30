@@ -21,6 +21,7 @@ export const ui: typeof EN = {
   getAppAria: "Google Play ରୁ ଡିଲର କବଚ ଆପ ଡାଉନଲୋଡ କରନ୍ତୁ",
   getAppStoreAria: "App Store ରୁ ଡିଲର କବଚ ଆପ ଡାଉନଲୋଡ କରନ୍ତୁ",
   languageAria: "ଭାଷା",
+  languageOthers: "ଅନ୍ୟ ଭାଷା: ହୋମ ପେଜ ଖୋଲିବ",
   switchToEnglish: "Read this page in English",
   switchToHindi: "इस पेज को हिंदी में पढ़ें",
   mobileInvalid: "10 ଅଙ୍କର ମୋବାଇଲ ନମ୍ବର ଲେଖନ୍ତୁ, ଯାହା 6, 7, 8 କିମ୍ବା 9 ରୁ ଆରମ୍ଭ ହୋଇଥିବ।",

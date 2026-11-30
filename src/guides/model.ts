@@ -14,7 +14,7 @@ import { readFileSync, existsSync } from "node:fs";
 import path from "node:path";
 import { Marked, type Renderer, type Tokens } from "marked";
 import { pageLangs, pathIn } from "../../guide/calendar.ts";
-import { DEFAULT_LANG, LANGUAGES } from "../i18n/languages.ts";
+import { DEFAULT_LANG, LANGUAGES, isReachable } from "../i18n/languages.ts";
 import { homeHref } from "../i18n/lang.ts";
 import { SITE } from "../../guide/copy.ts";
 import { loadAll, type PageContent } from "./content.ts";
@@ -74,7 +74,8 @@ export interface Ctx {
 
 /** The pages that have words and whose day has come, as of `day`. */
 export function releasesOn(col: Collection, content: Map<string, PageContent>, day: number): AnyRelease[] {
-  return col.releases.filter((r) => r.day <= day && content.has(`${r.lang}:${r.page.id}`));
+  // a language that is still "staged" (src/i18n/languages.ts) has no live page, whatever its files say
+  return col.releases.filter((r) => r.day <= day && isReachable(r.lang) && content.has(`${r.lang}:${r.page.id}`));
 }
 
 /**

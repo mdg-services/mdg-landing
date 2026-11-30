@@ -3,7 +3,8 @@ import { KK, MDG, PUMP, SITE, contextAt, isLive, pathOf, type Ctx, type Lang } f
 import { getT } from "@/i18n/server";
 import { DOC_KEY } from "@/i18n/doc";
 import { COMPANY_ROUTES, LANGUAGES, pathFor } from "@/i18n/lang";
-import { OTHER_LANGS, localPath } from "@/i18n/languages";
+import { INDEXED_LANGS, LANGUAGES as REGISTRY, DEFAULT_LANG, isIndexed, localPath } from "@/i18n/languages";
+import { APP_LANGUAGES_TEXT } from "@/seo/claims";
 import { pageLangs } from "../../guide/calendar";
 import { docFacts, fill } from "@/lib/docText";
 import catalog from "@/videos/catalog.json";
@@ -36,6 +37,18 @@ const SECTIONS: { pillar: string; heading: string }[] = [
   { pillar: "tools", heading: "Tools" },
 ];
 
+/** The live languages other than English, in the order of the language list. */
+const INDEXED_OTHER = INDEXED_LANGS.filter((l) => l !== DEFAULT_LANG);
+
+/** "English", "English and Hindi", "English, Hindi and Odia". */
+function names(langs: Lang[]): string {
+  const n = langs.map((l) => REGISTRY[l].english);
+  return n.length <= 1 ? n.join("") : `${n.slice(0, -1).join(", ")} and ${n[n.length - 1]}`;
+}
+
+/** The live languages that have at least one live page in a collection, in the order of the language list. */
+const guideLangs = (ctx: Ctx): Lang[] => INDEXED_LANGS.filter((l) => [...ctx.live].some((k) => k.startsWith(`${l}:`)));
+
 const line = (title: string, url: string, description: string) => `[${title}](${url}): ${description}`;
 
 /** The label in front of a non-English entry, in that language's own script: "हिंदी: ", "ଓଡ଼ିଆ: ". */
@@ -47,7 +60,7 @@ function entry(ctx: Ctx, id: string): string[] {
   const out: string[] = [];
   let nested = false;
   for (const lang of pageLangs(page)) {
-    if (!isLive(ctx, id, lang)) continue;
+    if (!isLive(ctx, id, lang) || !isIndexed(lang)) continue;
     const c = ctx.content.get(`${lang}:${id}`)!;
     const text = line(c.title, `${SITE}${pathOf(page, lang)}`, c.description);
     out.push(nested ? `  - ${tag(lang)}${text}` : `- ${lang === "en" ? "" : tag(lang)}${text}`);
@@ -65,7 +78,7 @@ export function GET(): Response {
   /** An entry for a site page: the English line, then one nested line per other language. */
   const sitePage = (route: Parameters<typeof pathFor>[1], about: (lang: Lang) => { title: string; text: string }) => [
     `- ${line(about("en").title, `${SITE}${pathFor("en", route)}`, about("en").text)}`,
-    ...OTHER_LANGS.map((l) => `  - ${tag(l)}${line(about(l).title, `${SITE}${pathFor(l, route)}`, about(l).text)}`),
+    ...INDEXED_OTHER.map((l) => `  - ${tag(l)}${line(about(l).title, `${SITE}${pathFor(l, route)}`, about(l).text)}`),
   ];
   const company = [
     ...sitePage("", (l) => ({ title: l === "en" ? "MDG Services: Dealer's Kavach" : "MDG Services: Dealer's कवच", text: getT(l).meta.description })),
@@ -74,7 +87,7 @@ export function GET(): Response {
     ...sitePage("/new-pump", (l) => ({ title: getT(l).newPump.name, text: fill(getT(l).newPump.meta.description, docFacts(l)) })),
     // and its questions page: the short answers people look for before opening a pump (ADR 0059 §6)
     `- ${line(getT("en").shuruaat.llms.questionsTitle, `${SITE}/new-pump/questions`, getT("en").shuruaat.llms.questionsText)}`,
-    ...OTHER_LANGS.map((l) => `  - ${tag(l)}${line(getT(l).shuruaat.llms.questionsTitle, `${SITE}${localPath(l, "/new-pump/questions")}`, getT(l).shuruaat.llms.questionsText)}`),
+    ...INDEXED_OTHER.map((l) => `  - ${tag(l)}${line(getT(l).shuruaat.llms.questionsTitle, `${SITE}${localPath(l, "/new-pump/questions")}`, getT(l).shuruaat.llms.questionsText)}`),
     ...sitePage("/register", (l) => ({ title: getT(l).register.pageTitle, text: getT(l).register.intro })),
     ...sitePage("/grievance", (l) => ({ title: getT(l).grievance.pageTitle, text: getT(l).grievance.metaDescription })),
     // About, contact, pricing, terms, refund and shipping: the pages that say who is behind the site
@@ -110,14 +123,21 @@ export function GET(): Response {
     const heading = pillar === "hub" ? "Petrol pump guide: start here" : `Petrol pump guide: ${meta.en}`;
     return lines.length ? `## ${heading}\n\n${lines.join("\n")}\n` : "";
   }).filter(Boolean);
+  const pumpLangs = names(guideLangs(pump));
+  const kkLangs = names(guideLangs(kk));
   const pumpIntro = pumpSections.length
-    ? "\n## About the Petrol pump guide\n\nPlain-language pages from MDG Services on getting, licensing and running a petrol pump in India (dealership, cost, licences, land, fire safety, equipment, staff, fuels, complaints), in English and Hindi. Every fact names its source (a law, a rule, a government notice or an oil company's published guideline) and the date it was checked. MDG Services does not sell or arrange dealerships or licences.\n\n"
+    ? `\n## About the Petrol pump guide\n\nPlain-language pages from MDG Services on getting, licensing and running a petrol pump in India (dealership, cost, licences, land, fire safety, equipment, staff, fuels, complaints), in ${pumpLangs}. Every fact names its source (a law, a rule, a government notice or an oil company's published guideline) and the date it was checked. MDG Services does not sell or arrange dealerships or licences.\n\n`
     : "";
   const kkIntro = kkSections.length
-    ? "\n## About the Khata Kavach pages\n\nPlain-language pages from MDG Services, the maker of Khata Kavach, on giving fuel on credit (udhar) to transporters and other regular customers and keeping the account, in English and Hindi. Facts about other apps come from their own websites on the date each page shows; check them there. General information, not legal, tax or financial advice.\n\n"
+    ? `\n## About the Khata Kavach pages\n\nPlain-language pages from MDG Services, the maker of Khata Kavach, on giving fuel on credit (udhar) to transporters and other regular customers and keeping the account, in ${kkLangs}. Facts about other apps come from their own websites on the date each page shows; check them there. General information, not legal, tax or financial advice.\n\n`
     : "";
-  // Said once, in plain words, so an assistant asked for Odia knows where the Odia pages are and what they are.
-  const odiaNote = `## Odia (ଓଡ଼ିଆ)\n\nThe whole website (home, Khata Kavach, Kavach Shuruaat, enrolment, grievance, pricing, terms, refund and shipping pages) and a selected set of the guides are also written in Odia, under ${SITE}/or . The Odia guides cover the MDG guide's front door, petrol and diesel density, penalties, inspections, stock variation and receiving a tanker, and the Petrol pump guide's pages on opening a pump (eligibility, process, rural outlets), licences and money. The Odia pages are translations for Odia-speaking readers: where the English and Odia differ, the English page and the oil companies' official documents are the reference. The Dealer's Kavach and Khata Kavach apps themselves work in Hindi and English.\n\n`;
-  const text = `# MDG Services: Dealer's Kavach, Khata Kavach and plain-language guides\n\n> MDG Services (a brand of VRUOOM Private Limited, India) makes two apps: Dealer's Kavach, which keeps an Indian petrol pump dealer's filings, renewals, inspections and daily reports on time, and Khata Kavach, a shared account book between a petrol pump and its transporters. Inside the Dealer's Kavach app, Kavach Shuruaat is a paid rule-book chat for people planning a petrol pump: it explains the official rules and does not sell or arrange dealerships. It also publishes plain-language guides in English and Hindi, and a selected set in Odia: to the Marketing Discipline Guidelines 2024 (MDG 2024) for petrol pump dealers, and to giving fuel on credit. The MDG guides are not the official text: refer to the oil companies' official guidelines and circulars for accurate and current rules. MDG Services is a private company, not connected with IndianOil, BPCL, HPCL or any government body.\n\n## The company and the apps\n\n${company.join("\n")}\n\n${odiaNote}## Short videos on running a pump\n\nOne-minute videos in Hindi and English on the daily rules of a petrol pump, each on its own page. Library: ${SITE}/videos\n\n${videos.join("\n")}\n\n${sections.join("\n")}${kkIntro}${kkSections.join("\n")}${pumpIntro}${pumpSections.join("\n")}`;
+  // Said once, in plain words, so an assistant asked for Bengali, Odia, … knows where those pages are and what they are.
+  const more = INDEXED_OTHER.filter((l) => l !== "hi");
+  const moreNote = more.length
+    ? `## More languages\n\nThe whole website (home, Khata Kavach, Kavach Shuruaat, enrolment, grievance, pricing, terms, refund and shipping pages) is also written in ${names(more)}, each under its own address: ${more.map((l) => `${REGISTRY[l].native} ${SITE}${REGISTRY[l].prefix}`).join(", ")}. The guide pages each language has are listed below, each followed by its twins. The pages are translations for readers of that language: where the English and the translation differ, the English page and the oil companies' official documents are the reference. The Dealer's Kavach and Khata Kavach apps themselves work in ${APP_LANGUAGES_TEXT}.\n\n`
+    : "";
+  const mdgLangs = names(guideLangs(ctx).filter((l) => l === "en" || l === "hi"));
+  const otherGuideLangs = names(guideLangs(ctx).concat(guideLangs(kk), guideLangs(pump)).filter((l, i, a) => a.indexOf(l) === i && l !== "en" && l !== "hi"));
+  const text = `# MDG Services: Dealer's Kavach, Khata Kavach and plain-language guides\n\n> MDG Services (a brand of VRUOOM Private Limited, India) makes two apps: Dealer's Kavach, which keeps an Indian petrol pump dealer's filings, renewals, inspections and daily reports on time, and Khata Kavach, a shared account book between a petrol pump and its transporters. Inside the Dealer's Kavach app, Kavach Shuruaat is a paid rule-book chat for people planning a petrol pump: it explains the official rules and does not sell or arrange dealerships. It also publishes plain-language guides in ${mdgLangs}${otherGuideLangs ? `, and in ${otherGuideLangs}` : ""}: to the Marketing Discipline Guidelines 2024 (MDG 2024) for petrol pump dealers, and to giving fuel on credit. The MDG guides are not the official text: refer to the oil companies' official guidelines and circulars for accurate and current rules. MDG Services is a private company, not connected with IndianOil, BPCL, HPCL or any government body.\n\n## The company and the apps\n\n${company.join("\n")}\n\n${moreNote}## Short videos on running a pump\n\nOne-minute videos in Hindi and English on the daily rules of a petrol pump, each on its own page. Library: ${SITE}/videos\n\n${videos.join("\n")}\n\n${sections.join("\n")}${kkIntro}${kkSections.join("\n")}${pumpIntro}${pumpSections.join("\n")}`;
   return new Response(text, { headers: { "content-type": "text/plain; charset=utf-8" } });
 }

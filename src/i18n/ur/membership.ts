@@ -1,6 +1,34 @@
-import { membership as english } from "../en/membership";
 import type { membership as EN } from "../en/membership";
 
-/* NOT YET TRANSLATED: this file reads the English words until a translator replaces it
-   (see LANGUAGES.md, step 4). `npm run lang:check` lists every file still in this state. */
-export const membership: typeof EN = english;
+export const membership: typeof EN = {
+  badge: "Subscription کھلے ہیں · نئے ڈیلروں کا استقبال ہے",
+
+  headingLead: "ادائیگی صرف اسی کی، جو",
+  headingAccent: "آپ کے پمپ کو چاہیے۔",
+
+  intro:
+    "ماہانہ ایک ہی subscription، جتنے ماڈیول آپ چالو کریں اتنے کا، اور قیمت شروع کرنے سے پہلے لکھ کر طے۔",
+
+  ctaPrimary: "شروع کیجیے",
+  ctaSecondary: "فون کر کے بات کیجیے",
+  pricesLink: "قیمت اور ادائیگی کا طریقہ دیکھیے",
+
+  promises: [
+    {
+      title: "ماڈیول کے حساب سے",
+      body: "آپ کے پمپ کو جن ماڈیول کی ضرورت ہو، آپ وہی چالو کرتے ہیں۔ subscription صرف اسی کی ہوتی ہے جو واقعی استعمال ہو۔",
+    },
+    {
+      title: "طے شدہ قیمت",
+      body: "شروع کرنے سے پہلے قیمت لکھ کر طے ہو جاتی ہے۔ کوئی اچانک فیس نہیں، سال کے بیچ میں قیمت نہیں بڑھتی۔",
+    },
+    {
+      title: "پوری جانچ",
+      body: "ہر outlet کو اچھی طرح سیٹ اپ کر کے جانچا جاتا ہے، اس کے بعد اگلا شروع ہوتا ہے۔",
+    },
+    {
+      title: "بوجھ ہلکا",
+      body: "سات دن کے اندر شروعات۔ پہلے ہی چکر میں فرق نظر آتا ہے۔",
+    },
+  ],
+};

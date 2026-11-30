@@ -1,6 +1,149 @@
-import { register as english } from "../en/register";
 import type { register as EN } from "../en/register";
 
-/* NOT YET TRANSLATED: this file reads the English words until a translator replaces it
-   (see LANGUAGES.md, step 4). `npm run lang:check` lists every file still in this state. */
-export const register: typeof EN = english;
+/* The enrolment page and the Terms & Conditions behind its checkbox, in Urdu.
+
+   Portal, document and product names (SDMS, SAP, Annexure-I, PESO, OMC, GST,
+   UPI, Type A / Type B) stay in Latin letters, as on every paper a dealer already has.
+
+   The clauses below are a courtesy translation. The agreement a dealer signs
+   is the English one, so the modal says so and offers the English original;
+   where a legal term has no everyday Urdu word, the English term is kept in
+   brackets after the Urdu. `showHindi` is only the key's name: here it labels the Urdu text. */
+export const register: typeof EN = {
+  pageTitle: "Dealer Kavach app لیجیے · MDG Services",
+
+  backToHome: "ہوم پر واپس",
+
+  eyebrow: "app لیجیے",
+  eyebrowDeva: undefined,
+  heading: "Dealer Kavach app میں رجسٹر کیجیے۔",
+  intro:
+    "App Store یا Google Play سے app ڈاؤن لوڈ کیجیے اور اسی کے اندر اپنے موبائل نمبر سے رجسٹر کیجیے۔ رجسٹریشن مکمل ہوتے ہی آپ sign in ہو جاتے ہیں، اور اپنی خدمات وہیں چنتے ہیں۔",
+
+  appLead: "شروع کرنے سے پہلے کوئی سوال ہے؟ ہمیں toll-free فون کیجیے، صبح 9 بجے سے رات 9 بجے تک، ہر روز۔",
+  appLink: "ہمیں فون کیجیے",
+  appStoreAria: "App Store پر Dealer Kavach app ڈاؤن لوڈ کیجیے",
+  playAria: "Google Play پر Dealer Kavach app لیجیے",
+  stepsHeading: "تین قدم",
+  steps: [
+    { title: "app ڈاؤن لوڈ کیجیے", body: "iPhone پر App Store کا button دبائیے، یا Android فون پر Google Play کا۔ app مفت ہے۔" },
+    { title: "اسی کے اندر رجسٹر کیجیے", body: "اپنا نام، موبائل نمبر اور پمپ کی معلومات دیجیے۔ اس ویب سائٹ پر کچھ بھرنا نہیں ہے۔" },
+    { title: "اپنی خدمات چنیے", body: "جو آپ کو چاہیے وہ چنیے۔ ہمارے کام شروع کرنے سے پہلے آپ کی قیمت تحریری طور پر طے کر دی جاتی ہے۔" },
+  ],
+  computerNote: "کمپیوٹر پر ہیں؟ اس صفحے کو اپنے فون پر کھولیے، یا اپنے فون کے اسٹور میں Dealer Kavach تلاش کیجیے۔",
+
+  sectionAria: "اندراج کا فارم",
+  formAria: "ڈیلر کا اندراج",
+  requiredLead: "جن خانوں پر",
+  requiredTail: "کا نشان ہے، وہ ضروری ہیں۔",
+
+  fields: {
+    name: { label: "آپ کا نام", placeholder: "رمیش کمار" },
+    mobile: { label: "آپ کا موبائل", placeholder: "آپ کا موبائل نمبر" },
+    email: { label: "آپ کا email", placeholder: "اپنا email لکھیے" },
+    pumpName: { label: "پمپ کا نام", placeholder: "آپ کے پمپ کا نام" },
+    sapCode: { label: "SAP کوڈ", placeholder: "آپ کا SAP کوڈ" },
+    password: {
+      label: "password چنیے",
+      placeholder: "کم از کم 8 حروف",
+      hint: "Dealer Kavach app میں sign in آپ کے موبائل نمبر اور اسی password سے ہوگا۔ MDG میں کوئی بھی اسے نہیں دیکھ سکتا۔",
+    },
+    passwordConfirm: { label: "password دوبارہ لکھیے", placeholder: "وہی password ایک بار پھر" },
+  },
+
+  passwordShow: "دکھائیے",
+  passwordHide: "چھپائیے",
+  passwordShowAria: "password دکھائیے",
+  passwordHideAria: "password چھپائیے",
+  passwordShort: "کم از کم 8 حروف رکھیے۔",
+  passwordMismatch: "دونوں password ایک جیسے نہیں ہیں۔",
+
+  siteTypeLegend: "سائٹ کی قسم",
+  siteTypes: {
+    "Type A": "Type A",
+    "Type B": "Type B",
+  },
+
+  agreeLead: "میں نے",
+  termsLink: "شرائط و ضوابط",
+  agreeTail: " کو پڑھ لیا ہے، اور میں ان سے اور اپنے اکاؤنٹ سے متعلق پیغام WhatsApp پر ملنے سے متفق ہوں۔",
+  agreeAria: "میں شرائط و ضوابط سے، اور اپنے اکاؤنٹ سے متعلق پیغام WhatsApp پر ملنے سے متفق ہوں",
+
+  errorGeneric: "ہم آپ کی رجسٹریشن مکمل نہیں کر سکے۔ براہِ کرم دوبارہ کوشش کیجیے، یا",
+  errorBusy: "ابھی ہم آپ کی طرف سے ایک اور رجسٹریشن نہیں لے سکتے۔ براہِ کرم کچھ دیر بعد دوبارہ کوشش کیجیے، یا",
+  errorCallLink: "ابھی فون کیجیے",
+  errorEnd: "۔",
+
+  privacy: "ہم آپ کی معلومات کبھی کسی کو نہیں دیں گے۔",
+  submit: "بھیجیے",
+  submitting: "بھیجا جا رہا ہے…",
+
+  hours: "صبح 9 بجے سے رات 9 بجے تک، ہر روز",
+
+  success: {
+    ready: {
+      badge: "اکاؤنٹ تیار ہے",
+      heading: "آپ کا Dealer Kavach اکاؤنٹ تیار ہے۔",
+      promise: "Dealer Kavach app لیجیے، اور اپنے موبائل نمبر اور یہاں چنے ہوئے password سے sign in کیجیے۔",
+      next: "app کی chat میں آپ کو اگلے قدم نظر آئیں گے، اور MDG کی ٹیم آپ کو وہیں جواب دیتی ہے۔",
+    },
+    existing: {
+      badge: "پہلے سے رجسٹر ہے",
+      heading: "اس موبائل نمبر پر Dealer Kavach اکاؤنٹ پہلے سے موجود ہے۔",
+      promise: "Dealer Kavach app میں اسی نمبر سے sign in کیجیے۔ password یاد نہیں؟ sign in والی screen پر “Forgot your password?” دبائیے۔",
+      next: "اگر یہ آپ کا کوئی اور پمپ ہے تو MDG کی ٹیم اسے آپ کے اکاؤنٹ میں شامل کرنے کے لیے آپ سے رابطہ کرے گی۔",
+    },
+    waiting: {
+      badge: "اندراج مل گیا",
+      heading: "شکریہ۔ آپ کی رجسٹریشن ہمیں مل گئی ہے۔",
+      promise: "MDG کی ٹیم جلد آپ سے رابطہ کرے گی۔",
+      next: "آپ کا اکاؤنٹ تیار ہوتے ہی WhatsApp پر آپ کو پیغام ملے گا۔ پھر Dealer Kavach app میں اپنے موبائل نمبر اور یہاں چنے ہوئے password سے sign in کیجیے۔",
+    },
+    appButton: "Dealer Kavach app لیجیے",
+    bodyLead: "جلدی ہے؟ ہماری لائن {hours} کھلی رہتی ہے۔",
+    callLink: "ہمیں سیدھا فون کیجیے",
+    bodyEnd: "۔",
+  },
+
+  termsEyebrow: "معاہدہ",
+  termsTitle: "شرائط و ضوابط",
+  close: "بند کیجیے",
+  agreeContinue: "منظور ہے، آگے بڑھیے",
+
+  annexureLead: "کون سی خدمات اور ان کے ریٹ کیا ہیں، یہ سب",
+  annexureTail:
+    " میں لکھا ہے۔ اس سے باہر کی کوئی بھی بات دونوں فریق آپس میں بات کر کے طے کرتے ہیں۔ دستخط کرنے سے پہلے کوئی سوال ہے؟",
+  annexureCallLink: "ہمیں فون کیجیے",
+  annexureEnd: "۔",
+
+  bindingNotice:
+    "یہ اردو ترجمہ صرف آپ کی سہولت کے لیے ہے، تاکہ آپ سمجھ سکیں کہ آپ کس بات سے متفق ہو رہے ہیں۔ قانونی طور پر انگریزی شرائط ہی مانی جائیں گی۔",
+  showEnglish: "انگریزی اصل پڑھیے",
+  showHindi: "اردو میں پڑھیے",
+
+  /* The ten clauses, in the same order as the English. */
+  terms: [
+    "ڈیلر کو اپنا User ID اور Password خدمت فراہم کنندہ (Service Provider) کو دینا ہوگا تاکہ خدمات انجام دی جا سکیں، جیسا کہ دونوں کے درمیان طے ہوا ہے۔ خدمت فراہم کنندہ ڈیلر کو جو خدمات دے گا اور ان کے لیے جو فیس یا ریٹ (charges/rates) لگیں گے، ان کی فہرست Annexure-I میں دی گئی ہے۔ Annexure-I سے باہر کی کسی بھی خدمت پر دونوں فریق (Parties) آپس میں بات کر کے طے کریں گے۔",
+    "دونوں فریق اس بات پر متفق ہیں کہ ایک دوسرے کو دیے گئے ڈیٹا اور معلومات کی رازداری رکھیں گے۔ جس فریق کو ایسی رازدارانہ معلومات (Confidential Information) ملے، وہ اسے دینے والے فریق (Disclosing Party) کی پیشگی تحریری منظوری کے بغیر کسی کو نہیں بتائے گا۔",
+    "خدمت فراہم کنندہ ڈیلر کو ساری خدمات صرف آن لائن (Online services) دے گا۔ لیکن ڈیلر کی فوری درخواست پر، خدمت فراہم کنندہ موقع پر آ کر بھی خدمات دے گا، بشرطیکہ اس وقت عملہ دستیاب ہو اور ڈیلر کی جگہ تک پہنچا جا سکے۔ ڈیلر کی جگہ پر جا کر ایسی خدمات دینے کا خرچ دونوں فریق آپس میں بات کر کے طے کریں گے۔",
+    "ڈیلر کی طرف سے یہ مانا جاتا ہے اور اس کی تصدیق کی جاتی ہے کہ ڈیلر کو خدمات دینے کے لیے جو ڈیٹا، معلومات اور دستاویزات درکار ہیں، ان کے لیے خدمت فراہم کنندہ پوری طرح ڈیلر پر منحصر ہے۔ ڈیلر کی طرف سے یہ بھی مانا جاتا ہے اور اس کی تصدیق کی جاتی ہے کہ ایسے ڈیٹا، معلومات اور دستاویزات کے صحیح اور اصلی ہونے کی جانچ کا کوئی طریقہ خدمت فراہم کنندہ کے پاس نہیں ہے، اس لیے ڈیلر کی طرف سے دیے گئے غلط ڈیٹا، معلومات یا دستاویزات کی وجہ سے خدمات میں کوئی کمی رہ جائے تو اس کی ذمہ داری خدمت فراہم کنندہ پر نہیں ہوگی۔",
+    "دونوں فریقوں کے درمیان طے ہوا ہے کہ چونکہ خدمات خدمت فراہم کنندہ کی طرف سے آن لائن دی جا رہی ہیں، اس لیے انٹرنیٹ نیٹ ورک خراب ہونے، ڈیلر کا تعاون نہ ملنے، اسپیئر پارٹس دستیاب نہ ہونے، اور سیلاب، ہڑتال، لاک ڈاؤن، زلزلہ، سرکاری چھٹیاں، فسادات وغیرہ جیسی دیگر قدرتی یا ناگہانی آفات (FORCE MAJEURE) کی وجہ سے خدمات میں کوئی تاخیر یا کمی ہو، تو PESO، OMC یا سرکاری قواعد اور ہدایات کی پابندی نہ ہونے، دیر سے ہونے یا پوری نہ ہونے پر ڈیلر پر جو جرمانہ (fine/penalty) لگے، اس کے لیے خدمت فراہم کنندہ ذمہ دار نہیں ہوگا۔",
+    "ڈیلر کی طرف سے یہ مانا جاتا ہے اور اس کی تصدیق کی جاتی ہے کہ خدمت فراہم کنندہ جو بھی خدمات انجام دیتا ہے، وہ ڈیلر کی طرف سے اور ڈیلر کے لیے ہیں، اور اس میں خدمت فراہم کنندہ ایک آزاد مشیر (independent Consultant) کے طور پر کام کرے گا۔ اس لیے PESO، OMC یا سرکاری قواعد اور ہدایات کی پابندی کرنے میں ڈیلر کے کسی بھی عمل یا ناکامی کا ذمہ دار خدمت فراہم کنندہ نہیں ہوگا۔",
+    "ڈیلر کو ساری ادائیگی خدمت فراہم کنندہ کو بینک ٹرانسفر یا UPI ٹرانسفر سے کرنی ہوگی، یا اس طریقے سے جو دونوں فریقوں کے درمیان طے ہو۔ خدمت فراہم کنندہ اس پر لاگو GST جوڑ کر ڈیلر کے نام سے invoice بنائے گا۔ ادائیگی invoice ملنے کے 10 دن کے اندر کرنی ہوگی۔ اس مدت سے زیادہ دیر ہونے پر خدمت فراہم کنندہ کو 18 فیصد سالانہ کی شرح سے سود لگانے کا حق ہوگا۔",
+    "ڈیلر کو یہ منظور ہے کہ OMC، PESO یا سرکاری حکام وقتاً فوقتاً قواعد کی جو دفعات اور قانونی ہدایات (regulatory provisions/statutory guidelines) جاری کریں، ان کی پابندی نہ کرنے کی وجہ سے جو بھی مقدمات، کارروائیاں، جرمانے اور ذمہ داریاں پیدا ہوں، ان کے خلاف خدمت فراہم کنندہ کا دفاع کرنا اور اس کے نقصان کی تلافی کرنا ڈیلر کے ذمے ہوگا۔",
+    "یہ معاہدہ دستخط کی تاریخ (Signing Date) سے 1 سال تک نافذ رہے گا، اور اس کے بعد ہر بار 1 (One) سال کی مدت کے لیے renew ہو سکتا ہے، جب تک کوئی فریق دوسرے فریق کو 30 دن پہلے تحریری نوٹس دے کر اسے ختم نہ کر دے۔ تاہم، invoice میں مقرر مدت یا وقت کے اندر ادائیگی نہ ملنے کی صورت میں خدمت فراہم کنندہ کو اس معاہدے کو فوراً ختم کرنے کا حق ہوگا۔",
+    "دونوں فریق اس پر متفق ہیں کہ اس معاہدے کے تحت خدمت فراہم کنندہ کی دی ہوئی خدمات سے متعلق تمام تنازعات صرف دہلی کی عدالتوں کے دائرۂ اختیار (exclusive jurisdiction) میں ہوں گے۔",
+  ],
+
+  /* Kavach Shuruaat's own terms (ADR 0058 §6, §13.2, §13.3). The English text is the binding one. */
+  plannerTerms: [
+    "Kavach Shuruaat کی قیمت ₹199 ماہانہ، اور 18 فیصد GST الگ ہے (کل ₹234.82)۔ ادائیگی Razorpay کے ذریعے autopay سے ہوتی ہے، اس لنک سے جو WhatsApp یا SMS پر بھیجا جاتا ہے۔ app کے اندر کوئی ادائیگی نہیں ہوتی۔",
+    "پلان پہلی ادائیگی ہوتے ہی شروع ہو جاتا ہے، اور ہر مہینے renew ہوتا رہتا ہے جب تک اسے منسوخ نہ کیا جائے یا autopay بند نہ ہو جائے۔",
+    "اسے کسی بھی وقت منسوخ کیا جا سکتا ہے۔ جس مہینے کی رقم ادا ہو چکی ہو، اس کے آخر تک استعمال جاری رہتا ہے۔ جو مہینہ شروع ہو چکا ہو، اس کی رقم واپس نہیں کی جاتی، اور پہلے مہینے کی رقم واپسی بھی نہیں ہے: Dealer's Kavach کے پہلے مہینے کی رقم واپسی Kavach Shuruaat پر لاگو نہیں ہوتی۔",
+    "جو بل بھیجنے کے 7 دن کے اندر ادا نہ ہو، وہ بند کر دیا جاتا ہے، اور پلان رکا رہتا ہے۔ ادائیگی کی معلومات کسی بھی وقت دوبارہ مانگی جا سکتی ہیں، app کی chat میں یا ہم سے، اور وہ WhatsApp اور SMS پر آتی ہیں۔",
+    "جوابات باضابطہ دستاویزات سے پڑھ کر دی گئی عام رہنمائی ہیں۔ یہ قانونی مشورہ نہیں ہیں اور کوئی منظوری بھی نہیں ہیں: تیل کمپنی، PESO، ہائی وے کا محکمہ اور متعلقہ دوسرے دفاتر فیصلہ کرتے ہیں۔",
+    "MDG Services کسی ڈیلرشپ، licence یا منظوری کا نہ وعدہ کرتا ہے، نہ اسے بیچتا ہے، نہ الاٹ کرتا ہے اور نہ اس کا بندوبست کرتا ہے۔",
+    "جب پمپ کھل جائے اور اکاؤنٹ Dealer's Kavach پر آ جائے، تو Kavach Shuruaat اور اس کا autopay بند ہو جاتے ہیں، اور اس کے بعد سے Dealer's Kavach کی قیمت اور شرائط لاگو ہوتی ہیں۔",
+    "mdgservices.in پر شائع شرائط و ضوابط اور Refund اور منسوخی کی پالیسی بھی لاگو ہوتی ہیں۔",
+  ],
+};

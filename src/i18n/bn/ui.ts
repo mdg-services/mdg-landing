@@ -1,6 +1,28 @@
-import { ui as english } from "../en/ui";
 import type { ui as EN } from "../en/ui";
 
-/* NOT YET TRANSLATED: this file reads the English words until a translator replaces it
-   (see LANGUAGES.md, step 4). `npm run lang:check` lists every file still in this state. */
-export const ui: typeof EN = english;
+export const ui: typeof EN = {
+  homeAria: "MDG Services home",
+  primaryNavAria: "প্রধান",
+  openMenu: "Menu খুলুন",
+  closeMenu: "Menu বন্ধ করুন",
+  talkToUs: "কথা বলুন",
+  callUs: "ফোন করুন",
+  callUsAria: "MDG Services-কে ফোন করুন, toll-free নম্বরে বা এই পেজ থেকে",
+  callUsNote: "বিনামূল্যে, toll-free নম্বরে বা এই পেজ থেকে",
+  callSheetTitle: "ফোন করুন",
+  callSheetLead: "দুটি উপায়, দুটিই বিনামূল্যে।",
+  tollFree: "toll-free নম্বরে ফোন করুন",
+  tollFreeNote: "আমাদের টিমকে পাবেন · সকাল 9টা থেকে রাত 9টা, প্রতিদিন",
+  talkHere: "এই পেজেই কথা বলুন",
+  talkHereNote: "browser-এ আমাদের assistant-এর সঙ্গে কথা বলুন, ফোন লাগবে না",
+  closeSheet: "বন্ধ করুন",
+  callNow: "এখনই কথা বলুন",
+  getApp: "app নিন",
+  getAppAria: "Google Play থেকে Dealer Kavach app download করুন",
+  getAppStoreAria: "App Store থেকে Dealer Kavach app download করুন",
+  languageAria: "ভাষা",
+  languageOthers: "অন্য ভাষা: Home পেজ খুলবে",
+  switchToEnglish: "Read this page in English",
+  switchToHindi: "इस पेज को हिंदी में पढ़ें",
+  mobileInvalid: "6, 7, 8 বা 9 দিয়ে শুরু হওয়া 10 অঙ্কের মোবাইল নম্বর লিখুন।",
+};

@@ -11,7 +11,7 @@
  * their sentences, is `languages.ts`. This file is the arithmetic on top of it.
  */
 import type { en } from "./en";
-import { DEFAULT_LANG, LANGS, LANGUAGES, isLang, localPath, prefixOf, type Lang } from "./languages";
+import { DEFAULT_LANG, LANGS, LANGUAGES, REACHABLE_LANGS, isLang, localPath, prefixOf, type Lang } from "./languages";
 
 export { DEFAULT_LANG, LANGS, LANGUAGES, isLang, localPath, prefixOf };
 export type { Lang };
@@ -79,5 +79,6 @@ export function filmHref(lang: Lang, film: "full" | "short"): string {
 export type Versions = Partial<Record<Lang, string>>;
 
 export function versionsOf(route: SiteRoute): Versions {
-  return Object.fromEntries(LANGS.map((l) => [l, pathFor(l, route)])) as Versions;
+  // only the languages a reader can open: a staged language has no page to go to
+  return Object.fromEntries(REACHABLE_LANGS.map((l) => [l, pathFor(l, route)])) as Versions;
 }

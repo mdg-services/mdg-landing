@@ -1,6 +1,27 @@
-import { extras as english } from "../en/extras";
 import type { extras as EN } from "../en/extras";
 
-/* NOT YET TRANSLATED: this file reads the English words until a translator replaces it
-   (see LANGUAGES.md, step 4). `npm run lang:check` lists every file still in this state. */
-export const extras: typeof EN = english;
+export const extras: typeof EN = {
+  sectionAria: "ਹੋਰ ਸੇਵਾਵਾਂ",
+  eyebrow: "ਹੋਰ ਸੇਵਾਵਾਂ?",
+  heading: "ਇਨ੍ਹਾਂ ਨੌਂ ਤੋਂ ਇਲਾਵਾ, ਅਸੀਂ ਇਹ ਵੀ ਸੰਭਾਲਦੇ ਹਾਂ:",
+  intro:
+    "subscription ਤੁਹਾਡੇ outlet ਮੁਤਾਬਕ ਬਣਾਇਆ ਜਾਂਦਾ ਹੈ, ਇਸ ਲਈ ਤੁਹਾਡੀ dealership ਦੇ ਨਾਲ-ਨਾਲ ਸੇਵਾਵਾਂ ਦਾ ਘੇਰਾ ਵੀ ਵਧ ਸਕਦਾ ਹੈ।",
+  items: {
+    payments: {
+      title: "Digital payment ਦਾ ਮਿਲਾਨ",
+      note: "UPI, card ਅਤੇ wallet ਦੀਆਂ ਰਸੀਦਾਂ ਦਾ ਰੋਜ਼ ਮਿਲਾਨ",
+    },
+    safety: {
+      title: "ਸੁਰੱਖਿਆ ਲਈ ਫ਼ੌਰੀ ਕਾਰਵਾਈ",
+      note: "ਘਟਨਾ ਵਾਪਰਦੇ ਹੀ ਉਸ ਨੂੰ ਸੰਭਾਲਣਾ",
+    },
+    accounts: {
+      title: "ਖਾਤਿਆਂ ਦੀ ਮਦਦ",
+      note: "statements ਅਤੇ ਛੋਟੇ-ਛੋਟੇ follow-ups ਦਾ ਕੰਮ ਸਾਡੇ ਜ਼ਿੰਮੇ",
+    },
+    cyber: {
+      title: "Cyber ਸੁਰੱਖਿਆ",
+      note: "ਤੁਹਾਡੀ dealership ਦੇ data ਅਤੇ logins ਦੀ ਹਿਫ਼ਾਜ਼ਤ",
+    },
+  },
+};

@@ -1,6 +1,26 @@
-import { process as english } from "../en/process";
 import type { process as EN } from "../en/process";
 
-/* NOT YET TRANSLATED: this file reads the English words until a translator replaces it
-   (see LANGUAGES.md, step 4). `npm run lang:check` lists every file still in this state. */
-export const process: typeof EN = english;
+export const process: typeof EN = {
+  eyebrow: "કેવી રીતે ચાલે છે",
+  headingLead: "પહેલા ફોનથી લઈને પહેલા ચોખ્ખા ચક્ર સુધી,",
+  headingAccent: "બે અઠવાડિયાંથી ઓછા સમયમાં.",
+  intro:
+    "ત્રણ પગલાં, અઘરા શબ્દો નહીં. શું ચાલુ રહેશે અને શું નહીં, તે તમે જ નક્કી કરો છો, અને કિંમત શરૂ કરતાં પહેલાં લેખિતમાં નક્કી થઈ જાય છે.",
+  steps: {
+    call: {
+      when: "દિવસ 1",
+      title: "એક ફોન, સીધી વાત",
+      body: "ફોન પર તમારા pump વિશે અમને જણાવો, હિન્દી કે અંગ્રેજીમાં. કોઈ કાગળ ભરવાના નહીં, અઘરા શબ્દો નહીં.",
+    },
+    pick: {
+      when: "દિવસ 2 થી 3",
+      title: "તમને જે જોઈએ તે તમે પસંદ કરો",
+      body: "તમારી dealership ને જે module બંધબેસે તે ચાલુ કરો. શું ચાલુ રહેશે, તે તમે નક્કી કરો. કિંમત લેખિતમાં નક્કી થઈ જાય છે.",
+    },
+    live: {
+      when: "દિવસ 4 થી 7",
+      title: "એ જ અઠવાડિયે ચાલુ",
+      body: "સાત દિવસની અંદર શરૂઆત. તમારું outlet એ જ અઠવાડિયે app માં ચાલુ થઈ જાય છે.",
+    },
+  },
+};

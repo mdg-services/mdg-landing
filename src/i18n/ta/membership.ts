@@ -1,6 +1,35 @@
-import { membership as english } from "../en/membership";
 import type { membership as EN } from "../en/membership";
 
-/* NOT YET TRANSLATED: this file reads the English words until a translator replaces it
-   (see LANGUAGES.md, step 4). `npm run lang:check` lists every file still in this state. */
-export const membership: typeof EN = english;
+export const membership: typeof EN = {
+  badge: "Subscription-கள் திறந்துள்ளன · புதிய dealer-கள் வரவேற்கப்படுகிறார்கள்",
+
+  /* Two lines with a hard break; only the second is gold. */
+  headingLead: "உங்கள் பங்க்கிற்குத் தேவையானதற்கு",
+  headingAccent: "மட்டும் செலுத்துங்கள்.",
+
+  intro:
+    "ஒரு மாதாந்திர subscription: நீங்கள் இயக்கும் module-களுக்கு ஏற்ற அளவில், தொடங்கும் முன்பே எழுத்து மூலம் விலை நிர்ணயிக்கப்படும்.",
+
+  ctaPrimary: "தொடங்குங்கள்",
+  ctaSecondary: "அழைத்துப் பேசுங்கள்",
+  pricesLink: "விலைகளையும் பணம் செலுத்தும் வழிகளையும் பாருங்கள்",
+
+  promises: [
+    {
+      title: "Module-களாக",
+      body: "உங்கள் பங்க்கிற்குத் தேவையான module-களை நீங்கள் இயக்குகிறீர்கள். உங்கள் பங்க் உண்மையில் பயன்படுத்துவதை மட்டுமே subscription உள்ளடக்கும்.",
+    },
+    {
+      title: "உறுதியானது",
+      body: "நாங்கள் தொடங்கும் முன்பே விலை எழுத்தில் பதிவாகிறது. எதிர்பாராத கட்டணம் இல்லை, ஆண்டின் நடுவில் விலை உயர்வு இல்லை.",
+    },
+    {
+      title: "சரிபார்க்கப்பட்டது",
+      body: "ஒவ்வொரு outlet-உம் முறையாக set up செய்யப்பட்டுச் சரிபார்க்கப்பட்ட பின்பே அடுத்தது தொடங்கும்.",
+    },
+    {
+      title: "சுமை குறையும்",
+      body: "ஏழு நாட்களுக்குள் onboarding. முதல் சுழற்சியிலேயே வித்தியாசம் தெரியும்.",
+    },
+  ],
+};

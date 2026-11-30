@@ -1,6 +1,28 @@
-import { extras as english } from "../en/extras";
 import type { extras as EN } from "../en/extras";
 
-/* NOT YET TRANSLATED: this file reads the English words until a translator replaces it
-   (see LANGUAGES.md, step 4). `npm run lang:check` lists every file still in this state. */
-export const extras: typeof EN = english;
+export const extras: typeof EN = {
+  sectionAria: "आणखी सेवा",
+  eyebrow: "आणखी सेवा?",
+  heading: "या नऊ व्यतिरिक्त, आम्ही हेही सांभाळतो:",
+  /* "cover" is deliberately कवच here, so the echo of the name Dealer's कवच stays. */
+  intro:
+    "subscription आपल्या outlet नुसार ठरते, त्यामुळे dealership जशी वाढेल, तसे कवचही वाढू शकते.",
+  items: {
+    payments: {
+      title: "डिजिटल भरण्यांचा ताळमेळ",
+      note: "UPI, card आणि wallet च्या पावत्या, रोज ताळमेळ",
+    },
+    safety: {
+      title: "सुरक्षेसाठी तातडीची मदत",
+      note: "घटना घडताच ती हाताळली जाते",
+    },
+    accounts: {
+      title: "हिशोबात मदत",
+      note: "statement आणि छोटे पाठपुरावे, आमच्यावर सोडा",
+    },
+    cyber: {
+      title: "सायबर सुरक्षा",
+      note: "आपल्या dealership चा डेटा आणि login सुरक्षित",
+    },
+  },
+};

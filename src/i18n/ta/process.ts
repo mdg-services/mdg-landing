@@ -1,6 +1,27 @@
-import { process as english } from "../en/process";
 import type { process as EN } from "../en/process";
 
-/* NOT YET TRANSLATED: this file reads the English words until a translator replaces it
-   (see LANGUAGES.md, step 4). `npm run lang:check` lists every file still in this state. */
-export const process: typeof EN = english;
+export const process: typeof EN = {
+  eyebrow: "எப்படிச் செயல்படுகிறது",
+  /* The two keys are joined by a literal space in the JSX, so neither carries one. */
+  headingLead: "முதல் அழைப்பிலிருந்து முதல் குறையற்ற சுழற்சி வரை,",
+  headingAccent: "இரண்டு வாரங்களுக்குள்.",
+  intro:
+    "மூன்று படிகள், புரியாத சொற்கள் இல்லை. எது உள்ளே, எது வெளியே என்பதை நீங்களே முடிவு செய்கிறீர்கள்; நாங்கள் தொடங்கும் முன்பே விலை எழுத்து மூலம் உறுதி செய்யப்படுகிறது.",
+  steps: {
+    call: {
+      when: "நாள் 1",
+      title: "ஒரு அழைப்பு, எளிய பேச்சு",
+      body: "உங்கள் பங்க்கைப் பற்றி phone அழைப்பில் இந்தியிலோ ஆங்கிலத்திலோ சொல்லுங்கள். படிவம் இல்லை, புரியாத சொற்கள் இல்லை.",
+    },
+    pick: {
+      when: "நாள் 2 முதல் 3 வரை",
+      title: "தேவையானதை நீங்கள் தேர்ந்தெடுக்கிறீர்கள்",
+      body: "உங்கள் dealership-க்குப் பொருந்தும் module-களை இயக்குங்கள். எது உள்ளே என்பதை நீங்களே முடிவு செய்கிறீர்கள். விலை எழுத்து மூலம் உறுதி செய்யப்படுகிறது.",
+    },
+    live: {
+      when: "நாள் 4 முதல் 7 வரை",
+      title: "அதே வாரத்தில் செயல்பாட்டுக்கு",
+      body: "ஏழு நாட்களுக்குள் onboarding. உங்கள் outlet அதே வாரத்தில் app-இல் இயங்கத் தொடங்கிவிடும்.",
+    },
+  },
+};

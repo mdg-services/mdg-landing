@@ -1,6 +1,34 @@
-import { membership as english } from "../en/membership";
 import type { membership as EN } from "../en/membership";
 
-/* NOT YET TRANSLATED: this file reads the English words until a translator replaces it
-   (see LANGUAGES.md, step 4). `npm run lang:check` lists every file still in this state. */
-export const membership: typeof EN = english;
+export const membership: typeof EN = {
+  badge: "Subscription-കൾ തുറന്നിട്ടുണ്ട് · പുതിയ dealer-മാർക്ക് സ്വാഗതം",
+
+  headingLead: "pump-ന് വേണ്ടതിന്",
+  headingAccent: "മാത്രം പണം അടച്ചാൽ മതി.",
+
+  intro:
+    "നിങ്ങൾ പ്രവർത്തിപ്പിക്കുന്ന module-കൾക്ക് അനുസരിച്ചുള്ള ഒരു പ്രതിമാസ subscription; തുടങ്ങുന്നതിന് മുമ്പ് വില രേഖാമൂലം തീരുമാനിക്കും.",
+
+  ctaPrimary: "തുടങ്ങുക",
+  ctaSecondary: "സംസാരിക്കാൻ വിളിക്കുക",
+  pricesLink: "വിലയും പണം അടയ്ക്കേണ്ട വിധവും കാണുക",
+
+  promises: [
+    {
+      title: "module രീതി",
+      body: "pump-ന് വേണ്ട module-കൾ നിങ്ങൾ പ്രവർത്തിപ്പിക്കുന്നു. pump ശരിക്കും ഉപയോഗിക്കുന്നവയാണ് subscription ഉൾക്കൊള്ളുന്നത്.",
+    },
+    {
+      title: "രേഖാമൂലം",
+      body: "തുടങ്ങുന്നതിന് മുമ്പ് വില എഴുതി തീരുമാനിക്കും. അപ്രതീക്ഷിത fee ഇല്ല, വർഷത്തിനിടയിൽ വില കൂട്ടുന്നുമില്ല.",
+    },
+    {
+      title: "പരിശോധിച്ചത്",
+      body: "ഓരോ outlet-ഉം ശരിയായി ഒരുക്കി പരിശോധിച്ച ശേഷമേ അടുത്തത് തുടങ്ങൂ.",
+    },
+    {
+      title: "ഭാരം കുറയും",
+      body: "ഏഴ് ദിവസത്തിനുള്ളിൽ onboarding. ആദ്യ ചക്രത്തിൽ തന്നെ വ്യത്യാസം അറിയാം.",
+    },
+  ],
+};

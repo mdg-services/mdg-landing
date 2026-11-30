@@ -1,6 +1,6 @@
-import { marquee as english } from "../en/marquee";
 import type { marquee as EN } from "../en/marquee";
 
-/* NOT YET TRANSLATED: this file reads the English words until a translator replaces it
-   (see LANGUAGES.md, step 4). `npm run lang:check` lists every file still in this state. */
-export const marquee: typeof EN = english;
+export const marquee: typeof EN = {
+  sectionAria: "وہ portal اور رجسٹر جو app کے دائرے میں آتے ہیں",
+  label: "app میں شامل",
+};

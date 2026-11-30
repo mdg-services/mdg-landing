@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { getT } from "../i18n/server";
 import { DOC_KEY } from "../i18n/doc";
 import { docFacts, fill } from "../lib/docText";
-import { LANGS, LANGUAGES, pathFor, type CompanyRoute, type Lang, type SiteRoute } from "../i18n/lang";
+import { LANGUAGES, pathFor, type CompanyRoute, type Lang, type SiteRoute } from "../i18n/lang";
+import { INDEXED_LANGS, isIndexed } from "../i18n/languages";
 
 export const SITE = "https://mdgservices.in";
 export const OG_IMAGE = { url: "/og.png", width: 2400, height: 1260, alt: "MDG Services · Dealer's कवच" };
@@ -71,12 +72,19 @@ export function siteMetadata(lang: Lang, route: SiteRoute): Metadata {
     title: { absolute: title },
     description,
     authors: [{ name: "VRUOOM PRIVATE LIMITED" }],
+    // A language that is open to readers but still "noindex" (src/i18n/languages.ts `status`) tells search engines to
+    // stay away, and every other page's hreflang leaves it out, so the two sides always agree.
+    ...(isIndexed(lang) ? {} : { robots: { index: false, follow: true } }),
     alternates: {
       canonical,
-      languages: {
-        ...Object.fromEntries(LANGS.map((l) => [l, pathFor(l, page)])),
-        "x-default": pathFor("en", page),
-      },
+      ...(isIndexed(lang)
+        ? {
+            languages: {
+              ...Object.fromEntries(INDEXED_LANGS.map((l) => [l, pathFor(l, page)])),
+              "x-default": pathFor("en", page),
+            },
+          }
+        : {}),
     },
     openGraph: {
       type: "website",
@@ -85,7 +93,7 @@ export function siteMetadata(lang: Lang, route: SiteRoute): Metadata {
       description: ogDescription,
       url: canonical,
       locale: LANGUAGES[lang].ogLocale,
-      alternateLocale: LANGS.filter((l) => l !== lang).map((l) => LANGUAGES[l].ogLocale),
+      alternateLocale: INDEXED_LANGS.filter((l) => l !== lang).map((l) => LANGUAGES[l].ogLocale),
       images: [image],
     },
     twitter: {

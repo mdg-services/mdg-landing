@@ -1,6 +1,40 @@
-import { faq as english } from "../en/faq";
 import type { faq as EN } from "../en/faq";
 
-/* NOT YET TRANSLATED: this file reads the English words until a translator replaces it
-   (see LANGUAGES.md, step 4). `npm run lang:check` lists every file still in this state. */
-export const faq: typeof EN = english;
+export const faq: typeof EN = {
+  sectionAria: "ਆਮ ਸਵਾਲ",
+  eyebrow: "ਸਾਫ਼ ਜਵਾਬ",
+  headingLead: "ਕੁਝ ਸਵਾਲ,",
+  headingAccent: "ਸਾਫ਼-ਸਾਫ਼ ਜਵਾਬ।",
+  intro:
+    "ਤੁਹਾਡਾ ਸਵਾਲ ਨਹੀਂ ਮਿਲਿਆ? ਉੱਪਰ ਦਿੱਤੇ number 'ਤੇ call ਕਰੋ ਜਾਂ ਸਾਨੂੰ ਲਿਖੋ। ਅਸੀਂ ਸਾਦੀ ਹਿੰਦੀ ਜਾਂ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਜਵਾਬ ਦਿੰਦੇ ਹਾਂ, ਬਣਿਆ-ਬਣਾਇਆ ਜਵਾਬ ਨਹੀਂ।",
+  items: [
+    {
+      q: "ਕਿਹੜੀਆਂ OMC dealerships ਨਾਲ ਤੁਹਾਡਾ ਕੰਮ ਚੱਲਦਾ ਹੈ?",
+      a: "ਤਿੰਨੋਂ ਵੱਡੀਆਂ ਕੰਪਨੀਆਂ, IndianOil, BPCL ਅਤੇ HPCL, ਅਤੇ ਨਾਲ ਹੀ cooperative-grade outlets। ਇੱਕ ਹੀ pump ਵਾਲੀਆਂ dealerships ਅਤੇ ਕਈ outlets ਚਲਾਉਣ ਵਾਲੇ, ਦੋਵਾਂ ਦਾ ਸਵਾਗਤ ਹੈ।",
+    },
+    {
+      q: "ਕੀ ਮੈਨੂੰ ਸਭ ਕੁਝ ਇੱਕੋ ਵਾਰ ਬਦਲਣਾ ਪਵੇਗਾ?",
+      a: "ਨਹੀਂ। ਜ਼ਿਆਦਾਤਰ dealers ਪਹਿਲਾਂ ਇੱਕ ਜਾਂ ਦੋ modules ਚਾਲੂ ਕਰਦੇ ਹਨ, ਫਿਰ ਚੱਕਰ ਬੈਠ ਜਾਣ 'ਤੇ ਹੋਰ ਜੋੜਦੇ ਹਨ। onboarding ਦੌਰਾਨ ਇਹ ਤੁਹਾਡੇ ਮੌਜੂਦਾ ਤਰੀਕੇ ਦੇ ਨਾਲ-ਨਾਲ ਚੱਲਦਾ ਹੈ।",
+    },
+    {
+      q: "ਸ਼ੁਰੂ ਕਿੰਨੀ ਛੇਤੀ ਹੋ ਸਕਦਾ ਹੈ?",
+      a: "ਕੀਮਤ ਤੈਅ ਹੋਣ ਤੋਂ ਸੱਤ ਦਿਨਾਂ ਦੇ ਅੰਦਰ onboarding ਪੂਰੀ ਹੋ ਜਾਂਦੀ ਹੈ। ਪਹਿਲਾ inspection ਅਤੇ filing ਦਾ ਚੱਕਰ ਆਮ ਤੌਰ 'ਤੇ ਦੋ ਹਫ਼ਤਿਆਂ ਦੇ ਅੰਦਰ ਨਿੱਬੜ ਜਾਂਦਾ ਹੈ।",
+    },
+    {
+      q: "ਜੇ ਰਾਤ ਨੂੰ ਕੁਝ ਖ਼ਰਾਬ ਹੋ ਜਾਵੇ ਤਾਂ ਕੀ ਹੁੰਦਾ ਹੈ?",
+      a: "ਸਾਡੀ line ਸਵੇਰੇ 9 ਤੋਂ ਰਾਤ 9 ਵਜੇ ਤੱਕ, ਹਫ਼ਤੇ ਦੇ ਸੱਤ ਦਿਨ, ਐਤਵਾਰ ਸਮੇਤ, ਖੁੱਲ੍ਹੀ ਰਹਿੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਘੰਟਿਆਂ ਤੋਂ ਬਾਹਰ ਮਾਮਲਾ desk ਦੀ ਉਡੀਕ ਕਰਦਾ ਹੈ ਅਤੇ ਅਗਲੀ ਸਵੇਰ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਚੁੱਕਿਆ ਜਾਂਦਾ ਹੈ।",
+    },
+    {
+      q: "ਕੀਮਤ ਕਿਵੇਂ ਤੈਅ ਹੁੰਦੀ ਹੈ?",
+      a: "ਤੁਹਾਡਾ subscription ਚਾਲੂ ਕੀਤੇ ਗਏ modules ਅਤੇ outlet ਦੇ ਆਕਾਰ 'ਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ। ਇਹ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਲਿਖਤੀ ਤੌਰ 'ਤੇ ਤੈਅ ਹੋ ਜਾਂਦਾ ਹੈ ਅਤੇ ਸਮਝੌਤੇ ਦੌਰਾਨ ਵਧਦਾ ਨਹੀਂ।",
+    },
+    {
+      q: "ਕੀ NDA 'ਤੇ ਦਸਤਖ਼ਤ ਕੀਤੇ ਜਾਂਦੇ ਹਨ?",
+      a: "ਹਾਂ, ਤੁਹਾਡੇ ਕੋਈ ਵੀ ਦਸਤਾਵੇਜ਼ ਵੇਖਣ ਤੋਂ ਪਹਿਲਾਂ। ਜੇ ਤੁਹਾਡੀ dealership ਦੇ ਗੁਪਤ ਰੱਖਣ ਦੇ ਆਪਣੇ ਨਿਯਮ ਹੋਣ, ਤਾਂ ਅਸੀਂ ਉਨ੍ਹਾਂ ਦੇ ਤਹਿਤ ਵੀ ਕੰਮ ਕਰ ਸਕਦੇ ਹਾਂ।",
+    },
+    {
+      q: "ਕੀ transporters ਨੂੰ ਉਧਾਰ ਤੇਲ ਵੇਚਣ ਲਈ ਤੁਹਾਡੇ ਕੋਲ ਕੁਝ ਹੈ?",
+      a: "ਹਾਂ। Khata Kavach ਤੁਹਾਡੇ pump ਅਤੇ ਉਸ ਦੇ transporters ਵਿਚਕਾਰ ਕੱਚੀ ਪਰਚੀ ਦੀ ਥਾਂ ਲੈਂਦਾ ਹੈ। ਹਰ fill ਇੱਕ line ਹੁੰਦੀ ਹੈ, ਜੋ ਦੋਵੇਂ ਪਾਸੇ ਵੇਖਦੇ ਹਨ, ਚਾਹੋ ਤਾਂ photo ਸਮੇਤ, ਅਤੇ number ਵਾਲੇ bills ਬਣਾਏ ਜਾ ਸਕਦੇ ਹਨ। ਇਸ ਦਾ ਪੰਨਾ ਵੇਖੋ।",
+    },
+  ],
+};

@@ -43,6 +43,15 @@ export interface Language {
    * To look at staged languages on a local build, set NEXT_PUBLIC_MDG_LANGS=all.
    */
   status: "staged" | "noindex" | "live";
+  /**
+   * Whether the build writes every guide page of this language as a file. English, Hindi and
+   * Odia do. A language with hundreds of pages of its own does not: Hindi's 340 pages are 94 MB of
+   * build output (about 280 kB a page in an Indian script), so nine more would add about 850 MB to
+   * every deployment. Those pages are made on the first visit and kept for an hour (Next's
+   * incremental rendering), exactly as a Hindi page refreshes today. The language's own site
+   * pages (home, register, about, …) are always built. `MDG_PRERENDER_ALL=1` builds everything.
+   */
+  prerenderGuides: boolean;
   /** IETF tag for `inLanguage` and the like. */
   bcp47: string;
   /** Open Graph locale. */
@@ -79,6 +88,7 @@ export const LANGUAGES = {
     languageWord: "Language",
     dir: "ltr",
     status: "live",
+    prerenderGuides: true,
     bcp47: "en-IN",
     ogLocale: "en_IN",
     accept: ["en"],
@@ -99,6 +109,7 @@ export const LANGUAGES = {
     languageWord: "भाषा",
     dir: "ltr",
     status: "live",
+    prerenderGuides: true,
     bcp47: "hi-IN",
     ogLocale: "hi_IN",
     accept: ["hi"],
@@ -119,6 +130,7 @@ export const LANGUAGES = {
     languageWord: "ভাষা",
     dir: "ltr",
     status: "staged",
+    prerenderGuides: false,
     bcp47: "bn-IN",
     ogLocale: "bn_IN",
     accept: ["bn"],
@@ -139,6 +151,7 @@ export const LANGUAGES = {
     languageWord: "भाषा",
     dir: "ltr",
     status: "staged",
+    prerenderGuides: false,
     bcp47: "mr-IN",
     ogLocale: "mr_IN",
     accept: ["mr"],
@@ -159,6 +172,7 @@ export const LANGUAGES = {
     languageWord: "భాష",
     dir: "ltr",
     status: "staged",
+    prerenderGuides: false,
     bcp47: "te-IN",
     ogLocale: "te_IN",
     accept: ["te"],
@@ -179,6 +193,7 @@ export const LANGUAGES = {
     languageWord: "மொழி",
     dir: "ltr",
     status: "staged",
+    prerenderGuides: false,
     bcp47: "ta-IN",
     ogLocale: "ta_IN",
     accept: ["ta"],
@@ -199,6 +214,7 @@ export const LANGUAGES = {
     languageWord: "ભાષા",
     dir: "ltr",
     status: "staged",
+    prerenderGuides: false,
     bcp47: "gu-IN",
     ogLocale: "gu_IN",
     accept: ["gu"],
@@ -219,6 +235,7 @@ export const LANGUAGES = {
     languageWord: "زبان",
     dir: "rtl",
     status: "staged",
+    prerenderGuides: false,
     bcp47: "ur-IN",
     ogLocale: "ur_IN",
     accept: ["ur"],
@@ -239,6 +256,7 @@ export const LANGUAGES = {
     languageWord: "ಭಾಷೆ",
     dir: "ltr",
     status: "staged",
+    prerenderGuides: false,
     bcp47: "kn-IN",
     ogLocale: "kn_IN",
     accept: ["kn"],
@@ -259,6 +277,7 @@ export const LANGUAGES = {
     languageWord: "ଭାଷା",
     dir: "ltr",
     status: "live",
+    prerenderGuides: true,
     bcp47: "or-IN",
     ogLocale: "or_IN",
     // "ory" is the code some phones send for Odia (Oriya, macrolanguage "or")
@@ -280,6 +299,7 @@ export const LANGUAGES = {
     languageWord: "ഭാഷ",
     dir: "ltr",
     status: "staged",
+    prerenderGuides: false,
     bcp47: "ml-IN",
     ogLocale: "ml_IN",
     accept: ["ml"],
@@ -300,6 +320,7 @@ export const LANGUAGES = {
     languageWord: "ਭਾਸ਼ਾ",
     dir: "ltr",
     status: "staged",
+    prerenderGuides: false,
     bcp47: "pa-IN",
     ogLocale: "pa_IN",
     accept: ["pa"],

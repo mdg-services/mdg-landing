@@ -21,7 +21,7 @@
  * Pure functions on strings; proxy.ts does the responding.
  */
 import { COMPANY_ROUTES, LANG_COOKIE, pathFor, type SiteRoute } from "../i18n/lang";
-import { DEFAULT_LANG, LANGS, LANGUAGES, isLang, langOfPath, prefixOf, type Lang } from "../i18n/languages";
+import { DEFAULT_LANG, LANGUAGES, REACHABLE_LANGS, isLang, isReachable, langOfPath, prefixOf, type Lang } from "../i18n/languages";
 
 const ROUTES = ["", "/register", "/grievance", "/grievances", "/khata-kavach", "/new-pump", "/new-pump/questions", ...COMPANY_ROUTES] as const;
 
@@ -35,10 +35,10 @@ export function siteRoute(pathname: string): { lang: Lang; route: SiteRoute } | 
 }
 
 /**
- * The first language the site can serve (one of src/i18n/languages.ts) in
+ * The first language the site can serve (one open to readers in src/i18n/languages.ts) in
  * Accept-Language, best q first: "hi-IN,hi;q=0.9,en;q=0.8" -> hi,
- * "or-IN,en;q=0.8" -> or, "mr-IN,hi;q=0.8" -> hi (a Marathi phone that lists
- * Hindi next gets Hindi, as the old device check gave it), "hi;q=0.3,en;q=0.9"
+ * "or-IN,en;q=0.8" -> or, "mr-IN,hi;q=0.8" -> mr once Marathi is open to readers
+ * and hi until then (a Marathi phone that lists Hindi next gets Hindi), "hi;q=0.3,en;q=0.9"
  * -> en. Anything else, or nothing, is null.
  */
 export function firstAcceptedLanguage(header: string | null): Lang | null {
@@ -54,7 +54,7 @@ export function firstAcceptedLanguage(header: string | null): Lang | null {
   });
   entries.sort((a, b) => b.q - a.q || a.order - b.order);
   for (const e of entries) {
-    const hit = LANGS.find((l) => (LANGUAGES[l].accept as readonly string[]).includes(e.lang));
+    const hit = REACHABLE_LANGS.find((l) => (LANGUAGES[l].accept as readonly string[]).includes(e.lang));
     if (hit) return hit;
   }
   return null;
@@ -62,7 +62,8 @@ export function firstAcceptedLanguage(header: string | null): Lang | null {
 
 function cookieLang(cookieHeader: string | null): Lang | null {
   const m = new RegExp(`(?:^|;\\s*)${LANG_COOKIE}=([a-z]+)(?:;|$)`).exec(cookieHeader || "");
-  return m && isLang(m[1]) ? m[1] : null;
+  // a cookie that names a language that is not open (a rollback, a stale cookie) is ignored, never followed to a 404
+  return m && isLang(m[1]) && isReachable(m[1]) ? m[1] : null;
 }
 
 export interface LangRedirect {
@@ -81,7 +82,7 @@ export function langRedirect(
   if (!here) return null;
 
   const asked = url.searchParams.get("lang");
-  if (isLang(asked)) {
+  if (isLang(asked) && isReachable(asked)) {
     const rest = new URLSearchParams(url.search);
     rest.delete("lang");
     const query = rest.toString();

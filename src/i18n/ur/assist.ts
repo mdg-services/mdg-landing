@@ -1,6 +1,229 @@
-import { assist as english } from "../en/assist";
 import type { assist as EN } from "../en/assist";
 
-/* NOT YET TRANSLATED: this file reads the English words until a translator replaces it
-   (see LANGUAGES.md, step 4). `npm run lang:check` lists every file still in this state. */
-export const assist: typeof EN = english;
+/* The assistant widget. It never offers the toll-free number while it is answering:
+   a dead end offers a callback first. `{n}`, `{mobile}`, `{time}`, `{max}` and `{ref}`
+   are filled in where they are used. */
+export const assist: typeof EN = {
+  launcher: {
+    aria: "MDG سے سوال پوچھیے",
+    close: "اسسٹنٹ بند کیجیے",
+    invite: "ہم سے کچھ بھی پوچھیے",
+  },
+
+  panel: {
+    title: "MDG سے پوچھیے",
+    subtitle: "لکھیے، بولیے، یا براہِ راست بات کیجیے۔",
+    close: "بند کیجیے",
+    langAria: "جواب کی زبان",
+    loading: "کھل رہا ہے",
+    greeting:
+      "مارکیٹنگ گائیڈ لائنز کے بارے میں، یا MDG Services کیا کرتی ہے اس کے بارے میں، مجھ سے کچھ بھی پوچھیے۔ جواب ہندی یا انگریزی میں دیا جاتا ہے۔",
+    hint: "نیچے لکھیے، مائیک دبا کر بولیے، یا اصل بات چیت کے لیے براہِ راست بات دبائیے۔",
+  },
+
+  chat: {
+    heard: "ہم نے جو سنا",
+    heardNote: "یہ وہ نہیں جو آپ نے کہا؟ اس کے بجائے نیچے لکھیے۔",
+    voicePlay: "بولا ہوا جواب چلائیے",
+    voicePause: "روکیے",
+    voiceSeek: "بولے ہوئے جواب میں آگے پیچھے جائیے",
+    voiceFailed: "بولا ہوا جواب نہیں چل سکا۔ اوپر لکھے الفاظ میں وہی بات ہے۔",
+    thinking: "سوچ رہے ہیں",
+    ready: "تیار",
+  },
+
+  composer: {
+    placeholder: "اپنا سوال لکھیے",
+    typedHint: "mdgservices کیا ہے؟",
+    aria: "آپ کا سوال",
+    sendAria: "سوال بھیجیے",
+    charsLeft: "{n} باقی",
+    tooLong: "براہِ کرم 600 حروف سے کم رکھیے۔",
+  },
+
+  voice: {
+    tap: "بولنے کے لیے دبائیے",
+    tapAria: "اپنا سوال بولنے کے لیے دبائیے",
+    preparing: "مائیک تیار ہو رہا ہے",
+    recording: "سن رہے ہیں۔ بھیجنے کے لیے دوبارہ دبائیے۔",
+    listening: "سن رہے ہیں…",
+    secondsLeft: "{n} سیکنڈ باقی",
+    stopAria: "روک کر بھیجیے",
+    tooShort: "یہ بہت مختصر تھا۔ مائیک دبائیے اور بولیے۔",
+    silent: "ہمیں کچھ سنائی نہیں دیا۔ مائیک دیکھ لیجیے اور دوبارہ کوشش کیجیے۔",
+  },
+
+  mic: {
+    deniedTitle: "براؤزر نے مائیک روک دیا",
+    deniedBody:
+      "آپ کے براؤزر نے اس صفحے کو مائیک استعمال کرنے نہیں دیا۔ براؤزر کی سائٹ سیٹنگز میں اس کی اجازت دے کر دوبارہ کوشش کیجیے، یا اپنا سوال یہیں لکھ دیجیے۔",
+    missingTitle: "مائیک نہیں ملا",
+    missingBody: "لگتا ہے اس ڈیوائس میں مائیک نہیں ہے۔ اس کے بجائے اپنا سوال یہیں لکھیے۔",
+    unsupportedTitle: "یہ براؤزر ریکارڈ نہیں کر سکتا",
+    unsupportedBody:
+      "یہ براؤزر کسی ویب پیج کو آواز ریکارڈ کرنے نہیں دیتا۔ اس کے بجائے اپنا سوال یہیں لکھیے۔",
+    busyTitle: "مائیک استعمال میں ہے",
+    busyBody:
+      "لگتا ہے کوئی اور app مائیک کو روکے ہوئے ہے۔ اسے بند کر کے دوبارہ کوشش کیجیے، یا اپنا سوال یہیں لکھ دیجیے۔",
+    typeInstead: "اس کے بجائے لکھیے",
+  },
+
+  call: {
+    start: "براہِ راست بات",
+    startAria: "اسسٹنٹ سے بول کر بات کیجیے",
+    recording: "ریکارڈنگ",
+
+    connecting: "جڑ رہا ہے…",
+    listening: "سن رہے ہیں…",
+    thinking: "سوچ رہے ہیں…",
+    speaking: "بول رہے ہیں",
+    ended: "کال ختم ہو گئی ہے",
+
+    justTalk: "بس بولیے۔ کوئی button دبائے رکھنے کی ضرورت نہیں۔",
+    elapsedAria: "اس کال کا وقت",
+
+    mute: "خاموش",
+    unmute: "آواز چالو",
+    muteAria: "مائیک بند کیجیے",
+    unmuteAria: "مائیک دوبارہ چالو کیجیے",
+    muted: "مائیک بند",
+
+    trouble: "آپ کی آواز سننے میں مشکل ہو رہی ہے؟ دبائے رکھ کر بولیے",
+    handsFree: "واپس ہینڈز فری پر",
+    talk: "دبائے رکھ کر بولیے",
+    talkAria: "اس button کو دبائے رکھ کر بولیے",
+    release: "بات پوری ہو جائے تو چھوڑ دیجیے",
+    remaining: "{time} باقی",
+    end: "کال ختم کیجیے",
+    endAria: "کال ختم کیجیے",
+
+    refusedUnauthorized:
+      "یہ بات چیت وقت پورا ہونے پر ختم ہو گئی۔ نئی بات چیت شروع کرنے کے لیے ونڈو بند کر کے دوبارہ کھولیے۔",
+    refusedBlocked:
+      "ہم وہ کال نہیں جوڑ سکے۔ اپنا نمبر چھوڑ دیجیے، ہماری ٹیم کا کوئی فرد آپ کو واپس فون کرے گا۔",
+    refusedCapacity: "ہماری سب لائنیں ابھی مصروف ہیں۔",
+    refusedCapacityBody:
+      "ایک وقت میں صرف چند کالیں چل سکتی ہیں۔ اپنا نمبر چھوڑ دیجیے، ہماری ٹیم کا کوئی فرد آپ کو واپس فون کرے گا۔",
+    refusedDisabled:
+      "براہِ راست کالیں ابھی بند ہیں۔ اپنا سوال یہیں لکھیے، یا واپس فون کے لیے اپنا نمبر چھوڑ دیجیے۔",
+    refusedGeneric:
+      "ہم کال نہیں جوڑ سکے۔ اپنا سوال یہیں لکھیے، یا اپنا نمبر چھوڑ دیجیے، ہماری ٹیم کا کوئی فرد آپ کو واپس فون کرے گا۔",
+    lost: "رابطہ ٹوٹ گیا۔ دوبارہ جوڑنے کی کوشش ہو رہی ہے۔",
+    lostForGood: "ہم رابطہ بحال نہیں کر سکے، اس لیے کال ختم ہو گئی ہے۔",
+
+    endedTitle: "کال ختم",
+    reasons: {
+      visitorLeft: "آپ نے کال ختم کر دی۔",
+      inactivity: "کچھ دیر تک کوئی آواز نہ آنے کی وجہ سے کال ختم ہو گئی۔",
+      maxDuration: "ایک کال کی وقت کی حد پوری ہو گئی۔",
+      maxTurns: "اس کال میں ہم نے بہت کچھ بات کر لی۔",
+      speechBudget: "ایک کال کی حد پوری ہو گئی۔",
+      abuse: "کال ختم کر دی گئی۔",
+      blocked: "کال ختم کر دی گئی۔",
+      error: "کچھ گڑبڑ ہو گئی اور کال رک گئی۔",
+      capacity: "یہ لائن کہیں اور درکار تھی۔",
+      shutdown: "ہمارا نظام دوبارہ شروع ہو رہا ہے۔",
+    },
+  },
+
+  lead: {
+    open: "واپس فون کے لیے کہیے",
+    openAria: "واپس فون کے لیے اپنا نمبر چھوڑ دیجیے",
+    title: "کیا ہم آپ کو واپس فون کریں؟",
+    intro: "اپنا نمبر چھوڑ دیجیے، ہماری ٹیم کا کوئی فرد ایک گھنٹے کے اندر واپس فون کرتا ہے، صبح 9 بجے سے رات 9 بجے تک۔",
+    name: "آپ کا نام",
+    namePlaceholder: "رمیش کمار",
+    place: "آپ کی جگہ",
+    placePlaceholder: "علی گڑھ",
+    mobile: "موبائل نمبر",
+    mobilePlaceholder: "9XXXXXXXXX",
+    mobileHint: "10 ہندسے، جو 6، 7، 8 یا 9 سے شروع ہوں۔",
+    mobileInvalid: "براہِ کرم 10 ہندسوں کا موبائل نمبر لکھیے جو 6، 7، 8 یا 9 سے شروع ہو۔",
+    nameRequired: "براہِ کرم اپنا نام لکھیے۔",
+    submit: "بھیجیے",
+    sending: "بھیجا جا رہا ہے",
+    cancel: "ابھی نہیں",
+    privacy: "ہم آپ کا نمبر کبھی کسی کو نہیں دیں گے۔",
+
+    confirmTitle: "کیا یہ نمبر ٹھیک ہے؟",
+    confirmBody: "ہم آپ کو {mobile} پر فون کریں گے۔",
+    confirmYes: "جی ہاں، اسی نمبر پر فون کیجیے",
+    confirmEdit: "نمبر بدلیے",
+
+    savedTitle: "مل گیا",
+    savedBody: "شکریہ۔ ہماری ٹیم کا کوئی فرد جلد آپ کو فون کرے گا۔",
+    savedBodyLead: "شکریہ۔ یہ محفوظ ہو گیا ہے۔",
+    failed: "ہم یہ بھیج نہیں سکے۔ براہِ کرم کچھ دیر بعد دوبارہ کوشش کیجیے۔",
+  },
+
+  /* A complaint about MDG itself, registered as a grievance. No time is promised for
+     the call: the team decides that, not this page. */
+  grievance: {
+    linkLead: "کیا ہمارے بارے میں کوئی شکایت ہے؟",
+    linkAction: "اسے درج کیجیے",
+    linkAria: "MDG Services کے بارے میں شکایت درج کیجیے",
+
+    offerTitle: "کیا اسے شکایت کے طور پر درج کریں؟",
+    offerBody: "ہماری ٹیم اسے دیکھے گی، اور آپ کو شکایت کا نمبر ملے گا۔",
+    offerAction: "شکایت درج کیجیے",
+
+    title: "شکایت درج کیجیے",
+    intro: "بتائیے کہ کیا گڑبڑ ہوئی۔ ہماری ٹیم کا کوئی فرد اسے دیکھے گا۔",
+    email: "Email (اختیاری)",
+    emailPlaceholder: "name@example.com",
+    emailHint: "صرف اس لیے کہ ہماری ٹیم آپ کو جواب لکھ سکے۔",
+    emailInvalid: "یہ email کا پتا ٹھیک نہیں لگتا۔ براہِ کرم دیکھ لیجیے، یا اسے خالی چھوڑ دیجیے۔",
+    category: "یہ کس بارے میں ہے",
+    categoryChoose: "کوئی ایک چنیے",
+    categoryRequired: "براہِ کرم بتائیے کہ یہ کس بارے میں ہے۔",
+    message: "کیا ہوا",
+    messagePlaceholder: "بتائیے کہ کیا گڑبڑ ہوئی اور کب۔",
+    messageCount: "{n} / {max}",
+    messageShort: "براہِ کرم تھوڑا اور لکھیے، کم از کم 10 حروف۔",
+    submit: "شکایت درج کیجیے",
+    sending: "بھیجا جا رہا ہے",
+    cancel: "ابھی نہیں",
+    privacy: "ہم آپ کی تفصیلات صرف اس کی جانچ کرنے اور آپ سے رابطہ کرنے کے لیے استعمال کرتے ہیں۔",
+
+    numberLabel: "آپ کی شکایت کا نمبر",
+    numbersLabel: "آپ کی شکایات کے نمبر",
+    filedNote: "اسے لکھ لیجیے۔ ہماری ٹیم اسے دیکھے گی۔",
+    filedFallback: "آپ کی شکایت کا نمبر {ref} ہے۔",
+
+    limit: "ہم ابھی آپ کی طرف سے ایک اور شکایت نہیں لے سکتے۔",
+    failed: "ہم ابھی یہ درج نہیں کر سکے۔",
+    websiteLead: "اسے ہماری ویب سائٹ پر بھی درج کیا جا سکتا ہے۔",
+    websiteLink: "شکایت کا صفحہ کھولیے",
+  },
+
+  fallback: {
+    title: "آئیے، اس پر کسی انسان کو لگاتے ہیں",
+    body: "اپنا نمبر چھوڑ دیجیے، اور کوئی عام طور پر ایک گھنٹے کے اندر واپس فون کرتا ہے۔",
+    callLead: "یا کسی سے بات کیجیے",
+    callAction: "ہمیں ابھی فون کیجیے",
+    hours: "صبح 9 بجے سے رات 9 بجے تک، ہر روز",
+    callAria: "اس صفحے سے MDG Services کو مفت فون کیجیے",
+  },
+
+  /* The quoted phrase is the app's own button, which is in English. */
+  appPromo: {
+    newPump: "Dealer Kavach app لیجیے اور “I want to open a petrol pump” چنیے۔ اس کا پورا جواب Kavach Shuruaat میں ملتا ہے۔",
+    dealer: "Dealer Kavach app لیجیے: اس میں آپ کے پمپ کے مطابق اس کا پورا جواب ملتا ہے۔",
+    appStoreAria: "App Store سے Dealer Kavach app لیجیے",
+    playAria: "Google Play سے Dealer Kavach app لیجیے",
+  },
+
+  errors: {
+    rateLimited: "ایک منٹ۔ یہ ہمارے لیے ذرا تیز ہو گیا۔ براہِ کرم چند سیکنڈ بعد دوبارہ کوشش کیجیے۔",
+    turnLimit: "ہم یہاں بہت کچھ بات کر چکے ہیں۔ کیا ہم کسی سے آپ کو فون کروا دیں؟",
+    disabled: "اسسٹنٹ ابھی آرام کر رہا ہے۔ اپنا نمبر چھوڑ دیجیے، ہم آپ کو واپس فون کریں گے۔",
+    blocked: "ہم یہاں اس کا جواب نہیں دے سکے۔ اپنا نمبر چھوڑ دیجیے، ہم آپ کو واپس فون کریں گے۔",
+    callCapacity: "ہماری سب لائنیں ابھی مصروف ہیں۔",
+    tooLarge: "وہ ریکارڈنگ بھیجنے کے لیے بہت لمبی تھی۔ براہِ کرم اسے ایک منٹ سے کم رکھیے۔",
+    conversationEnded: "وہ بات چیت ختم ہو چکی ہے۔ دوبارہ پوچھیے، ہم نئی شروع کریں گے۔",
+    network:
+      "ہم اپنے نظام تک نہیں پہنچ سکے۔ اپنا انٹرنیٹ دیکھ لیجیے اور دوبارہ کوشش کیجیے، یا اپنا نمبر چھوڑ دیجیے، ہم آپ کو واپس فون کریں گے۔",
+    generic:
+      "کچھ گڑبڑ ہو گئی۔ براہِ کرم دوبارہ کوشش کیجیے، یا اپنا نمبر چھوڑ دیجیے، ہم آپ کو واپس فون کریں گے۔",
+  },
+};

@@ -1,6 +1,10 @@
-import { guides as english } from "../en/guides";
 import type { guides as EN } from "../en/guides";
 
-/* NOT YET TRANSLATED: this file reads the English words until a translator replaces it
-   (see LANGUAGES.md, step 4). `npm run lang:check` lists every file still in this state. */
-export const guides: typeof EN = english;
+export const guides: typeof EN = {
+  sectionAria: "ڈیلروں کے لیے گائیڈ",
+  eyebrow: "ڈیلروں کے لیے گائیڈ",
+  title: "MDG 2024 کے قواعد، سیدھے لفظوں میں۔",
+  intro:
+    "Marketing Discipline Guidelines 2024 کی مفت گائیڈ: جرمانے، inspection، density، stock اور بہت کچھ، ہندی اور انگریزی میں۔",
+  all: "تمام گائیڈ دیکھیے",
+};

@@ -1,6 +1,186 @@
-import { newPumpQuestions as english } from "../en/newPumpQuestions";
 import type { newPumpQuestions as EN } from "../en/newPumpQuestions";
 
-/* NOT YET TRANSLATED: this file reads the English words until a translator replaces it
-   (see LANGUAGES.md, step 4). `npm run lang:check` lists every file still in this state. */
-export const newPumpQuestions: typeof EN = english;
+/* /gu/new-pump/questions: the questions people ask before opening a petrol pump. The English
+   file's rules hold here: every figure is the English figure, from a public source that the
+   answer names; no promise or hint of a dealership, a licence or an income. Plain, polite
+   Gujarati ("તમે"), the same for every reader. Terms follow GLOSSARY.md. */
+export const newPumpQuestions: typeof EN = {
+  meta: {
+    title: "petrol pump dealership ના સવાલ અને જવાબ",
+    description:
+      "કોણ અરજી કરી શકે, જમીન, ખર્ચ, licence અને dealer ની પસંદગી: petrol pump ખોલતાં પહેલાં લોકો જે સવાલો પૂછે છે, તેના જવાબ જાહેર સ્ત્રોતોમાંથી.",
+  },
+  crumb: "સવાલ",
+
+  hero: {
+    eyebrow: "petrol pump ખોલવો",
+    heading: "petrol pump ખોલતાં પહેલાં લોકો જે સવાલો પૂછે છે",
+    intro:
+      "જાહેર કાગળોમાંથી ટૂંકા જવાબ: તેલ કંપનીઓની dealer ની પસંદગી અંગેની brochure, Petroleum Rules, highway મંત્રાલયના નિયમો અને PPAC (petroleum મંત્રાલયની વિશ્લેષણ શાખા) નું commission નું કોષ્ટક. દરેક જવાબમાં તેનો સ્ત્રોત લખેલો છે, અને તેના guide પાના પર પૂરો જવાબ છે, હકીકતો કઈ તારીખે તપાસી હતી તે સાથે.",
+  },
+
+  groups: {
+    who: "કોણ અરજી કરી શકે",
+    land: "જમીન અને જગ્યા",
+    money: "પૈસા અને કાગળો",
+    licences: "licence અને મંજૂરીઓ",
+    selection: "પસંદગી અને તે પછી",
+  },
+  groupsShort: {
+    who: "કોણ",
+    land: "જમીન",
+    money: "પૈસા",
+    licences: "licence",
+    selection: "પસંદગી",
+  },
+
+  questions: {
+    "who-can-apply": {
+      q: "petrol pump dealership માટે કોણ અરજી કરી શકે?",
+      a: "તેલ કંપનીઓની જૂન 2023 ની selection brochure મુજબ, કોઈ વ્યક્તિ ભારતની નાગરિક અને રહેવાસી હોવી જોઈએ અને તેની પાસે માન્ય PAN હોવો જોઈએ. અરજદાર પાસે જમીન પણ હોવી જોઈએ (પોતાની માલિકીની, ઓછામાં ઓછા 19 વર્ષ 11 મહિનાના lease પર લીધેલી, અથવા તેના માટે નક્કી પ્રસ્તાવ), સિવાય કે SC/ST અરજદારો માટે જાહેર થયેલી જગ્યાઓ, જ્યાં જમીન વગર પણ અરજી થઈ શકે છે (Group 3). દરેક જાહેરાત તેની પોતાની જગ્યા માટેની શરતો ઉમેરે છે.",
+    },
+    "age-and-education": {
+      q: "ઉંમરની મર્યાદા શું છે અને કેટલું ભણતર જોઈએ?",
+      a: "અરજીની તારીખે 21 થી 60 વર્ષની ઉંમર, અને ઓછામાં ઓછું ધોરણ 10 પાસ. CC2 category માં અરજી કરતા સ્વાતંત્ર્ય સેનાનીઓને આ બંનેમાંથી છૂટ છે. સ્ત્રોત: જૂન 2023 ની selection brochure.",
+    },
+    "with-a-job": {
+      q: "નોકરી કરતી વ્યક્તિ petrol pump માટે અરજી કરી શકે?",
+      a: "પસંદ થયેલા dealer નોકરી કરી શકતા નથી, તેથી નોકરી કરતી વ્યક્તિએ letter of appointment પહેલાં રાજીનામું આપવું પડે છે. Indian Oil, Bharat Petroleum કે Hindustan Petroleum ના કર્મચારીનું કુટુંબ અરજી કરી શકતું નથી. સ્ત્રોત: જૂન 2023 ની selection brochure.",
+    },
+    "company-or-firm": {
+      q: "કંપની, ભાગીદારી પેઢી કે trust અરજી કરી શકે?",
+      a: "હા, અમુક સ્વરૂપમાં. ભાગીદારી પેઢી અરજી કરી શકે છે, અને દરેક ભાગીદારે વ્યક્તિ માટેની શરતો પૂરી કરવી પડે છે. નોંધાયેલી society, ધર્માદા trust અને કંપનીઓ ફક્ત Open category માં અરજી કરી શકે છે, અને તેમની નોંધણી ઓછામાં ઓછી 3 વર્ષ જૂની હોવી જોઈએ. હિન્દુ અવિભક્ત કુટુંબ અરજી કરી શકતું નથી. સ્ત્રોત: જૂન 2023 ની selection brochure.",
+    },
+    "reserved-categories": {
+      q: "કયા category અનામત છે: SC, ST, OBC, મહિલાઓ અને બીજા?",
+      a: "દરેક જાહેર થયેલી જગ્યા એક category માટે અનામત હોય છે. મોટા ભાગનાં રાજ્યોમાં 22.50% જગ્યાઓ SC/ST ને, 27% OBC ને અને 50.50% Open ને જાય છે, અને તેમની અંદર સંરક્ષણ અને સરકારી કર્મચારીઓ, દિવ્યાંગ અરજદારો અને બીજાઓના નાના ભાગ છે. કોષ્ટકમાં મહિલાઓ માટે અલગ category નથી. સ્ત્રોત: જૂન 2023 ની selection brochure.",
+    },
+    "ex-servicemen": {
+      q: "માજી સૈનિકો માટે અલગ રસ્તો છે?",
+      a: "અનામત હિસ્સો છે, અલગ ફાળવણી નથી. મોટા ભાગનાં રાજ્યોમાં 8% જગ્યાઓ Combined Category 1 (CC1) માં છે, જેમાં સંરક્ષણ દળના કર્મચારીઓ આવે છે. લાયક અરજદારોએ પણ તેલ કંપનીના draw કે બોલીમાંથી પસાર થવું પડે છે. સ્ત્રોત: જૂન 2023 ની selection brochure.",
+    },
+    "private-brand": {
+      q: "શું હું મારી પોતાની brand નો ખાનગી petrol pump ખોલી શકું?",
+      a: "પોતાની brand હેઠળ petrol અને diesel વેચવા માટે તેલના છૂટક વેપારી તરીકે સરકારની મંજૂરી જોઈએ. petroleum મંત્રાલયના 2019 ના નિયમોમાં ફક્ત છૂટક વેચાણની મંજૂરી માગતી સંસ્થા માટે ઓછામાં ઓછી ₹250 કરોડની ચોખ્ખી સંપત્તિ જરૂરી ગણી છે. કોઈ વ્યક્તિ માટે સામાન્ય રસ્તો આ મંજૂરી ધરાવતી તેલ કંપનીની dealership છે.",
+    },
+
+    "land-size": {
+      q: "petrol pump માટે કેટલી જમીન જોઈએ?",
+      a: "દરેક pump માટે એક જ માપ નથી: તેલ કંપનીની જાહેરાત દરેક જગ્યા માટે ઓછામાં ઓછી frontage, ક્ષેત્રફળ અને ઊંડાઈ જણાવે છે. National Highway પર highway મંત્રાલયનો ઓછામાં ઓછો plot સમતલ વિસ્તારના ગ્રામીણ પટ્ટામાં 35 m × 35 m, શહેરી પટ્ટામાં 30 m × 30 m અને ડુંગરાળ વિસ્તારમાં 20 m × 20 m છે. સ્ત્રોત: 26 જૂન 2020 ના MoRTH ના નિયમો.",
+    },
+    "without-land": {
+      q: "પોતાની જમીન વગર petrol pump મળી શકે?",
+      a: "ફક્ત SC/ST અરજદારો માટે જાહેર થયેલી જગ્યાઓ પર. ત્યાં જમીન ન આપતા અરજદાર (Group 3) ને 90 દિવસમાં જમીન આપવા કહેવામાં આવે છે, અને તે પણ ત્યારે જ, જ્યારે જમીન ધરાવતો કોઈ અરજદાર પસંદ ન થાય. બાકીની દરેક જગ્યા માટે એવી જમીન જોઈએ જેના તમે માલિક હો, જે તમે lease પર લીધી હોય, કે જેના માટે તમારી પાસે નક્કી પ્રસ્તાવ હોય. સ્ત્રોત: જૂન 2023 ની selection brochure.",
+    },
+    "land-groups": {
+      q: "અરજીમાં Group 1 અને Group 2 જમીન એટલે શું?",
+      a: "Group 1 એટલે જાહેર થયેલા વિસ્તારમાં તમારી માલિકીની કે લાંબા lease (ઓછામાં ઓછા 19 વર્ષ 11 મહિના, અથવા જાહેરાતમાં લખ્યા મુજબ) પરની જમીન; કુટુંબની માલિકીની જમીન પણ ગણાય છે, તેમના સંમતિ સોગંદનામા સાથે. Group 2 એટલે એવી જમીન ખરીદવાનો કે lease પર લેવાનો નક્કી પ્રસ્તાવ. draw કે બોલી પહેલાં Group 1 માટે થાય છે, અને Group 2 માટે ત્યારે જ, જ્યારે Group 1 માં કોઈ લાયક અરજદાર ન હોય.",
+    },
+    "agricultural-land": {
+      q: "ખેતીની જમીન પર petrol pump બની શકે?",
+      a: "જેવી છે તેવી નહીં. Hindustan Petroleum અને Bharat Petroleum ની જમીન અંગેની notice માં ખેતીની જમીનને પહેલાં બિનખેતી ઉપયોગમાં ફેરવવી પડે છે, માલિકના પોતાના ખર્ચે. ફેરફારના નિયમો અને ફી દરેક રાજ્ય નક્કી કરે છે, તેથી રાજ્યની મહેસૂલ ઑફિસે પૂછો.",
+    },
+    "land-lease": {
+      q: "જમીનના lease માં શું લખેલું હોવું જોઈએ, અને કેટલા વર્ષનો?",
+      a: "ઓછામાં ઓછા 19 વર્ષ 11 મહિના, અથવા જાહેરાતમાં લખ્યા મુજબનો સમય. જ્યાં outlet તેલ કંપની બનાવે છે, ત્યાં lease માં sub-lease કરવાની છૂટ હોવી જોઈએ. તેલ કંપની lease નો પોતાનો નમૂનો આપે છે; સહી કરતાં પહેલાં તેને કોઈ વકીલ પાસે વંચાવી લો. સ્ત્રોત: જૂન 2023 ની selection brochure.",
+    },
+    "highway-permission": {
+      q: "National Highway પરના pump માટે MoRTH કે NHAI ની મંજૂરી જોઈએ?",
+      a: "હા. National Highway પરના fuel station માટે તે પટ્ટાના highway વહીવટી તંત્ર (MoRTH કે NHAI ના અધિકારી) પાસેથી access ની મંજૂરી જોઈએ, જેની અરજી online થાય છે. આખરી મંજૂરી મળે ત્યાં સુધી station શરૂ કરવું નહીં. સ્ત્રોત: 26 જૂન 2020 ના MoRTH ના નિયમો.",
+    },
+    "offer-land": {
+      q: "શું હું petrol pump માટે મારી જમીન તેલ કંપનીને આપી શકું?",
+      a: "તેલ કંપનીઓ outlet માટે ખરીદવા કે lease પર લેવાની જમીન માટે પોતાની notice બહાર પાડે છે. Hindustan Petroleum કહે છે કે આ notice ફક્ત જમીન માટે છે, dealership માટે નથી. આપવામાં આવતી ખેતીની જમીન માલિકના ખર્ચે બિનખેતી ઉપયોગમાં ફેરવેલી હોવી જોઈએ.",
+    },
+
+    cost: {
+      q: "petrol pump ખોલવામાં કેટલો ખર્ચ થાય?",
+      a: "જૂન 2023 ની brochure માં કોઈ એક કુલ રકમ નથી: દરેક જાહેરાત તેની જગ્યા માટે અંદાજિત working capital અને બાંધકામ માટેના પૈસા જણાવે છે. નક્કી payment આ છે: ₹2,500 થી ₹10,000 સુધીની અરજી ફી અને ₹2 લાખ થી ₹5 લાખ સુધીની પાછી મળતી security deposit, અને અમુક પ્રકારની જગ્યા માટે નક્કી ફી કે ઓછામાં ઓછી બોલી.",
+    },
+    documents: {
+      q: "અરજી માટે કયા કાગળો જોઈએ?",
+      a: "નોંધણી અને અરજી માટે માન્ય PAN. કામચલાઉ પસંદગી પછી: notary થી પ્રમાણિત સોગંદનામું, ઉંમરનો પુરાવો, ધોરણ 10 પાસ કર્યાનો પુરાવો, જમીનના કાગળો અને જગ્યાનો નકશો, અને અનામત category માં અરજી કરી હોય તો category નું પ્રમાણપત્ર. સ્ત્રોત: જૂન 2023 ની selection brochure.",
+    },
+    "application-form": {
+      q: "અરજીનું form અને સોગંદનામું કેવી રીતે ભરવું?",
+      a: "તમે તેલ કંપનીઓના portal petrolpumpdealerchayan.in પર માન્ય PAN થી નોંધણી કરો, જાહેર થયેલી જગ્યા માટેનું form online ભરો અને ફી ત્યાં જ ભરો. એક જગ્યા માટે ફક્ત એક જ અરજી મોકલી શકાય છે. notary થી પ્રમાણિત સોગંદનામું, brochure ના standard નમૂનામાં, કામચલાઉ પસંદગી પછી આવે છે.",
+    },
+    "loan-or-subsidy": {
+      q: "petrol pump માટે સરકારી loan કે subsidy છે?",
+      a: "selection brochure એક યોજના જણાવે છે: SC/ST અરજદારો માટેની Corpus Fund જગ્યાઓ પર તેલ કંપની પોતાના ખર્ચે outlet બનાવે છે અને લગભગ 7 દિવસના વેચાણ જેટલી working capital loan તરીકે આપે છે. Bank loan બૅંકો નક્કી કરે છે; તમારી બૅંકને પૂછો, તે શું આપે છે.",
+    },
+    "dealer-commission": {
+      q: "dealer ની કમાણી કેવી રીતે થાય: dealer commission શું છે?",
+      a: "તેલ કંપની વેચાયેલા દર કિલોલીટર પર commission આપે છે: એક નક્કી રકમ અને કિંમતની નાની ટકાવારી. PPAC ના કોષ્ટકમાં 1 ડિસેમ્બર 2024 થી petrol પર ₹3,144.03 પ્રતિ KL ઉપરાંત 0.870%, અને diesel પર ₹2,332.51 પ્રતિ KL ઉપરાંત 0.266% છે. pump નો પોતાનો ખર્ચ તેમાંથી જ નીકળે છે, તેથી તે નફો નથી.",
+    },
+
+    "licences-and-nocs": {
+      q: "petrol pump માટે કયાં licence અને NOC જોઈએ?",
+      a: "District Authority નું No Objection Certificate (NOC), અને petrol-diesel રાખવા માટે PESO નું Form XIV નું licence (Petroleum Rules 2002, નિયમ 144). પ્રદૂષણ અંગેની સંમતિ, આગથી સલામતીની મંજૂરી અને તોલમાપ વિભાગની તપાસ તમારા રાજ્ય પર આધાર રાખે છે.",
+    },
+    "peso-licence": {
+      q: "PESO licence શું છે અને તેની અરજી કેવી રીતે થાય?",
+      a: "તે Petroleum Rules 2002 ના Form XIV નું licence છે, જે pump ની tank માં petrol અને diesel રાખવા માટે જોઈએ. પહેલાં નકશો મંજૂર થાય છે; બાંધકામ પછી અરજી National Single Window System અને PESO ની website દ્વારા online થાય છે, District Authority ના NOC સાથે.",
+    },
+    "cng-pump": {
+      q: "CNG pump ની dealership કેવી રીતે મળે?",
+      a: "CNG શહેરના gas network દ્વારા વેચાય છે, અને દરેક network ને તેના વિસ્તાર માટે regulator, PNGRB, મંજૂરી આપે છે. CNG station માટે Gas Cylinders Rules 2016 હેઠળ Form G નું PESO licence જોઈએ. તમારા વિસ્તાર માટે મંજૂરી મળેલી gas company dealer ની નિમણૂક કેવી રીતે કરે છે તે તેને પૂછો.",
+    },
+    "mini-pump": {
+      q: "શું ‘mini petrol pump’ માટે મંજૂરી છે?",
+      a: "તેલ કંપનીઓની જૂન 2023 ની selection brochure સામાન્ય અને ગ્રામીણ outlet જણાવે છે. ‘mini petrol pump’ ના કોઈ પણ પ્રસ્તાવને petrolpumpdealerchayan.in પરની જાહેરાતો સાથે સરખાવી જુઓ. તેલ કંપનીઓ કહે છે કે કોઈ agent ઉમેદવારો પાસે પૈસા માગી શકે નહીં.",
+    },
+
+    "reading-the-advertisement": {
+      q: "petrol pump dealership ની જાહેરાત કેવી રીતે વાંચવી?",
+      a: "દરેક જગ્યાની જાહેરાત છાપાંમાં આવે છે, અને વિગતો petrolpumpdealerchayan.in પર હોય છે: જગ્યા, જિલ્લો, રાજ્ય અને category. જાહેરાત જગ્યાનો પ્રકાર, જમીનનું ઓછામાં ઓછું માપ, તમારે ગોઠવવાના પૈસા, dealer ની પસંદગી કેવી રીતે થશે અને છેલ્લી તારીખ પણ જણાવે છે. સ્ત્રોત: જૂન 2023 ની selection brochure.",
+    },
+    "draw-or-bidding": {
+      q: "dealer ની પસંદગી કેવી રીતે થાય: draw થી કે બોલીથી?",
+      a: "તે જગ્યાના પ્રકાર પર આધાર રાખે છે. dealer ની માલિકીની અને Corpus Fund જગ્યાઓ computer થી draw દ્વારા નક્કી થાય છે; કંપનીની માલિકીની બીજી જગ્યાઓ બોલીથી નક્કી થાય છે, અને બોલી સરખી આવે તો draw થી નિર્ણય લેવાય છે. સ્ત્રોત: જૂન 2023 ની selection brochure.",
+    },
+    interview: {
+      q: "petrol pump dealership માટે interview હોય છે?",
+      a: "જૂન 2023 ની brochure કહે છે કે પસંદગી મુખ્યત્વે લાયક અરજદારોમાંથી draw કે બોલીથી થાય છે. પસંદગી પછી ચકાસણી થાય છે: જમીનનું મૂલ્યાંકન અને તમારા કાગળોની field verification (FVC), જેમાં તમારે મૂળ કાગળો બતાવવાના હોય છે.",
+    },
+    "draw-result": {
+      q: "draw નું પરિણામ ક્યાં જાહેર થાય છે?",
+      a: "દરેક જગ્યા માટે લાયક અરજદારોની યાદી petrolpumpdealerchayan.in પર મુકાય છે. draw અને બોલી ખોલવાનું કામ online થાય છે, બને ત્યાં સુધી District Collector કે District Magistrate ની ઑફિસમાં. draw પછી portal પર તે જગ્યાની સ્થિતિ “Results of draw declared” દેખાય છે, અને તેની “List Of Applicants” માં પસંદ થયેલા અરજદાર સામે “Selected” લખાય છે; પસંદ થયેલા અરજદારને SMS કે email થી પણ જણાવવામાં આવે છે. સંદેશા ફક્ત નોંધણી વખતે વાપરેલા મોબાઇલ નંબર અને email પર જ મોકલાય છે.",
+    },
+    "letter-of-intent": {
+      q: "Letter of Intent (LOI) શું છે?",
+      a: "તે એ પત્ર છે જે તેલ કંપની જમીન અને કાગળોની તપાસ પછી પસંદ થયેલા ઉમેદવારને આપે છે, અને પરિણામ પછી 30 દિવસ પૂરા થાય તે પહેલાં નહીં. અરજી સાચી જણાય અને પસંદગી અંગે કોઈ ફરિયાદ કે court case બાકી ન હોય, તો જ તે આપવામાં આવે છે. સ્ત્રોત: જૂન 2023 ની selection brochure.",
+    },
+    "after-the-loi": {
+      q: "LOI પછી pump ખૂલવાના દિવસ સુધી શું થાય છે?",
+      a: "LOI મેળવનાર Group 1 માટે 2 મહિનામાં અને Group 2 માટે 4 મહિનામાં જમીન ઉપલબ્ધ કરાવે છે. તેલ કંપની નકશા અને મંજૂરીઓ માટેની અરજીઓ તૈયાર કરે છે, અને pump બાંધવામાં આવે છે. pump ચાલુ કરતાં પહેલાં કંપની સહી કરેલા dealership કરાર સાથે letter of appointment આપે છે.",
+    },
+    "how-long": {
+      q: "અરજીથી pump ખૂલે ત્યાં સુધી કેટલો સમય લાગે?",
+      a: "brochure દરેક તબક્કા માટે મર્યાદા આપે છે, એક કુલ સમય નહીં: કાગળો upload કરવા માટે 10 દિવસ (અને reminder પછી વધુ 10 દિવસ), દરેક ચકાસણી માટે 10 દિવસની notice, અને LOI પરિણામ પછી 30 દિવસ પૂરા થાય તે પહેલાં નહીં. મંજૂરીઓ અને બાંધકામ તે પછી આવે છે, જેનો કોઈ નક્કી કુલ સમય નથી.",
+    },
+    "pay-an-agent": {
+      q: "dealership મેળવવા માટે agent ને પૈસા આપવા જોઈએ?",
+      a: "ના. તેલ કંપનીઓ કહે છે કે dealer ની પસંદગી માટે તેમણે કોઈ agency કે વ્યક્તિને નીમ્યા નથી, અને કોઈએ ઉમેદવારો પાસે પૈસા માગવા નહીં. ફી અને deposit ફક્ત petrolpumpdealerchayan.in પર ભરાય છે. જો કોઈ તમારી પાસે પૈસા માગે, તો તેલ કંપનીને કે પોલીસને જણાવો.",
+    },
+  },
+
+  readMore: "પૂરો જવાબ વાંચો",
+  inEnglish: "(અંગ્રેજીમાં)",
+
+  funnel: {
+    kicker: "Kavach Shuruaat · Dealer Kavach app માં",
+    topTitle: "તમારા પોતાના plot કે case વિશે સવાલ છે?",
+    topText: "Kavach Shuruaat માં પૂછો, હિન્દી કે અંગ્રેજીમાં, ગમે ત્યારે.",
+    endTitle: "તમારો સવાલ અહીં નથી?",
+    endText:
+      "Kavach Shuruaat માં પૂછો. તે સત્તાવાર નિયમ-પુસ્તકોમાંથી જવાબ આપે છે, હિન્દી કે અંગ્રેજીમાં, ગમે ત્યારે, {newPumpPrice} + GST દર મહિને. તે નિયમો સમજાવે છે; dealer કોણ બનશે તે તેલ કંપની નક્કી કરે છે.",
+    button: "તમારો સવાલ Kavach Shuruaat માં પૂછો",
+    about: "Kavach Shuruaat શું છે",
+    phoneLine: "computer પર છો? તમારા ફોન પર mdgservices.in/gu/new-pump ખોલો, અથવા ફોનના app store માં “Dealer Kavach” શોધો.",
+  },
+
+  disclaimer:
+    "આ પાનું જાહેર કાગળોમાંથી લીધેલી સામાન્ય માહિતી છે, કાયદાકીય, કરવેરા કે નાણાકીય સલાહ નથી. નિયમો, ફી અને માર્ગદર્શિકા બદલાય છે અને તેલ કંપની તથા રાજ્ય પ્રમાણે જુદાં હોય છે, તેથી કોઈ પગલું ભરતાં પહેલાં તેલ કંપની કે સંબંધિત authority પાસે તપાસી લો. અમે, MDG Services, Dealer Kavach app બનાવીએ છીએ, અને dealership કે licence વેચતા, ફાળવતા કે ગોઠવી આપતા નથી.",
+  disclaimerLink: "આ પાનાં વિશે અને અમે હકીકતો કેવી રીતે તપાસીએ છીએ",
+};

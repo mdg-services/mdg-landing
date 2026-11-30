@@ -1,6 +1,15 @@
-import { docs as english } from "../en/docs";
 import type { docs as EN } from "../en/docs";
 
-/* NOT YET TRANSLATED: this file reads the English words until a translator replaces it
-   (see LANGUAGES.md, step 4). `npm run lang:check` lists every file still in this state. */
-export const docs: typeof EN = english;
+/* The words every company page shares. The company name, the CIN and the address stay in
+   Latin script: that is how they are on the company's papers. */
+export const docs: typeof EN = {
+  backToHome: "Home-এ ফিরে যান",
+  updatedLabel: "শেষ update",
+  legalLine: "MDG Services, **{legalName}**-এর একটি brand · CIN {cin}",
+  onThisPage: "এই পেজে",
+  questions:
+    "এই পেজ নিয়ে কোনো প্রশ্ন? [{email}](mailto:{email}) ঠিকানায় লিখুন অথবা [{tollFree}]({tollFreeHref}) নম্বরে ফোন করুন, {hours}।",
+  /* The same notice the enrolment page puts on its agreement. */
+  bindingNotice: "এই বাংলা অনুবাদ শুধু আপনার সুবিধার জন্য। আইনত ইংরেজি লেখাটিই মান্য হবে।",
+  readEnglish: "ইংরেজি মূল পড়ুন",
+};

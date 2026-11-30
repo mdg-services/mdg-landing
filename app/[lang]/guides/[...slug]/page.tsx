@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
-import { GuideRoute, guideMetadata, releaseFor, guideParams } from "@/guides/route";
+import { GuideRoute, guideMetadata, releaseFor, langGuideParams } from "@/guides/route";
 import { MDG } from "@/guides/collections";
 import { routeLang, type LangProps } from "@/i18n/route";
-import { isLang } from "@/i18n/lang";
 
 /** The MDG guide pages below the front door. Refreshed hourly: the pages it links to are the ones live today. */
 export const revalidate = 3600;
@@ -14,8 +13,8 @@ export const revalidate = 3600;
 
 type Props = LangProps & { params: Promise<{ lang: string; slug: string[] }> };
 
-export async function generateStaticParams({ params }: { params: { lang: string } }) {
-  return isLang(params.lang) ? guideParams(MDG, params.lang, "guides") : [];
+export async function generateStaticParams() {
+  return langGuideParams(MDG, "guides");
 }
 
 export async function generateMetadata(props: Props): Promise<Metadata> {

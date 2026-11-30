@@ -5,10 +5,12 @@ import { TOLL_FREE } from "../lib/tollFree";
 import { getT } from "../i18n/server";
 import { DOC_KEY } from "../i18n/doc";
 import { docFacts, fill, newPumpPrice } from "../lib/docText";
-import { LANGS, LANGUAGES, homeHref, pathFor, type CompanyRoute, type Lang } from "../i18n/lang";
+import { LANGUAGES, homeHref, pathFor, type CompanyRoute, type Lang } from "../i18n/lang";
+import { INDEXED_LANGS } from "../i18n/languages";
+import { APP_LANGUAGES_TEXT, APP_LANGUAGE_TAGS, SUPPORT_DESK_LANGUAGES } from "./claims";
 
-/** The languages the website is written in, for structured data: ["en-IN", "hi-IN", "or-IN"]. */
-const IN_LANGUAGE = LANGS.map((l) => LANGUAGES[l].bcp47);
+/** The languages the website is written in and search engines are told about, for structured data: ["en-IN", "hi-IN", "or-IN", …] (what is live at the release; the apps and the help desk keep their own, shorter lists below). */
+const IN_LANGUAGE = INDEXED_LANGS.map((l) => LANGUAGES[l].bcp47);
 
 /**
  * The home page's structured data: the company, the site, and the questions
@@ -27,7 +29,7 @@ export function homeJsonLd(lang: Lang) {
         url: `${SITE}/`,
         logo: `${SITE}/logo-mark.png`,
         description:
-          "Apps for India's petrol pump dealers and the transporters who buy from them, in Hindi and English: Dealer's Kavach and Khata Kavach.",
+          `Apps for India's petrol pump dealers and the transporters who buy from them, in ${APP_LANGUAGES_TEXT}: Dealer's Kavach and Khata Kavach.`,
         brand: [
           { "@type": "Brand", name: "Dealer's Kavach", url: `${SITE}/` },
           { "@type": "Brand", name: "Khata Kavach", url: `${SITE}/khata-kavach` },
@@ -85,7 +87,7 @@ export function kkJsonLd(lang: Lang) {
         applicationCategory: "BusinessApplication",
         operatingSystem: "Web",
         // the app's own languages, not the website's
-        inLanguage: ["en-IN", "hi-IN"],
+        inLanguage: [...APP_LANGUAGE_TAGS],
         publisher: { "@id": `${SITE}/#org` },
         author: { "@id": `${SITE}/#org` },
       },
@@ -260,8 +262,8 @@ export function companyJsonLd(lang: Lang, route: CompanyRoute) {
                 contactType: "customer support",
                 email: BRAND.companyEmail,
                 telephone: TOLL_FREE.href.replace("tel:", ""),
-                // the languages the support desk answers in (not the website's: the pages are in Odia, the desk is not yet)
-                availableLanguage: ["English", "Hindi"],
+                // the languages the support desk answers in (src/seo/claims.ts): not the website's, which has more
+                availableLanguage: [...SUPPORT_DESK_LANGUAGES],
                 hoursAvailable: {
                   "@type": "OpeningHoursSpecification",
                   dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],

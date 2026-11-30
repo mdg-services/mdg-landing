@@ -1,6 +1,17 @@
-import { nav as english } from "../en/nav";
 import type { nav as EN } from "../en/nav";
 
-/* NOT YET TRANSLATED: this file reads the English words until a translator replaces it
-   (see LANGUAGES.md, step 4). `npm run lang:check` lists every file still in this state. */
-export const nav: typeof EN = english;
+export const nav: typeof EN = {
+  items: {
+    services: "app",
+    why: "ہم کیوں",
+    process: "کیسے چلتا ہے",
+    membership: "قیمت",
+  },
+  guides: "گائیڈ",
+  film: "فلم",
+  products: "ہمارے app",
+  productsAria: "ہمارے app",
+  dealerKavach: { name: "Dealer's Kavach", note: "کاغذی کام اور filing" },
+  khata: { name: "Khata Kavach", note: "ٹرانسپورٹروں کے لیے ادھار تیل" },
+  newPump: { name: "Kavach Shuruaat", note: "پیٹرول پمپ کھولنے والوں کے لیے" },
+};
