@@ -99,6 +99,8 @@ export interface Collection {
   /** pillars that are not topics: no topic card, no topic link (the front door, the tools) */
   notTopics: string[];
   videos: Record<string, { en: string; hi: string }>;
+  /** A further language's title for each explainer video card (copy files: `videos`); a language without one reads the Hindi title. */
+  videoTitles?: Partial<Record<Lang, Record<string, string>>>;
   releases: AnyRelease[];
   lastDay: number;
   dayOf: (now: Date) => number;

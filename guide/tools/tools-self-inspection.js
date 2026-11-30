@@ -1,6 +1,6 @@
 (function () {
   var hi = (document.documentElement.lang || "en").slice(0, 2) === "hi";
-  var T = hi ? {
+  var T = window.MDG_TOOL_T || (hi ? {
     y: "हाँ: ", n: "नहीं: ", u: "जवाब बाकी: ", of: " में से ",
     cl: {
       crit: "क्रिटिकल अनियमितता (MDG 8.2)",
@@ -22,7 +22,7 @@
     },
     pt: "Circular point ", fix: "Your No answers, most serious class first:",
     none: "No “No” answers yet.", cf: "Clear all your answers?"
-  };
+  });
   var KEY = "mdg-self-inspection-v1", ORDER = ["crit", "maj", "rec", "min", "open"];
   var rows = document.querySelectorAll("#si .ck"), st = {}, i;
   try { st = JSON.parse(window.localStorage.getItem(KEY)) || {}; } catch (e) { st = {}; }
@@ -41,7 +41,7 @@
       if (v === 0) {
         n++; k = r.getAttribute("data-k"); no.push([ORDER.indexOf(k), j]);
         a = r.getAttribute("data-n");
-        nt.textContent = (a ? T.pt + a + " · " : "") + "MDG " + r.getAttribute("data-c") + " · " + T.cl[k] + (r.getAttribute("data-m") ? (hi ? "। " : ". ") + r.getAttribute("data-m") : "");
+        nt.textContent = (a ? T.pt + a + " · " : "") + "MDG " + r.getAttribute("data-c") + " · " + T.cl[k] + (r.getAttribute("data-m") ? (T.stop || (hi ? "। " : ". ")) + r.getAttribute("data-m") : "");
         nt.style.display = "block";
       } else nt.style.display = "none";
     }

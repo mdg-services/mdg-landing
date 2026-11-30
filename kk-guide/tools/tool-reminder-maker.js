@@ -8,7 +8,7 @@
   // (https://wa.me/?text=..., no phone number). Everything happens in the reader's browser;
   // nothing is stored, and nothing is sent by us; the text reaches WhatsApp only when the reader taps the link and presses send there.
   var hi = (document.documentElement.lang || "en").slice(0, 2) === "hi";
-  var T = hi ? {
+  var T = window.MDG_TOOL_T || (hi ? {
     needAmt: "बाकी रकम रुपये में भरें, जैसे 48,500।",
     tooBig: "यह रकम बहुत बड़ी लग रही है। शून्य गिनकर फिर देखें।",
     badDue: "भरने की तारीख़ फिर चुनें। दिन-महीना-साल लिखें, जैसे 25-10-2026।",
@@ -30,7 +30,7 @@
     copied: "Copied. Now open WhatsApp and paste it into the transporter's chat.",
     copyFail: "Could not copy. Tap the message to select it and copy it yourself.",
     nothing: "Press \"Make the message\" first."
-  };
+  });
 
   var out = document.getElementById("rm-out");
   var msg = document.getElementById("rm-msg");

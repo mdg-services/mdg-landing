@@ -1,0 +1,97 @@
+# Marathi: review notes for the guide pages
+
+No native reader has checked this text. Every page below went through: writer, blind back-translation, meaning judge, deterministic checker (see docs/languages/CHARTER.md).
+
+## Held pages (0): not released, failed four rounds
+
+## Minor points the judge noted on released pages (89)
+
+- guide/hub: Glossary-mandated word, but "मोठी" can read as "big in size" without "अनियमितता" next to it in the table.
+- guide/hub: Hyphen use is inconsistent.
+- guide/hub: English points out the Hindi search phrase; translation drops the Hindi phrase (fine for Marathi) but "त्यांचा रोख" is slightly stiff.
+- guide/disclaimer: Feminine singular verb for a mixed list (नियम, आकडा, मुदत).
+- guide/disclaimer: Faithful to English, but the body has no such section (blind reader noticed). Inherited from the English.
+- guide/penalties: "मात्र ... च" makes it an explicit "only after"; the English says "once". Same practical meaning, slightly firmer.
+- guide/penalties: "शिडी" is a literal copy of the ladder metaphor; a dealer would not read it as a sequence of steps.
+- guide/penalties: Glossary term for a finding is "आढळलेली बाब"; "निष्कर्ष" means conclusion.
+- guide/penalties: "unit" and "dispensing unit" are Latin words not on the glossary Latin list (dispenser is).
+- guide/penalties: The idea of cost is softened to "what action". Acceptable for search.
+- guide/penalties: Suffix handling is inconsistent (hyphen in some places, none in others).
+- guide/inspection: Glossary says a suffix on a Latin word is joined with a hyphen (lab-ची, density-ची, report-साठी). Space used instead in many places.
+- guide/inspection: Glossary keeps "board" in Latin letters.
+- guide/inspection: "अर्ज" is the glossary word for an application; a form is not an application. "नमुना" for format is understandable but easily confused with sample.
+- guide/inspection: Glossary term is "आढळलेली बाब".
+- guide/inspection: Literal, slightly machine-sounding.
+- guide/inspection: Literal and heavy; meaning is kept.
+- guide/inspection: Meaning is fine (the blind back-translation said joint venture teams, a back-translation artefact). Could say industry-wide.
+- guide/inspection: Inconsistent hyphen use.
+- guide/density: 'वरच' adds 'only', which the English does not say.
+- guide/density: Repeated phrase, clumsy.
+- guide/density: Suffix hyphen rule for Latin words missing in several places.
+- guide/density-range: Glossary asks for a hyphen before a suffix on a Latin word; the page mixes "density-ची" and "density ची".
+- guide/density-range: Sanskritised, close to Hindi "विनिर्देश"; not what a pump owner says.
+- guide/density-range: "जोखणे" is old-fashioned.
+- guide/stock-variation: Hindi search phrase left in a Marathi page; Marathi readers search "म्हणजे काय".
+- guide/stock-variation: "ऋण फरक" is textbook maths, not trade speech; glossary term is stock-मधील तूट.
+- guide/stock-variation: Means "how much loss this causes"; the section is the penalty table.
+- guide/stock-variation: Glossary says पहिली / दुसरी / तिसरी वेळ; 1ली/2री is non-standard.
+- guide/stock-variation: Acceptable; "आकडा" is colloquial where "प्रमाण" fits better.
+- guide/tools-litres-to-kg: Loosely rendered as 'weight or volume'; fine in meaning but not a copy of the English; mildly vaguer.
+- guide/tools-litres-to-kg: Subject-less verb 'वापरतो' (masculine) clashes with 'साधन वापरते' used in the other places.
+- guide/tools-density-chart: Glossary keeps 'sample' in Latin (core list: 'सर्व sample', 'sample काढणे'); the page uses the Devanagari word instead.
+- guide/tools-density-chart: Literal; 'goes' sounds machine-made in Marathi.
+- guide/tools-density-chart: 'निर्णय तक्ता देतो' is a literal calque (the table 'gives the decision').
+- guide/tools-density-chart: Literal; 'ते' has no clear subject (MDG).
+- guide/density-petrol: "उन्हात" means "in the sun"; the cause is a warm sample, not sunshine.
+- guide/density-petrol: "field" is dropped; the office-holder is the field officer.
+- guide/density-petrol: Glossary asks for a hyphen before a suffix on a Latin word; the page mixes "density-ची" and "density ची".
+- guide/density-petrol: Two words for hot ("उष्ण", "गरम") on one page; "उष्ण दिवशी" is bookish.
+- guide/density-petrol: Awkward word order.
+- guide/density-diesel: "field" is dropped; the office-holder is the field officer.
+- guide/density-diesel: Glossary asks for a hyphen before a suffix on a Latin word; the page mixes "density-ची" and "density ची".
+- guide/density-diesel: Two words for hot ("उष्ण", "गरम") on one page; "उष्ण दिवशी" is bookish.
+- guide/density-diesel: Textbook words that no dealer says.
+- guide/density-diesel: Two "तर" clauses in a row.
+- guide/tools-density-check: Glossary keeps 'sample' in Latin (core list: 'सर्व sample', 'sample काढणे'); the page uses the Devanagari word instead.
+- guide/tools-density-check: Back-translation loses 'area'; 'क्षेत्रीय अधिकारी' is a little formal and 'field officer' is not clearly conveyed.
+- guide/tools-density-check: Reads as 'may get a relaxation per a notice' now, rather than 'a relaxation may follow future notices'; slightly firmer than the English.
+- guide/tools-density-check: 'कसोटी' is a bookish word for 'test'.
+- guide/tools-litres-kg-table: English says range; 'मर्यादा' reads as a legal limit, slightly stronger than 'range'.
+- guide/tools-litres-kg-table: Glossary says units stay as the English writes them (kg); table mixes 'किलो' headers with 'kg' in text.
+- guide/tools-litres-kg-table: Suffix-hyphen rule for Latin words not applied consistently (litre साठी vs density-वरील).
+- guide/mdg-summary: 'handling' dropped; 'घट' alone is vague about which loss is allowed.
+- guide/mdg-summary: 'मागील तपासणी' can read as past inspections; it is a look-back over earlier irregularities.
+- guide/mdg-summary: 'देय' means payable; unnatural for a notice.
+- guide/mdg-summary: Literal 'band'; machine-sounding.
+- guide/mdg-summary: Literal and odd.
+- guide/mdg-summary: Hyphen missing before suffix on Latin words.
+- pump-guide/hub: Doubled word 'हे हे' reads like a typo.
+- pump-guide/hub: Mixed structure (how to ... , nouns, noun) is slightly awkward.
+- pump-guide/hub: Glossary says a suffix on a Latin word is joined with a hyphen; the page writes it with a space.
+- pump-guide/disclaimer: "तथ्ये" is bookish; Maharashtra readers more often say "माहिती".
+- pump-guide/disclaimer: "अस्वीकरण" is a formal legal word; still understandable and matches the page it links to.
+- pump-guide/disclaimer: The task named dir "undefined" (a script bug); files were judged from pump-guide/content/{en,mr}/disclaimer.md and work/back/mr/pump-guide__disclaimer.md. Result file saved as pump-guide__disclaimer.json.
+- pump-guide/dealership: Clunky noun phrase.
+- pump-guide/dealership: Stilted word order.
+- pump-guide/dealership: 'ऑफर' is an English word outside the Latin list, written in Devanagari.
+- pump-guide/dealership: Glossary says a suffix on a Latin word is joined with a hyphen; the page writes it with a space.
+- pump-guide/money-commission: 'घट' is read as shrinkage; English says losses in general.
+- pump-guide/money-commission: 'credit note' is not on the Latin list, so it should be translated or the glossary extended.
+- pump-guide/money-commission: Loanword where 'कमिशन' is used elsewhere; slightly inconsistent.
+- pump-guide/money-commission: Glossary says a suffix on a Latin word is joined with a hyphen; the page writes it with a space.
+- kk-guide/hub: Clumsy, literal word order; "वगळता" dangles after the condition.
+- kk-guide/hub: Same link (@credit-who) is "कोणाला उधार द्यावी" on the credit page; gender of उधार differs across pages.
+- kk-guide/hub: "app store" is not a named store; "Google Play" style naming unclear and "वेबसाइट" mixed with Latin words; minor inconsistency.
+- kk-guide/disclaimer: "सूचना" means notice/instruction; "अस्वीकरण" is the word people use for a disclaimer.
+- kk-guide/disclaimer: Lower-case Latin "app store" is not on the glossary Latin list.
+- kk-guide/credit: A Hindi/Hinglish search phrase left in a Marathi page; Marathi readers do not search this way and glossary forbids Hindi words.
+- kk-guide/credit: Awkward, literal word order; verb comes after a long modifier.
+- kk-guide/credit: Inconsistent gender of उधार across the guide.
+- kk-guide/features: 'By default' is a setting the owner can change; 'सहसा' means 'usually' (frequency) and reads as a loose habit, not a setting. The blind back-translation still read it as a starting setting, so the loss is small.
+- kk-guide/features: 'लवकरच' (soon) adds a timing promise the English does not make.
+- kk-guide/features: 'browser' is not on the glossary's allowed-Latin list ('nothing else may be Latin'). Also 'Done' and 'PIN' are left Latin; PIN is not on the list.
+- kk-guide/features: 'रोख पैशांवर' is a literal, slightly awkward phrase.
+- kk-guide/features: Adds 'can' (permission) to a plain statement of fact.
+- kk-guide/features: 'ताफा' is bookish; a dealer would say 'गाड्यांचे मालक / फ्लीट मालक'.
+- kk-guide/features: amber rendered as yellow (back-translation says yellow). Harmless in practice but not exact.
+- kk-guide/features: The task paths used 'undefined/' as the directory. The real files are kk-guide/content/{en,mr}/features.md and work/back/mr/kk-guide__features.md; I judged those and the checker was run as 'mr kk-guide/features'.

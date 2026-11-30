@@ -1,0 +1,336 @@
+guide/hub | पेट्रोल पंप के नियम: Marketing Discipline Guidelines 2024 (MDG 2024) डीलर के लिए
+guide/official-pdf-and-updates | Marketing Discipline Guidelines 2024 (MDG 2024) PDF: कहाँ पढ़ें, संस्करण और अपडेट
+guide/glossary | Marketing Discipline Guidelines 2024 (MDG 2024) की शब्दावली: फुल फ़ॉर्म और मतलब
+guide/disclaimer | डिस्क्लेमर और ये गाइड हम कैसे लिखते हैं
+guide/mdg-2012-vs-2024 | Marketing Discipline Guidelines 2024 (MDG 2024) बनाम MDG 2012: डीलरों के लिए क्या बदला
+guide/penalties | Marketing Discipline Guidelines 2024 (MDG 2024) में पेनल्टी: हर अनियमितता पर क्या कार्रवाई
+guide/penalties-classes | MDG irregularities: मेरी चूक क्रिटिकल, मेजर या माइनर है?
+guide/penalties-repeat-and-unpaid | MDG 2024 में दोहराई गई अनियमितता: दूसरी या तीसरी बार की गिनती कैसे होती है
+guide/penalties-unpaid-fines | पेट्रोल पंप का जुर्माना 30 दिन में न भरा: MDG 2024 क्या कहता है
+guide/penalties-branded-fuel-overcharging | ओवरचार्जिंग और सामान्य ईंधन को ब्रांडेड बताकर बेचना: MDG पेनल्टी
+guide/inspection | पेट्रोल पंप इंस्पेक्शन: कौन जाँचता है, क्या देखता है, आगे क्या होता है
+guide/inspection-minimum-service-obligations | पेट्रोल पंप इंस्पेक्शन चेकलिस्ट: 20 न्यूनतम सेवा दायित्व
+guide/inspection-records-to-keep | पेट्रोल पंप के रिकॉर्ड: Marketing Discipline Guidelines 2024 (MDG 2024) में क्या रखें और कितने समय तक
+guide/inspection-show-cause-notice | पेट्रोल पंप शो कॉज़ नोटिस, Marketing Discipline Guidelines 2024 (MDG 2024): कितने दिन में क्या होता है
+guide/inspection-appeal | पेट्रोल पंप डीलरशिप टर्मिनेशन, Marketing Discipline Guidelines 2024 (MDG 2024): अपील
+guide/density | पेट्रोल पंप पर डेंसिटी: MDG 2024 में डीलर को क्या नापना है
+guide/density-range | पेट्रोल और डीज़ल की डेंसिटी रेंज: 720–775 और 810–845 kg/m³ (15°C, MDG 2024)
+guide/density-reference-10am | सुबह 10 AM तक डेंसिटी: रेफ़रेंस डेंसिटी का नियम
+guide/density-invoice-check | टैंकर की डेंसिटी इनवॉइस से कैसे मिलाएँ: कदम-दर-कदम जाँच
+guide/density-filter-paper | पेट्रोल का फ़िल्टर पेपर टेस्ट: MDG 2024 में डीलर को क्या करना है
+guide/density-register | पेट्रोल पंप का डेंसिटी रजिस्टर: MDG 2024 में क्या लिखना है
+guide/stock-variation | पेट्रोल पंप पर स्टॉक वेरिएशन की अनुमेय सीमा (MDG 2024)
+guide/stock-positive-negative | पेट्रोल पंप पर पॉज़िटिव बनाम नेगेटिव स्टॉक वेरिएशन
+guide/stock-daily-register | पेट्रोल पंप का डेली स्टॉक रजिस्टर: MDG 2024 में क्या ज़रूरी है
+guide/stock-shrinkage-tva | पेट्रोल पंप पर श्रिंकेज अलाउंस और TVA क्या है (MDG 2024)
+guide/quantity | पेट्रोल पंप पर मीटर, सील और कम डिलीवरी: MDG 2024 के नियम
+guide/quantity-5-litre-test | पेट्रोल पंप पर 5 लीटर टेस्ट: MDG 2024 में रोज़ नोज़ल चेक
+guide/quantity-seals | पेट्रोल पंप पर टोटलाइज़र सील और W&M सील: MDG 2024 के नियम
+guide/quantity-zero-before-delivery | पेट्रोल पंप पर चीटिंग कैसे चेक करें: ज़ीरो, फ़िल्टर पेपर, कंप्लेंट बुक
+guide/receiving-a-tanker | पेट्रोल पंप पर टैंकर डिकैंटेशन: MDG 2024 की चेकलिस्ट
+guide/tanker-short-dip-water | टैंकर में डिप कम या पानी: MDG 2024 के हिसाब से क्या करें
+guide/tanker-water-finding-paste | वॉटर फ़ाइंडिंग पेस्ट: पेट्रोल, डीज़ल और एथनॉल ब्लेंड
+guide/tanker-vts | टैंकर VTS और रूट डिविएशन: MDG में डीलर की ज़िम्मेदारी
+guide/sampling | पेट्रोल पंप पर 3-tier सैंपलिंग: कौन-सा सैंपल किसके पास
+guide/sampling-inspector-samples | पेट्रोल पंप पर इंस्पेक्टर के सैंपल: कौन, कब, कितने
+guide/sampling-retention | टैंकर रिटेंशन सैंपल: कैसे लें, लेबल लगाएँ और रखें
+guide/sampling-failed | पेट्रोल पंप पर ईंधन का सैंपल फ़ेल हो जाए तो आगे क्या होता है
+guide/sampling-adulteration | पेट्रोल पंप पर मिलावट (adulteration): मतलब, पेनल्टी, खर्च किसका
+guide/sampling-mobile-lab | पेट्रोल पंप पर मोबाइल लैब: क्या जाँचती है और आगे क्या होता है
+guide/customer-service | पेट्रोल पंप को ग्राहकों को क्या-क्या देना होता है: MDG 2024
+guide/service-toilet-rules | पेट्रोल पंप टॉयलेट के नियम और पेनल्टी: MDG 2024
+guide/service-display-boards | पेट्रोल पंप पर कौन-से बोर्ड ज़रूरी हैं: स्टॉक, डेंसिटी, रेट बोर्ड
+guide/service-first-aid-box | पेट्रोल पंप पर फ़र्स्ट एड बॉक्स: MDG 2024 का नियम और क्या रखें
+guide/service-complaint-book | पेट्रोल पंप की कंप्लेंट बुक और शिकायत कैसे करें (MDG 2024)
+guide/service-staff-wages-uniform | पेट्रोल पंप स्टाफ़: न्यूनतम वेतन, PMSBY, PMJJBY और यूनिफ़ॉर्म के नियम
+guide/automation | NANO और ऑटोमेटेड पेट्रोल पंप: MDG 2024 में डीलर के नियम
+guide/automation-manual-mode | पेट्रोल पंप पर ऑटोमेशन फ़ेल हो जाए तो क्या करें: मैनुअल मोड के नियम
+guide/oil-company-duties | MDG में तेल कंपनी की ज़िम्मेदारियाँ: डीलर क्या उम्मीद करे
+guide/company-breakdowns-leaks | पेट्रोल पंप में ब्रेकडाउन या लीक: कौन क्या ठीक करे
+guide/company-water-in-tank | पेट्रोल पंप के अंडरग्राउंड टैंक में पानी: क्या करें
+guide/sko-dealers | केरोसिन (SKO) डीलर के नियम: MDG 2024 की ज़िम्मेदारियाँ और पेनल्टी
+guide/tools-density-at-15 | पेट्रोल पंप डेंसिटी कैलकुलेटर: 15°C पर डेंसिटी (टेबल 53B)
+guide/tools-stock-variation | पेट्रोल पंप स्टॉक वेरिएशन कैलकुलेटर (MDG 2024)
+guide/tools-self-inspection | पेट्रोल पंप सेल्फ़-इंस्पेक्शन चेकलिस्ट (MDG 2024)
+guide/tools-litres-to-kg | 1 लीटर डीज़ल कितने किलो का होता है? लगभग 0.83 kg (पेट्रोल 0.75 kg): लीटर से किलो
+guide/tools-5-litre-test | 5 लीटर टेस्ट कैलकुलेटर: पेट्रोल पंप के नोज़ल का फ़र्क सीमा के भीतर है या नहीं
+guide/tools-dip-chart | पेट्रोल पंप टैंक का डिप चार्ट कैलकुलेटर: दो लाइनों के बीच के डिप से लीटर निकालें
+guide/tools-dealer-margin | पेट्रोल पंप डीलर मार्जिन कैलकुलेटर: महीने का मार्जिन और प्रति लीटर कमाई
+guide/tools-density-chart | डीज़ल और पेट्रोल की डेंसिटी तापमान के साथ: 15, 30, 35 और 40°C पर चार्ट
+guide/tools-registers | डेंसिटी रजिस्टर और डेली स्टॉक रजिस्टर का फ़ॉर्मेट: PDF और Excel
+guide/density-high-or-low | डीज़ल और पेट्रोल की डेंसिटी: ज़्यादा अच्छी या कम?
+guide/density-temperature | तापमान के साथ डेंसिटी क्यों बदलती है, और 15°C ही क्यों
+guide/density-e20 | E20 पेट्रोल की डेंसिटी कितनी होती है? 720–775 kg/m³ (15°C) और पंप पर क्या बदलता है
+guide/density-kit | पेट्रोल पंप पर हाइड्रोमीटर और डेंसिटी किट: क्या रखना ज़रूरी है
+guide/density-board | पेट्रोल पंप पर डेंसिटी क्या होती है? मतलब और सामान्य रेंज
+guide/service-customer-checks | पेट्रोल पंप पर डेंसिटी और मात्रा कैसे जाँचें: ग्राहक क्या माँग सकता है
+guide/mdg-every-oil-company | MDG 2024 और तेल कंपनियाँ: IndianOil, BPCL, HPCL के डीलरों के लिए क्या एक ही है?
+guide/inspection-who | पेट्रोल पंप की जाँच कौन कर सकता है (MDG 2024), और डीलर को क्या मिलता है
+guide/mdg-questions-answers | MDG 2024 सवाल-जवाब: स्टॉक, नोज़ल, डेंसिटी और पेनल्टी की सीमाएँ
+guide/stock-what-is-dip | पेट्रोल पंप पर डिप क्या होता है: डिप रॉड, डिप चार्ट और पानी का डिप
+guide/product-names | HSD, MS और पेट्रोल पंप के दूसरे नाम: फ़ुल फ़ॉर्म और मतलब
+guide/density-petrol | पेट्रोल की डेंसिटी कितनी होनी चाहिए? 15°C पर 720–775 kg/m³
+guide/density-diesel | डीज़ल की डेंसिटी कितनी होनी चाहिए? 15°C पर 810–845 kg/m³ (B7 तक)
+guide/tools-density-check | मेरी डेंसिटी ठीक है? पेट्रोल या डीज़ल की डेंसिटी MDG 2024 से जाँचिए
+guide/density-premium-petrol | पावर पेट्रोल की डेंसिटी कितनी होनी चाहिए: MDG 2024 में पेट्रोल की एक ही रेंज
+guide/density-by-company | पेट्रोल-डीज़ल की डेंसिटी इंडियन ऑयल, BPCL और HP के पंप पर: क्या अलग होती है?
+guide/density-by-state | असम, पंजाब, राजस्थान और दूसरे राज्यों में पेट्रोल-डीज़ल की डेंसिटी (MDG 2024)
+guide/tools-litres-kg-table | 1 लीटर, 5, 10, 100 और 1000 लीटर डीज़ल में कितने किलो होते हैं: डीज़ल और पेट्रोल लीटर से kg टेबल
+guide/mdg-summary | MDG 2024 दस बातों में: पेट्रोल पंप डीलर के लिए
+guide/mdg-qa-density | MDG 2024 सवाल-जवाब, भाग 2: डेंसिटी, सैंपल और क्वालिटी
+guide/mdg-qa-records | MDG 2024 सवाल-जवाब, भाग 3: रिकॉर्ड, इंस्पेक्शन और पेनल्टी
+guide/inspection-qrc-team-visit | पेट्रोल पंप पर QRC टीम आने पर डीलर और मैनेजर को क्या करना चाहिए
+guide/inspection-night-before-checklist | निरीक्षण से एक रात पहले पेट्रोल पंप पर क्या तैयार रखें
+guide/inspection-morning-of-checks | निरीक्षण वाली सुबह: कौन-सी जाँच दर्ज करनी है, और 10 बजे तक डेंसिटी की समय-सीमा
+guide/inspection-samples-though-tests-pass | डेंसिटी और फ़िल्टर पेपर टेस्ट पास होने पर भी इंस्पेक्टर सैंपल ले, तो क्या यह सही है?
+guide/inspection-government-officer-visit | सरकारी अधिकारी पेट्रोल पंप का निरीक्षण करें तो MDG 2024 में क्या होता है
+guide/inspection-dealer-absent-who-signs | डीलर मौजूद न हो तो निरीक्षण में मैनेजर या स्टाफ़ डीलर की जगह दस्तख़त कर सकता है क्या?
+guide/inspection-report-has-remarks | निरीक्षण रिपोर्ट में रिमार्क आएँ तो आगे क्या करें
+guide/inspection-show-cause-notice-first-checks | शो-कॉज़ नोटिस मिला है: नोटिस पर सबसे पहले क्या जाँचें (MDG 2024)
+guide/inspection-refusing-or-obstructing | निरीक्षण या सैंपल लेने से मना करना: MDG 2024 क्या कहता है
+guide/inspection-after-customer-complaint | ग्राहक की शिकायत के बाद कंपनी की टीम पंप पर आए तो क्या होता है
+guide/tanker-while-unloading-checks | टैंकर उतारते समय पेट्रोल पंप पर क्या जाँचें: पहले, दौरान और बाद में
+guide/tanker-documents-do-not-match | टैंकर और इनवॉइस का मिलान न हो तो क्या जाँचें और किसे बताएँ
+guide/tanker-seal-or-lock-mismatch | टैंकर की सील या लॉक नंबर इनवॉइस से न मिले तो MDG 2024 क्या कहता है
+guide/tanker-dip-rod-and-certificate | टैंकर का डिप रॉड और कैलिब्रेशन सर्टिफ़िकेट डिप लेने से पहले कैसे जाँचें
+guide/tanker-master-valve-before-dip | टैंकर का डिप लेने से पहले मास्टर वाल्व क्यों खोलते हैं
+guide/tanker-two-products-two-compartments | एक टैंकर में पेट्रोल और डीज़ल अलग-अलग कम्पार्टमेंट में हों तो कैसे उतारें
+guide/tanker-unauthorised-product-found | टैंकर में अनधिकृत प्रोडक्ट मिले तो MDG 2024 क्या कहता है
+guide/tanker-selling-during-decant | टैंकर उतरते समय क्या पंप पर बिक्री जारी रख सकते हैं? MDG 2024 क्या कहता है
+guide/sampling-label-and-custody | पंप से सैंपल लिया जाए तो लेबल पर क्या जाँचें और अपना सैंपल कैसे रखें
+guide/sampling-result-waiting-time | पेट्रोल पंप के सैंपल का रिज़ल्ट कितने दिन में आता है: MDG 2024 की समय-सीमा
+guide/sampling-retention-seal-or-leak | टैंक लॉरी रिटेंशन सैंपल की सील टूट जाए या कंटेनर लीक करे तो क्या होगा
+guide/sampling-more-than-one-tank | एक प्रोडक्ट के दो टैंक हों तो सैंपल, लेबल और रिकॉर्ड टैंक के हिसाब से कैसे रखें
+guide/density-out-of-range-what-happens | डेंसिटी रेंज से बाहर या इनवॉइस से अलग आए तो हर चरण पर क्या होता है
+guide/density-2t-premix-nozzle | 2T प्रीमिक्स पेट्रोल वाले नोज़ल से डेंसिटी सैंपल लेना: कौन-सा नोज़ल इस्तेमाल करें
+guide/density-missing-on-invoice | इनवॉइस पर डेंसिटी लिखी ही न हो तो क्या करें
+guide/stock-book-and-dip-do-not-match | बुक स्टॉक और डिप स्टॉक मेल न खाएँ तो सबसे पहले क्या जाँचें
+guide/stock-four-percent-of-what | स्टॉक वेरिएशन का 4%: किसका चार प्रतिशत और जाँच कैसे होती है
+guide/stock-600-kl-slab | वाष्पीकरण और हैंडलिंग लॉस की छूट में 600 KL का सालाना औसत क्या है
+guide/quantity-broken-seal-first-steps | डिस्पेंसर की W&M सील टूटी, गायब या अलग मिले तो डीलर के पहले कदम
+guide/quantity-short-nozzle-or-whole-unit | नोज़ल कम तेल दे तो सिर्फ़ वह नोज़ल बंद होता है या पूरी मशीन
+guide/quantity-dispenser-repair-record | डिस्पेंसर की मरम्मत या पुर्ज़ा बदलना: MDG 2024 में छेड़छाड़ क्या है और जॉब रिपोर्ट में क्या लिखा जाता है
+guide/quantity-dispenser-inspection-checklist | डिस्पेंसर की जाँच MDG 2024 में: सील, 5 लीटर टेस्ट, फ़िटिंग और स्टिकर
+guide/quantity-lube-measures-stamp | पंप आइलैंड और सर्विस बे में लुब ऑयल के माप: W&M मुहर का नियम
+guide/service-customer-complaint-steps | ग्राहक मात्रा, क्वालिटी या रेट की शिकायत करे तो डीलर और स्टाफ़ क्या करें
+guide/service-air-and-telephone | पेट्रोल पंप पर हवा और टेलीफ़ोन की सुविधा: MDG 2024 क्या माँगता है
+guide/service-hours-and-holiday-notice | काम के घंटे, छुट्टी का नोटिस और नोज़ल पर स्टाफ़: MDG 2024 पंप से क्या माँगता है
+guide/service-digital-payment-enabled | पंप पर डिजिटल पेमेंट चालू रहना ज़रूरी: न्यूनतम सेवा दायित्व क्या कहते हैं
+guide/service-forecourt-housekeeping | फ़ोरकोर्ट, ड्राइववे और सेल्स रूम की सफ़ाई: MDG 2024 की चेकलिस्ट
+guide/service-safety-equipment-and-signs | पेट्रोल पंप पर सेफ़्टी उपकरण, प्रशिक्षित स्टाफ़ और सेफ़्टी साइन: MDG 2024 क्या माँगता है
+guide/service-product-not-available | पंप पर प्रोडक्ट उपलब्ध न हो (ड्राई आउट): न्यूनतम सेवा दायित्व क्या कहते हैं
+guide/penalties-minor-ladder | माइनर इर्रेगुलैरिटी: चेतावनी पत्र, Rs 10,000 और Rs 25,000 का जुर्माना समझें
+guide/penalties-beyond-the-table | क्या MDG की जुर्माना तालिका ही अंतिम है: ज़्यादा कार्रवाई और सूची से बाहर की गड़बड़ी
+guide/penalties-unauthorised-purchase-sale | अनधिकृत ख़रीद, बिक्री या भंडारण: MDG 2024 में क्रिटिकल क्या माना जाता है
+guide/penalties-sales-stopped-on-the-spot | पंप की बिक्री मौक़े पर कब रोकी जा सकती है: MDG 2024 में लिखे कारण
+guide/automation-power-cut-backup | ऑटोमेटेड पंप पर बिजली जाए तो: जनरेटर, UPS और क्या रिपोर्ट करें
+guide/automation-atg-not-working | ऑटोमेटेड पंप पर ATG बंद या ख़राब हो जाए तो MDG 2024 क्या कहता है
+guide/company-sample-containers-and-seals | सैंपल कंटेनर, सील और लेबल कौन देता है और ज़्यादा कब माँगें
+guide/company-maintenance-job-report | फ़िटर की मेंटेनेंस जॉब रिपोर्ट: डीलर के दस्तख़त से पहले क्या देखें
+guide/company-depot-reference-sample | डिपो का रेफ़रेंस सैंपल कम से कम 30 दिन रखा जाता है: शक हो तो जल्दी क्यों बताएँ
+guide/sko-inspection-checklist | केरोसिन (SKO) थोक डीलर: तेल कंपनी के निरीक्षण के लिए क्या तैयार रखें
+pump-guide/hub | पेट्रोल पंप गाइड: भारत में पंप कैसे खोलें, लाइसेंस लें और चलाएँ
+pump-guide/disclaimer | इन पेजों के बारे में: कौन लिखता है और तथ्य कैसे जाँचते हैं
+pump-guide/dealership | पेट्रोल पंप कैसे खोलें: डीलरशिप पाने का असली रास्ता
+pump-guide/dealership-eligibility | पेट्रोल पंप डीलरशिप के लिए कौन आवेदन कर सकता है: उम्र, पढ़ाई, ज़मीन
+pump-guide/dealership-process | पेट्रोल पंप डीलर चयन: तेल कंपनी डीलर कैसे चुनती है
+pump-guide/money | पेट्रोल पंप शुरू करने में कितना खर्च: तेल कंपनियाँ कितना पैसा माँगती हैं
+pump-guide/money-commission | पेट्रोल पंप डीलर कमीशन: कैसे चलता है और ताज़ा दर
+pump-guide/licences | पेट्रोल पंप के लिए ज़रूरी लाइसेंस, NOC और मंज़ूरी
+pump-guide/licences-peso | पेट्रोल पंप का PESO लाइसेंस (फ़ॉर्म XIV): प्रक्रिया और काग़ज़
+pump-guide/licences-pollution | पेट्रोल पंप के लिए प्रदूषण की मंज़ूरी: क्या ज़रूरी है?
+pump-guide/site | पेट्रोल पंप के लिए कितनी ज़मीन चाहिए: साइज़, लीज़ और दूरी के नियम
+pump-guide/safety | पेट्रोल पंप सुरक्षा के नियम: आग, अर्थिंग और रोज़ की जाँच
+pump-guide/equipment | पेट्रोल पंप कैसे काम करता है: टैंक, डिस्पेंसर और नोज़ल
+pump-guide/equipment-metrology | पेट्रोल पंप डिस्पेंसर की Legal Metrology जाँच: कौन, कितने समय में
+pump-guide/equipment-vrs | पेट्रोल पंप पर वेपर रिकवरी सिस्टम (VRS): कहाँ ज़रूरी है
+pump-guide/equipment-tanks | पेट्रोल पंप का अंडरग्राउंड टैंक: कैसे लगता है और कैसे जाँचा जाता है
+pump-guide/running | पेट्रोल पंप का स्टाफ और रोज़ का काम: कौन क्या करता है
+pump-guide/running-gst | पेट्रोल पंप पर GST: पेट्रोल, डीज़ल और बाकी बिक्री
+pump-guide/fuels | E20 पेट्रोल क्या है? मतलब, नियम और डीलर क्या जाँचें
+pump-guide/fuels-cng-ev | पेट्रोल पंप पर CNG और EV चार्जिंग: क्या चाहिए
+pump-guide/customers | पेट्रोल पंप की शिकायत कहाँ करें और डीलर को क्या रखना होता है
+pump-guide/dealership-hpcl | HPCL पेट्रोल पंप डीलरशिप के लिए आवेदन कैसे करें
+pump-guide/dealership-bpcl | BPCL पेट्रोल पंप डीलरशिप के लिए आवेदन कैसे करें
+pump-guide/dealership-nayara | Nayara Energy पेट्रोल पंप डीलरशिप: आवेदन कैसे करें, कंपनी के अपने शब्दों में
+pump-guide/licences-renewal | पेट्रोल पंप लाइसेंस रिन्यूअल: वैधता, अंतिम तारीख और देर की फीस (PESO Form XIV)
+pump-guide/money-running-costs | पेट्रोल पंप का चलाने का खर्च: किस-किस मद में कितना जाता है
+pump-guide/money-working-capital | पेट्रोल पंप वर्किंग कैपिटल: बिक्री का पैसा आने से पहले नकद क्यों चाहिए
+pump-guide/site-lease | पेट्रोल पंप की ज़मीन की लीज़: लीज़ में क्या होना चाहिए
+pump-guide/site-layout | पेट्रोल पंप का लेआउट प्लान: साइट के हिस्से और मंज़ूरी किसकी
+pump-guide/dealership-jio-bp | Jio-bp पेट्रोल पंप डीलरशिप: आवेदन कैसे करें, कंपनी के अपने शब्दों में
+pump-guide/dealership-company-owned-vs-dealer-owned | CODO, DODO और COCO पेट्रोल पंप का मतलब: कंपनी-मालिकाना बनाम डीलर-मालिकाना
+pump-guide/site-highway-access | नेशनल हाईवे पर पेट्रोल पंप: MoRTH की access permission, फीस और दूरी के नियम
+pump-guide/safety-fire-extinguishers | पेट्रोल पंप पर फायर एक्सटिंग्विशर: कौन सा, कितने और कैसी जाँच
+pump-guide/safety-earthing | पेट्रोल पंप में अर्थिंग और बॉन्डिंग, और टैंकर उतरते समय क्या होता है
+pump-guide/safety-signage | पेट्रोल पंप पर कौन से सेफ्टी साइन ज़रूरी हैं: नियम और क्या सिर्फ़ प्रैक्टिस है
+pump-guide/safety-spill | पेट्रोल पंप पर तेल गिरे या लीक हो तो क्या करें
+pump-guide/equipment-nozzles | पेट्रोल पंप का नोज़ल: ऑटो कट-ऑफ कैसे काम करता है और पेट्रोल-डीज़ल नोज़ल में फ़र्क
+pump-guide/equipment-dispenser | पेट्रोल पंप डिस्पेंसर के अंदर क्या होता है: पंप, मीटर, पल्सर और डिस्प्ले
+pump-guide/equipment-automation | पेट्रोल पंप का ऑटोमेशन: यह क्या है और क्या रिकॉर्ड करता है
+pump-guide/equipment-tank-gauge | पेट्रोल पंप का टैंक गेज: डिप रॉड और ऑटोमैटिक गेज
+pump-guide/running-attendant-duties | पेट्रोल पंप अटेंडेंट की ड्यूटी: शिफ़्ट में नोज़ल अटेंडेंट क्या करता है
+pump-guide/running-manager-duties | पेट्रोल पंप मैनेजर का एक दिन का काम
+pump-guide/fuels-premium-petrol | प्रीमियम पेट्रोल क्या है: फ़र्क और नियम
+pump-guide/fuels-diesel-grades | पंप पर डीज़ल: BS VI और बायोडीज़ल ब्लेंड
+pump-guide/customers-short-delivery | पेट्रोल कम मिलने की जाँच कैसे करें और शिकायत कहाँ करें
+pump-guide/money-price-build-up | पेट्रोल का दाम कैसे बनता है: डीलर और टैक्स क्या जोड़ते हैं
+pump-guide/fuels-ethanol-100 | फ्लेक्स-फ्यूल गाड़ियाँ और E100 पंप पर: E20, E85, E100 क्या हैं
+pump-guide/customers-quality-complaint | खराब पेट्रोल-डीज़ल की शिकायत: ग्राहक क्या कर सकता है
+pump-guide/customers-free-services | पेट्रोल पंप पर हवा, पीने का पानी और शौचालय: क्या ज़रूरी है
+pump-guide/customers-refund | पेट्रोल पंप पर रिफ़ंड और उपभोक्ता अदालत
+pump-guide/safety-mobile-phone | पेट्रोल पंप पर मोबाइल फ़ोन: नियम क्या कहते हैं
+pump-guide/running-marketing-discipline | MS HSD कंट्रोल ऑर्डर और मार्केटिंग डिसिप्लिन गाइडलाइंस: डीलर पर क्या लागू है
+pump-guide/site-land-size | पेट्रोल पंप के लिए जमीन कितनी चाहिए: फ्रंटेज और गहराई
+pump-guide/licences-petroleum-classes | पेट्रोलियम क्लास A, B और C क्या हैं: पेट्रोल पंप पर इनका मतलब
+pump-guide/customers-digital-payments | पेट्रोल पंप पर UPI या कार्ड से पेमेंट: एक्स्ट्रा चार्ज और फेल पेमेंट
+pump-guide/customers-bill-gst | पेट्रोल बिल और GST: क्या पेट्रोल पर GST लगता है, बिल में क्या होता है
+pump-guide/safety-tanker-unloading | पेट्रोल पंप पर टैंकर खाली करने के सुरक्षा नियम
+pump-guide/equipment-cctv | पेट्रोल पंप पर CCTV कैमरा: क्या किसी नियम में ज़रूरी है?
+pump-guide/running-density-check | पेट्रोल पंप पर डेंसिटी क्या है और कैसे जाँची जाती है
+pump-guide/fuels-biofuel-outlets | पेट्रोल पंप पर बायोडीज़ल और बायोफ्यूल: नीति क्या कहती है
+pump-guide/dealership-chayan-portal | पेट्रोल पंप डीलर चयन पोर्टल: विज्ञापन, रजिस्ट्रेशन और असली जानकारी
+pump-guide/dealership-fuel-companies | भारत में कौन-सी कंपनियाँ पेट्रोल पंप चलाती हैं और किसके कितने पंप हैं
+pump-guide/dealership-transfer | क्या पेट्रोल पंप डीलरशिप ट्रांसफर या बेची जा सकती है? रीकॉन्स्टिट्यूशन और कानूनी वारिस
+pump-guide/licences-peso-status-check | PESO लाइसेंस और उसका स्टेटस ऑनलाइन कैसे चेक करें
+pump-guide/licences-petroleum-rules-2002 | पेट्रोलियम रूल्स 2002: पेट्रोल पंप पर लागू होने वाले हिस्से
+pump-guide/running-inspections | पेट्रोल पंप की जाँच कौन कर सकता है और क्या देखता है
+pump-guide/site-agricultural-land | क्या खेती की जमीन पर पेट्रोल पंप बन सकता है? लैंड कन्वर्ज़न
+pump-guide/fuels-adblue | पेट्रोल पंप पर AdBlue (डीज़ल एग्ज़ॉस्ट फ्लुइड): क्या है और BS-VI डीज़ल को क्यों चाहिए
+pump-guide/dealership-ex-servicemen | पूर्व सैनिकों के लिए पेट्रोल पंप डीलरशिप: रक्षा श्रेणी क्या है
+pump-guide/dealership-rural-outlet | ग्रामीण पेट्रोल पंप डीलरशिप: सामान्य पंप से फ़र्क़ और किसान सेवा केंद्र
+pump-guide/customers-petrol-in-bottle | क्या बोतल में पेट्रोल मिल सकता है? नियम क्या कहते हैं
+pump-guide/customers-no-helmet-no-petrol | नो हेलमेट नो पेट्रोल: नियम कहाँ से आता है और कहाँ लागू है
+pump-guide/running-opening-hours | पेट्रोल पंप की टाइमिंग: खुलने के समय पर नियम क्या कहते हैं
+pump-guide/running-staff-uniform | पेट्रोल पंप स्टाफ की यूनिफ़ॉर्म: तेल कंपनियों के दिशानिर्देश क्या कहते हैं
+pump-guide/fuels-cbg-satat | पेट्रोल पंप पर कंप्रेस्ड बायोगैस (CBG) और SATAT योजना
+pump-guide/fuels-lng-trucks | भारत में ट्रकों के लिए LNG फ्यूल स्टेशन
+pump-guide/customers-diesel-in-drum | क्या पेट्रोल पंप ड्रम, जरी कैन या बोतल में डीज़ल भर सकता है? नियम क्या कहते हैं
+pump-guide/customers-check-fuel-price | आज का पेट्रोल-डीज़ल का भाव अपने पंप पर कैसे देखें, और कब बदलता है
+pump-guide/customers-pump-locator | पेट्रोल पंप कहाँ मिलेगा: तेल कंपनियों के अपने लोकेटर
+pump-guide/running-dry-out | पेट्रोल पंप सूख जाए या बंद हो: डीलर गाइडलाइन क्या कहती हैं
+pump-guide/running-display-boards | पेट्रोल पंप पर क्या लगाना ज़रूरी है: रेट, डेंसिटी, समय और बोर्ड
+pump-guide/equipment-solar | पेट्रोल पंप पर सोलर पैनल: कितने आउटलेट सोलर पर चलते हैं
+pump-guide/fuels-hydrogen | भारत में फ्यूल स्टेशन पर हाइड्रोजन: कहाँ मिलती है और नियम क्या हैं
+pump-guide/money-fleet-cards | पंप पर फ्लीट कार्ड: ट्रांसपोर्टर ईंधन का भुगतान कैसे करते हैं
+pump-guide/dealership-shell | Shell पेट्रोल पंप डीलरशिप भारत में: कंपनी खुद क्या बताती है
+pump-guide/dealership-agreement-termination | पेट्रोल पंप डीलरशिप एग्रीमेंट और समाप्ति: गाइडलाइन क्या कहती है
+pump-guide/running-dealer-grievance | पेट्रोल पंप डीलर की तेल कंपनी से शिकायत: गाइडलाइन क्या देती है
+pump-guide/running-dealer-records | पेट्रोल पंप डीलर को कौन से रजिस्टर और रिकॉर्ड रखने हैं: गाइडलाइन की सूची
+pump-guide/safety-oisd-standards | पेट्रोल पंप के लिए OISD मानक: ये क्या हैं और कौन-से लागू होते हैं
+pump-guide/equipment-flameproof-fittings | पेट्रोल पंप पर बिजली के फिटिंग: ख़तरनाक क्षेत्र और फ्लेमप्रूफ उपकरण
+pump-guide/licences-cng-station | सीएनजी पंप लाइसेंस: कौन देता है और क्या कवर करता है
+pump-guide/customers-wrong-fuel | पेट्रोल पंप पर गाड़ी में गलत फ्यूल डल गया: ज़िम्मेदार कौन और शिकायत कहाँ करें
+pump-guide/money-price-differs-by-state | अलग-अलग राज्यों में पेट्रोल-डीज़ल के दाम अलग क्यों: VAT और अन्य कर
+pump-guide/safety-smoking | पेट्रोल पंप पर धूम्रपान: नियम क्या कहते हैं
+pump-guide/running-non-fuel-retail | पेट्रोल पंप पर दुकान, ATM और दूसरा नॉन-फ़्यूल कारोबार: तेल कंपनियाँ क्या मानती हैं
+pump-guide/running-water-in-fuel | पेट्रोल या डीज़ल में पानी: पंप पर जाँच कैसे होती है और डीलर क्या करता है
+pump-guide/customers-dispenser-tampering | पेट्रोल पंप चिप और पल्सर फ्रॉड: कानून और तेल कंपनियाँ क्या कहती हैं
+pump-guide/dealership-pumps-by-state | भारत में कितने पेट्रोल पंप हैं: राज्यवार गिनती
+pump-guide/fuels-ethanol-free-petrol | क्या भारत में बिना एथेनॉल का पेट्रोल (E0) मिलता है? सरकार ने क्या कहा
+pump-guide/customers-no-puc-no-fuel | नो PUC, नो फ्यूल: नियम कहाँ लागू है और पंप को क्या करना है
+pump-guide/customers-doorstep-diesel | डीज़ल की होम डिलीवरी: क्या यह कानूनी है और कौन कर सकता है
+pump-guide/customers-cash-withdrawal | पेट्रोल पंप पर कैश निकालना: क्या कार्ड से कैश मिल सकता है?
+pump-guide/fuels-ev-charging-guidelines | भारत में EV चार्जिंग स्टेशन के नियम: कौन खोल सकता है, पेट्रोल पंप पर भी
+pump-guide/dealership-apply-as-firm | क्या कंपनी, पार्टनरशिप या ट्रस्ट पेट्रोल पंप डीलरशिप के लिए आवेदन कर सकता है?
+pump-guide/licences-licence-amendment | लाइसेंस वाले पेट्रोल पंप में टैंक या डिस्पेंसर जोड़ना: PESO की मंज़ूरी कब चाहिए
+pump-guide/safety-emergency-response-plan | पेट्रोल पंप पर आपातकालीन योजना: आग या रिसाव में क्या करें, क्या लगाएँ
+pump-guide/dealership-reservation | पेट्रोल पंप डीलरशिप में आरक्षण: SC, ST, OBC और अन्य श्रेणियाँ
+pump-guide/money-petrol-outside-gst | पेट्रोल-डीज़ल GST से बाहर क्यों हैं, और कब आएँगे यह कौन तय करता है
+pump-guide/licences-apply-online | पेट्रोल पंप के PESO लाइसेंस के लिए ऑनलाइन आवेदन कैसे करें
+pump-guide/safety-hot-work-permit | पेट्रोल पंप पर वेल्डिंग और मरम्मत: वर्क परमिट पर नियम क्या कहते हैं
+pump-guide/running-stock-loss | पेट्रोल पंप पर स्टॉक लॉस और वाष्पीकरण: कितना मान्य है
+pump-guide/fuels-bharat-stage-vi | BS6 पेट्रोल डीज़ल: क्या बदला और मानक क्या कहता है
+pump-guide/customers-loyalty-programmes | फ्यूल लॉयल्टी और रिवॉर्ड पॉइंट: HPCL और BPCL की स्कीमें कैसे चलती हैं
+pump-guide/dealership-reading-advertisement | पेट्रोल पंप डीलरशिप विज्ञापन (टेंडर): लोकेशन लिस्ट, साइट टाइप, श्रेणी और फ़ीस कैसे पढ़ें
+pump-guide/dealership-application-form | पेट्रोल पंप एप्लीकेशन फॉर्म: ऑनलाइन भरना, एफिडेविट और फ़ीस
+pump-guide/dealership-land-groups | पेट्रोल पंप के लिए ज़मीन: ग्रुप 1 और ग्रुप 2, अपनी, परिवार की और फ़र्म ऑफ़र वाली ज़मीन
+pump-guide/dealership-without-land | बिना अपनी ज़मीन के पेट्रोल पंप डीलरशिप: कंपनी की (CC) साइट और उसका आवंटन
+pump-guide/dealership-corpus-fund-scheme | कॉर्पस फ़ंड स्कीम (CFS) पेट्रोल पंप: SC/ST आवेदकों के लिए क्या है और आवेदन कैसे करें
+pump-guide/money-loan-schemes | पेट्रोल पंप लोन और सब्सिडी: मुद्रा, स्टैंड-अप इंडिया और कॉर्पस फ़ंड क्या कहते हैं
+pump-guide/dealership-interview | पेट्रोल पंप डीलरशिप इंटरव्यू: क्या इंटरव्यू होता है? चयन अब कैसे होता है
+pump-guide/dealership-draw-result | पेट्रोल पंप ड्रॉ ऑफ लॉट्स और रिज़ल्ट: ड्रॉ कहाँ होता है और नतीजा कहाँ दिखता है
+pump-guide/dealership-bidding-process | पेट्रोल पंप डीलरशिप के लिए बोली: बोली कैसे लगती है, न्यूनतम बोली और बराबरी
+pump-guide/dealership-field-verification | चयन के बाद ज़मीन की जाँच और फ़ील्ड वेरिफ़िकेशन (FVC): तेल कंपनी क्या जाँचती है
+pump-guide/dealership-letter-of-intent | पेट्रोल पंप का लेटर ऑफ इंटेंट (LOI): क्या है, इसकी समय-सीमाएँ, और यह कब वापस होता है
+pump-guide/dealership-appointment-and-commissioning | पेट्रोल पंप कैसे बनता है: LOI से उद्घाटन तक, निर्माण, लेटर ऑफ अपॉइंटमेंट और कमीशनिंग
+pump-guide/dealership-cng-pump | सीएनजी पंप डीलरशिप कैसे लें: सिटी गैस कंपनी, ज़मीन और खर्च
+pump-guide/dealership-mini-petrol-pump | मिनी पेट्रोल पंप कैसे खोलें: नियम क्या कहते हैं और 'सरकारी योजना' वाले ऑफ़र कैसे जाँचें
+pump-guide/dealership-private-petrol-pump | प्राइवेट पेट्रोल पंप कैसे खोलें: क्या अपने नाम का पंप खुल सकता है?
+pump-guide/site-offer-land-to-oil-company | पेट्रोल पंप के लिए ज़मीन किराए पर देना या बेचना: तेल कंपनियों के ज़मीन वाले विज्ञापन
+pump-guide/site-nhai-wayside-amenities | NHAI वेसाइड एमेनिटीज़: हाईवे की ज़मीन पर fuel station, लीज़ और टेंडर
+pump-guide/licences-tanker-licence | पेट्रोलियम टैंकर लाइसेंस: पेट्रोल-डीज़ल सड़क से ले जाने का PESO लाइसेंस
+pump-guide/licences-diesel-storage | डीज़ल स्टोरेज लाइसेंस: बिना PESO लाइसेंस कितना डीज़ल रख सकते हैं
+pump-guide/fuels-lubricants | पेट्रोल पंप पर इंजन ऑयल और लुब्रिकेंट: ब्रांड, मानक, MRP और GST
+pump-guide/fuels-kerosene | केरोसिन और पेट्रोल पंप: भारत में अब केरोसिन कौन बेचता है
+pump-guide/dealership-consumer-pump | कंज़्यूमर पंप: फ़ैक्टरी, फ़्लीट या साइट के लिए थोक में डीज़ल कैसे मिलता है
+pump-guide/customers-refusal-to-sell | क्या पेट्रोल पंप पेट्रोल या डीज़ल देने से मना कर सकता है? नियम क्या कहते हैं
+pump-guide/money-cng-dealer-margin | CNG पर डीलर मार्जिन: CNG स्टेशन डीलर को पैसा कैसे मिलता है
+kk-guide/hub | पेट्रोल पंप पर उधार खाता और उधार का हिसाब: पंप मालिकों के लिए गाइड
+kk-guide/disclaimer | डिस्क्लेमर और ये पेज हम कैसे लिखते हैं
+kk-guide/credit | पंप पर उधार देना चाहिए या नहीं: पक्के ग्राहकों को डीज़ल उधार देने की सीधी-सादी गाइड
+kk-guide/credit-without-stress | पंप पर उधार से कैसे बचें: उधार देते हुए चिंता घटाने की सात आदतें
+kk-guide/credit-limit | पक्के ग्राहक के लिए उधार की सीमा कैसे तय करें: अंदाज़े का नियम और उदाहरण
+kk-guide/tool-khata-format | उधार खाता फ़ॉर्मेट: मुफ़्त Excel शीट और छापने वाला पेज
+kk-guide/tool-credit-limit | उधार की सीमा कैलकुलेटर: ग्राहक को कितना उधार दें
+kk-guide/counter | नोज़ल पर उधार: कौन तय करे, कौन लिखे और किसे दिखे
+kk-guide/counter-over-limit | ग्राहक की उधार की सीमा पार हो जाए तो नोज़ल पर नोज़ल मैन क्या करे
+kk-guide/counter-slips | पेट्रोल पंप पर उधार की पर्ची और कूपन बुक: कैसे चलती है और कहाँ कम पड़ती है
+kk-guide/getting-paid | डीज़ल उधार का पैसा न आए तो: याद दिलाने से कानूनी कदम तक की सीढ़ी
+kk-guide/paid-udhar-wapas | उधार वसूली के उपाय: डीज़ल की उधारी कैसे वसूल करें और ट्रांसपोर्टर भी न खोएँ
+kk-guide/paid-reminder-messages | पेमेंट रिमाइंडर मैसेज: पंप के उधार वाले ग्राहकों के लिए 7 तैयार संदेश, हिंदी में
+kk-guide/trades | पेट्रोल पंप के लिए उधार ऐप: खाता कवच किसके लिए है, किसके लिए नहीं
+kk-guide/trade-petrol-pump | पेट्रोल पंप पर उधार का हिसाब: ट्रांसपोर्टर को डीज़ल उधार कैसे दें
+kk-guide/trade-transporter | ट्रांसपोर्ट का हिसाब किताब: जो पंप खाता कवच चलाते हैं, वहाँ ड्राइवर उधार पर कितना डीज़ल भरते हैं
+kk-guide/compare | पेट्रोल पंप के लिए खाता ऐप की तुलना: कागज़, खाता ऐप और खाता कवच
+kk-guide/compare-khatabook-okcredit | Khatabook vs OkCredit: आमने-सामने, और खाता कवच कहाँ काम आता है
+kk-guide/compare-choose-app | उधार खाता ऐप कैसे चुनें: इंस्टॉल से पहले नौ सवाल
+kk-guide/features | खाता कवच के फ़ीचर: पंप मालिक को क्या मिलता है, ट्रांसपोर्टर को क्या दिखता है
+kk-guide/feature-requests | ट्रांसपोर्टर की रिक्वेस्ट: गाड़ी भरने से पहले ट्रांसपोर्टर माँगता है
+kk-guide/examples | खाता कवच के उदाहरण: काल्पनिक पंप, असली हालात
+kk-guide/example-pump-month | डीज़ल उधार का एक महीना: आँकड़ों के साथ उदाहरण
+kk-guide/glossary | उधार और खाते के शब्द, हिंदी और अंग्रेज़ी में: आसान शब्दकोश
+kk-guide/credit-who | किसे उधार दें: नए ग्राहक को "हाँ" कहने से पहले छह जाँच
+kk-guide/credit-policy | उधार देने के नियम: पेट्रोल पंप के लिए एक पन्ने का नमूना
+kk-guide/credit-khata | उधार खाता कैसे लिखें: कॉपी करने लायक फ़ॉर्मेट, कागज़ पर या फ़ोन में
+kk-guide/credit-bills | कच्चा बिल, पक्का बिल और GST टैक्स इनवॉइस: हर एक का मतलब
+kk-guide/counter-driver | ड्राइवर ग्राहक के उधार पर गाड़ी भरवाए: पंप को क्या चाहिए
+kk-guide/counter-disputes | ग्राहक उधार की भराई पर सवाल उठाए: विवाद कैसे सुलझाएँ
+kk-guide/counter-daily-check | उधार का हिसाब रोज़ कैसे देखें: मालिक की रोज़ की जाँच-सूची
+kk-guide/paid-ageing | आपका उधार कितना पुराना है? एजिंग आसान भाषा में, उदाहरण के साथ
+kk-guide/paid-stop-credit | ट्रांसपोर्टर को डीज़ल उधार कब बंद करें, और झगड़े के बिना कैसे करें
+kk-guide/compare-khatabook | Khatabook और खाता कवच की तुलना: कौन क्या करता है
+kk-guide/compare-okcredit | OkCredit और खाता कवच की तुलना: कौन क्या करता है
+kk-guide/compare-billing-apps | Vyapar और myBillBook vs खाता कवच: बिलिंग ऐप या उधार का खाता?
+kk-guide/compare-paper | कागज़ का खाता, रजिस्टर या Excel बनाम साझा उधार ऐप: कौन-सा ठीक?
+kk-guide/feature-counter-light | नोज़ल की बत्ती और उधार की सीमा: तेल जाने से पहले हरी, पीली या लाल
+kk-guide/feature-photo | उधार की भराई के साथ चाहें तो फ़ोटो: यह क्या है और क्या करती है
+kk-guide/feature-bills | नंबर वाले बिल, UPI ID डाली हो तो UPI QR के साथ, आपके अपने WhatsApp से भेजें
+kk-guide/paid-proof | क्या खाते की एंट्री सबूत है? क्या रखें और किस पर साइन करवाएँ
+kk-guide/paid-time-limit | उधार पर दिए डीज़ल के पैसे वसूलने की समय सीमा: भारत में कितने साल
+kk-guide/paid-legal-steps | बकाया पैसों के लिए लीगल नोटिस, मीडिएशन और मुक़दमा: कदम-दर-कदम
+kk-guide/paid-cheque-bounce | ट्रांसपोर्टर का चेक बाउंस हो गया: पंप के लिए कदम और समय सीमाएँ
+kk-guide/paid-msme | MSME का 45 दिन वाला नियम: किसे बचाता है, और किसे शायद नहीं
+kk-guide/paid-gst | ग्राहक ने पेमेंट नहीं किया तो GST का क्या होता है: पेट्रोल पंप के लिए
+kk-guide/compare-ledger-vs-shared | खाता ऐप (ledger app) या साझा उधार खाता: फ़र्क़ क्या है?
+kk-guide/compare-pump-software | पेट्रोल पंप सॉफ़्टवेयर बनाम खाता कवच: पूरा सिस्टम या उधार का खाता?
+kk-guide/compare-fuel-credit | अपना उधार, फ़्लीट कार्ड या फ़्यूल उधार नेटवर्क: जोखिम किसके सिर?
+kk-guide/feature-no-signal | नोज़ल पर सिग्नल न हो तब भी चलता है: क्या चलता है, क्या नहीं
+kk-guide/feature-corrections | गलत एंट्री कैसे सुधारी जाती है: एडिट नहीं, नई लाइन
+kk-guide/feature-today | मालिक की आज स्क्रीन: पूरा उधार एक नज़र में
+kk-guide/feature-customer-app | आपका ट्रांसपोर्टर खाता कवच ट्रांसपोर्टर ऐप में क्या देखता है
+kk-guide/example-dispute | भराई पर विवाद: 150 लीटर या 200? एक उदाहरण
+kk-guide/example-bill-payment | बिल और पार्ट पेमेंट: एक उदाहरण
+kk-guide/tool-late-interest | उधार पर ब्याज कैलकुलेटर: देर से मिले पैसे का ब्याज कैसे निकालें
+kk-guide/tool-debtor-days | डेब्टर डेज़ कैलकुलेटर: आपके ट्रांसपोर्टर असल में कितने दिन में पैसा देते हैं
+kk-guide/tool-reminder-maker | पेमेंट रिमाइंडर मैसेज मेकर: उधार वाले ट्रांसपोर्टर के लिए तैयार WhatsApp संदेश
+kk-guide/tool-udhar-poster | उधार बंद है पोस्टर PDF: पेट्रोल पंप के लिए 6 छापने वाले A4 पोस्टर (उधारी बंद)
+kk-guide/tool-statement | पेट्रोल पंप के लिए ग्राहक स्टेटमेंट फ़ॉर्मेट: Excel शीट और छापने वाला PDF
+kk-guide/paid-outstanding-letter | बकाया भुगतान पत्र का फ़ॉर्मेट: उधार वाले ट्रांसपोर्टर को भेजने के 3 पत्र
+kk-guide/credit-agreement | उधार एग्रीमेंट फ़ॉर्मेट: ग्राहक से भरवाने के लिए एक पन्ने का फ़ॉर्म
+kk-guide/paid-outstanding-overdue | आउटस्टैंडिंग और ओवरड्यू में फ़र्क: बकाया और देर से बाकी रकम, आसान भाषा में
+kk-guide/credit-deposit-pdc | उधार देने से पहले सिक्योरिटी डिपॉज़िट या पोस्ट-डेटेड चेक (PDC)
+kk-guide/paid-bad-debt | उधार डूब गया: कब बट्टे खाते में डालें, और पहले क्या करें
+kk-guide/paid-kal-dunga | ग्राहक बार-बार “कल दूँगा” कहे तो पंप क्या करे: कदम-दर-कदम
+kk-guide/credit-say-no | उधार को नरमी से मना कैसे करें: आपके और स्टाफ़ के लिए तैयार शब्द
+kk-guide/paid-interest | देर से पेमेंट पर ब्याज: क्या उधार पर ब्याज लगा सकते हैं?

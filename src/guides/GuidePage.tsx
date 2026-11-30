@@ -85,7 +85,7 @@ export default function GuidePage({ ctx, release }: { ctx: Ctx; release: AnyRele
   }
   const body = renderBody(ctx, lang, c.body);
   const answer = c.answer ? renderInline(ctx, lang, c.answer) : "";
-  const script = toolScript(col, page);
+  const script = toolScript(col, page, lang);
   const disclaimer = col.disclaimer[lang];
   // "MDG 2024" stays on one line in the heading; a break inside it reads as two things
   const h1 = c.title.replace(/MDG 2024/g, "MDG\u00a02024");

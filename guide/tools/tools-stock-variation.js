@@ -1,6 +1,6 @@
 (function () {
   var hi = (document.documentElement.lang || "en").slice(0, 2) === "hi";
-  var T = hi ? {
+  var T = window.MDG_TOOL_T || (hi ? {
     e1: "A, B, E और G सादी संख्या में भरें (0 या उससे ज़्यादा)।",
     e2: "श्रिंकेज या TVA के लिए Rs प्रति KL में अलाउंस और नेट प्राइस भरें, या वह प्रतिशत भरें जो आपकी तेल कंपनी बताती है।",
     e3: "वह मात्रा भरें जिस पर अलाउंस लगता है। TVA में यह सिर्फ़ वह मात्रा है जिस पर इनवॉइस में TVA का क्रेडिट मिला। यह रिसीट से ज़्यादा नहीं हो सकती।",
@@ -26,7 +26,7 @@
     cp: "A positive variation beyond the limit sends samples to the lab and stops sales and supplies of all products at once (MDG 5.1.11).",
     cn: "A negative variation beyond the limit lets sales and supplies continue during the investigation, and the dealer's explanation is called for (MDG 5.1.11).",
     rg: "The handling loss is shown as a range because MDG does not say how sales are split at the 600 KL line. Enter the part your oil company counts in the first 600 KL to get one figure."
-  };
+  });
   function el(i) { return document.getElementById(i); }
   function val(i) {
     var s = el(i).value.replace(/\s/g, "");

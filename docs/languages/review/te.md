@@ -1,0 +1,116 @@
+# Telugu: review notes for the guide pages
+
+No native reader has checked this text. Every page below went through: writer, blind back-translation, meaning judge, deterministic checker (see docs/languages/CHARTER.md).
+
+## Held pages (0): not released, failed four rounds
+
+## Minor points the judge noted on released pages (108)
+
+- guide/hub: "want to" became "need to" (a mild duty)
+- guide/hub: "పాఠం" for "text" is bookish; the back-translation shows "acceptance form"
+- guide/disclaimer: "నిరాకరణ" alone means refusal or denial; the usual phrase is "బాధ్యత నిరాకరణ"
+- guide/disclaimer: "పాఠం" is bookish
+- guide/penalties: The back-translation still says 'very major violations', but the current translation already reads 'చాలావరకు' (most). The round 1 fix is in place; the back-translation was made from the old text.
+- guide/penalties: Past tense reads as a one-off event, not the general guideline. Not fixed since round 1.
+- guide/penalties: Same past tense; 'ఇందులో' is also a loose connector.
+- guide/penalties: 'plus/minus stock' is pump jargon but mixes in English words and reads slightly informal.
+- guide/penalties: 'Suspension as an action' is a little vague next to the other three row labels.
+- guide/penalties: The task named the page as undefined/undefined/guide/penalties, so those paths did not exist. I judged the real page guide/penalties (guide/content/en|te/penalties.md, work/back/te/guide__penalties.md). The Telugu glossary file was not found at docs/languages/glossary/te.md, so glossary consistency was judged by general usage.
+- guide/inspection: "fixed order" is not quite "script/checklist" and sounds literal.
+- guide/inspection: Stray space before the ending.
+- guide/inspection: "సంచార" is bookish; dealers say "mobile lab". Check against glossary.
+- guide/density: The glossary has no entry for compartment. అర is understandable but a dealer may say chamber or compartment aloud; the back-translation reads it correctly as compartment.
+- guide/density: Elsewhere the page uses 'ఆధార density' (glossary term); here 'ఆధార విలువ' is used for the same thing.
+- guide/density: Slightly bookish; a native reader would say it more plainly.
+- guide/density: Literal, noun-phrase sentence that reads like a label rather than a sentence.
+- guide/density: 'every product' narrowed to 'all fuels'; harmless in practice but not identical.
+- guide/density: 'within the limit' for 'passes'; meaning holds, back-translation matches.
+- guide/density-range: "వ్యతిరేకంగా" reads as "in opposition to"; literal rendering of "against"
+- guide/density-range: Case ending written as a separate word; glossary joins endings to Latin words with a hyphen (invoice-పై)
+- guide/density-range: "అర" (a shelf or half) is not clear for a tanker compartment and is not in the glossary
+- guide/density-range: "dispensed" became "sold"; clause position is also loose. The figure 50 is kept
+- guide/density-range: "మీరు మీరే" repeats
+- guide/stock-variation: "within the limit" for a sample test is vague; the back-translation kept it, but "passes the test" is clearer. Also "15 రోజులు నిలిపివేత" drops the object (sales and supplies) that the table gives.
+- guide/stock-variation: "ఖరీదు" (price) is odd for penalties.
+- guide/stock-variation: Back-translation read it as "handling difference", easily confused with the handling loss row below.
+- guide/stock-variation: Clause quote left in English; fine as a quotation but a Telugu reader gets no gloss.
+- guide/receiving-a-tanker: Latin word and case ending written apart; glossary requires a hyphen (density-కి).
+- guide/receiving-a-tanker: "అడుగు sample" reads oddly (back-translation: mixed bottom samples).
+- guide/receiving-a-tanker: "వద్దు" is blunt; glossary asks for -కండి form.
+- guide/tools-litres-to-kg: Adds 'only'; the English does not say invoice density is the sole source (another FAQ says invoice or register).
+- guide/tools-litres-to-kg: Redundant 'తిరిగి వెనుకకు'.
+- guide/tools-litres-to-kg: Sentence starts with a lowercase Latin word.
+- guide/tools-5-litre-test: "ఎక్కువ తక్కువగా" (more less) is awkward.
+- guide/tools-5-litre-test: Clumsy "ఏదీ చెప్పలేదు".
+- guide/tools-5-litre-test: Minor mix of forms (పేజీ title uses బంకులో, tool text బంక్ uses) -- acceptable per glossary but check the standalone words.
+- guide/tools-density-chart: The short caution that this is a helper and not a printed chart is dropped from the meta description; the page body still says it.
+- guide/tools-density-chart: Subject of 'పేర్కొంది' is left implicit and switches to MDG; reads slightly abrupt.
+- guide/density-petrol: "వ్యతిరేకంగా" reads as "in opposition to"; literal rendering of "against"
+- guide/density-petrol: Case ending written as a separate word; glossary joins endings to Latin words with a hyphen (invoice-పై)
+- guide/density-petrol: Plain statement turned into a duty; sources 1.4.1(c) and 5.1.9 likely make it one, but the English does not say "must"
+- guide/density-diesel: "వ్యతిరేకంగా" reads as "in opposition to"; literal rendering of "against"
+- guide/density-diesel: Case ending written as a separate word; glossary joins endings to Latin words with a hyphen (invoice-పై)
+- guide/density-diesel: "అడుగు వ్యాఖ్య" is not the usual word for footnote; "ప్రభుత్వ ప్రకటనలు" is also stiff for notifications
+- guide/density-diesel: Ambiguous: can read as "does not see any figure as larger"
+- guide/density-diesel: Clause order is awkward; the meaning survives (back-translation is correct)
+- guide/tools-density-check: Slightly clumsy; 'డీజిలులో' is unusual next to the page's other 'డీజిల్' forms and the sentence order is awkward.
+- guide/tools-density-check: Literal; reads a little stiff to a dealer.
+- guide/tools-density-check: Literal; 'relative to the range' reading.
+- guide/tools-density-check: Common but non-standard spelling; standard is ఖచ్చితంగా/కచ్చితంగా, check against newspaper standard.
+- guide/tools-density-check: 'వేడి' alone could be read as very hot; English says warm (above 15°C).
+- guide/density-by-company: Missing hyphen between Latin word and ending.
+- guide/density-by-company: marketing and calculator are not allowed Latin words.
+- guide/density-by-company: "lot" (a loaded batch) became vague "supply"; back-translation read supplied fuel.
+- guide/density-by-company: chart and ASTM table both పట్టిక.
+- guide/density-by-company: Standard spelling కచ్చితమైన.
+- guide/density-by-state: Bookish word many dealers will not search or recognise; round-1 coinage fixed but still formal.
+- guide/density-by-state: పాఠం means lesson; wording/text meant.
+- guide/density-by-state: calculator is not on the Latin list; annexure should be అనుబంధం per glossary.
+- guide/density-by-state: Two spellings on one page.
+- guide/density-by-state: నిర్దేశించు is stronger (specify) than guide; notifications rendered ప్రకటనలు while elsewhere నోటీసులు.
+- guide/tools-litres-kg-table: Telugu 'వరుస' means row/line; the page calls these 'నిలువు వరుసలు' (columns) elsewhere, so 'మధ్య వరుస' is ambiguous.
+- guide/tools-litres-kg-table: 'Ready table' idea is only partly kept.
+- guide/tools-litres-kg-table: Slightly literal; 'litre-లు' would read more naturally.
+- guide/mdg-summary: The question adds a 'why does MDG apply' part; the answer only says whose rules they are and the effective date, so the second half is only loosely answered.
+- guide/mdg-summary: 'binding' becomes 'apply'; slightly weaker, the legal force is less explicit.
+- guide/mdg-summary: Back-translation reads 'counted up to five years'; the look-back window is a bit vague.
+- guide/mdg-summary: Back-translation produced 'even if late, before 10 AM', so the sentence reads slightly unclearly; also 'by 10 AM' is rendered as 'before 10 AM' in the heading and answer.
+- guide/mdg-summary: Glossary says plus is kept in Latin ('plus stock variation'); 'దానికి తోడు' is fine in meaning but not the glossary form.
+- pump-guide/hub: "dealership వచ్చే" (dealership comes) is slightly literal; a dealer would say the dealership is obtained.
+- pump-guide/hub: "charger" is Latin but is not on the glossary Kept list; the glossary says nothing else stays Latin.
+- pump-guide/hub: "charging" is Latin, not on the Kept list.
+- pump-guide/hub: Glossary says guidelines are మార్గదర్శకాలు and the first mention of the guideline should be the full name; here the guide is the MDG 2024 guide as in the English, so acceptable, but "MDG 2024 మార్గదర్శి" can be read as the guidelines themselves rather than a guide to them.
+- pump-guide/disclaimer: "book" (reserve for someone) became ఖరారు చేయడం (finalise); the blind back-translation says "finalise". The disclaimer is still clear and the other three verbs cover the promise, so only a small drift.
+- pump-guide/disclaimer: The word "never" is not carried (అమ్మదు is a plain negative). Meaning is intact.
+- pump-guide/disclaimer: "నిరాకరణ ప్రకటన" is bookish; "మాకు రాయండి" after "చిరునామాకు" is a little heavy.
+- pump-guide/dealership: "Bidding" became వేలం (auction). The English means tender-style bids; వేలం suggests an open auction. Direction is right and the back-translation says "auction".
+- pump-guide/dealership: "స్థిరమైన ప్రతిపాదన" does not say who offers what; a dealer may read it as his own proposal. Back-translation "firm proposal" shows the ambiguity.
+- pump-guide/dealership: "committee" became "team".
+- pump-guide/dealership: "newest" became "new".
+- pump-guide/dealership: To "Do I have to pay anyone?" the natural short answer is "లేదు" or "అవసరం లేదు"; "కాదు" reads oddly.
+- pump-guide/dealership: "చూపలేదు" can be read as past ("did not show").
+- pump-guide/dealership: "dealership వచ్చే" (dealership comes) is literal.
+- pump-guide/dealership: English-origin word in Telugu letters that has no Terms row in the glossary.
+- pump-guide/dealership: "portal" is rendered as plain website; fine, but the specific portal is the one place to apply and the word is used 12 times, so a reader may not link it to petrolpumpdealerchayan.in.
+- pump-guide/money-commission: Glossary: kilolitre in words is not kept Latin (only kL/KL); the rest of the page writes కిలోలీటరు.
+- pump-guide/money-commission: Glossary lists litre among Latin units; Telugu spelling లీటరు breaks that.
+- pump-guide/money-commission: Glossary: a Telugu-letter word ending in a consonant takes ు before an ending or plural (సర్క్యులరు), so the plural should be సర్క్యులరులు. The back-translator also lost the ministry as a separate source, so the sentence is slightly ambiguous.
+- pump-guide/money-commission: ఊహించిన reads as guessed or estimated, as if they were close to real figures; the point is that they are invented only to show the method.
+- pump-guide/money-commission: Adds the word 'extra'; English only says 'with'. Meaning is almost certainly the same, but it is slightly more definite.
+- pump-guide/money-commission: Glossary's top search is 'పెట్రోల్ బంక్ కమీషన్ ఎంత'; the inserted 'dealer' dilutes the exact search phrase.
+- kk-guide/hub: Clumsy: the "so that" clause is read as a separate statement; back-translation says "so that afterwards the accounts match", it works but reads machine-like.
+- kk-guide/hub: "తెర" for screen is bookish; "Today" left in Latin although glossary says nothing else is Latin except the listed items.
+- kk-guide/hub: "full tank" is English and not on the glossary Latin list.
+- kk-guide/hub: Fine per glossary; description is not a literal copy. No issue except "గైడ్లు" is an English loan not in the glossary.
+- kk-guide/disclaimer: "నిరాకరణ" is a formal word; a dealer would more commonly read "గమనిక" or "బాధ్యత పరిమితి". Understandable though.
+- kk-guide/disclaimer: "ఈ పేజీలు ఏవి కావు" is vague: it does not say what these pages are not (legal advice). The body does say it.
+- kk-guide/disclaimer: Back-translation says "we did not see it"; meaning is the same as the English source wording, no change in legal meaning.
+- kk-guide/disclaimer: Correct, but "కేసు" suggests a court case; "మీ పరిస్థితికి" is more natural.
+- kk-guide/credit: "ఒకేసారి" reads as "all at the same time" (back-translation: "at once"), not "one time only".
+- kk-guide/credit: The "Why" is dropped; heading is a statement.
+- kk-guide/credit: "ఉద్దేశపూర్వకంగా" is bookish and often means "deliberately (wrongly)" in Telugu.
+- kk-guide/credit: Glossary: Latin word plus ending takes a hyphen: "driver-తో". Same for "PIN తో", "tap తో", "Pump app ను", "dispenser పై" in other pages.
+- kk-guide/features: "letterhead" is reduced to "with your pump name"; slight loss.
+- kk-guide/features: Glossary says nothing else is Latin beyond the listed words; "tap", "full tank", "Done" are untranslated English (checker nativeShare 0.83, lowest of four pages).
+- kk-guide/features: Hyphen rule not followed: should be "UPI-తో", "PIN-తో", "dispenser-పై".
+- kk-guide/features: "తెర" for app screen is literal; "హిందీ భాషలో స్క్రీన్లు" would read better. Also "ఐచ్ఛిక" (optional) is bookish.

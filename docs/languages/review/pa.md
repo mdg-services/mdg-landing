@@ -1,0 +1,104 @@
+# Punjabi: review notes for the guide pages
+
+No native reader has checked this text. Every page below went through: writer, blind back-translation, meaning judge, deterministic checker (see docs/languages/CHARTER.md).
+
+## Held pages (0): not released, failed four rounds
+
+## Minor points the judge noted on released pages (96)
+
+- guide/hub: 'An officer's rules' loses that it is an authority (body) with its own rules; blind back-translation reads 'an officer's rules'.
+- guide/hub: 'How the grades are made' is vague and slightly unnatural.
+- guide/hub: 'dealer ਲਈ' tacked on at the end reads clipped.
+- guide/hub: Grade names are consistent but the glossary file was not found at the stated path, so term choice could not be checked against it.
+- guide/disclaimer: "published" became "printed" (ਛਾਪੇ) and singular became plural; harmless but slightly narrower for circulars issued digitally.
+- guide/disclaimer: "published" rendered as "printed"; the guides are web pages.
+- guide/disclaimer: "guidelines" is rendered as ਨਿਯਮ (rules) while the document name is used elsewhere; the back-translation reads it as the rules, not the document. Acceptable.
+- guide/penalties: "ਘੱਟ ਤੇਲ ਮਿਲਣ" does not say who receives less; a dealer could read it as the pump receiving less from the tanker. The back-translation also reads "getting less oil".
+- guide/penalties: "stock" is dropped from the variation; and the 15-day clock now starts from the inspection date instead of the date of the finding. Usually the same day, but not always.
+- guide/penalties: Literal and unnatural; a pipeline leak and ethanol out of range are not obviously "repairs".
+- guide/penalties: "branded" is left in Latin although it is not on the kept-English list; "ਆਮ ਤੇਲ" is slightly vague.
+- guide/inspection: 'ਸਾਰੀਆਂ' (all) claims the table is complete; the English only says it groups the areas the rules reach.
+- guide/inspection: 'ਸਹੀ' means correct/accurate; the condition is that the seals are unbroken (back-translation says 'correct').
+- guide/inspection: 'ਗੇੜਾ' reads as a turn or round; for an official inspection visit 'ਦੌਰਾ' is more natural. 'number of rounds' reads oddly in the back-translation.
+- guide/inspection: 'ਯਾਨੀ' is Hindi/Urdu; plain Punjabi would use 'ਭਾਵ' or 'ਮਤਲਬ'.
+- guide/inspection: The noun (records) is dropped, so the sentence is elliptical and hard to read.
+- guide/inspection: Acceptable, but glossary uses ਲਾਜ਼ਮੀ for duties; 'ਬਣਦਾ ਹੈ' is softer and the back-translator read it as 'has to be given'.
+- guide/inspection: 'ਟਿੱਪਣੀ' means remark/comment, not a warning note; the other two are bookish.
+- guide/density-range: "dispensed" became "sold" (ਵਿਕ). The 50 litre minimum is kept; the verb is slightly different.
+- guide/density-range: The same word ਮਿਆਰ is used for the IS standard and for the range as a specification; ਨਿਰਧਾਰਨ is heavy Sanskrit.
+- guide/density-range: Literal and a little awkward.
+- guide/density-range: Stiff, machine-like.
+- guide/density-range: Sanskritic.
+- guide/stock-variation: "ਮਿਲਾਉਂਦਾ" can be read as "adds/combines"; the back-translation says "combines the gain only with 4%". The sense (compared with 4% only, no other allowance) is weaker than in English.
+- guide/stock-variation: Sounds like an instruction to the reader; the English hedges the author's reading of the clause.
+- guide/stock-variation: "ਉੱਪਰ ਘੱਟ" is clipped and ambiguous; "ਲੰਘਣ ਦਿੰਦੇ" is a literal calque of "let pass".
+- guide/stock-variation: "ਭੌਤਿਕ" is a bookish physics word; dealers say actual stock.
+- guide/stock-variation: "ਖ਼ਰਚਾ" suggests money only, but the actions include suspension and termination.
+- guide/stock-variation: Plural dealerships with singular list; unclear grammar.
+- guide/tools-litres-to-kg: ਸਹੂਲਤ is feminine; verb should be ਸੰਭਾਲਦੀ (not fixed since round 1).
+- guide/tools-litres-to-kg: ਹੀ adds an 'only' the English does not have.
+- guide/tools-litres-to-kg: ਮਾਪ means a measure; the volume sense is weak; 'ਲਗਭਗ ਹੀ ਹੈ' also reads oddly.
+- guide/tools-litres-to-kg: Stiff; English has no 'please'.
+- guide/tools-litres-to-kg: ਮਨਘੜਤ sounds like fabricated.
+- guide/tools-litres-to-kg: Glossary calls ਖਾਨਾ unclear for compartment; ok for a form box but less plain.
+- guide/tools-litres-to-kg: ਜਦੋਂ ਕਿ is Hindi-flavoured; plain ਪਰ or ਤੇ is more Punjabi.
+- guide/tools-litres-to-kg: Wordy, slightly literal.
+- guide/tools-litres-to-kg: The supplied back-translation is stale: it still flags the FAQ kg-to-litre sentence that was fixed after it was made, so it does not test the fix. Fixed sentence checked by hand: meaning and numbers correct.
+- guide/tools-density-chart: "ਅੰਤਿਮ" is Sanskritised; glossary prefers "ਆਖ਼ਰੀ".
+- guide/tools-density-chart: "ਨਾਮ" is the Hindi form; Punjabi says "ਨਾਂ".
+- guide/tools-density-chart: Hindi-flavoured; plainer Punjabi exists.
+- guide/tools-density-chart: Clumsy, half-finished phrasing.
+- guide/tools-density-chart: "ਮਨਘੜਤ" sounds like fabricated.
+- guide/density-petrol: 'ਬਦਲੋ' (change) is used for 'convert' everywhere; a dealer could read it as altering the reading. Back-translation still read 'convert'.
+- guide/density-petrol: 'ਭਾਰਤ ਵਿੱਚ' placed after the noun reads like a literal copy.
+- guide/density-petrol: Subject 'lab' with no article/who; 'ਇੱਕ lab' or 'lab ਵਿੱਚ sample ਇਸੇ ਹੱਦ ਨਾਲ ਜਾਂਚੇ ਜਾਂਦੇ ਹਨ' reads more natural.
+- guide/density-petrol: Fine as a search phrase; second half is redundant.
+- guide/density-diesel: ਚਿਪਚਿਪਾਹਟ means stickiness; the blind back-translation read it as "concentration". The English in brackets saves it, but the Punjabi alone is not the technical meaning.
+- guide/density-diesel: Left in Latin but not on the glossary kept-word list.
+- guide/density-diesel: It is the sample that is hot, not the reading (the English has the same slip).
+- guide/density-diesel: ਯਾਨੀ is Hindi/Urdu, not everyday Punjabi.
+- guide/density-diesel: Sanskritic; many Punjab readers say ਟੇਬਲ or ਸੂਚੀ.
+- guide/tools-density-check: "ਤਾਪਮਾਨ ਬਦਲਣ" reads as "when the temperature changes"; "optional" is lost.
+- guide/tools-density-check: Glossary uses "ਛੋਟ" for a discount; for a relaxation of a limit "ਢਿੱਲ" is clearer.
+- guide/tools-density-check: "ਖੇਤਰੀ" means regional (Hindi-flavoured); the back-translation says "regional officer", so the field officer sense drifted.
+- guide/tools-density-check: "ਮਨਘੜਤ" sounds like fabricated or invented, a little negative.
+- pump-guide/hub: The blind back-translation read ਅਧਿਕਾਰਤ as 'government', so some readers may take it as a government claim. The English only says official source and the Punjabi matches it, but it is the one word that drifted.
+- pump-guide/hub: Trailing 'ਇਹ ਪੜ੍ਹੋ' after a link title reads stiff and literal.
+- pump-guide/hub: ਦੁਆਉਣਾ is a Hindi-leaning spelling; Punjabi usually says ਦਿਵਾਉਣਾ, and the disclaimer page uses ਦਿਵਾਉਣ.
+- pump-guide/disclaimer: The blind back-translation read ਅਧਿਕਾਰਤ as 'government', so some readers may take it as a government claim. The English only says official source and the Punjabi matches it, but it is the one word that drifted.
+- pump-guide/disclaimer: Two spellings of the same verb on one page.
+- pump-guide/disclaimer: ਹੱਕ means right; the English says authorised. Meaning is the same for a dealer.
+- pump-guide/disclaimer: Feminine ਰਾਖਵੀਂ sits after a mixed list of objects, so it is unclear what it refers to.
+- pump-guide/dealership: The blind back-translation read ਅਧਿਕਾਰਤ as 'government', so some readers may take it as a government claim. The English only says official source and the Punjabi matches it, but it is the one word that drifted.
+- pump-guide/dealership: 'in India' dropped from title and metaTitle. The question form follows the glossary, so only the place is lost.
+- pump-guide/dealership: ਵੈਧ is a formal Sanskrit-leaning word; everyday Punjabi would say ਚਾਲੂ or ਸਹੀ PAN.
+- pump-guide/dealership: Hindi-leaning spelling; see ਦਿਵਾਉਣ.
+- pump-guide/dealership: Not in the glossary; the document is called a brochure in the source name, and dealers may search for it in English.
+- pump-guide/money-commission: "ਇਨਾਮ" means a prize or gift; these are payments earned by sales, and "slab" and "credit note" are English words not on the Latin list. Meaning is still understood.
+- pump-guide/money-commission: "ਬਿਲਯੋਗ" is a coined word; the back-translation had to guess it as "billable".
+- pump-guide/money-commission: "ਮਨਘੜਤ" carries a sense of invented or false; the intent is illustrative figures.
+- pump-guide/money-commission: "Circulars" became "ਹਦਾਇਤਾਂ" (instructions); close but loses the document type.
+- pump-guide/money-commission: "ਯਾਨੀ" and "ਤਬਦੀਲੀ" lean Hindi/Urdu; ਰੇਟ is English (glossary uses ਭਾਅ for price).
+- kk-guide/hub: 'ਮੂਲ ਰੂਪ ਵਿੱਚ' is a Hindi-style phrase and can read as 'in essence'. Everyday Punjabi would use 'ਆਮ ਤੌਰ ’ਤੇ' or 'ਪਹਿਲਾਂ ਤੋਂ ਤੈਅ ਨਿਯਮ ਮੁਤਾਬਕ'.
+- kk-guide/hub: 'ਜਦ ਤੱਕ ... ਨਾ ... ਹੋਵੇ' is correct but a double negative that some readers will take backwards.
+- kk-guide/hub: Literal idiom ('stay on one point'); the blind back-translation shows it reads oddly.
+- kk-guide/hub: Formal, bookish word; dealers say 'ਐਂਟਰੀ'. Used consistently, so only style.
+- kk-guide/hub: Sentence is correct (back-translation blurred who uses the PIN) but long.
+- kk-guide/disclaimer: "ਦਾਅਵਾ-ਤਿਆਗ" is a Hindi-style coinage (daava-tyaag). The word a Punjabi reader knows is "ਬੇਦਾਅਵਾ". Nobody would search for the first.
+- kk-guide/disclaimer: "ਘੜੇ ਹੋਏ" sounds like "forged, invented to deceive". "Made-up" here means imaginary.
+- kk-guide/disclaimer: This page spells ਇਹਨਾਂ / ਉਹਨਾਂ. The other three pages spell ਉਨ੍ਹਾਂ / ਇਨ੍ਹਾਂ / ਕਿਨ੍ਹਾਂ. One spelling should be used across the series.
+- kk-guide/disclaimer: "ਪਾਠ" in Punjabi mostly means a religious reading. The legal sense of "text of the Act" is better said another way. Meaning is still clear, and the "general position, not advice" qualifier is kept correctly.
+- kk-guide/credit: "ਉਪਰੋਕਤ" is a stiff Hindi/official word. Plain Punjabi says "ਉੱਪਰ ਦਿੱਤੇ".
+- kk-guide/credit: "ਜੋਖ਼ਮ" leans Hindi/Urdu. "ਖ਼ਤਰਾ" is the everyday Punjabi word.
+- kk-guide/credit: "ਨਿਸ਼ਚਿਤ" is Sanskritised and means "fixed", not "named". The point is a person chosen by name.
+- kk-guide/credit: Stiff calque of "by default" (see hub). It can be heard as "in essence" and hides that this is a setting.
+- kk-guide/credit: "ਉਧਾਰ ਦੀ ਚਿੰਤਾ ... ਉਧਾਰ ਦੀ ਨਹੀਂ" is clumsy, and "ਨਾ ਪਤਾ ਹੋਣ" is a calque.
+- kk-guide/credit: Two "ਨੂੰ" in a row reads clumsily.
+- kk-guide/credit: "ਤੇਲ ਪੈਣਾ" used as a noun for "a fill" is stiff (same on all pages).
+- kk-guide/features: Correct Punjabi idiom, but the blind back-translation read it as 'how much remains owed to him', which reverses who owes whom. A less careful reader could do the same.
+- kk-guide/features: Adds a parenthetical not in the English. Meaning is consistent, but it is extra text.
+- kk-guide/features: 'ਤੇਲ ਪੈਣਾ' used as a noun for one fill ('ਤੇਲ ਪੈਣਾ ਦਰਜ ਕਰਦਾ ਹੈ', 'ਆਖ਼ਰੀ ਵਾਰ ਤੇਲ ਪੈਣਾ') sounds literal and awkward.
+- kk-guide/features: 'ਇੰਦਰਾਜ' is a formal, Sanskrit-leaning word; dealers in Punjab would say 'ਐਂਟਰੀ' or 'ਦਰਜ'.
+- kk-guide/features: Literal, bookish rendering of 'by default'.
+- kk-guide/features: Correct but the double negative reads stiffly.
+- kk-guide/features: Amber rendered as yellow; harmless.

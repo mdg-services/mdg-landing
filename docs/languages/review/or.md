@@ -1,0 +1,109 @@
+# Odia: review notes for the guide pages
+
+No native reader has checked this text. Every page below went through: writer, blind back-translation, meaning judge, deterministic checker (see docs/languages/CHARTER.md).
+
+## Held pages (0): not released, failed four rounds
+
+## Minor points the judge noted on released pages (101)
+
+- guide/glossary: 'guideline' is left in Latin, but it is not on the Latin list; the glossary gives ନିର୍ଦ୍ଦେଶାବଳୀ for generic guidelines.
+- guide/glossary: The glossary wants Latin digits for durations (5 ବର୍ଷ). Also ଦୁଇଟି is spelled out in two other entries where 2ଟି is the house style.
+- guide/glossary: 'full form' is not on the Latin list. It is the phrase dealers search for, so it is a defensible choice, but it breaks the rule.
+- guide/glossary: 'driveway' is transliterated and 'island' and 'code' are left in Latin, none of them on the lists.
+- guide/glossary: The translation narrows 'any deviation' to the tanker taking another route. The back-translation reads 'any deviation', so the two do not match. A dealer might not report other deviations.
+- guide/glossary: 'credit' became ଛାଡ଼, the same word as 'allowance', so the two are not told apart. The back-translation says 'allowance'.
+- guide/glossary: The Odia is correct (କିମ୍ବା = or), but the blind back-translation read it as 'and'. The sentence is long and the comma-chain is easy to misread.
+- guide/glossary: Small drifts: circular became notice (ବିଜ୍ଞପ୍ତି), public-sector became government, metering unit became measuring machine. None changes a duty.
+- guide/glossary: ସାଇତି ରଖାଯାଇଥିବା is heavy and repeated in several entries. Understandable to Odisha readers but slightly formal.
+- guide/inspection-show-cause-notice: ଅଭିଯୋଗ is the glossary word for 'complaint'; the blind reader wrote 'complaint'. A show cause notice carries charges against the dealer.
+- guide/inspection-show-cause-notice: 'ଫଳାଫଳ' means results, 'findings' is wider (what the inspector found).
+- guide/inspection-show-cause-notice: The legal tag 'ex parte' is dropped; the meaning is kept in plain words.
+- guide/inspection-show-cause-notice: Blind reader rendered it 'region office'; could be confused with regional office on other pages.
+- guide/density: Subject (the dealer) is dropped in the answer; the duty is still clear from the title.
+- guide/density: "ସଫଳ" (succeeds) for a lab sample that passes reads odd; the back-translation says "succeeds". Meaning is recoverable because the fail row uses ଅସଫଳ.
+- guide/density: Vague; back-translation reads "In which value".
+- guide/density: Future/polite form ଲେଖିବେ is softer than the duty form ...ଲେଖିବାକୁ ହେବ per glossary.
+- guide/density: Acceptable but "ମାପ" is used for density, measure and reading in the same page; reader may blur them.
+- guide/density: Drops the word density and dealer; less searchable.
+- guide/density-range: ନିର୍ଦ୍ଦେଶ means an instruction; the blind back-translation read it as 'direction'. A standard's specification is better as ମାନଦଣ୍ଡ or ବିନିର୍ଦ୍ଦେଶ.
+- guide/density-range: Range became ସୀମା (limit); back-translation says 'limit'. Harmless, but heading reads slightly abrupt.
+- guide/density-range: A document is referred to as ସେ (he/she).
+- guide/density-range: Dispensed became sold; same practical meaning.
+- guide/density-range: Glossary fuses a case ending to a digit or unit with a hyphen; the page writes it as a separate word everywhere.
+- guide/sampling: 'ଚୁକ୍ତି' alone (contract) loses 'dealership agreement'; back-translation read it as 'under contract' and it can attach to the sampling instead of the dealers.
+- guide/sampling: 'territory' and 'regional' both become ଅଞ୍ଚଳ-based words; back-translation gave 'region or regional office', so the territory office is blurred.
+- guide/sampling: In Odia 'ଏକା' often means 'alone/only'; 'same' is clearer as ସମାନ or ଏକ ହିଁ. Also sentence starts with lowercase Latin 'lab'.
+- guide/sampling: The 'if ... it would be good' form keeps the 'preferably' hedge but reads like a condition; slightly stilted. Meaning is preserved.
+- guide/tools-density-at-15: 'ଏକ ଦଶମିକ' is unclear (one decimal place).
+- guide/tools-density-at-15: Back-translation read 'region's field officer'; the official title is area field officer, ଅଞ୍ଚଳ is ambiguous.
+- guide/tools-density-at-15: ବନାଇ is colloquial/odd; reads as 'built' readings.
+- guide/tools-density-at-15: Terse; 'helper' could be read as a person.
+- guide/tools-litres-to-kg: Glossary says litre stays Latin (5 litre, ପ୍ରତି litre). Page mixes litre and ଲିଟର.
+- guide/tools-litres-to-kg: button stays Latin per glossary.
+- guide/tools-litres-to-kg: calculator stays Latin; title also drops 'litres to kg'.
+- guide/tools-litres-to-kg: Unit litre dropped from the result.
+- guide/tools-litres-to-kg: 'in kg' dropped; next sentence gives kg.
+- guide/tools-litres-to-kg: Literal, bookish.
+- guide/tools-litres-to-kg: Volume in litres is called ପରିମାଣ (quantity); understandable, glossary term.
+- guide/tools-litres-to-kg: Glossary fuses a case ending to a digit or unit with a hyphen; the page writes it as a separate word everywhere.
+- guide/tools-5-litre-test: Glossary says dispensing unit is dispenser; "unit" and "stamp" are English words not in the core list.
+- guide/tools-5-litre-test: Back-translation says "kept closed"; "off" (out of service) is clear enough but could read as shut.
+- guide/tools-5-litre-test: "for an inspector's finding" becomes "printed for the inspector"; the point that the range applies to an inspector finding is slightly less exact.
+- guide/tools-5-litre-test: Fine, but ମାପ means both the 5-litre vessel and the reading.
+- guide/tools-5-litre-test: checker is not in the glossary core list; use ସହାୟକ or the page tool name.
+- guide/tools-dip-chart: litres became ମାପ (measure); the back-translation says measure. Less exact for a calculator.
+- guide/tools-dip-chart: ଗଣାଯାଏ can be read as is calculated (the back-translation did); the sense is counts or is accepted.
+- guide/tools-dip-chart: The tool is not named; ଏହାକୁ is unclear.
+- guide/tools-dip-chart: ମୋ dip ସାରଣୀର can read as my dip chart's; also first person differs from the polite ଆପଣ style.
+- guide/tools-density-chart: Stiff, literal; read as 'only one helper' in back-translation. Meaning survives because the next clause says the printed table decides.
+- guide/tools-density-chart: 'requires' softened to 'tells'; elsewhere the page uses ହେବ for the same duty.
+- guide/tools-density-chart: Glossary uses ହେବା ଦରକାର for a must on a thing and ଉଚିତ for should; here English is 'should'.
+- guide/tools-density-chart: 'grows' could be read as 'increases'; volume is not said.
+- guide/tools-density-chart: ଏକା can mean 'alone'.
+- guide/tools-density-chart: Agent not marked; clumsy.
+- guide/tools-density-chart: Glossary fuses a case ending to a digit or unit with a hyphen; the page writes it as a separate word everywhere.
+- guide/density-e20: ସାଧାରଣ ମାପ can read as 'ordinary measure'; a dealer may not read it as 'usual density reading'.
+- guide/density-e20: ଦୈନିକ is more formal than the spoken register used elsewhere on the page (ପ୍ରତିଦିନ).
+- guide/tools-density-check: Stiff and literal; the blind back-translation read it as 'only one helper'. The disclaimer is still understandable because the next clause says the printed table decides.
+- guide/tools-density-check: 'area' dropped; back-translation says regional officer.
+- guide/tools-density-check: Glossary keeps ଯାଞ୍ଚ for an official check; reading a figure and comparing is ମିଳାଇ ଦେଖିବା. The tool itself is also called ଏହି ଯାଞ୍ଚ.
+- guide/tools-density-check: Verb missing, reads as a fragment.
+- guide/tools-density-check: Hyphen wrongly placed after an Odia-script word.
+- guide/tools-density-check: 'optional' lost.
+- guide/tools-density-check: Glossary fuses a case ending to a digit or unit with a hyphen; the page writes it as a separate word everywhere.
+- guide/density-premium-petrol: ଚଳନ୍ତା literally means moving or running; the blind back-translation read it as a running lab report. It follows the glossary, but a reader may not see a van-based lab.
+- guide/density-premium-petrol: ଭାଗ alone means a part; the back-translation read it as a lot. Glossary says tanker-ର ଭାଗ.
+- guide/density-premium-petrol: Unclear what the two are (normal and Power); a little stiff.
+- guide/density-premium-petrol: The English keeps a Hinglish search phrase; the Odia is a clean question. Acceptable, but not how an Odia searcher would type it.
+- guide/density-by-company: ମାପ is used for a number on a bill; the back-translation reads it as "measure". Not wrong but vague.
+- guide/density-by-company: ମାନ is the glossary word for quality, but alone it was read as "value" in the back-translation; a dealer may think it is about the density reading.
+- guide/density-by-company: "Government" vs "public-sector"; marketing companies became "ବିକ୍ରୟକାରୀ" (selling).
+- guide/density-by-company: English words not in the glossary list of allowed Latin words (core list plus 12 additions).
+- guide/density-by-company: "limit" becomes "standard"; fine in meaning.
+- guide/density-by-company: ଫିଲ୍ଡ is a script loan not in the glossary table.
+- guide/tools-litres-kg-table: ମୂଲ୍ୟ also means price in Odia; a column "ତଳ ମୂଲ୍ୟ 810" can be read as a lower price. The back-translation shows the reader saw "value".
+- guide/tools-litres-kg-table: The word density is dropped, so "ମୂଲ୍ୟ କମ" reads as lower price.
+- guide/tools-litres-kg-table: "litres in" is dropped from the headers; only the sentence above says all numbers are litres.
+- guide/tools-litres-kg-table: Sentence added that is not in the English (harmless, replaces the English column headers).
+- guide/tools-litres-kg-table: "load" became "your oil"; slightly looser.
+- guide/tools-litres-kg-table: Spelling ଟିକେ and "ଏକ ଆନୁମାନିକ ମାନ" is a little stiff; "ମାନ" for "guide figure" is vague.
+- kk-guide/hub: Word-for-word idiom; reads machine-made (the blind back-translation came out as 'every hand in the fist').
+- kk-guide/hub: Glossary says ତାପରେ with no apostrophe.
+- kk-guide/hub: Glossary prefers ବା for 'or'.
+- kk-guide/hub: App screen name left Latin; not in the glossary's Latin list (the checker passed it).
+- kk-guide/hub: Matches the glossary (transporter = ଗାଡ଼ି ମାଲିକ) but a dealer may read it as 'vehicle owner' only; acceptable.
+- kk-guide/disclaimer: Glossary term is ଉଧାର; ମାମଲା (legal case) also slightly heavy for "your case".
+- kk-guide/disclaimer: Should be two words.
+- kk-guide/disclaimer: Fine as is; no hyphen needed with a separate postposition.
+- kk-guide/credit: 'A person having a name': literal. Meaning is a person who is named as allowed to say yes.
+- kk-guide/credit: 'ମନେ ମନେ' means silently or in the mind; reads odd.
+- kk-guide/credit: Risk became 'fear' (back-translation: 'fear of not getting the money').
+- kk-guide/credit: ନହେଉ should be written ନ ହେଉ (glossary: ନ is a separate word).
+- kk-guide/credit: Plain verbs for staff and managers; glossary asks for honorific verbs for people.
+- kk-guide/credit: ସମୟସୀମା is the glossary word for deadline; fine, but the back-translation says 'time limit'. The FAQ explains it, so acceptable.
+- kk-guide/features: Written ନକଲେ; glossary wants ନ କଲେ, and ନକଲ also means 'copy'.
+- kk-guide/features: ଡାକନ୍ତୁ means 'call out to'; no one says this for a phone call.
+- kk-guide/features: ଯୁକ୍ତ is stiff here; the meaning is intact.
+- kk-guide/features: Glossary: a person's duty is ...କରିବାକୁ ହେବ, ଦରକାର is for requirements of things. Duty is kept.
+- kk-guide/features: Loanwords written in Odia script that are not in the glossary's loan tables.
+- kk-guide/features: Fine, honorific kept; no issue (noted for completeness).

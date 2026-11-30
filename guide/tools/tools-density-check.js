@@ -6,7 +6,7 @@
   // and the invoice limit is +/- 3.0 kg/m3 (clause 1.2(iv)).
   // Everything happens in the reader's browser; nothing is stored or sent.
   var hi = (document.documentElement.lang || "en").slice(0, 2) === "hi";
-  var T = hi ? {
+  var T = window.MDG_TOOL_T || (hi ? {
     needD: "आपने जो डेंसिटी पढ़ी है, उसे kg/m³ में भरें, जैसे 828।",
     kgl: "यह kg प्रति लीटर जैसा लग रहा है। kg/m³ में भरें: 0.828 को 828 लिखें।",
     badD: "डेंसिटी 500 से 1200 kg/m³ के बीच भरें, जैसे 828।",
@@ -50,7 +50,7 @@
     assam: "For fuel processed from Assam crude, a relaxed range, if any, may follow Government of India notices (MDG 7.6 footnote). MDG prints no relaxed figure: ask your oil company.",
     todo: "General practice, not an MDG rule: read the hydrometer and the thermometer again in the same sample, convert to 15°C and compare again. If you still doubt the quality of a tanker, MDG says to contact the supply location or the area field officer (MDG 1.2(ix)). For your own tank, ask your oil company.",
     foot: "A helper only. The printed ASTM Table 53B, or your oil company's figure, decides. A number inside the range is not better or worse than another number inside it. Nothing you type is stored or sent."
-  };
+  });
   var RNG = { p: [720, 775], d: [810, 845], b: [820, 860] };
   var IDX = { p: 0, d: 1, b: 2 };
   var out = document.getElementById("dc-out");

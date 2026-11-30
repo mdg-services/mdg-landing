@@ -6,7 +6,7 @@
   // page states them. MDG prints a range, not one figure: the limit itself is Legal Metrology's.
   // Everything happens in the reader's browser; nothing is stored or sent.
   var hi = (document.documentElement.lang || "en").slice(0, 2) === "hi";
-  var T = hi ? {
+  var T = window.MDG_TOOL_T || (hi ? {
     need: "5 लीटर के मेज़र से मिले ml भरें, जैसे 15।",
     needT: "मेज़र में कुल कितना आया, वह भरें, जैसे 4985 ml या 4.985 लीटर।",
     big: "यह 5 लीटर से 1,000 ml से ज़्यादा दूर है। मेज़र की रीडिंग दोबारा देखें।",
@@ -70,7 +70,7 @@
     c3: "General practice, not an MDG rule: a can or bottle from home is not a verified measure, so treat its reading as a hint, not proof.",
     cN: "A full 5 litres: nothing to raise.",
     foot: "MDG prints a range of ±10 to ±25 ml per 5 litres, not one figure. The permissible limit itself is in the Legal Metrology Act, 2009 and Rules: read them or ask W&M. A helper only: an inspector's or W&M's finding decides."
-  };
+  });
   var out = document.getElementById("ft-out");
 
   /** "15", "15 ml", "4,985", "4.985 litres", "१५": { v, u } with u "ml", "l" or "". */

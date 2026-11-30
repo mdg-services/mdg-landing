@@ -1,0 +1,157 @@
+# Tamil: review notes for the guide pages
+
+No native reader has checked this text. Every page below went through: writer, blind back-translation, meaning judge, deterministic checker (see docs/languages/CHARTER.md).
+
+## Held pages (2): not released, failed four rounds
+
+### guide/stock-variation
+- major: 'குறைவான வேறுபாடு' / 'கூடுதல் வேறுபாடு' read as a smaller or larger difference (size), not a minus or plus variation (direction). The terms are used before the page defines them, so a dealer can misread which case the '4% வரை' wording and the calculator rule cover. The glossary fixes 'stock-ல் குறைவு' and 'stock-ல் கூடுதல்'. (suggested: Use the glossary terms: 'stock-ல் குறைவு ஏற்பட்டால், பிரிவு வரம்பை ‘4% வரை’ என்று எழுதுகிறது ... stock-ல் கூடுதல் இருந்தால் அவை எப்படிப் பொருந்தும் ... stock-ல் கூடுதலை 4%-க்கு மட்டுமே எதிராக வைத்துப் பார்க்கிறது.')
+- minor: Bare 'ரத்து' with no object; the glossary term is 'dealership ரத்து'. In the answer and FAQ the reader is not told what is cancelled. (suggested: Write 'dealership ரத்து' in the answer and FAQ 3.)
+- minor: 'products' became 'fuel'; a small narrowing of scope. (suggested: Use 'எல்லா பொருட்களின் விற்பனையும்' or keep 'products' as the English does.)
+- minor: Literal 'what is the price'; sounds odd for penalties. (suggested: 'இதனால் ஏற்படும் விளைவு' or 'என்ன தண்டனை நடவடிக்கை'.)
+- minor: Glossary gives 'அனுமதிக்கப்பட்ட இழப்பு' for loss allowance; plain 'அனுமதி' also means permission. (suggested: Use 'அனுமதிக்கப்பட்ட இழப்பு' in the heading and first column.)
+- minor: The glossary says nothing outside its Latin lists may stay Latin; 'shrinkage' has an everyday Tamil word. The checker still passed. (suggested: Consider 'சுருக்க இழப்பு' for shrinkage, or add it to the glossary Latin list.)
+- minor: 'எல்லை' (border) is a stiff fit for 'what it covers'. (suggested: 'வரம்பும் அது எதற்குப் பொருந்தும் என்பதும்'.)
+- minor: Search phrase kept in English; the glossary form is 'stock வேறுபாடு'. (suggested: 'பெட்ரோல் பங்க்கில் stock வேறுபாடு என்றால் என்ன?')
+
+### pump-guide/licences-peso
+- major: The Tamil is correct on a careful read, but the blind back-translation still read it as 'valid until 31 December of the year of issue', a different and shorter duration. The nested clause 'எத்தனை ஆண்டுகளுக்கு வழங்கப்படுகிறதோ அந்தக் காலத்தின்' is heavy and easy to misread; the validity period is a licence-critical fact. (suggested: லைசென்ஸ் வழங்கப்படும் கடைசி ஆண்டின் டிசம்பர் 31 அன்று முடிவடையும்; அதிகபட்சம் மூன்று ஆண்டுகளுக்கு வழங்கப்படும் {{Petroleum Rules 2002, rule 142}}.)
+- minor: 'குறித்து வையுங்கள்' can be read as 'note it down'; the duty is to display or mark it on the premises. (suggested: லைசென்ஸ் எண்ணை வளாகத்தில் தெளிவாக எழுதி வையுங்கள்.)
+- minor: Not a phrase dealers use; they say Letter of Intent or LOI. (suggested: Letter of Intent (LOI) கடிதம், or keep Latin with a short Tamil gloss.)
+- minor: Singular 'officer' for a statutory authority; slightly off. (suggested: மாவட்ட ஆட்சியர் அலுவலகம் / மாவட்ட நிர்வாகம், consistently.)
+- minor: Plain-sounding but not the trade word; may be unclear. (suggested: vent pipe (வென்ட் குழாய்))
+- minor: The list is split by a colon and ends with a stretched 'ஆகியவற்றுடன்'; reads like a literal copy of the English order. (suggested: Rephrase: NOC, ..., tank சோதனைச் சான்றிதழ் ஆகியவற்றுடன் லைசென்ஸ் வழங்க விண்ணப்பியுங்கள்.)
+- minor: Heavy, literal 'is based on' construction. (suggested: Use 'லைசென்ஸ் பெற்றே பெட்ரோல் பங்க் எரிபொருளைச் சேமிக்கலாம்'.)
+- minor: A job title left in Latin; glossary allows Latin only for names and acronyms. (suggested: Optionally 'வெடிபொருள் கட்டுப்பாட்டாளர் (Controller of Explosives)' at first use.)
+
+## Minor points the judge noted on released pages (129)
+
+- guide/hub: தரம் also means fuel quality on the same site pages; 'grade' could be misread as quality.
+- guide/hub: 'இன்னும்' reads like 'more'; back-translation says 'up to earlier guidelines'.
+- guide/hub: Blind reader took it as 'explosives officer'; harmless.
+- guide/hub: 'தானியங்கி' alone is short for 'automation'; slightly unclear.
+- guide/disclaimer: "மாற்றப்பட்ட" can read as "altered"; "அளவு" means quantity, not figure. Back-translation said "quantity of the replaced ... document".
+- guide/disclaimer: Should be the possessive.
+- guide/disclaimer: "அளவு" for figure is narrow; numbers and amounts are meant.
+- guide/penalties: பிரிவு means clause in the glossary; Chapter 5 is read back as Section 5. A dealer may look for a clause, not a chapter.
+- guide/penalties: The blind back-translation reads 'instructed', so advice reads as an order. The wording follows the glossary rule for 'is advised to', so it is acceptable, but a Tamil reader may take it as a duty.
+- guide/penalties: Back-translation says 'instructed to stop sales'. Same glossary form as above, same slight shift to a duty.
+- guide/penalties: The blind back-translation read it as 'stock exceeding the additional limit', so the bracketed phrase is unclear to a reader who has not seen the English. Glossary terms are used correctly.
+- guide/penalties: 'Products' became 'fuel'. Harmless for a petrol pump, but slightly narrower.
+- guide/penalties: 'இருந்தாலும்' (even if) is an odd connector, and 'அளவு' loses the idea of a range. The meaning is kept.
+- guide/penalties: Title is natural and searchable. The long title carries the full English rule-book name mixed into Tamil, which is heavy. Description is a faithful rewrite, not a copy.
+- guide/inspection: 'show cause' dropped; it is the term people search ('காரணம் கேட்கும் நோட்டீஸ்').
+- guide/inspection: Same word repeated inside the brackets.
+- guide/inspection: authority became officer; slight narrowing.
+- guide/inspection: 'since the last inspection' could be read as 'after the last inspection'. The back-translation got it right but the sentence is loose.
+- guide/inspection: 'சீரற்ற' reads as uneven; 'random' is better as 'தற்செயலாக'.
+- guide/inspection: Glossary term is 'தீவிர விதிமீறல்'; the bare noun 'தீவிரம்' in a class column sits oddly next to 'பெரியது' and 'சிறியது'.
+- guide/density: 'pump' is not on the Latin list; glossary says a petrol pump is பங்க். Here the English means the dispenser, which is on the Latin list.
+- guide/density: 'கணிப்பான்' already means calculator, so 'கருவி' is redundant and adds a word the English does not have.
+- guide/density: Hyphenated 'இறக்கிய-பிறகு' compound is unnatural and 'அது' has no clear referent.
+- guide/density: 'அதை' could be read as the amendment or the whole MDG 2012; the back-translation shows it still reads correctly.
+- guide/density: Glossary term is ஆய்வாளர்; rest of the page uses it.
+- guide/density: 'காட்சி' as a noun for a display is stiff and unusual for a dealer.
+- guide/density: Stiff, literal; a dealer would not say it that way.
+- guide/density: 'தவறினால்' reads as 'if density is missed/mistaken', a little vague.
+- guide/density: Glossary asks for the Latin name then a Tamil explaining sentence at first mention; the title already uses 'MDG 2024' before. Also sentence-initial lowercase 'density' (answer, FAQ).
+- guide/density-range: 'பிரிவு' is also used for 'clause 7.6' on the same page; blind reader read 'chamber'.
+- guide/density-range: Not in the glossary's Latin lists; nothing else may be Latin. The checker did not flag them.
+- guide/density-range: Adds 'must' to a descriptive line (clause cited does require it).
+- guide/density-range: 'வெளியேறிய' (came out) is vague; the 50 litre minimum itself is kept.
+- guide/receiving-a-tanker: Back-translation read 'inlet covers'; 'நுழைவு மூடி' does not clearly say manhole cover.
+- guide/receiving-a-tanker: 'சான்று அளவு' reads as 'certificate level'; back-translation came out that way. The proof level is the mark used to prove the dip rod.
+- guide/receiving-a-tanker: 'W&M' is unexplained; back-translation garbled it into 'weights ... department marks'.
+- guide/receiving-a-tanker: Two words (ஒட்டுச்சீட்டு, லேபிள்) used for the same label.
+- guide/receiving-a-tanker: Literal and awkward; nobody searches this way.
+- guide/receiving-a-tanker: Adds 'at least', which the English answer lacks. It matches step 14 so it is not wrong, but it is a small addition.
+- guide/receiving-a-tanker: English does not name what is terminated; translation adds 'dealership'. Also 'irregularity' became 'violation'. Meaning is consistent with MDG but is an added object.
+- guide/receiving-a-tanker: ROOT/docs/languages/glossary/ta.md does not exist or is empty, so glossary consistency was not checked. Heavy English retention (invoice, density, seal, dip, register) looks deliberate and the checker native share is 0.84.
+- guide/tools-litres-to-kg: Latin word not on the glossary list (checker did not flag it).
+- guide/tools-litres-to-kg: Latin word not on the glossary list.
+- guide/tools-litres-to-kg: Bare imperative; glossary asks for polite -ங்கள் in steps.
+- guide/tools-litres-to-kg: Mixed with எடுத்துக்காட்டாக elsewhere on the page.
+- guide/tools-litres-to-kg: Slightly stiff but correct.
+- guide/tools-5-litre-test: 'the limit itself' (the exact limit) became 'about the limit'; slightly vaguer
+- guide/tools-5-litre-test: Glossary term is ஆய்வில் தெரிந்த குறை; கண்டுபிடிப்பு reads like a discovery
+- guide/tools-5-litre-test: Case endings vary for the same idea ('per 5 litres' as -க்கு and -ல்)
+- guide/tools-5-litre-test: Long, literal title; the search phrase buried
+- guide/tools-5-litre-test: Both முத்திரை and seal used for different things; fine per glossary but a blind reader read 'sealed'
+- guide/tools-density-chart: இலகுவாகிறது reads literary or Sri Lankan; Tamil Nadu readers say it weighs less / becomes lighter in weight.
+- guide/tools-density-chart: Reads as MDG prints nothing at all; the English means MDG prints no such chart.
+- guide/tools-density-chart: Hot weather became the sunny season; back-translation says summer.
+- guide/tools-density-chart: Means you can look it up in the table, which contradicts the next sentence (not a printed chart).
+- guide/tools-density-chart: The English describes what happens; Tamil adds a must. True under MDG but not what this sentence says.
+- guide/tools-density-chart: Mixed உதாரணம் and எடுத்துக்காட்டாக on one page; button is a bare imperative, glossary asks for polite -ங்கள் in steps.
+- guide/density-petrol: Long appositive before the subject; clumsy, reads as translated.
+- guide/density-petrol: 'களஅதிகாரி' is run together; blind reader read 'regional'.
+- guide/density-petrol: Adds 'must' to a descriptive cell (clause cited does require it, so no change of meaning).
+- guide/density-petrol: 'India' and 'limit' dropped from the title; slightly weaker search match.
+- guide/density-petrol: Bracketed gloss 'சரிசெய்த' is unnecessary and could suggest adjusting the fuel.
+- guide/density-petrol: Mixed words for the same thing.
+- guide/density-diesel: First sentence repeats "டீசல் வகைக்கு" twice and is clumsy; the numbers are right.
+- guide/density-diesel: "வகை" (grade/variety) is attached to petrol and diesel where the English says just petrol or diesel; sounds literal.
+- guide/density-diesel: Not on the glossary Latin lists; a Tamil reader expects அசாம் and உயிரி டீசல்/biodiesel decision.
+- guide/density-diesel: Slightly firmer than "guided by".
+- guide/density-diesel: "களஅதிகாரி" is an unusual joined word and the back-translation read it as "regional".
+- guide/tools-density-check: Bare imperative is curt next to the polite ...ங்கள் forms used everywhere else.
+- guide/tools-density-check: English word kept; a Tamil reader may prefer பொத்தான். Glossary file ta.md was not found at the given path, so this could not be checked.
+- guide/tools-density-check: Slightly colloquial for a range check; the meaning is clear.
+- guide/tools-density-check: Bare 'பலகை' (board) is vague; reader may not know it means the dispenser or density board.
+- guide/tools-density-check: Heavy Tanglish; probably per glossary but unverified. 'sample' and 'tanker' are common in Tamil Nadu trade usage.
+- guide/density-by-company: Chart and table both அட்டவணை; the 'printed table decides' sentence blurs which is which
+- guide/density-by-company: 'lot' not on glossary Latin list
+- guide/density-by-company: Passive; the dealer's duty is less clear
+- guide/density-by-company: Fragment, no verb for the second half
+- guide/density-by-state: Means a sunny afternoon, not hot fuel (back: 'very sunny')
+- guide/density-by-state: Literal, machine-sounding
+- guide/density-by-state: Closing line dropped; description shortened
+- guide/density-by-state: அளவு overloaded (figure, quantity)
+- guide/density-by-state: 'lot' is not on the Latin list in the glossary
+- guide/tools-litres-kg-table: முழுமையாக்கப்பட்டவை means made complete, not rounded; also used for not rounded later. Back-translation guessed it, but a dealer may not.
+- guide/tools-litres-kg-table: Latin word not on the glossary list and literal சொந்த.
+- guide/tools-litres-kg-table: Unit written in script here, kg everywhere else.
+- guide/tools-litres-kg-table: தயார் is a literal rendering of ready; reads machine-like.
+- guide/tools-litres-kg-table: Same literal use of தயார்.
+- guide/mdg-summary: கட்டுப்படுத்தும் means "will restrain/control"; "bind" reads better as கட்டுப்படும்.
+- guide/mdg-summary: தீவிரம் is a noun beside two adjectives; glossary form is தீவிர / பெரிய / சிறிய விதிமீறல்.
+- guide/mdg-summary: These Latin words are not on the glossary Latin list (pump should be பங்க்; load, shrinkage, circular have Tamil words).
+- guide/mdg-summary: Glossary uses முத்திரையிடுதல் for W&M stamping so this is fine, but item 5 uses seal செய்து for a different act; reader may mix stamp and seal.
+- guide/mdg-summary: The "ten points" hook of the English title is dropped from the meta title.
+- guide/mdg-summary: "may continue" (permission) for a plain statement of fact; harmless.
+- pump-guide/hub: Drops "official" and the checked date from the promise.
+- pump-guide/hub: earthing, EV charging and EV charger are kept in Latin but are not on the glossary Latin list; vapour recovery has no glossary entry.
+- pump-guide/disclaimer: "never" softened to a plain present tense; fine in Tamil but slightly weaker.
+- pump-guide/disclaimer: Transliterated English word that is not on the glossary Latin list and has no glossary Tamil entry.
+- pump-guide/dealership: The back-translation attaches the 10 days only to the upload; the deadline should clearly cover both duties.
+- pump-guide/dealership: Adds "box" (bid box), which the English does not say.
+- pump-guide/dealership: சலுகை usually means concession or discount; an offer of land is better said as a commitment or proposal.
+- pump-guide/dealership: பத்திரம் means a deed; the English means any land documents.
+- pump-guide/dealership: "their" is ambiguous in Tamil: it can read as the fraudsters' own names rather than the oil companies'.
+- pump-guide/dealership: Slightly stiff as a heading.
+- pump-guide/money-commission: Repeats விற்கும்/விற்பனை; clumsy.
+- pump-guide/money-commission: Date order differs from the glossary rule (day, month, year) used elsewhere on the page.
+- pump-guide/money-commission: "plus" becomes "and" and the 0.870% does not say it is of the billable price.
+- pump-guide/money-commission: The mention of an example is dropped, and "billable" price is just "price".
+- pump-guide/money-commission: Awkward, unnatural heading.
+- pump-guide/money-commission: Transliteration not in the glossary.
+- kk-guide/hub: Case ending after a Latin word does not follow the glossary short form (-உம்).
+- kk-guide/hub: Glossary: balance is மீதித் தொகை; நிலுவை is outstanding. Meaning is close but not exact.
+- kk-guide/hub: "copy" (take and use as is) is softened to "use yourself".
+- kk-guide/hub: "இன்று திரை" reads as broken Tamil; a screen name needs quotes or a noun phrase.
+- kk-guide/hub: Amber is rendered as orange (consistent but not the traffic-light word); நிரப்பல் is slightly stiff for a fill.
+- kk-guide/hub: The blind back-translation gave "never gives credit" because கடன் covers both credit and loan. The Tamil itself says பணத்தை (the money) so the meaning is correct.
+- kk-guide/disclaimer: The English description also promises "what these pages are not"; the Tamil description leaves it out.
+- kk-guide/disclaimer: Future form where English is present.
+- kk-guide/disclaimer: "சின்னம்" is understood but "லோகோ" is what readers say.
+- kk-guide/credit: Long, heavy sentence; the whole answer reads like a literal rendering.
+- kk-guide/credit: Replaces the Hindi query with a Tamil one; fine, but the phrase is a guess at how Tamil readers search.
+- kk-guide/credit: Awkward: "days he holds to pay". "7, 15 or 30" has no unit of its own; days comes only from the earlier phrase.
+- kk-guide/credit: Future passive reads as a prediction, not a decision to make.
+- kk-guide/credit: மன அழுத்தம் is medical-sounding for business worry; "Why" dropped.
+- kk-guide/credit: Amber rendered as orange; consistent with the hub page.
+- kk-guide/features: சீட்டு also means chit fund; எண் தகடு is bookish.
+- kk-guide/features: Bookish; dealers say letterhead.
+- kk-guide/features: No verb; could be read as a fragment.
+- kk-guide/features: தானாக can read as "automatically".
+- kk-guide/features: Written as one word here, two words elsewhere.

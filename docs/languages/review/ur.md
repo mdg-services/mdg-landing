@@ -1,0 +1,115 @@
+# Urdu: review notes for the guide pages
+
+No native reader has checked this text. Every page below went through: writer, blind back-translation, meaning judge, deterministic checker (see docs/languages/CHARTER.md).
+
+## Held pages (1): not released, failed four rounds
+
+### pump-guide/licences-peso
+- critical: A must (deadline duty) became a should. The glossary reserves چاہیے for advice; the blind back-translation also gave 'must', so a reader may take either. The next clause (double fee) makes this a real deadline. (suggested: درخواست ختم ہونے سے 30 دن پہلے PESO تک پہنچنا ضروری ہے، اور دیر سے آنے والی درخواست پر فیس دگنی لگتی ہے)
+- minor: Faithful but awkward; the back-translator read it as 'until the end of the year in which it is given', which is wrong (the English means the last year granted, up to three years). (suggested: لائسنس جس آخری سال تک دیا جائے، اس سال کی 31 دسمبر تک چلتا ہے، اور زیادہ سے زیادہ تین سال کے لیے مل سکتا ہے)
+- minor: Back-translation gave 'up to three years'; 'تک' can read as a maximum. (suggested: PESO اسے تین سال کے لیے مانتا ہے)
+- minor: Reads as the application not being renewed; back-translation turned it into 'is not a renewal'. Clearer to say the licence is not renewed. (suggested: ختم ہونے کے ایک سال سے زیادہ بعد آنے والی درخواست پر لائسنس کی تجدید نہیں ہوتی)
+- minor: Back-translated as 'water reservoir'; narrower than a lake, pond or river. (suggested: جھیل، تالاب یا کوئی اور آبی ذخیرہ)
+- minor: Glossary says nothing outside the core list, additions and acronyms stays Latin; 'station' and the post title are Latin. (suggested: CNG اسٹیشن؛ Controller of Explosives could become 'دھماکہ خیز مادوں کا کنٹرولر' (keep Latin in brackets if preferred))
+- minor: Back-translation 'write the licence number and put it up' is slightly different from marking it at the site; acceptable. (suggested: لائسنس کا نمبر احاطے میں نمایاں جگہ پر لکھیں)
+- minor: Correct per glossary (should); back-translation said 'must' only because of the blind reader, no change needed. (suggested: none)
+
+## Minor points the judge noted on released pages (97)
+
+- guide/hub: رسید reads as a receipt (bill); an acknowledgement of receiving the guidelines is meant.
+- guide/hub: وقت means time of day; the link is about the time limits and steps.
+- guide/hub: Vague; readers may take it as tampering only.
+- guide/hub: Duty should use the glossary form.
+- guide/hub: Gender of درجہ clumsy.
+- guide/hub: Plural ہدایات can be read as general instructions rather than MDG 2012.
+- guide/disclaimer: عدد is masculine; the verb is feminine.
+- guide/disclaimer: 'ضروری وضاحت' reads as 'important clarification', softer than the legal sense of a disclaimer. Acceptable; a reviewer may prefer 'اہم نوٹ' or 'دستبرداری اور ...' only if the site uses it elsewhere.
+- guide/disclaimer: 'کا مطلب' is slightly odd for 'what these guides are'.
+- guide/penalties: "حد سے زیادہ کم" is clumsy and the blind back-translation read it as "less than the legal limit is delivered", losing the idea that the shortfall passes the tolerance. Glossary has "beyond the limit" = حد سے باہر.
+- guide/penalties: Double "کا" is ungrammatical, and "یونٹ" is not in the glossary.
+- guide/penalties: "مصنوعات" is plural, so "ہر مصنوعات" is wrong.
+- guide/penalties: "وجہیں/وجہوں" is colloquial. The standard plural is "وجوہات".
+- guide/penalties: Loses the "what it costs" sense, so it is less searchable than a question about the penalty.
+- guide/inspection: Glossary: must is 'ضروری ہے'; 'چاہئیں' is 'should'. Duty softened (the duty is on the company, not the dealer; back-translation still read 'must').
+- guide/inspection: 'اس کے بعد' reads as 'after that (the 2%)'; back-translation shows the same drift.
+- guide/inspection: 'authority' narrowed to 'officer'.
+- guide/inspection: 'authorities' narrowed to 'officers' (same in faq 1).
+- guide/inspection: 'صنعتی' is literal; nobody would say it this way.
+- guide/inspection: 'sales' is not a kept word in the glossary.
+- guide/density: 'reading' is left in English but is not in the glossary's kept-Latin list.
+- guide/density: 'نمونہ' also means a sample, which is a different thing on this page.
+- guide/density: 'گڑبڑ' is colloquial for a heading about penalties.
+- guide/density-range: 'in India' dropped from the title.
+- guide/density-range: Double 'میں' reads awkwardly.
+- guide/density-range: 'لوڈ ہوا' is a Hindi-English mix.
+- guide/stock-variation: Unclear, machine-sounding.
+- guide/stock-variation: 'اشیا' is too general; the English means all fuel products.
+- guide/stock-variation: Glossary uses پہلی بار, دوسری بار, تیسری بار; 'بار 1' reads unnaturally.
+- guide/stock-variation: 'وصولیاں' can mean money collected; here it means fuel received.
+- guide/stock-variation: Glossary-mandated term, but a reader may take it as transit loss only; back-translation says 'loss in transit'. Consistent with glossary, so no change required.
+- guide/receiving-a-tanker: The question drops the search phrase 'decant tank' that the answer then explains; the answer's 'decant tank' sentence comes from nowhere for a reader who never typed it.
+- guide/receiving-a-tanker: Vague: 'اس کا' has no clear referent and nobody would search this way.
+- guide/receiving-a-tanker: Clumsy and repeats 'پانی'; reads as two separate instructions though meaning is preserved.
+- guide/receiving-a-tanker: Slightly literal; glossary term is 'ملی ہوئی' only for density, 'نچلے' alone is vague. Meaning survives the back-translation.
+- guide/tools-litres-to-kg: 'بیچ' for 'middle' sounds colloquial and Hindi-leaning; Urdu readers say درمیانی قدر.
+- guide/tools-litres-to-kg: Title stops mid-phrase; people search 'کتنے kg کا ہوتا ہے'.
+- guide/tools-litres-to-kg: Statement of fact softened into advice; sense of 'exact figure' is weaker.
+- guide/tools-litres-to-kg: MDG name dropped; 'ان قاعدوں' needs the antecedent.
+- guide/tools-litres-to-kg: 'reading' is left in English but is not in the glossary's kept-Latin list.
+- guide/tools-5-litre-test: Literal calque, repeated four times; a dealer would say it differently.
+- guide/tools-5-litre-test: 'حد سے زیادہ کم' is clumsy and the back-translator could not parse it.
+- guide/tools-5-litre-test: Same clumsy double 'more/less'.
+- guide/tools-5-litre-test: 'with W&M's seal' reads as a seal rather than verification; glossary uses مہر for the verification stamp so it is acceptable but loses 'verified'.
+- guide/tools-5-litre-test: 'tool' is not in the glossary's Latin lists.
+- guide/tools-density-chart: 'reading' is left in English but is not in the glossary's kept-Latin list.
+- guide/tools-density-chart: English says tool/helper; Urdu says page. Harmless, but the helper wording is lost.
+- guide/tools-density-chart: Question asks the density at 40°C; the answer gives the hydrometer reading. Slight shift.
+- guide/density-petrol: 'in India' (ہندوستان میں) dropped from the title; the FAQ keeps it.
+- guide/density-petrol: 'کا نام ہے' can be read as a person's name being printed in MDG; the English means MDG mentions them as the contact.
+- guide/density-petrol: 'بدلنا' alone is vague; a dealer may not see it as a calculation.
+- guide/density-diesel: 'in India' dropped from the title.
+- guide/density-diesel: 'کشید' is literary; most dealers say 'ڈسٹلیشن'. 'گاڑھاپن' is understandable.
+- guide/tools-density-check: The invoice check is optional in English; the Urdu does not say so. Also ملان is a rare, Hindi-leaning word.
+- guide/tools-density-check: 'عام طریقہ' can read as 'the usual method' rather than 'common good practice / advice'.
+- guide/tools-density-check: 'گرم حالت کی ریڈنگ' is slightly stiff.
+- guide/tools-density-check: The task named the page as undefined/guide/tools-density-check, which does not exist. The real files are under guide/content/{en,ur}/tools-density-check.md and the check target is guide/tools-density-check. Judged those.
+- guide/density-by-company: Reads as 'a limit is a limit'; the contrast with the invoice figure is lost.
+- guide/density-by-company: 'biodiesel' is not in the glossary's Latin lists.
+- guide/density-by-company: Slightly vague.
+- guide/density-by-company: Digit plus Urdu word reads awkwardly.
+- guide/density-by-state: Colon-then-question is a headline fragment; a dealer would ask it as a plain question.
+- guide/density-by-state: Stacked phrase with 'میں' stranded at the end; hard to read aloud, though the meaning is intact.
+- guide/tools-litres-kg-table: The calculator is never named; 'اوپر والا حساب' (the calculation above) is vague and the back-translation read it as 'calculation above'. The glossary keeps 'calculator' in Latin.
+- guide/tools-litres-kg-table: The link text 'کے حساب' (the calculation) is slightly unusual for a calculator; the glossary lists 'calculator' as a kept word.
+- guide/tools-litres-kg-table: 'بیچ' for 'middle' is colloquial where 'درمیان' would read more neutral; used consistently, so acceptable.
+- guide/mdg-summary: Awkward, literal phrase; the blind back-translator flagged it as unclear.
+- guide/mdg-summary: 'تک' reads as 'up to five years'; item 10 says exactly five years back.
+- guide/mdg-summary: 'verified' became 'stamped'; close but not identical.
+- guide/mdg-summary: 'لوڈ' is an unglossed English word.
+- guide/mdg-summary: Slightly stiff.
+- pump-guide/hub: The licence step is dropped from the title and metaTitle.
+- pump-guide/hub: Latin-script dealership inside a search snippet; check against the glossary
+- pump-guide/disclaimer: Acceptable; could say where to report (تھانے)
+- pump-guide/dealership: Heavy, repeated phrase that reads like a translation
+- pump-guide/dealership: Stiff and long
+- pump-guide/dealership: ضمانت can be read as a guarantee; dealers say ڈپازٹ
+- pump-guide/money-commission: Slightly colloquial for a technical term
+- pump-guide/money-commission: Understandable but unusual
+- kk-guide/hub: 'تحریریں' (writings) is a stilted word for guides; blind back-translation read it as 'writings'
+- kk-guide/hub: Literal, machine-sounding
+- kk-guide/hub: Glossary term is 'حد سے باہر'
+- kk-guide/hub: Blind reader rendered it as 'goods'; term is not instantly clear
+- kk-guide/hub: Glossary says only listed words stay Latin; these are not on the kept list
+- kk-guide/disclaimer: 'دستبرداری' means giving up a claim; a dealer will not search for a disclaimer page by this word.
+- kk-guide/disclaimer: Fine, but 'ایکٹ' is an unlisted loanword.
+- kk-guide/credit: Blind reader read it as 'goods' / 'each time's goods'; unclear term
+- kk-guide/credit: Glossary term is 'حد سے باہر'
+- kk-guide/credit: Plural noun should be 'پمپوں'
+- kk-guide/credit: Slightly bookish construction
+- kk-guide/features: The blind back-translation on file still shows round-3 wording (fill read as 'goods', 'The part of the bill'). It does not match the current Urdu, which already fixes both (بھرائی, بلوں کا سیکشن). The meaning check was therefore done by reading the Urdu directly against the English.
+- kk-guide/features: These English words are not in the glossary's kept-Latin list ('Nothing else is Latin'). Readers will understand them, but they are not glossary-approved.
+- kk-guide/features: Glossary term for 'beyond the limit' is حد سے باہر; the page uses حد سے اوپر (also in the table row for the light).
+- kk-guide/features: Reads as a literal calque; unclear who looks.
+- kk-guide/features: سطر means a line of text; a ledger entry is more naturally اندراج.
+- kk-guide/features: Faithful to the English, but an Urdu reader may wonder why the screens are Hindi. Not a translation error.
+- kk-guide/features: Amber light rendered as orange; acceptable and consistent across the page.

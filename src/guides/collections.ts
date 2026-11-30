@@ -14,29 +14,37 @@ import { DISCLAIMER, NOTICE_SHORT, SITE, TOLL_FREE, TOPIC_BLURB, UI } from "../.
  * a language a collection has no words for reads English, which it never shows
  * because it has no pages there (guide/translations.ts).
  */
-const UI_MDG = fillLangs({ ...UI, or: UI_OR });
+/** One field of every further language's copy object, as a table by language. */
+function more<C, T>(all: Record<string, C>, pick: (c: C) => T): Record<string, T> {
+  return Object.fromEntries(Object.entries(all).map(([l, c]) => [l, pick(c)]));
+}
+/** A topic card's line in every language: the original's, plus each further language's own when it wrote one. */
+function blurbs(base: Record<string, PerLang<string>>, all: Record<string, { blurb: Record<string, string> }>): Record<string, Record<Lang, string>> {
+  return Object.fromEntries(Object.entries(base).map(([k, v]) => [k, fillLangs({ ...v, ...Object.fromEntries(Object.entries(all).filter(([, c]) => c.blurb[k]).map(([l, c]) => [l, c.blurb[k]])) })]));
+}
+const UI_MDG = fillLangs({ ...UI, ...more(MORE_MDG, (c) => c.ui) });
 const UI_ALL = UI_MDG;
-const NOTICE_ALL = fillLangs({ ...NOTICE_SHORT, or: NOTICE_OR });
-const DISCLAIMER_ALL = fillLangs({ ...DISCLAIMER, or: DISCLAIMER_OR });
-const BLURB_ALL = Object.fromEntries(Object.entries(TOPIC_BLURB).map(([k, v]) => [k, fillLangs({ ...v, ...(TOPIC_BLURB_OR[k] ? { or: TOPIC_BLURB_OR[k] } : {}) })]));
-const KK_UI_ALL = fillLangs(KK_UI);
-const KK_CTA_ALL = fillLangs(KK_CTA);
-const KK_NOTICE_ALL = fillLangs(KK_NOTICE);
-const KK_DISCLAIMER_ALL = fillLangs(KK_DISCLAIMER);
-const KK_BLURB_ALL = Object.fromEntries(Object.entries(KK_TOPIC_BLURB).map(([k, v]) => [k, fillLangs(v)]));
-const PUMP_UI_ALL = fillLangs({ ...PUMP_UI, or: PUMP_UI_OR });
-const PUMP_NOTICE_ALL = fillLangs({ ...PUMP_NOTICE, or: PUMP_NOTICE_OR });
-const PUMP_DISCLAIMER_ALL = fillLangs({ ...PUMP_DISCLAIMER, or: PUMP_DISCLAIMER_OR });
+const NOTICE_ALL = fillLangs({ ...NOTICE_SHORT, ...more(MORE_MDG, (c) => c.notice) });
+const DISCLAIMER_ALL = fillLangs({ ...DISCLAIMER, ...more(MORE_MDG, (c) => c.disclaimer) });
+const BLURB_ALL = blurbs(TOPIC_BLURB, MORE_MDG);
+const KK_UI_ALL = fillLangs({ ...KK_UI, ...more(MORE_KK, (c) => c.ui) });
+const KK_CTA_ALL = fillLangs({ ...KK_CTA, ...more(MORE_KK, (c) => c.cta) });
+const KK_NOTICE_ALL = fillLangs({ ...KK_NOTICE, ...more(MORE_KK, (c) => c.notice) });
+const KK_DISCLAIMER_ALL = fillLangs({ ...KK_DISCLAIMER, ...more(MORE_KK, (c) => c.disclaimer) });
+const KK_BLURB_ALL = blurbs(KK_TOPIC_BLURB, MORE_KK);
+const PUMP_UI_ALL = fillLangs({ ...PUMP_UI, ...more(MORE_PUMP, (c) => c.ui) });
+const PUMP_NOTICE_ALL = fillLangs({ ...PUMP_NOTICE, ...more(MORE_PUMP, (c) => c.notice) });
+const PUMP_DISCLAIMER_ALL = fillLangs({ ...PUMP_DISCLAIMER, ...more(MORE_PUMP, (c) => c.disclaimer) });
 /* The Petrol pump guide's closing box: New Pump Guide, its price filled in from
    NEW_PUMP (a whole number of rupees before GST, "₹199"). Exported so the
    language check can hold its words to the collection's forbidden patterns. */
-export const PUMP_CTA_ALL = fillLangs({ ...PUMP_CTA, or: PUMP_CTA_OR });
+export const PUMP_CTA_ALL = fillLangs({ ...PUMP_CTA, ...more(MORE_PUMP, (c) => c.cta) });
 const newPumpPriceText = `₹${new Intl.NumberFormat("en-IN").format(NEW_PUMP.pricePaise / 100)}`;
-const PUMP_BLURB_ALL = Object.fromEntries(Object.entries(PUMP_TOPIC_BLURB).map(([k, v]) => [k, fillLangs({ ...v, ...(PUMP_TOPIC_BLURB_OR[k] ? { or: PUMP_TOPIC_BLURB_OR[k] } : {}) })]));
+const PUMP_BLURB_ALL = blurbs(PUMP_TOPIC_BLURB, MORE_PUMP);
 
 /** Give each topic its name in a further language (a copy file's list), so the crumbs and cards can read it. */
-function withNames<T extends Record<string, PillarMeta>>(pillars: T, lang: "or", names: Record<string, string>): T {
-  for (const [k, meta] of Object.entries(pillars)) if (names[k]) meta.names = { ...meta.names, [lang]: names[k] };
+function withNames<T extends Record<string, PillarMeta>>(pillars: T, all: Record<string, { pillarNames: Record<string, string> }>): T {
+  for (const [lang, c] of Object.entries(all)) for (const [k, meta] of Object.entries(pillars)) if (c.pillarNames[k]) meta.names = { ...meta.names, [lang]: c.pillarNames[k] };
   return pillars;
 }
 import { KK_PAGES, KK_PILLARS } from "../../kk-guide/inventory.ts";
@@ -46,11 +54,12 @@ import { PUMP_PAGES, PUMP_PILLARS } from "../../pump-guide/inventory.ts";
 import { PUMP_RELEASES, PUMP_LAST_DAY, pumpDayOf, pumpDateOfDay } from "../../pump-guide/schedule.ts";
 import { PUMP_CTA, PUMP_DISCLAIMER, PUMP_NOTICE, PUMP_TOPIC_BLURB, PUMP_UI } from "../../pump-guide/copy.ts";
 import { KK_APPS } from "../data/kk.ts";
-import { PILLAR_NAMES_OR, NOTICE_OR, DISCLAIMER_OR, TOPIC_BLURB_OR, UI_OR, PUMP_CROSS_OR } from "../../guide/copy.or.ts";
-import { PUMP_CTA_OR, PUMP_DISCLAIMER_OR, PUMP_NOTICE_OR, PUMP_PILLAR_NAMES_OR, PUMP_TOPIC_BLURB_OR, PUMP_UI_OR } from "../../pump-guide/copy.or.ts";
+import { MORE_MDG } from "../../guide/copy-more.ts";
+import { MORE_PUMP } from "../../pump-guide/copy-more.ts";
+import { MORE_KK } from "../../kk-guide/copy-more.ts";
 import { NEW_PUMP } from "../data/content.ts";
 import { pageLangs } from "../../guide/calendar.ts";
-import { fillLangs, localPath, type PerLang } from "../i18n/languages.ts";
+import { fillLangs, localPath, type Lang, type PerLang } from "../i18n/languages.ts";
 import { pathFor } from "../i18n/lang.ts";
 import { funnelHref } from "../lib/funnel.ts";
 import { guideSource } from "../routing/funnel.ts";
@@ -85,16 +94,17 @@ const PUMP_CROSS: PerLang<{ heading: string; cards: { path: string; title: strin
   },
 };
 
-const PUMP_CROSS_ALL = fillLangs({ ...PUMP_CROSS, or: PUMP_CROSS_OR });
+const PUMP_CROSS_ALL = fillLangs({ ...PUMP_CROSS, ...more(MORE_MDG, (c) => c.pumpCross) });
 
 export const MDG: Collection = {
   key: "mdg",
   label: "MDG guide",
   pages: PAGES,
   byId: new Map<string, AnyPage>(PAGES.map((p) => [p.id, p])),
-  pillars: withNames(PILLARS, "or", PILLAR_NAMES_OR),
+  pillars: withNames(PILLARS, MORE_MDG),
   notTopics: ["hub", "tools"],
   videos: VIDEOS,
+  videoTitles: more(MORE_MDG, (c) => c.videos),
   releases: RELEASES as AnyRelease[],
   lastDay: LAST_DAY,
   dayOf,
@@ -155,7 +165,7 @@ export const KK: Collection = {
   label: "Khata Kavach pages",
   pages: KK_PAGES,
   byId: new Map<string, AnyPage>(KK_PAGES.map((p) => [p.id, p])),
-  pillars: KK_PILLARS,
+  pillars: withNames(KK_PILLARS, MORE_KK),
   notTopics: ["hub"],
   videos: {},
   releases: KK_RELEASES as AnyRelease[],
@@ -169,7 +179,7 @@ export const KK: Collection = {
   disclaimer: KK_DISCLAIMER_ALL,
   topicBlurb: KK_BLURB_ALL,
   updatesId: null,
-  crumbsBefore: (lang) => [{ name: lang === "en" ? "Khata Kavach" : "खाता कवच", href: hiPrefix(lang, "/khata-kavach") }],
+  crumbsBefore: (lang) => [{ name: MORE_KK[lang]?.crumb ?? (lang === "hi" ? "खाता कवच" : "Khata Kavach"), href: hiPrefix(lang, "/khata-kavach") }],
   hubInCrumbs: false,
   prepare: (md) => md,
   tags: (html) => sourceTags(html),
@@ -227,7 +237,7 @@ export const PUMP: Collection = {
   label: "Petrol pump guide",
   pages: PUMP_PAGES,
   byId: new Map<string, AnyPage>(PUMP_PAGES.map((p) => [p.id, p])),
-  pillars: withNames(PUMP_PILLARS, "or", PUMP_PILLAR_NAMES_OR),
+  pillars: withNames(PUMP_PILLARS, MORE_PUMP),
   notTopics: ["hub"],
   videos: {},
   releases: PUMP_RELEASES as AnyRelease[],

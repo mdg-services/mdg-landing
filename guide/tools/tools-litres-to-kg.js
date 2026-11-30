@@ -4,7 +4,7 @@
   // empty the middle of the range MDG 2024 lists in 7.6 is used (petrol 720-775, diesel 810-845).
   // Everything happens in the reader's browser; nothing is stored or sent.
   var hi = (document.documentElement.lang || "en").slice(0, 2) === "hi";
-  var T = hi ? {
+  var T = window.MDG_TOOL_T || (hi ? {
     needL: "लीटर की मात्रा भरें, जैसे 5,000 या 12 KL।",
     needK: "किलो की मात्रा भरें, जैसे 4,150 या 10 टन।",
     unitL: "इस खाने में लीटर या KL भरें, किलो नहीं।",
@@ -49,7 +49,7 @@
     rngD: "diesel 810-845, biodiesel blends 820-860",
     rngP: "petrol 720-775",
     foot: "Density is measured at 15°C. A litre measured at a warmer temperature weighs a little less, so treat the result as close, not exact."
-  };
+  });
 
   // [low, high] of MDG 2024 clause 7.6 at 15°C; diesel's top is the biodiesel-blend top (860)
   var RANGE = [[810, 860], [720, 775]];
