@@ -1,8 +1,8 @@
 ---json
 {
   "title": "Diesel density range in India: 810–845 kg/m³ limit at 15°C (HSD, up to B7)",
-  "metaTitle": "Diesel density range: 810–845 kg/m³ up to B7",
-  "description": "Diesel (HSD) density limit under MDG 2024: 810 minimum and 845 maximum kg/m³ at 15°C up to B7, 820–860 for B8–B20 blends, and what a pump reading means.",
+  "metaTitle": "Diesel density range 810–845: check your reading",
+  "description": "Diesel must read 810–845 kg/m³ at 15°C (820–860 for B8–B20 blends), MDG 2024. A hot-day reading of 805 can still be inside: see the table and the steps if it is not.",
   "answer": "The Marketing Discipline Guidelines 2024 (MDG 2024), the oil companies' rules for their dealers, give diesel (HSD) a density range of 810–845 kg/m³ at 15°C for BS VI diesel up to B7, and 820–860 kg/m³ for diesel blended with biodiesel, B8 to B20 {{7.6}}. So the diesel density limit is 810 at the bottom and 845 at the top, or 820 and 860 for a blend, and a lab tests samples against it {{7.4}}. A tanker's density, converted to 15°C, must also be within ±3.0 kg/m³ of its invoice density {{1.2(iv)}}.",
   "faq": [
     { "q": "What is the diesel density range in India?", "a": "810–845 kg/m³ at 15°C for BS VI diesel up to B7, and 820–860 for B8–B20 blends {{7.6}}." },

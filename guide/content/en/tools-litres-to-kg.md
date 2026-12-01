@@ -1,8 +1,8 @@
 ---json
 {
   "title": "1 litre diesel in kg: about 0.83 kg (petrol about 0.75 kg), litres to kg calculator",
-  "metaTitle": "1 litre diesel in kg (0.83): litres to kg",
-  "description": "1 litre of diesel weighs about 0.83 kg and 1 litre of petrol about 0.75 kg. Change litres to kg or kg to litres, with the density from your own invoice.",
+  "metaTitle": "Litres to kg calculator for diesel and petrol",
+  "description": "Change litres to kg or kg to litres for diesel and petrol, using the density from your own invoice, with a table of kg across the MDG density range.",
   "answer": "1 litre of diesel weighs about 0.83 kg and 1 litre of petrol about 0.75 kg. The exact figure comes from the density: kg = litres × density (kg/m³) ÷ 1,000. The Marketing Discipline Guidelines 2024 (MDG 2024), the oil companies' rules for their dealers, list diesel at 810 to 845 kg/m³ and petrol at 720 to 775 kg/m³ at 15°C {{7.6}}. That is 0.810 to 0.845 kg a litre for diesel and 0.720 to 0.775 kg for petrol.",
   "faq": [
     { "q": "1 litre diesel kitne kg hota hai?", "a": "About 0.83 kg. MDG 2024 puts diesel at 810 to 845 kg/m³ at 15°C, so a litre weighs 0.810 to 0.845 kg {{7.6}}. The density on your invoice gives the exact figure for your load." },
