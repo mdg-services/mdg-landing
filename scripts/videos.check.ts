@@ -271,7 +271,7 @@ describe("nothing on the site links to the retired guide site", () => {
   });
 
   it("the sitemap lists the library and every video once", () => {
-    const sitemap = readFileSync(path.join(root, "app/sitemap.ts"), "utf8");
+    const sitemap = readFileSync(path.join(root, "src/seo/sitemap.ts"), "utf8");
     assert.match(sitemap, /VIDEO_PAGES/);
     assert.match(sitemap, /VIDEO_SLUGS\.map/);
   });

@@ -174,7 +174,8 @@ for (const lang of OTHER_LANGS) {
     const section = at.split(/[.[]/)[1] as keyof typeof en;
     if (dict[section] === en[section]) continue;
     const bare = s.replace(/\{[^}]+\}|\*\*|\[[^\]]*\]\([^)]*\)|\]\([^)]*\)|https?:\/\/\S+|[\w.+-]+@[\w-]+\.[\w.]+/g, " ");
-    const latinWords = bare.match(/[A-Za-z][A-Za-z'’-]{2,}/g) ?? [];
+    // a hyphen or apostrophe at the end belongs to the language's own ending ("Store-ൽ" in Malayalam), not the word
+    const latinWords = (bare.match(/[A-Za-z][A-Za-z'’-]{2,}/g) ?? []).map((w) => w.replace(/[-'’]+$/, "")).filter((w) => w.length >= 3);
     // a sentence that is still all English
     if (info.script && latinWords.length >= 6 && !info.script.test(s)) {
       latinLeft++;

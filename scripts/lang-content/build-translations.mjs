@@ -2,7 +2,9 @@
 /**
  * Writes guide/translations.ts from the pages that are DONE (see status.mjs) and the release plan.
  *
- *   node scripts/lang-content/build-translations.mjs [--start 2026-12-08] [--first 20] [--per-day 40] [--dry]
+ *   node scripts/lang-content/build-translations.mjs [--start 2026-12-08] [--first 20] [--per-day 40] [--together] [--dry]
+ *
+ * --together opens every language on the start day (no stagger), for a release the owner wants all at once.
  *
  * Release plan (decision D10: waves, never thousands of pages in one hour):
  *   - each language has its own start date (languages are staggered by a day or two, see STAGGER);
@@ -27,7 +29,8 @@ const FIRST = Number(arg("--first", 20));
 const PER_DAY = Number(arg("--per-day", 40));
 const dry = process.argv.includes("--dry");
 // start offsets in days after START: groups of languages open together so Google meets a few new languages a day
-const STAGGER = { bn: 0, ta: 0, te: 1, mr: 1, kn: 2, gu: 2, ml: 3, pa: 3, ur: 4, or: 0 };
+const STAGGER_PLAN = { bn: 0, ta: 0, te: 1, mr: 1, kn: 2, gu: 2, ml: 3, pa: 3, ur: 4, or: 0 };
+const STAGGER = process.argv.includes("--together") ? Object.fromEntries(Object.keys(STAGGER_PLAN).map((c) => [c, 0])) : STAGGER_PLAN;
 const OR_LEGACY_LIVE = "2026-11-21";
 const priority = JSON.parse(readFileSync(path.join(root, "docs/languages/priority.json"), "utf8"));
 const states = allStates();
