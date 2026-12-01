@@ -105,7 +105,7 @@ export const terms: typeof EN = {
       heading: "7. Kavach Shuruaat",
       blocks: [
         p(
-          "Kavach Shuruaat हा Dealer Kavach app चा भाग आहे, petrol pump सुरू करण्याचा विचार करणाऱ्या लोकांसाठी. आमच्याकडे असलेल्या अधिकृत कागदपत्रांमधून तो प्रश्नांची उत्तरे देतो. या अटींच्या बाकी भागांव्यतिरिक्त हे मुद्दे त्याला लागू होतात.",
+          "Kavach Shuruaat हा Dealer Kavach app चा भाग आहे, petrol pump सुरू करण्याचा विचार करणाऱ्या लोकांसाठी. आमच्याकडे असलेल्या अधिकृत कागदपत्रांमधून तो प्रश्नांची उत्तरे देतो. या अटींच्या बाकी भागांसोबतच हे मुद्दे त्याला लागू होतात.",
         ),
         ul([
           "Kavach Shuruaat ची किंमत दरमहा {newPumpPrice} + {newPumpGstPercent} GST (एकूण {newPumpTotal}) आहे. ती आम्ही WhatsApp किंवा SMS वर पाठवलेल्या link वरून, Razorpay च्या मार्फत autopay ने भरली जाते. app मध्ये कोणताही भरणा होत नाही.",
