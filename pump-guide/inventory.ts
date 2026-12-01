@@ -820,6 +820,26 @@ export const PUMP_PAGES: PumpPage[] = [
     queries: ["petrol pump dealer death", "dealership after death of dealer", "petrol pump legal heir", "petrol pump dealership succession"],
     brief: "Scope: What happens to a petrol pump dealership when the dealer dies. Sources: MDG 2024 and OMC dealership guidelines on death of dealer and nominee (oil company sites, e.g. hindustanpetroleum.com / bharatpetroleum.in); Parliament answers.",
   },
+  {
+    id: "dealership-fraud-signs", pillar: "dealership", path: `${P}/dealership/fake-dealership-offers-and-fraud/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump licence for sale", "fake petrol pump dealership", "petrol pump dealership fraud", "petrol pump dealership advance payment fraud"],
+    brief: "Scope: Petrol pump dealership fraud: how to spot a fake offer and where to report it. Sources: OMC public notices on fake dealership offers (hindustanpetroleum.com, bharatpetroleum.in); MoPNG/PIB notices; cybercrime.gov.in; MDG 2024 guideline on how selection is advertised.",
+  },
+  {
+    id: "fuels-octane-number", pillar: "fuels", path: `${P}/fuels/octane-number-explained/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["what is octane number petrol", "ron petrol meaning", "91 octane 95 octane petrol", "octane rating petrol india"],
+    brief: "Scope: What the octane number (RON) on petrol means. Sources: BIS petrol specification IS 2796 (bis.gov.in); PPAC and MoPNG pages on petrol grades; oil company premium petrol pages (hindustanpetroleum.com, bharatpetroleum.in).",
+  },
+  {
+    id: "dealership-dealer-training", pillar: "dealership", path: `${P}/dealership/dealer-training-and-induction/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump dealer training", "dealer induction training oil company", "petrol pump dealer training period"],
+    brief: "Scope: Training a new petrol pump dealer must do before the pump opens. Sources: MDG 2024 and OMC dealership guidelines on training (hindustanpetroleum.com, bharatpetroleum.in); PPAC.",
+  },
+  {
+    id: "money-cng-price-setting", pillar: "money", path: `${P}/money/how-cng-price-is-set/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["how cng price is decided", "cng price kaise tay hota hai", "cng price per kg why different", "apm gas price cng"],
+    brief: "Scope: How the price of CNG at the pump is set in India. Sources: PPAC natural gas pricing pages (ppac.gov.in); PIB releases on domestic gas pricing; PNGRB (pngrb.gov.in).",
+  },
 ];
 
 applyTranslations(PUMP_PAGES, PUMP_TRANSLATIONS);
