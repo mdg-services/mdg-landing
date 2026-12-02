@@ -2,7 +2,7 @@ import { Noto_Naskh_Arabic } from "next/font/google";
 import { inter, spaceGrotesk, spaceMono, lateFontClassNames } from "./shared";
 
 /**
- * The Urdu page's faces: Noto Naskh Arabic is the page (preloaded, `optional`), with
+ * The Urdu page's faces: Noto Naskh Arabic is the page (`optional`), with
  * Inter for the Latin words and digits and the headings' and labels' faces from ./shared.
  * Naskh, not Nastaliq: Nastaliq's slanted, very tall lines read well in a poem but make a
  * dealer's phone screen of short lines and tables hard to scan, and its font file is far
@@ -12,6 +12,7 @@ import { inter, spaceGrotesk, spaceMono, lateFontClassNames } from "./shared";
  */
 export const notoNaskh = Noto_Naskh_Arabic({
   subsets: ["arabic"],
+  preload: false,
   display: "optional",
   variable: "--font-noto-naskh",
 });

@@ -1,20 +1,10 @@
 import { Inter, Noto_Sans_Oriya, Space_Grotesk, Space_Mono, Tiro_Devanagari_Hindi } from "next/font/google";
 
 /**
- * The Odia page's faces. The one the first screen is drawn in is Noto Sans
- * Oriya, so that is preloaded, with Inter (for the spaces and digits between
- * the words) and the two faces the page's headings and tracked labels use,
- * Space Grotesk and Space Mono. It is laid out like the Hindi page
- * (src/fonts/hi.ts has the long reasoning): Inter and the script face are
- * `optional`, so nothing in the body text moves when a file lands late;
- * Space Grotesk stays `swap`; Space Mono stays `swap` with the hand-made
- * fallback of the same width.
- *
- * Tiro Devanagari Hindi (the कवच marks, which are Devanagari in every
- * language) is switched on once the page has loaded (components/LateFonts.tsx).
- *
- * Noto Sans Oriya is a variable font, so one file holds every weight the page
- * asks for.
+ * The shared Latin faces are preloaded. The browser fetches the script face
+ * when it sees text using it. The shared language layout imports every script,
+ * so enabling automatic preloads here would fetch them all on every visit.
+ * Optional body faces avoid moving text on a slow connection.
  */
 export const inter = Inter({
   subsets: ["latin"],
@@ -40,6 +30,7 @@ export const spaceMono = Space_Mono({
 
 export const notoOdia = Noto_Sans_Oriya({
   subsets: ["oriya"],
+  preload: false,
   display: "optional",
   variable: "--font-noto-odia",
 });

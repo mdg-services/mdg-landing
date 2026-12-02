@@ -14,7 +14,9 @@ import type { Lang } from "../i18n/languages";
 
 /**
  * The faces of each language's pages. A language is a file here (copy
- * `or.ts`, swap the script's Google font) and one line below.
+ * `or.ts`, swap the script's Google font) and one line below. Keep automatic
+ * preload off for script faces: Next injects preloads for every font imported
+ * by the shared [lang] layout, regardless of which language is shown.
  */
 const FACES: Record<Lang, { fontClassNames: string; lateFontClassNames: string }> = { en, hi, bn, mr, te, ta, gu, ur, kn, or, ml, pa };
 
