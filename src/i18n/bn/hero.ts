@@ -3,6 +3,7 @@ import type { hero as EN } from "../en/hero";
 /* The dark hero, in Bengali. "Dealer's कवच" stays inline in the component, so the
    eyebrow reads as the phrase that follows it. Same three-piece sentence as the Hindi file. */
 export const hero: typeof EN = {
+  chooseLanguage: "এই ওয়েবসাইট {count}টি ভাষায় পড়ুন",
   eyebrow: "petrol pump dealer-দের জন্য app",
 
   headline: {

@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useId, useLayoutEffect, useRef, useState, type KeyboardEvent } from "react";
-import { LANG_STORE_KEY, langCookie, type Lang, type Versions } from "../i18n/lang";
+import type { Versions } from "../i18n/lang";
+import { rememberLanguage } from "../i18n/preference";
 import { useLang } from "../i18n/client";
 import { buildMenu, matchTyped, placePopup, type Placement } from "./languageMenu";
 
@@ -253,7 +254,7 @@ export default function LanguageToggle({
         tabIndex={-1}
         title={item.title}
         onClick={(e) => {
-          remember(item.code);
+          rememberLanguage(item.code);
           if (item.current) {
             // already here: nothing to load
             e.preventDefault();
@@ -347,18 +348,4 @@ export default function LanguageToggle({
       </div>
     </div>
   );
-}
-
-/** A choice made on purpose: kept for a year, where the proxy and the film pages can read it. */
-function remember(lang: Lang) {
-  try {
-    document.cookie = langCookie(lang);
-  } catch {
-    /* cookies blocked: the page still switches, it just will not be remembered */
-  }
-  try {
-    localStorage.setItem(LANG_STORE_KEY, lang);
-  } catch {
-    /* private mode, storage disabled */
-  }
 }

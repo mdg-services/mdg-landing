@@ -3,6 +3,7 @@ import type { hero as EN } from "../en/hero";
 /* The first screen. "Dealer's कवच" itself sits in the component, so only the
    line that describes it is written here. */
 export const hero: typeof EN = {
+  chooseLanguage: "ਇਹ ਵੈੱਬਸਾਈਟ {count} ਭਾਸ਼ਾਵਾਂ ਵਿੱਚ ਪੜ੍ਹੋ",
   eyebrow: "petrol pump dealers ਲਈ ਬਣਿਆ app",
 
   headline: {

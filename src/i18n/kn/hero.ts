@@ -4,6 +4,7 @@
    same in both languages, and the component keeps it inline so the कवच mark
    never loses its Devanagari span. Only the line describing it is translated. */
 export const hero = {
+  chooseLanguage: "ಈ ವೆಬ್‌ಸೈಟ್ ಅನ್ನು {count} ಭಾಷೆಗಳಲ್ಲಿ ಓದಿ",
   eyebrow: "petrol pump dealers ಗಾಗಿ app",
 
   /* Three lines that rise one after another. Line 2 is gold and line 3 is

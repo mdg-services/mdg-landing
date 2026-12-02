@@ -4,6 +4,7 @@ import type { hero as EN } from "../en/hero";
    the eyebrow here has to read as the phrase that follows it, not as a
    sentence of its own. */
 export const hero: typeof EN = {
+  chooseLanguage: "यह वेबसाइट {count} भाषाओं में पढ़ें",
   eyebrow: "पेट्रोल पंप डीलरों के लिए बना ऐप",
 
   /* Line 2 is the gold one, so the promise sits there: the paperwork is ours.

@@ -4,6 +4,7 @@ import type { hero as EN } from "../en/hero";
    the eyebrow here reads as the phrase that follows it, not as a sentence of
    its own. Same piece structure as the Hindi file. */
 export const hero: typeof EN = {
+  chooseLanguage: "ଏହି ୱେବସାଇଟ୍‌କୁ {count}ଟି ଭାଷାରେ ପଢ଼ନ୍ତୁ",
   eyebrow: "ପେଟ୍ରୋଲ ପମ୍ପ ଡିଲରଙ୍କ ପାଇଁ ତିଆରି ଆପ",
 
   headline: {

@@ -1,6 +1,7 @@
 import ScrollProgress from "../components/ScrollProgress";
 import Navbar from "../components/Navbar";
 import Hero from "../components/Hero";
+import HomeLanguages from "../components/HomeLanguages";
 import Products from "../components/Products";
 import Films from "../components/Films";
 import Marquee from "../components/Marquee";
@@ -18,6 +19,7 @@ import FAQ from "../components/FAQ";
 import HomeGuides from "../components/HomeGuides";
 import Footer from "../components/Footer";
 import ShuruaatBlock from "../components/ShuruaatBlock";
+import { REACHABLE_LANGS } from "../i18n/languages";
 import { getT } from "../i18n/server";
 import { versionsOf, type Lang } from "../i18n/lang";
 
@@ -33,6 +35,7 @@ export default function HomePage({ lang }: { lang: Lang }) {
       <ScrollProgress />
       <Navbar onHome versions={versionsOf("")} />
       <main>
+        <HomeLanguages lang={lang} heading={t.hero.chooseLanguage.replace("{count}", String(REACHABLE_LANGS.length))} />
         <Hero lang={lang} />
         <Products lang={lang} />
         <Films lang={lang} />

@@ -4,6 +4,7 @@ import type { hero as EN } from "../en/hero";
    the phrase that follows it. The three pieces of the sub line carry no space or stop at
    their edges: the component joins them with a space. */
 export const hero: typeof EN = {
+  chooseLanguage: "یہ ویب سائٹ {count} زبانوں میں پڑھیں",
   eyebrow: "پیٹرول پمپ ڈیلروں کے لیے app",
 
   headline: {

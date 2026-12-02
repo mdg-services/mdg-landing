@@ -4,6 +4,7 @@ import type { hero as EN } from "../en/hero";
    the eyebrow reads as the phrase that follows it. The three pieces of the
    sub-line are joined with a space on each side of the white middle. */
 export const hero: typeof EN = {
+  chooseLanguage: "இந்த இணையதளத்தை {count} மொழிகளில் படிக்கலாம்",
   eyebrow: "பெட்ரோல் பங்க் dealer-களுக்கான app",
 
   headline: {

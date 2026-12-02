@@ -2,6 +2,7 @@ import type { hero as EN } from "../en/hero";
 
 /* The dark hero, in Gujarati. "Dealer's कवच" stays inline in the component. */
 export const hero: typeof EN = {
+  chooseLanguage: "આ વેબસાઇટ {count} ભાષાઓમાં વાંચો",
   eyebrow: "petrol pump dealer માટેની app",
 
   headline: {
