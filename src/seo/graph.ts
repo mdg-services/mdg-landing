@@ -2,6 +2,7 @@ import { SITE } from "./site";
 import { BRAND, OFFICE } from "../data/content";
 import { NEW_PUMP_QUESTION_GROUPS } from "../data/newPumpQuestions";
 import { TOLL_FREE } from "../lib/tollFree";
+import { APP_STORE, PLAY_STORE } from "../lib/appStores";
 import { getT } from "../i18n/server";
 import { DOC_KEY } from "../i18n/doc";
 import { docFacts, fill, newPumpPrice } from "../lib/docText";
@@ -34,6 +35,24 @@ export function homeJsonLd(lang: Lang) {
           { "@type": "Brand", name: "Dealer's Kavach", url: `${SITE}/` },
           { "@type": "Brand", name: "Khata Kavach", url: `${SITE}/khata-kavach` },
         ],
+        // the service is for petrol pump dealers anywhere in India; no state or city is named, as none has an office
+        areaServed: { "@type": "Country", name: "India" },
+      },
+      {
+        // the app a dealer registers in: the two store addresses are the only places to get it (src/lib/appStores.ts);
+        // its languages are the app's own, not the website's
+        "@type": "SoftwareApplication",
+        "@id": `${SITE}/#dealer-kavach-app`,
+        name: "Dealer's Kavach",
+        alternateName: "Dealer's कवच",
+        url: `${SITE}/`,
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Android, iOS, Web",
+        inLanguage: [...APP_LANGUAGE_TAGS],
+        downloadUrl: [PLAY_STORE, APP_STORE],
+        areaServed: { "@type": "Country", name: "India" },
+        publisher: { "@id": `${SITE}/#org` },
+        author: { "@id": `${SITE}/#org` },
       },
       {
         "@type": "WebSite",
