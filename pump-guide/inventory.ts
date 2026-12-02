@@ -840,6 +840,51 @@ export const PUMP_PAGES: PumpPage[] = [
     queries: ["how cng price is decided", "cng price kaise tay hota hai", "cng price per kg why different", "apm gas price cng"],
     brief: "Scope: How the price of CNG at the pump is set in India. Sources: PPAC natural gas pricing pages (ppac.gov.in); PIB releases on domestic gas pricing; PNGRB (pngrb.gov.in).",
   },
+  {
+    id: "running-ms-hsd-order", pillar: "running", path: `${P}/running/ms-hsd-control-order/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["ms hsd control order 2005", "petrol pump malpractice order", "motor spirit and high speed diesel order", "petrol pump adulteration penalty law"],
+    brief: "Scope: What the MS and HSD Order 2005 says dealers and oil companies must and must not do (supply, stock, quality, sealing, action for malpractice). Sources: the Order itself and the Essential Commodities Act on the official sites.",
+  },
+  {
+    id: "running-labour-codes", pillar: "running", path: `${P}/running/labour-codes-for-pump-staff/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["labour codes petrol pump", "gratuity petrol pump employees", "bonus for petrol pump workers", "pump staff working hours overtime"],
+    brief: "Scope: What the labour codes now in force mean for a pump employer: minimum wages, bonus, gratuity, hours, overtime, appointment letters; point the reader to the state notification for figures. Sources: labour.gov.in, PIB, indiacode. No legal advice.",
+  },
+  {
+    id: "customers-mobile-number", pillar: "customers", path: `${P}/customers/mobile-number-at-petrol-pump/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump asking mobile number", "is mobile number mandatory at petrol pump", "petrol pump mobile number privacy", "petrol pump otp mobile number"],
+    brief: "Scope: Whether a pump may insist on a customer's mobile number at billing or for a loyalty or payment step, what the data protection law says about consent and purpose, and what a customer can do. Sources: MeitY, indiacode, PIB. No legal advice; say what is practice.",
+  },
+  {
+    id: "dealership-more-than-one-pump", pillar: "dealership", path: `${P}/dealership/more-than-one-pump/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["can one person have two petrol pumps", "multiple petrol pump dealership", "two petrol pumps same owner", "dealer owning more than one retail outlet"],
+    brief: "Scope: What the public sector and other oil company guidelines say about an applicant or dealer holding more than one outlet, same-family applications, and what the reader should check with the oil company. Sources: oil company guideline pages only; show differences by company.",
+  },
+  {
+    id: "money-price-deregulation", pillar: "money", path: `${P}/money/petrol-diesel-price-deregulation/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol price deregulation date", "when was diesel price deregulated", "petrol price decontrol 2010", "administered price mechanism petrol diesel"],
+    brief: "Scope: A dated timeline of how petrol and diesel pricing moved from administered price to market-linked prices (petrol June 2010, diesel Oct 2014, daily revision June 2017) and what it means at the pump. Sources: PPAC, PIB, Parliament answers only.",
+  },
+  {
+    id: "running-puc-centre", pillar: "running", path: `${P}/running/puc-centre-at-a-petrol-pump/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["puc centre at petrol pump", "puc centre licence", "how to open puc centre", "pollution under control centre rules"],
+    brief: "Scope: How a PUC testing centre is authorised, who authorises it (the state), basic equipment and validity rules the Central Motor Vehicles Rules state, and whether a pump needs anything extra. Sources: morth.gov.in, indiacode, parivahan; point to the state transport department for fees and forms.",
+  },
+  {
+    id: "licences-state-maharashtra", pillar: "licences", path: `${P}/licences/petrol-pump-licence-in-maharashtra/`, hi: true, type: "Explainer", wave: 3,
+    queries: ["how to get petrol pump licence in maharashtra", "petrol pump licence price in maharashtra", "petrol pump dealership maharashtra", "petrol pump dealer chayan maharashtra"],
+    brief: "Scope: which offices handle a petrol pump in Maharashtra: the PESO circle office that covers the state (order of 2 Aug 2021, contact page for the address), the state's legal metrology office and how to reach it, and the state pollution board; only facts opened on the day, no figure without a primary source, no state tax, fire or land rules unless an official page is found. Written 2 Dec 2026 as the pilot of state pages (local search). Sources: peso.gov.in, the state department sites, cpcb.nic.in.",
+  },
+  {
+    id: "licences-state-tamil-nadu", pillar: "licences", path: `${P}/licences/petrol-bunk-licence-in-tamil-nadu/`, hi: true, type: "Explainer", wave: 3,
+    queries: ["petrol bunk license cost in tamilnadu", "petrol bunk dealership in tamil nadu", "petrol pump dealer chayan tamil nadu 2023", "hp petrol bunk dealership in tamil nadu"],
+    brief: "Scope: which offices handle a petrol pump in Tamil Nadu: the PESO circle office that covers the state (order of 2 Aug 2021, contact page for the address), the state's legal metrology office and how to reach it, and the state pollution board; only facts opened on the day, no figure without a primary source, no state tax, fire or land rules unless an official page is found. Written 2 Dec 2026 as the pilot of state pages (local search). Sources: peso.gov.in, the state department sites, cpcb.nic.in.",
+  },
+  {
+    id: "licences-state-gujarat", pillar: "licences", path: `${P}/licences/petrol-pump-licence-in-gujarat/`, hi: true, type: "Explainer", wave: 3,
+    queries: ["petrol pump dealership gujarat", "petrol pump dealer chayan gujarat 2023", "petrol pump dealership advertisement 2026 gujarat", "indian oil petrol pump dealership in gujarat"],
+    brief: "Scope: which offices handle a petrol pump in Gujarat: the PESO circle office that covers the state (order of 2 Aug 2021, contact page for the address), the state's legal metrology office and how to reach it, and the state pollution board; only facts opened on the day, no figure without a primary source, no state tax, fire or land rules unless an official page is found. Written 2 Dec 2026 as the pilot of state pages (local search). Sources: peso.gov.in, the state department sites, cpcb.nic.in.",
+  },
 ];
 
 applyTranslations(PUMP_PAGES, PUMP_TRANSLATIONS);
