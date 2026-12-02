@@ -308,6 +308,7 @@ function Inline({ text, lang, facts }: { text: string; lang: Lang; facts: Record
     <>
       {pieces(fill(text, facts)).map((x, i) => {
         if (x.kind === "bold") return <strong key={i} className="font-semibold">{x.text}</strong>;
+        if (x.kind === "strike") return <s key={i} className="opacity-70">{x.text}</s>;
         if (x.kind === "link") {
           const to = target(lang, fill(x.href, facts));
           return to.how === "page" ? (

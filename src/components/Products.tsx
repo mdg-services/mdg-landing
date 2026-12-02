@@ -4,6 +4,7 @@ import { KkLockup } from "./Brand";
 import { kkScreens } from "../data/kk";
 import { NEW_PUMP } from "../data/content";
 import { docFacts, fill } from "../lib/docText";
+import Rich from "./Rich";
 import { getT } from "../i18n/server";
 import { homeHref, pathFor, type Lang } from "../i18n/lang";
 import { Reveal } from "../lib/reveal";
@@ -103,7 +104,7 @@ export default function Products({ lang }: { lang: Lang }) {
               </span>
             </span>
             <span className="flex shrink-0 flex-col gap-2 md:items-end md:text-right">
-              <span className="num text-[20px] font-semibold text-navy-700">{fill(np.price, docFacts(lang))}</span>
+              <span className="num text-[20px] font-semibold text-navy-700"><Rich text={fill(np.price, docFacts(lang))} /></span>
               <span className="inline-flex min-h-[48px] items-center gap-2 text-[17px] font-semibold text-navy-700 underline decoration-navy-300 underline-offset-[6px] group-hover:decoration-navy-700">
                 {np.link} <Icon name="arrow" size={18} />
               </span>

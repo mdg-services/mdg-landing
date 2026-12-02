@@ -22,7 +22,7 @@ export const newPump = {
   meta: {
     title: "Kavach Shuruaat: ask anything about opening a petrol pump · MDG Services",
     description:
-      "Planning a petrol pump? Kavach Shuruaat in the Dealer Kavach app answers your questions from the official rule books, in Hindi or English. {newPumpPrice} + GST a month.",
+      "Planning a petrol pump? Kavach Shuruaat in the Dealer Kavach app answers your questions from the official rule books, in Hindi or English. {newPumpSale}",
     ogTitle: "Kavach Shuruaat: ask anything about opening a petrol pump",
   },
   /** The product's name, as the app and the menu say it. */
@@ -33,8 +33,8 @@ export const newPump = {
     heading: "Planning a petrol pump? Ask anything.",
     intro:
       "Kavach Shuruaat answers your questions about opening and running a petrol pump, in plain Hindi or English, from the official rule books. Land, distances, licences, dealer selection, building and opening: ask it the way you would ask a friend who knows.",
-    price: "{newPumpPrice} a month + {newPumpGstPercent} GST",
-    priceNote: "{newPumpTotal} a month in all, by autopay. It starts when your first payment is done.",
+    price: "{newPumpOffer}",
+    priceNote: "{newPumpSale} {newPumpNothing}",
     storeLead: "Get the free Dealer Kavach app, then choose “I want to open a petrol pump”.",
     appStoreAria: "Get the Dealer Kavach app on the App Store, for Kavach Shuruaat",
     playAria: "Get the Dealer Kavach app on Google Play, for Kavach Shuruaat",
@@ -109,16 +109,16 @@ export const newPump = {
   price: {
     heading: "What it costs",
     rows: [
-      ["Kavach Shuruaat, one month", "{newPumpPrice}"],
-      ["GST at {newPumpGstPercent}", "{newPumpGst}"],
-      ["**You pay a month**", "**{newPumpTotal}**"],
+      ["Kavach Shuruaat, one month", "~~{newPumpPrice}~~"],
+      ["GST at {newPumpGstPercent}", "~~{newPumpGst}~~"],
+      ["**You pay a month**", "**{newPumpFree}**"],
     ] as [string, string][],
     headLabel: "For one month",
     headAmount: "Amount",
     points: [
-      "You pay by autopay, from a link we send on WhatsApp or SMS. There is no payment inside the app.",
-      "The plan starts when your first payment is done, and runs month to month.",
-      "Cancel any time. You keep access to the end of the month you have paid for.",
+      "{newPumpSale} {newPumpNothing}",
+      "{newPumpBegins}",
+      "{newPumpLater}",
       "A month that has started is not refunded, and there is no first-month money-back. Our team handles any refund request. The full rules are in the [Refund policy](route:/refund-policy) and the [Terms](route:/terms).",
     ],
   },
@@ -133,12 +133,12 @@ export const newPump = {
       },
       { title: "Sign up in a minute", body: "Give your name, mobile number, a password and your state." },
       {
-        title: "Get the payment details on WhatsApp and SMS",
-        body: "The autopay link for {newPumpTotal} a month comes on WhatsApp and SMS. There is no payment inside the app.",
+        title: "Start straight away",
+        body: "{newPumpSale} {newPumpNothing}",
       },
       {
         title: "Ask anything",
-        body: "Once the first payment is done, ask in the chat, in Hindi, Hinglish or English, at any hour.",
+        body: "Ask in the chat, in Hindi, Hinglish or English, at any hour.",
       },
     ],
   },
@@ -173,16 +173,16 @@ export const newPump = {
         a: "Hindi, Hinglish or English. The answer comes in the language you use in the app.",
       },
       {
-        q: "Why can I not pay inside the app?",
-        a: "Payment is by a secure link on WhatsApp or SMS. If you lost it, ask for it again in the app, and it comes again on WhatsApp and SMS.",
+        q: "Is Kavach Shuruaat really free?",
+        a: "Special sale: free for a limited time. There is nothing to pay, and no autopay to set up.",
       },
       {
-        q: "What if I do not pay the link?",
-        a: "Nothing is charged. After 7 days the bill is closed and the plan waits. When you want to start, ask for the payment details again in the app, and they come on WhatsApp and SMS.",
+        q: "What happens when the sale ends?",
+        a: "If we start charging later, we will tell you in the app and on WhatsApp first, and nothing is charged unless you approve it. We may end the sale at any time by saying so in the app. If it ends and you do not approve the charge, the plan pauses until you choose to continue.",
       },
       {
-        q: "How do I cancel?",
-        a: "Email or call us, or stop the autopay from your UPI app or bank. You keep access to the end of the month you paid for. A started month is not refunded.",
+        q: "How do I stop using it?",
+        a: "Just stop asking: there is no autopay to stop. To close your account, email or call us.",
       },
       {
         q: "I already run a petrol pump. Is this for me?",
@@ -200,7 +200,7 @@ export const newPump = {
     kicker: "New in the Dealer Kavach app",
     title: "Planning a petrol pump?",
     body: "Kavach Shuruaat answers any question about opening a pump, from the official rule books, in Hindi or English.",
-    price: "{newPumpPrice} + GST a month",
+    price: "{newPumpOffer}",
     link: "See Kavach Shuruaat",
   },
 

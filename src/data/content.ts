@@ -68,8 +68,10 @@ export const PRICING = {
 } as const;
 
 /* New Pump Guide (ADR 0058): the rule-book chat in the Dealer Kavach app for
-   someone planning a petrol pump. 199 rupees a month plus 18% GST, paid by
-   autopay from a link on WhatsApp. Kept in paise because the GST on 199 is not
+   someone planning a petrol pump. USUALLY 199 rupees a month plus 18% GST, paid by
+   autopay from a link on WhatsApp; FREE for a limited time since 2 Dec 2026 (the sale,
+   words in i18n/sale.ts), when the pages show this price struck through. Kept in paise
+   because the GST on 199 is not
    a whole rupee (35.82). The server's own figure is PLANNER_MONTHLY_PRICE_PAISE
    (23482, the total); this is the same price, for display only.
 

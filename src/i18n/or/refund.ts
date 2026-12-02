@@ -78,7 +78,7 @@ export const refund: typeof EN = {
       heading: "କବଚ ଶୁରୁଆତ",
       blocks: [
         p(
-          "କବଚ ଶୁରୁଆତ, ପେଟ୍ରୋଲ ପମ୍ପ ଖୋଲିବା ଯୋଜନା କରୁଥିବା ଲୋକଙ୍କ ପାଇଁ ଡିଲର କବଚ ଆପର ଗାଇଡ, ମାସକୁ {newPumpPrice} ଏବଂ {newPumpGstPercent} GST (ମୋଟ {newPumpTotal}), ଯାହା ଅଟୋପେରେ ଦିଆଯାଏ।",
+          "{newPumpSale} {newPumpUsual}",
         ),
         ul([
           "ଯେତେବେଳେ ଚାହିଁବେ ବନ୍ଦ କରନ୍ତୁ: ଇମେଲ କିମ୍ବା କଲ କରନ୍ତୁ, କିମ୍ବା ଆପଣଙ୍କ UPI ଆପ ବା ବ୍ୟାଙ୍କରୁ ଅଟୋପେ ବନ୍ଦ କରନ୍ତୁ।",

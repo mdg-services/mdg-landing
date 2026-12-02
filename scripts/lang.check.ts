@@ -12,6 +12,7 @@ import { fillLangs, isReachable, langOfPath, stripPrefix } from "../src/i18n/lan
 import { PUMP, PUMP_CTA_ALL } from "../src/guides/collections.ts";
 import { FORBIDDEN } from "../src/guides/content.ts";
 import { funnelHref } from "../src/lib/funnel.ts";
+import { SALE } from "../src/i18n/sale.ts";
 import { getT } from "../src/i18n/server.ts";
 import type { Lang } from "../src/i18n/languages.ts";
 
@@ -106,14 +107,16 @@ describe("the Petrol pump guide's closing box (Kavach Shuruaat)", () => {
       for (const bad of [...FORBIDDEN, ...PUMP.forbidden]) assert.ok(!bad.test(text), `${l}: ${bad}`);
     }
   });
-  it("sends the reader through the funnel link, naming the page, in their language, with the price filled in", () => {
+  it("sends the reader through the funnel link, naming the page, in their language, with the sale said in their words", () => {
     const page = PUMP.byId.get("hub")!;
     for (const l of LANGS) {
       const cta = PUMP.cta(l, page);
       assert.equal(cta.primary.href, funnelHref("pump:hub", l));
       assert.equal(cta.primary.rel, "nofollow");
       assert.ok(!cta.text.includes("{price}"));
-      assert.ok(cta.text.includes("₹199"));
+      // the sale (owner, 2 Dec 2026): "free for a limited time" in the reader's own words, no figure
+      assert.ok(cta.text.includes(SALE[l].freeFor), l);
+      assert.doesNotMatch(cta.text, /₹|\bRs\b/, l);
     }
   });
 });
@@ -127,18 +130,18 @@ describe("the Kavach Shuruaat blocks on other pages (ADR 0059 §6)", () => {
   it("pass the Petrol pump guide's forbidden words in every language, since they sit on its pages", () => {
     for (const l of LANGS) for (const bad of [...FORBIDDEN, ...PUMP.forbidden]) assert.ok(!bad.test(words(l)), `${l}: ${bad}`);
   });
-  it("never offer a free month and never name the reader's gender", () => {
-    // "free" in every language's own words (Hindi/Marathi, Odia, Bengali, Telugu, Tamil, Gujarati, Urdu, Kannada, Malayalam, Punjabi)
-    const FREE = /\bfree\b|मुफ़्त|मुफ्त|फ्री|मोफत|ମାଗଣା|বিনামূল্যে|ফ্রি|ఉచిత|ఫ్రీ|இலவச|ஃப்ரீ|મફત|ફ્રી|مفت|فری|ಉಚಿತ|ಫ್ರೀ|സൗജന്യ|ഫ്രീ|ਮੁਫ਼ਤ|ਮੁਫ਼ਤ|ਫ੍ਰੀ/i;
-    for (const l of LANGS) assert.doesNotMatch(words(l), FREE, l);
+  it("say the sale, never a free month, and never name the reader's gender", () => {
+    // The sale (owner, 2 Dec 2026): the box and the card say "free for a limited time" in the reader's own words.
+    for (const l of LANGS) {
+      assert.ok(getT(l).shuruaat.box.text.includes(SALE[l].freeFor), `${l}: box`);
+      assert.ok(getT(l).shuruaat.card.text.includes(SALE[l].freeFor), `${l}: card`);
+      // never "first month free" or "free trial": a free month is a different promise from the sale
+      assert.doesNotMatch(words(l), /first month|free month|free trial|पहला महीना मुफ़्त/i, l);
+    }
     assert.doesNotMatch(words("hi"), /चाहता|चाहती|\bSir\b|(^|\s)सर(\s|,|।|$)/);
   });
-  it("take the price from NEW_PUMP, never a typed figure", () => {
-    for (const l of LANGS) {
-      assert.doesNotMatch(words(l), /₹|\bRs\b/, l);
-      assert.ok(getT(l).shuruaat.box.text.includes("{newPumpPrice}"), l);
-      assert.ok(getT(l).shuruaat.card.text.includes("{newPumpPrice}"), l);
-    }
+  it("type no figure: the usual price shows only where a page strikes it through", () => {
+    for (const l of LANGS) assert.doesNotMatch(words(l), /₹|\bRs\b/, l);
   });
   it("carry their label in the page's own script", () => {
     assert.equal(getT("hi").shuruaat.ad, "विज्ञापन");

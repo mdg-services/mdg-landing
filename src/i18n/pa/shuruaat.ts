@@ -13,7 +13,7 @@ export const shuruaat: typeof EN = {
 
   box: {
     title: "ਨਵਾਂ petrol pump ਖੋਲ੍ਹਣ ਦੀ ਯੋਜਨਾ ਹੈ, ਜਾਂ ਕਿਸੇ ਜਾਣਕਾਰ ਦੀ?",
-    text: "Dealer Kavach app ਵਿੱਚ Kavach Shuruaat, petrol pump ਖੋਲ੍ਹਣ ਬਾਰੇ ਸਵਾਲਾਂ ਦੇ ਜਵਾਬ ਅਧਿਕਾਰਤ ਨਿਯਮਾਂ ਦੀਆਂ ਕਿਤਾਬਾਂ ਵਿੱਚੋਂ ਦਿੰਦੀ ਹੈ, ਹਿੰਦੀ ਜਾਂ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ, ਹਰ ਮਹੀਨੇ {newPumpPrice} + GST ਵਿੱਚ। ਇਹ ਨਿਯਮ ਸਮਝਾਉਂਦੀ ਹੈ; ਕੌਣ dealer ਬਣੇਗਾ, ਇਹ ਤੇਲ ਕੰਪਨੀ ਤੈਅ ਕਰਦੀ ਹੈ।",
+    text: "Dealer Kavach app ਵਿੱਚ Kavach Shuruaat, petrol pump ਖੋਲ੍ਹਣ ਬਾਰੇ ਸਵਾਲਾਂ ਦੇ ਜਵਾਬ ਅਧਿਕਾਰਤ ਨਿਯਮਾਂ ਦੀਆਂ ਕਿਤਾਬਾਂ ਵਿੱਚੋਂ ਦਿੰਦੀ ਹੈ, ਹਿੰਦੀ ਜਾਂ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ, ਥੋੜ੍ਹੇ ਸਮੇਂ ਲਈ ਮੁਫ਼ਤ। ਇਹ ਨਿਯਮ ਸਮਝਾਉਂਦੀ ਹੈ; ਕੌਣ dealer ਬਣੇਗਾ, ਇਹ ਤੇਲ ਕੰਪਨੀ ਤੈਅ ਕਰਦੀ ਹੈ।",
     link: "Kavach Shuruaat ਵਿੱਚ ਪੁੱਛੋ",
   },
 
@@ -25,7 +25,7 @@ export const shuruaat: typeof EN = {
   card: {
     kicker: "petrol pump ਦੀ ਯੋਜਨਾ ਵਾਲੇ ਹਰ ਕਿਸੇ ਲਈ",
     title: "petrol pump ਖੋਲ੍ਹਣ ਬਾਰੇ ਸਵਾਲ ਹਨ? Kavach Shuruaat ਵਿੱਚ ਪੁੱਛੋ।",
-    text: "ਜ਼ਮੀਨ, highway 'ਤੇ ਦੂਰੀਆਂ, licence, dealer ਦੀ ਚੋਣ, pump ਦੀ ਉਸਾਰੀ: Dealer Kavach app ਵਿੱਚ Kavach Shuruaat ਅਧਿਕਾਰਤ ਨਿਯਮਾਂ ਦੀਆਂ ਕਿਤਾਬਾਂ ਵਿੱਚੋਂ ਜਵਾਬ ਦਿੰਦੀ ਹੈ, ਹਿੰਦੀ ਜਾਂ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ। ਹਰ ਮਹੀਨੇ {newPumpPrice} + GST। ਇਸ ਨਾਲ ਕਿਸੇ ਨੂੰ dealership ਨਹੀਂ ਮਿਲਦੀ; dealers ਤੇਲ ਕੰਪਨੀ ਚੁਣਦੀ ਹੈ।",
+    text: "ਜ਼ਮੀਨ, highway 'ਤੇ ਦੂਰੀਆਂ, licence, dealer ਦੀ ਚੋਣ, pump ਦੀ ਉਸਾਰੀ: Dealer Kavach app ਵਿੱਚ Kavach Shuruaat ਅਧਿਕਾਰਤ ਨਿਯਮਾਂ ਦੀਆਂ ਕਿਤਾਬਾਂ ਵਿੱਚੋਂ ਜਵਾਬ ਦਿੰਦੀ ਹੈ, ਹਿੰਦੀ ਜਾਂ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ। ਥੋੜ੍ਹੇ ਸਮੇਂ ਲਈ ਮੁਫ਼ਤ। ਇਸ ਨਾਲ ਕਿਸੇ ਨੂੰ dealership ਨਹੀਂ ਮਿਲਦੀ; dealers ਤੇਲ ਕੰਪਨੀ ਚੁਣਦੀ ਹੈ।",
     link: "Kavach Shuruaat ਵਿੱਚ ਪੁੱਛੋ",
     more: "ਇਹ ਕੀ ਹੈ ਅਤੇ ਇਸ ਦਾ ਖ਼ਰਚ",
   },

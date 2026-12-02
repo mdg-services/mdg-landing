@@ -75,7 +75,7 @@ export const refund: typeof EN = {
       heading: "Kavach Shuruaat",
       blocks: [
         p(
-          "petrol pump തുടങ്ങാൻ പദ്ധതിയിടുന്നവർക്കുള്ള Dealer Kavach app-ലെ guide ആയ Kavach Shuruaat-ന് പ്രതിമാസം {newPumpPrice}, കൂടാതെ {newPumpGstPercent} GST (ആകെ {newPumpTotal}); autopay വഴി പണം അടയ്ക്കുന്നു.",
+          "{newPumpSale} {newPumpUsual}",
         ),
         ul([
           "എപ്പോൾ വേണമെങ്കിലും റദ്ദാക്കാം: ഞങ്ങൾക്ക് email അയയ്ക്കുകയോ ഞങ്ങളെ വിളിക്കുകയോ ചെയ്യുക, അല്ലെങ്കിൽ UPI app-ൽ നിന്നോ bank-ൽ നിന്നോ autopay നിർത്തുക.",

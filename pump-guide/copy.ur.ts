@@ -22,7 +22,7 @@ const ui: Record<string, string> = {
 /** The closing box: Kavach Shuruaat (see PUMP_CTA in copy.ts). */
 const cta: PumpCopy["cta"] = {
   title: "Kavach Shuruaat کے بارے میں (اشتہار)",
-  text: "پیٹرول پمپ کھولنے کا سوچ رہے ہیں؟ Dealer Kavach app میں Kavach Shuruaat پمپ کھولنے کے بارے میں آپ کے سوالوں کے جواب سرکاری قاعدوں کی کتابوں سے دیتی ہے، ہندی یا انگریزی میں، {price} + GST فی مہینہ۔ یہ قاعدے سمجھاتی ہے؛ dealer کون بنے گا، یہ تیل کمپنی طے کرتی ہے۔",
+  text: "پیٹرول پمپ کھولنے کا سوچ رہے ہیں؟ Dealer Kavach app میں Kavach Shuruaat پمپ کھولنے کے بارے میں آپ کے سوالوں کے جواب سرکاری قاعدوں کی کتابوں سے دیتی ہے، ہندی یا انگریزی میں، کچھ وقت کے لیے مفت۔ یہ قاعدے سمجھاتی ہے؛ dealer کون بنے گا، یہ تیل کمپنی طے کرتی ہے۔",
   primary: "پمپ کھولنے کے بارے میں کچھ بھی پوچھیں",
 };
 

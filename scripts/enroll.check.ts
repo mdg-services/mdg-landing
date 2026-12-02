@@ -48,6 +48,18 @@ const TERMS_HISTORY: ReadonlyArray<{
       hi: "46eb8a04357493e13f465aaa089d0654694713aaa7230253a137ba7a2652cf6d",
     },
   },
+  {
+    // Kavach Shuruaat's sale (owner, 2 Dec 2026): free for a limited time, so its clauses 1, 2
+    // and 4 say so (the usual price stays in clause 1 as what the sale takes off). The outlet
+    // clauses are unchanged.
+    version: "2026-12-02",
+    en: "3966eee24caa725648a3784c765a606d2e9ee0aaa6ffe673e080076ba00cc578",
+    hi: "8d0d791f372d07c7888675508ec0b28b3df33e9601de35e0ccfe6bdf7c831127",
+    planner: {
+      en: "31c99d906e951ecbfe9f1ed5d106c9a62d84396af6c5bbc6a7b81a48ffcb135a",
+      hi: "25754f6ad2e8e8d0219107df88bdc1d17b8062c1fd26926431434c7815a07664",
+    },
+  },
 ];
 
 const PASSWORD = "Tr1cky-passw0rd-9";

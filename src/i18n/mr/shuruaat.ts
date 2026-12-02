@@ -2,7 +2,7 @@ import type { shuruaat as EN } from "../en/shuruaat";
 
 /* The Kavach Shuruaat blocks on pages about something else, in Marathi. The same
    rules as the English file: no promise of a dealership, a licence, an approval
-   or an income; no free month; the price comes in as {newPumpPrice}. */
+   or an income; no free month (the sale is free for a limited time); no price is typed. */
 export const shuruaat: typeof EN = {
   /** The label on every block inside a guide page. */
   ad: "जाहिरात",
@@ -16,7 +16,7 @@ export const shuruaat: typeof EN = {
   /** Near the end of the MDG guides, the tools and the density pages. */
   box: {
     title: "नवीन petrol pump सुरू करायचा विचार आहे, किंवा तसा विचार करणारे कोणी माहीत आहे का?",
-    text: "Dealer Kavach app मधील Kavach Shuruaat, petrol pump सुरू करण्याबद्दलच्या प्रश्नांची उत्तरे अधिकृत नियमपुस्तकांवरून देते, हिंदी किंवा इंग्रजीमध्ये, दरमहा {newPumpPrice} + GST साठी. हे नियम समजावून सांगते; dealer कोण होणार, हे तेल कंपनी ठरवते.",
+    text: "Dealer Kavach app मधील Kavach Shuruaat, petrol pump सुरू करण्याबद्दलच्या प्रश्नांची उत्तरे अधिकृत नियमपुस्तकांवरून देते, हिंदी किंवा इंग्रजीमध्ये, काही काळासाठी मोफत. हे नियम समजावून सांगते; dealer कोण होणार, हे तेल कंपनी ठरवते.",
     link: "Kavach Shuruaat मध्ये विचारा",
   },
 
@@ -30,7 +30,7 @@ export const shuruaat: typeof EN = {
   card: {
     kicker: "petrol pump चा विचार करणाऱ्या प्रत्येकासाठी",
     title: "petrol pump सुरू करण्याबद्दल प्रश्न आहेत? Kavach Shuruaat मध्ये विचारा.",
-    text: "जमीन, महामार्गावरील अंतरे, licence, dealer निवड, pump चे बांधकाम: Dealer Kavach app मधील Kavach Shuruaat अधिकृत नियमपुस्तकांवरून उत्तरे देते, हिंदी किंवा इंग्रजीमध्ये. दरमहा {newPumpPrice} + GST. हे कोणालाही dealership मिळवून देत नाही; dealer ची निवड तेल कंपनी करते.",
+    text: "जमीन, महामार्गावरील अंतरे, licence, dealer निवड, pump चे बांधकाम: Dealer Kavach app मधील Kavach Shuruaat अधिकृत नियमपुस्तकांवरून उत्तरे देते, हिंदी किंवा इंग्रजीमध्ये. काही काळासाठी मोफत. हे कोणालाही dealership मिळवून देत नाही; dealer ची निवड तेल कंपनी करते.",
     link: "Kavach Shuruaat मध्ये विचारा",
     more: "ते काय आहे आणि किंमत किती",
   },

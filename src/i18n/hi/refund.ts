@@ -79,7 +79,7 @@ export const refund: typeof EN = {
       heading: "कवच शुरुआत",
       blocks: [
         p(
-          "कवच शुरुआत, पेट्रोल पंप खोलने की योजना बनाने वालों के लिए डीलर कवच ऐप की गाइड, {newPumpPrice} महीना और {newPumpGstPercent} GST (कुल {newPumpTotal}) की है, जो ऑटोपे से दी जाती है।",
+          "{newPumpSale} {newPumpUsual}",
         ),
         ul([
           "जब चाहें बंद कीजिए: ईमेल या कॉल कीजिए, या अपने UPI ऐप या बैंक से ऑटोपे रोक दीजिए।",

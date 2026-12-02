@@ -8,8 +8,8 @@
    advertisement:
    - Never promise or imply a dealership, a licence, an approval or an income.
      The oil company selects dealers; say so where there is room.
-   - Never "first month free": there is no free month (ADR 0058 §13.2).
-   - The price comes in as {newPumpPrice}, filled from NEW_PUMP, never typed.
+   - The sale (owner, 2 Dec 2026) is said as "free for a limited time" (src/i18n/sale.ts), never as a free month (ADR 0058 §13.2).
+   - No figure is typed here: the usual price shows only where a page strikes it through.
    - Plain words, and nothing that assumes who the reader is. */
 export const shuruaat = {
   /** The label on every block inside a guide page. */
@@ -24,7 +24,7 @@ export const shuruaat = {
   /** Near the end of the MDG guides, the tools and the density pages. */
   box: {
     title: "ಹೊಸ petrol pump ತೆರೆಯಲು ಯೋಚಿಸುತ್ತಿದ್ದೀರಾ, ಅಥವಾ ಹಾಗೆ ಯೋಚಿಸುತ್ತಿರುವವರು ನಿಮಗೆ ಗೊತ್ತೇ?",
-    text: "Dealer Kavach app ನಲ್ಲಿರುವ Kavach Shuruaat, ಅಧಿಕೃತ ನಿಯಮ ಪುಸ್ತಕಗಳಿಂದ petrol pump ತೆರೆಯುವ ಪ್ರಶ್ನೆಗಳಿಗೆ ಹಿಂದಿ ಅಥವಾ ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ಉತ್ತರ ಕೊಡುತ್ತದೆ. ತಿಂಗಳಿಗೆ {newPumpPrice} + GST. ಇದು ನಿಯಮಗಳನ್ನು ವಿವರಿಸುತ್ತದೆ. ಯಾರು dealer ಆಗುತ್ತಾರೆ ಎಂದು ತೈಲ ಕಂಪನಿ ತೀರ್ಮಾನಿಸುತ್ತದೆ.",
+    text: "Dealer Kavach app ನಲ್ಲಿರುವ Kavach Shuruaat, ಅಧಿಕೃತ ನಿಯಮ ಪುಸ್ತಕಗಳಿಂದ petrol pump ತೆರೆಯುವ ಪ್ರಶ್ನೆಗಳಿಗೆ ಹಿಂದಿ ಅಥವಾ ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ಉತ್ತರ ಕೊಡುತ್ತದೆ. ಸ್ವಲ್ಪ ಕಾಲ ಉಚಿತ. ಇದು ನಿಯಮಗಳನ್ನು ವಿವರಿಸುತ್ತದೆ. ಯಾರು dealer ಆಗುತ್ತಾರೆ ಎಂದು ತೈಲ ಕಂಪನಿ ತೀರ್ಮಾನಿಸುತ್ತದೆ.",
     link: "Kavach Shuruaat ನಲ್ಲಿ ಕೇಳಿ",
   },
 
@@ -38,7 +38,7 @@ export const shuruaat = {
   card: {
     kicker: "petrol pump ತೆರೆಯಲು ಯೋಚಿಸುವವರಿಗೆ",
     title: "petrol pump ತೆರೆಯುವ ಬಗ್ಗೆ ಪ್ರಶ್ನೆ ಇದೆಯೇ? Kavach Shuruaat ನಲ್ಲಿ ಕೇಳಿ.",
-    text: "ಜಮೀನು, ಹೆದ್ದಾರಿಯ ಅಂತರ, licences, dealer ಆಯ್ಕೆ, pump ಕಟ್ಟುವುದು: Dealer Kavach app ನಲ್ಲಿರುವ Kavach Shuruaat ಅಧಿಕೃತ ನಿಯಮ ಪುಸ್ತಕಗಳಿಂದ ಹಿಂದಿ ಅಥವಾ ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ಉತ್ತರ ಕೊಡುತ್ತದೆ. ತಿಂಗಳಿಗೆ {newPumpPrice} + GST. ಇದು ಯಾರಿಗೂ dealership ಕೊಡಿಸುವುದಿಲ್ಲ. ತೈಲ ಕಂಪನಿಯೇ dealers ಆಯ್ಕೆ ಮಾಡುತ್ತದೆ.",
+    text: "ಜಮೀನು, ಹೆದ್ದಾರಿಯ ಅಂತರ, licences, dealer ಆಯ್ಕೆ, pump ಕಟ್ಟುವುದು: Dealer Kavach app ನಲ್ಲಿರುವ Kavach Shuruaat ಅಧಿಕೃತ ನಿಯಮ ಪುಸ್ತಕಗಳಿಂದ ಹಿಂದಿ ಅಥವಾ ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ಉತ್ತರ ಕೊಡುತ್ತದೆ. ಸ್ವಲ್ಪ ಕಾಲ ಉಚಿತ. ಇದು ಯಾರಿಗೂ dealership ಕೊಡಿಸುವುದಿಲ್ಲ. ತೈಲ ಕಂಪನಿಯೇ dealers ಆಯ್ಕೆ ಮಾಡುತ್ತದೆ.",
     link: "Kavach Shuruaat ನಲ್ಲಿ ಕೇಳಿ",
     more: "ಇದು ಏನು, ಬೆಲೆ ಎಷ್ಟು",
   },

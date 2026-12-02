@@ -16,7 +16,7 @@ import type { SiteType } from "../../data/content";
  * fingerprints are pinned in `scripts/enroll.check.ts`, and that check fails
  * on a changed clause with an unchanged version.
  */
-export const TERMS_VERSION = "2026-11-26";
+export const TERMS_VERSION = "2026-12-02";
 
 export const register = {
   /** The browser tab's title on this page. */
@@ -217,15 +217,15 @@ export const register = {
    * outlet agreement above, which does not fit a person with no pump yet. Its
    * fingerprint is kept apart from the outlet clauses' (server/terms.ts), and the
    * same TERMS_VERSION rule holds: change a word here, bump the version.
-   * The figures must match NEW_PUMP in src/data/content.ts
+   * The usual price in clause 1 must match NEW_PUMP in src/data/content.ts
    * (scripts/enroll.check.ts checks it). The app shows a word-for-word copy
    * (mdg-client src/features/register/terms.ts), pinned to the same fingerprints.
    */
   plannerTerms: [
-    "Kavach Shuruaat costs ₹199 a month plus 18% GST (₹234.82 in all), paid by autopay through Razorpay from a link sent on WhatsApp or SMS. There is no payment inside the app.",
-    "The plan starts when the first payment is done, and renews every month until it is cancelled or the autopay stops.",
+    "Special sale: free for a limited time. Its usual price is ₹199 a month plus 18% GST (₹234.82 in all); nothing is charged while the sale lasts.",
+    "The plan starts as soon as you sign up. There is nothing to pay, and no autopay to set up. If we start charging later, we will tell you in the app and on WhatsApp first, and nothing is charged unless you approve it.",
     "It can be cancelled at any time. Access continues to the end of the month already paid for. A month that has started is not refunded, and there is no first-month money-back: the first-month money-back of Dealer's Kavach does not apply to Kavach Shuruaat.",
-    "A bill that is not paid within 7 days of being sent is closed, and the plan stays paused. The payment details can be asked for again at any time, in the app's chat or from us, and they come on WhatsApp and SMS.",
+    "We may end the sale at any time by saying so in the app. If it ends and you do not approve the charge, the plan pauses until you choose to continue.",
     "The answers are general guidance read from official documents. They are not legal advice and they are not an approval: the oil company, PESO, the highway authority and the other offices concerned decide.",
     "MDG Services does not promise, sell, allot or arrange a dealership, a licence or an approval.",
     "When the pump opens and the account switches to Dealer's Kavach, Kavach Shuruaat and its autopay stop, and the price and terms of Dealer's Kavach apply from then on.",

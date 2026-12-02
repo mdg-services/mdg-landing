@@ -86,12 +86,12 @@ export const pricing: DocPage = {
           {
             kicker: "In the Dealer Kavach app",
             title: "Kavach Shuruaat",
-            price: "{newPumpPrice}",
-            priceNote: "a month, plus {newPumpGstPercent} GST ({newPumpTotal} in all)",
-            body: "Answers to your questions about opening and running a petrol pump, from the official rule books. Paid by autopay from a link on WhatsApp or SMS; it starts when the first payment is done.",
+            price: "{newPumpFree}",
+            priceNote: "{newPumpWas} · {newPumpSale}",
+            body: "Kavach Shuruaat answers any question about opening a pump, from the official rule books, in Hindi or English. {newPumpSale}",
             items: [
-              "Cancel any time; access runs to the end of the month you paid for",
-              "A month that has started is not refunded (the first-month money-back is for Dealer's Kavach only)",
+              "{newPumpNothing}",
+              "{newPumpLater}",
               "It stops by itself when your pump opens and you switch to Dealer's Kavach",
               "General guidance, not legal advice; it does not get you a dealership",
             ],

@@ -57,12 +57,12 @@ export const pricing: DocPage = {
           {
             kicker: "Dealer Kavach app లో",
             title: "Kavach Shuruaat",
-            price: "{newPumpPrice}",
-            priceNote: "నెలకు, అదనంగా {newPumpGstPercent} GST (మొత్తం {newPumpTotal})",
-            body: "Petrol pump పెట్టడం, నడపడం గురించి మీ ప్రశ్నలకు అధికారిక నియమాల పుస్తకాల నుంచి సమాధానాలు. WhatsApp లేదా SMS లో వచ్చే link ద్వారా autopay తో చెల్లిస్తారు. మొదటి చెల్లింపు పూర్తయినప్పుడు సేవ మొదలవుతుంది.",
+            price: "{newPumpFree}",
+            priceNote: "{newPumpWas} · {newPumpSale}",
+            body: "Pump తెరవడం గురించి ఏ ప్రశ్నకైనా Kavach Shuruaat అధికారిక నియమాల పుస్తకాల ఆధారంగా హిందీ లేదా ఇంగ్లీషులో జవాబిస్తుంది. {newPumpSale}",
             items: [
-              "ఎప్పుడైనా రద్దు చేయవచ్చు. డబ్బు చెల్లించిన నెల చివరి వరకు వాడవచ్చు.",
-              "మొదలైన నెలకు refund లేదు. మొదటి నెల డబ్బు తిరిగి ఇచ్చే అవకాశం Dealer's Kavach కు మాత్రమే.",
+              "{newPumpNothing}",
+              "{newPumpLater}",
               "మీ pump తెరిచి Dealer's Kavach కు మారినప్పుడు ఇది దానంతట అదే ఆగుతుంది.",
               "ఇవి సాధారణ సూచనలు. న్యాయ సలహా కాదు. దీని వల్ల dealership రాదు.",
             ],

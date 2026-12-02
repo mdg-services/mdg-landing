@@ -1,7 +1,7 @@
 import type { shuruaat as EN } from "../en/shuruaat";
 
 /* Kavach Shuruaat blocks (see the English file for the rules). No dealership, licence or
-   approval is promised anywhere: the oil company selects dealers. No free month. */
+   approval is promised anywhere: the oil company selects dealers. No free month: the sale is "free for a limited time". */
 export const shuruaat: typeof EN = {
   ad: "જાહેરાત",
 
@@ -12,7 +12,7 @@ export const shuruaat: typeof EN = {
 
   box: {
     title: "નવો petrol pump ખોલવાની યોજના છે, કે કોઈ ઓળખીતાની?",
-    text: "Dealer Kavach app માં Kavach Shuruaat petrol pump ખોલવા અંગેના સવાલોના જવાબ સત્તાવાર નિયમ-પુસ્તકોમાંથી આપે છે, હિન્દી કે અંગ્રેજીમાં, {newPumpPrice} + GST દર મહિને. તે નિયમો સમજાવે છે; dealer કોણ બનશે તે તેલ કંપની નક્કી કરે છે.",
+    text: "Dealer Kavach app માં Kavach Shuruaat petrol pump ખોલવા અંગેના સવાલોના જવાબ સત્તાવાર નિયમ-પુસ્તકોમાંથી આપે છે, હિન્દી કે અંગ્રેજીમાં, થોડા સમય માટે મફત. તે નિયમો સમજાવે છે; dealer કોણ બનશે તે તેલ કંપની નક્કી કરે છે.",
     link: "Kavach Shuruaat માં પૂછો",
   },
 
@@ -24,7 +24,7 @@ export const shuruaat: typeof EN = {
   card: {
     kicker: "petrol pump ખોલવાની યોજના કરનાર દરેક માટે",
     title: "petrol pump ખોલવા વિશે સવાલ છે? Kavach Shuruaat માં પૂછો.",
-    text: "જમીન, highway પર અંતર, licence, dealer ની પસંદગી, pump નું બાંધકામ: Dealer Kavach app માં Kavach Shuruaat સત્તાવાર નિયમ-પુસ્તકોમાંથી જવાબ આપે છે, હિન્દી કે અંગ્રેજીમાં. {newPumpPrice} + GST દર મહિને. તે કોઈને dealership અપાવતું નથી; dealer ની પસંદગી તેલ કંપની કરે છે.",
+    text: "જમીન, highway પર અંતર, licence, dealer ની પસંદગી, pump નું બાંધકામ: Dealer Kavach app માં Kavach Shuruaat સત્તાવાર નિયમ-પુસ્તકોમાંથી જવાબ આપે છે, હિન્દી કે અંગ્રેજીમાં. થોડા સમય માટે મફત. તે કોઈને dealership અપાવતું નથી; dealer ની પસંદગી તેલ કંપની કરે છે.",
     link: "Kavach Shuruaat માં પૂછો",
     more: "તે શું છે અને તેનો ખર્ચ કેટલો છે",
   },

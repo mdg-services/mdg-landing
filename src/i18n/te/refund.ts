@@ -72,7 +72,7 @@ export const refund: DocPage = {
       heading: "Kavach Shuruaat",
       blocks: [
         p(
-          "Petrol pump పెట్టాలనుకునే వారి కోసం Dealer Kavach app లోని guide Kavach Shuruaat. నెలకు {newPumpPrice}, అదనంగా {newPumpGstPercent} GST (మొత్తం {newPumpTotal}). Autopay ద్వారా చెల్లిస్తారు.",
+          "{newPumpSale} {newPumpUsual}",
         ),
         ul([
           "ఎప్పుడైనా రద్దు చేయవచ్చు. మాకు email లేదా call చేయండి, లేదా మీ UPI app నుంచి లేదా బ్యాంకు ద్వారా autopay ఆపండి.",

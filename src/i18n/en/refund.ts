@@ -92,7 +92,7 @@ export const refund: DocPage = {
       heading: "Kavach Shuruaat",
       blocks: [
         p(
-          "Kavach Shuruaat, the Dealer Kavach app's guide for people planning a petrol pump, costs {newPumpPrice} a month plus {newPumpGstPercent} GST ({newPumpTotal} in all), paid by autopay.",
+          "{newPumpSale} {newPumpUsual}",
         ),
         ul([
           "Cancel any time: email or call us, or stop the autopay from your UPI app or bank.",

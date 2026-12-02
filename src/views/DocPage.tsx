@@ -66,6 +66,13 @@ function Inline({ text, lang, facts, strong = "" }: { text: string; lang: Lang; 
             </strong>
           );
         }
+        if (x.kind === "strike") {
+          return (
+            <s key={i} className="opacity-70">
+              {x.text}
+            </s>
+          );
+        }
         if (x.kind === "link") {
           return (
             <A key={i} href={x.href} lang={lang} facts={facts} className="guide-link">

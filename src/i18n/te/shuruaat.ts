@@ -8,8 +8,8 @@
    advertisement:
    - Never promise or imply a dealership, a licence, an approval or an income.
      The oil company selects dealers; say so where there is room.
-   - Never "first month free": there is no free month (ADR 0058 §13.2).
-   - The price comes in as {newPumpPrice}, filled from NEW_PUMP, never typed.
+   - The sale (owner, 2 Dec 2026) is said as "free for a limited time" (src/i18n/sale.ts), never as a free month (ADR 0058 §13.2).
+   - No figure is typed here: the usual price shows only where a page strikes it through.
    - Plain words, and nothing that assumes who the reader is. */
 export const shuruaat = {
   /** The label on every block inside a guide page. */
@@ -24,7 +24,7 @@ export const shuruaat = {
   /** Near the end of the MDG guides, the tools and the density pages. */
   box: {
     title: "కొత్త petrol pump తెరవాలనుకుంటున్నారా? అలా అనుకుంటున్నవారు మీకు తెలుసా?",
-    text: "Petrol pump తెరవడం గురించి అడిగితే, Dealer Kavach app లోని Kavach Shuruaat అధికారిక నియమాల పుస్తకాల నుంచి హిందీ లేదా ఇంగ్లీషులో జవాబిస్తుంది. నెలకు {newPumpPrice} + GST. ఇది నియమాలను వివరిస్తుంది. Dealer ను ఆయిల్ కంపెనీ ఎంచుకుంటుంది.",
+    text: "Petrol pump తెరవడం గురించి అడిగితే, Dealer Kavach app లోని Kavach Shuruaat అధికారిక నియమాల పుస్తకాల నుంచి హిందీ లేదా ఇంగ్లీషులో జవాబిస్తుంది. కొంతకాలం ఉచితం. ఇది నియమాలను వివరిస్తుంది. Dealer ను ఆయిల్ కంపెనీ ఎంచుకుంటుంది.",
     link: "Kavach Shuruaat లో అడగండి",
   },
 
@@ -38,7 +38,7 @@ export const shuruaat = {
   card: {
     kicker: "Petrol pump తెరవాలనుకునేవారి కోసం",
     title: "Petrol pump తెరవడం గురించి ప్రశ్నలున్నాయా? Kavach Shuruaat లో అడగండి.",
-    text: "భూమి, జాతీయ రహదారిపై పాటించాల్సిన దూరాలు, licences, dealer ఎంపిక, pump నిర్మాణం గురించి Dealer Kavach app లోని Kavach Shuruaat అధికారిక నియమాల పుస్తకాల నుంచి హిందీ లేదా ఇంగ్లీషులో జవాబిస్తుంది. నెలకు {newPumpPrice} + GST. ఇది ఎవరికీ dealership ఇప్పించదు. Dealers ను ఆయిల్ కంపెనీ ఎంచుకుంటుంది.",
+    text: "భూమి, జాతీయ రహదారిపై పాటించాల్సిన దూరాలు, licences, dealer ఎంపిక, pump నిర్మాణం గురించి Dealer Kavach app లోని Kavach Shuruaat అధికారిక నియమాల పుస్తకాల నుంచి హిందీ లేదా ఇంగ్లీషులో జవాబిస్తుంది. కొంతకాలం ఉచితం. ఇది ఎవరికీ dealership ఇప్పించదు. Dealers ను ఆయిల్ కంపెనీ ఎంచుకుంటుంది.",
     link: "Kavach Shuruaat లో అడగండి",
     more: "ఇది ఏంటి? ధర ఎంత?",
   },

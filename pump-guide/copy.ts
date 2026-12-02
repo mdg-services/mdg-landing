@@ -41,12 +41,12 @@ export const PUMP_UI: PerLang<Record<string, string>> = {
 export const PUMP_CTA: PerLang<{ title: string; text: string; primary: string }> = {
   en: {
     title: "About Kavach Shuruaat (advertisement)",
-    text: "Planning a petrol pump? Kavach Shuruaat in the Dealer Kavach app answers your questions about opening one, from the official rule books, in Hindi or English, for {price} + GST a month. It explains the rules; the oil company decides who becomes a dealer.",
+    text: "Planning a petrol pump? Kavach Shuruaat in the Dealer Kavach app answers your questions about opening one, from the official rule books, in Hindi or English. A special sale is on: it is free for a limited time. It explains the rules; the oil company decides who becomes a dealer.",
     primary: "Ask anything about opening a pump",
   },
   hi: {
     title: "कवच शुरुआत के बारे में (विज्ञापन)",
-    text: "पेट्रोल पंप खोलने की सोच रहे हैं? डीलर कवच ऐप में कवच शुरुआत पंप खोलने के आपके सवालों के जवाब आधिकारिक नियम-पुस्तकों से देती है, हिंदी या अंग्रेज़ी में, {price} + GST महीना। यह नियम समझाती है; डीलर कौन बनेगा, यह तेल कंपनी तय करती है।",
+    text: "पेट्रोल पंप खोलने की सोच रहे हैं? डीलर कवच ऐप में कवच शुरुआत पंप खोलने के आपके सवालों के जवाब आधिकारिक नियम-पुस्तकों से देती है, हिंदी या अंग्रेज़ी में, कुछ समय के लिए मुफ़्त। यह नियम समझाती है; डीलर कौन बनेगा, यह तेल कंपनी तय करती है।",
     primary: "पंप खोलने के बारे में कुछ भी पूछिए",
   },
 };

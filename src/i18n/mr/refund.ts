@@ -76,7 +76,7 @@ export const refund: typeof EN = {
       heading: "Kavach Shuruaat",
       blocks: [
         p(
-          "Kavach Shuruaat हे Dealer Kavach app मधील, petrol pump सुरू करण्याचा विचार करणाऱ्या लोकांसाठीचे guide आहे. त्याची किंमत दरमहा {newPumpPrice} + {newPumpGstPercent} GST (एकूण {newPumpTotal}) आहे, आणि ती autopay ने भरली जाते.",
+          "{newPumpSale} {newPumpUsual}",
         ),
         ul([
           "कधीही रद्द करा: आम्हाला email पाठवा किंवा कॉल करा, किंवा आपल्या UPI app मधून किंवा बँकेतून autopay थांबवा.",

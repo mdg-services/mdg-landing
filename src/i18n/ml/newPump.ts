@@ -10,7 +10,7 @@ export const newPump: typeof EN = {
   meta: {
     title: "Kavach Shuruaat: petrol pump തുടങ്ങുന്നതിനെക്കുറിച്ച് എന്തും ചോദിക്കൂ · MDG Services",
     description:
-      "petrol pump തുടങ്ങാൻ ആലോചിക്കുന്നുണ്ടോ? Dealer Kavach app-ലെ Kavach Shuruaat നിങ്ങളുടെ ചോദ്യങ്ങൾക്ക് ഔദ്യോഗിക നിയമപുസ്തകങ്ങളിൽ നിന്ന് ഉത്തരം നൽകുന്നു, ഹിന്ദിയിലോ ഇംഗ്ലീഷിലോ. മാസം {newPumpPrice} + GST.",
+      "petrol pump തുടങ്ങാൻ ആലോചിക്കുന്നുണ്ടോ? Dealer Kavach app-ലെ Kavach Shuruaat നിങ്ങളുടെ ചോദ്യങ്ങൾക്ക് ഔദ്യോഗിക നിയമപുസ്തകങ്ങളിൽ നിന്ന് ഉത്തരം നൽകുന്നു, ഹിന്ദിയിലോ ഇംഗ്ലീഷിലോ. {newPumpSale}",
     ogTitle: "Kavach Shuruaat: petrol pump തുടങ്ങുന്നതിനെക്കുറിച്ച് എന്തും ചോദിക്കൂ",
   },
   name: "Kavach Shuruaat",
@@ -20,8 +20,8 @@ export const newPump: typeof EN = {
     heading: "petrol pump തുടങ്ങാൻ ആലോചിക്കുന്നുണ്ടോ? എന്തും ചോദിക്കൂ.",
     intro:
       "petrol pump തുടങ്ങുന്നതിനെയും നടത്തുന്നതിനെയും കുറിച്ചുള്ള നിങ്ങളുടെ ചോദ്യങ്ങൾക്ക് Kavach Shuruaat ലളിതമായ ഹിന്ദിയിലോ ഇംഗ്ലീഷിലോ ഔദ്യോഗിക നിയമപുസ്തകങ്ങളിൽ നിന്ന് ഉത്തരം നൽകുന്നു. ഭൂമി, ദൂരം, licence, dealer തിരഞ്ഞെടുപ്പ്, നിർമാണം, തുടക്കം: കാര്യമറിയാവുന്ന ഒരു സുഹൃത്തിനോട് ചോദിക്കുന്നതുപോലെ ചോദിക്കൂ.",
-    price: "മാസം {newPumpPrice} + {newPumpGstPercent} GST",
-    priceNote: "ആകെ മാസം {newPumpTotal}, autopay വഴി. ആദ്യത്തെ payment കഴിയുമ്പോൾ ഇത് തുടങ്ങും.",
+    price: "{newPumpOffer}",
+    priceNote: "{newPumpSale} {newPumpNothing}",
     storeLead: "സൗജന്യ Dealer Kavach app download ചെയ്യുക, എന്നിട്ട് “I want to open a petrol pump” (ഹിന്ദിയിൽ “मुझे पेट्रोल पंप खोलना है”) തിരഞ്ഞെടുക്കുക.",
     appStoreAria: "Kavach Shuruaat-നായി App Store-ൽ നിന്ന് Dealer Kavach app download ചെയ്യുക",
     playAria: "Kavach Shuruaat-നായി Google Play-യിൽ നിന്ന് Dealer Kavach app download ചെയ്യുക",
@@ -91,16 +91,16 @@ export const newPump: typeof EN = {
   price: {
     heading: "ചെലവ് എത്ര",
     rows: [
-      ["Kavach Shuruaat, ഒരു മാസം", "{newPumpPrice}"],
-      ["GST {newPumpGstPercent}", "{newPumpGst}"],
-      ["**മാസം നിങ്ങൾ അടയ്ക്കേണ്ട തുക**", "**{newPumpTotal}**"],
+      ["Kavach Shuruaat, ഒരു മാസം", "~~{newPumpPrice}~~"],
+      ["GST {newPumpGstPercent}", "~~{newPumpGst}~~"],
+      ["**മാസം നിങ്ങൾ അടയ്ക്കേണ്ട തുക**", "**{newPumpFree}**"],
     ] as [string, string][],
     headLabel: "ഒരു മാസത്തേക്ക്",
     headAmount: "തുക",
     points: [
-      "ഞങ്ങൾ WhatsApp അല്ലെങ്കിൽ SMS വഴി അയയ്ക്കുന്ന link ഉപയോഗിച്ച് autopay വഴി നിങ്ങൾ പണം അടയ്ക്കുന്നു. App-നുള്ളിൽ payment ഇല്ല.",
-      "നിങ്ങളുടെ ആദ്യ payment കഴിയുമ്പോൾ plan തുടങ്ങും, മാസം തോറും തുടരും.",
-      "എപ്പോൾ വേണമെങ്കിലും റദ്ദാക്കാം. പണം അടച്ച മാസത്തിന്റെ അവസാനം വരെ നിങ്ങൾക്ക് ഉപയോഗം തുടരാം.",
+      "{newPumpSale} {newPumpNothing}",
+      "{newPumpBegins}",
+      "{newPumpLater}",
       "തുടങ്ങിയ മാസത്തിന്റെ തുക തിരികെ നൽകില്ല, ആദ്യ മാസത്തെ പണം തിരികെ ലഭിക്കുകയുമില്ല. പണം തിരികെ ആവശ്യപ്പെട്ടുള്ള ഏത് request-ഉം ഞങ്ങളുടെ team കൈകാര്യം ചെയ്യും. പൂർണ്ണമായ നിയമങ്ങൾ [പണം തിരികെ നൽകൽ നയം](route:/refund-policy), [നിബന്ധനകൾ](route:/terms) എന്നിവയിൽ ഉണ്ട്.",
     ],
   },
@@ -114,12 +114,12 @@ export const newPump: typeof EN = {
       },
       { title: "ഒരു മിനിറ്റിൽ sign up ചെയ്യുക", body: "നിങ്ങളുടെ പേര്, mobile number, ഒരു password, സംസ്ഥാനം എന്നിവ നൽകുക." },
       {
-        title: "Payment വിവരങ്ങൾ WhatsApp, SMS എന്നിവയിൽ ലഭിക്കും",
-        body: "മാസം {newPumpTotal} എന്ന autopay link WhatsApp, SMS എന്നിവയിൽ വരും. App-നുള്ളിൽ payment ഇല്ല.",
+        title: "ഉടൻ തുടങ്ങൂ",
+        body: "{newPumpSale} {newPumpNothing}",
       },
       {
         title: "എന്തും ചോദിക്കൂ",
-        body: "ആദ്യത്തെ payment കഴിഞ്ഞാൽ chat-ൽ ഹിന്ദി, Hinglish, അല്ലെങ്കിൽ ഇംഗ്ലീഷിൽ, ഏത് സമയത്തും ചോദിക്കാം.",
+        body: "chat-ൽ ഹിന്ദി, Hinglish, അല്ലെങ്കിൽ ഇംഗ്ലീഷിൽ, ഏത് സമയത്തും ചോദിക്കാം.",
       },
     ],
   },
@@ -154,16 +154,16 @@ export const newPump: typeof EN = {
         a: "ഹിന്ദി, Hinglish, അല്ലെങ്കിൽ ഇംഗ്ലീഷ്. നിങ്ങൾ app-ൽ ഉപയോഗിക്കുന്ന ഭാഷയിൽ തന്നെ ഉത്തരം വരും.",
       },
       {
-        q: "App-നുള്ളിൽ എന്തുകൊണ്ട് പണം അടയ്ക്കാൻ കഴിയില്ല?",
-        a: "WhatsApp അല്ലെങ്കിൽ SMS-ൽ വരുന്ന സുരക്ഷിതമായ link വഴിയാണ് payment. അത് നഷ്ടപ്പെട്ടെങ്കിൽ app-ൽ വീണ്ടും ചോദിക്കുക, അത് വീണ്ടും WhatsApp, SMS എന്നിവയിൽ വരും.",
+        q: "Kavach Shuruaat ശരിക്കും സൗജന്യമാണോ?",
+        a: "സ്പെഷ്യൽ സെയിൽ: കുറച്ചുകാലത്തേക്ക് സൗജന്യം. ഒന്നും അടയ്ക്കേണ്ടതില്ല, autopay സജ്ജമാക്കുകയും വേണ്ട.",
       },
       {
-        q: "link വഴി പണം അടച്ചില്ലെങ്കിൽ എന്ത് സംഭവിക്കും?",
-        a: "ഒന്നും ഈടാക്കില്ല. 7 ദിവസത്തിനു ശേഷം bill അവസാനിക്കും, plan കാത്തിരിക്കും. തുടങ്ങാൻ ആഗ്രഹിക്കുമ്പോൾ app-ൽ വീണ്ടും payment വിവരങ്ങൾ ചോദിക്കുക, അവ WhatsApp, SMS എന്നിവയിൽ വരും.",
+        q: "സെയിൽ കഴിഞ്ഞാൽ എന്ത് സംഭവിക്കും?",
+        a: "പിന്നീട് ഞങ്ങൾ പണം ഈടാക്കിത്തുടങ്ങിയാൽ, ആദ്യം app-ലും WhatsApp-ലും അറിയിക്കും; നിങ്ങൾ അനുമതി നൽകാതെ ഒന്നും ഈടാക്കില്ല. ഞങ്ങൾക്ക് app-ൽ അറിയിച്ച് ഏത് സമയത്തും സെയിൽ അവസാനിപ്പിക്കാം. സെയിൽ കഴിഞ്ഞ് നിങ്ങൾ ചാർജിന് അനുമതി നൽകിയില്ലെങ്കിൽ, നിങ്ങൾ തുടരാൻ തീരുമാനിക്കുന്നതുവരെ plan നിർത്തിവച്ചിരിക്കും.",
       },
       {
-        q: "എങ്ങനെ റദ്ദാക്കാം?",
-        a: "ഞങ്ങൾക്ക് email അയയ്ക്കുക അല്ലെങ്കിൽ ഞങ്ങളെ വിളിക്കുക, അല്ലെങ്കിൽ നിങ്ങളുടെ UPI app-ൽ നിന്നോ bank-ൽ നിന്നോ autopay നിർത്തുക. പണം അടച്ച മാസത്തിന്റെ അവസാനം വരെ ഉപയോഗം തുടരാം. തുടങ്ങിയ മാസത്തിന്റെ തുക തിരികെ നൽകില്ല.",
+        q: "ഇത് ഉപയോഗിക്കുന്നത് എങ്ങനെ നിർത്താം?",
+        a: "ചോദിക്കുന്നത് നിർത്തിയാൽ മതി: നിർത്താൻ autopay ഒന്നുമില്ല. അക്കൗണ്ട് അടയ്ക്കണമെങ്കിൽ ഞങ്ങൾക്ക് email അയയ്ക്കുക അല്ലെങ്കിൽ വിളിക്കുക.",
       },
       {
         q: "ഞാൻ ഇപ്പോൾ തന്നെ ഒരു petrol pump നടത്തുന്നുണ്ട്. ഇത് എനിക്കുള്ളതാണോ?",
@@ -179,7 +179,7 @@ export const newPump: typeof EN = {
     kicker: "Dealer Kavach app-ൽ പുതിയത്",
     title: "petrol pump തുടങ്ങാൻ ആലോചിക്കുന്നുണ്ടോ?",
     body: "pump തുടങ്ങുന്നതിനെക്കുറിച്ചുള്ള ഏത് ചോദ്യത്തിനും Kavach Shuruaat ഔദ്യോഗിക നിയമപുസ്തകങ്ങളിൽ നിന്ന് ഹിന്ദിയിലോ ഇംഗ്ലീഷിലോ ഉത്തരം നൽകുന്നു.",
-    price: "മാസം {newPumpPrice} + GST",
+    price: "{newPumpOffer}",
     link: "Kavach Shuruaat കാണുക",
   },
 

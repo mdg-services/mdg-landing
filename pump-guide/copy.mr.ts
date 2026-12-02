@@ -22,7 +22,7 @@ const ui: Record<string, string> = {
 /** The closing box (an advertisement): Kavach Shuruaat. `{price}` is filled in by the page. */
 const cta = {
   title: "Kavach Shuruaat बद्दल (जाहिरात)",
-  text: "पेट्रोल पंप सुरू करण्याचा विचार करत आहात? Dealer Kavach app-मधील Kavach Shuruaat पंप सुरू करण्याबद्दलच्या तुमच्या प्रश्नांची उत्तरे अधिकृत नियमपुस्तकांमधून देते, हिंदी किंवा इंग्रजीत, दरमहा {price} + GST. ती नियम समजावून सांगते; dealer कोण होणार हे तेल कंपनी ठरवते.",
+  text: "पेट्रोल पंप सुरू करण्याचा विचार करत आहात? Dealer Kavach app-मधील Kavach Shuruaat पंप सुरू करण्याबद्दलच्या तुमच्या प्रश्नांची उत्तरे अधिकृत नियमपुस्तकांमधून देते, हिंदी किंवा इंग्रजीत, काही काळासाठी मोफत. ती नियम समजावून सांगते; dealer कोण होणार हे तेल कंपनी ठरवते.",
   primary: "पंप सुरू करण्याबद्दल काहीही विचारा",
 };
 

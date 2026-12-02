@@ -8,6 +8,7 @@
  * stop the build, never reach a visitor.
  */
 import { BRAND, NEW_PUMP, PRICING } from "../data/content";
+import { SALE } from "../i18n/sale";
 import { TOLL_FREE } from "./tollFree";
 import { getT } from "../i18n/server";
 import { homeHref, pathFor, type Lang, type SiteRoute } from "../i18n/lang";
@@ -57,6 +58,33 @@ export function docFacts(lang: Lang): Record<string, string> {
     newPumpGst: rupeesPaise(np.gst),
     newPumpTotal: rupeesPaise(np.total),
     newPumpGstPercent: `${NEW_PUMP.gstPercent}%`,
+    ...saleFacts(lang, np),
+  };
+}
+
+/**
+ * The Kavach Shuruaat sale (owner, 2 Dec 2026), as facts. Plain sentences (`newPumpSale`,
+ * `newPumpNothing`, `newPumpBegins`, `newPumpLater`, `newPumpUsual`, `newPumpFreeFor`,
+ * `newPumpFree`) are safe anywhere, a meta description included. `newPumpWas` and
+ * `newPumpOffer` carry `~~strike~~` and `**bold**` and belong only where the text is drawn
+ * through `pieces()`: the usual price struck through, then "Free".
+ */
+function saleFacts(lang: Lang, np: { before: number; gst: number; total: number }): Record<string, string> {
+  const w = SALE[lang];
+  const was = w.was.replace("{p}", rupeesPaise(np.before));
+  return {
+    newPumpFree: w.free,
+    newPumpFreeFor: w.freeFor,
+    newPumpSale: w.sale,
+    newPumpNothing: w.nothing,
+    newPumpBegins: w.begins,
+    newPumpLater: w.later,
+    newPumpUsual: w.usual
+      .replace("{p}", rupeesPaise(np.before))
+      .replace("{g}", `${NEW_PUMP.gstPercent}%`)
+      .replace("{t}", rupeesPaise(np.total)),
+    newPumpWas: `~~${was}~~`,
+    newPumpOffer: `~~${was}~~ **${w.free}**`,
   };
 }
 
@@ -72,17 +100,19 @@ export function fill(text: string, facts: Record<string, string>): string {
 export type Piece =
   | { kind: "text"; text: string }
   | { kind: "bold"; text: string }
+  | { kind: "strike"; text: string }
   | { kind: "link"; text: string; href: string };
 
-/** Split `**bold**` and `[label](target)` out of a filled string. */
+/** Split `**bold**`, `~~strike~~` and `[label](target)` out of a filled string. */
 export function pieces(text: string): Piece[] {
   const out: Piece[] = [];
-  const re = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g;
+  const re = /\*\*(.+?)\*\*|~~(.+?)~~|\[([^\]]+)\]\(([^)\s]+)\)/g;
   let at = 0;
   for (let m = re.exec(text); m; m = re.exec(text)) {
     if (m.index > at) out.push({ kind: "text", text: text.slice(at, m.index) });
     if (m[1] !== undefined) out.push({ kind: "bold", text: m[1] });
-    else out.push({ kind: "link", text: m[2], href: m[3] });
+    else if (m[2] !== undefined) out.push({ kind: "strike", text: m[2] });
+    else out.push({ kind: "link", text: m[3], href: m[4] });
     at = m.index + m[0].length;
   }
   if (at < text.length) out.push({ kind: "text", text: text.slice(at) });

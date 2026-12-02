@@ -10,7 +10,7 @@ export const newPump: typeof EN = {
   meta: {
     title: "Kavach Shuruaat: پیٹرول پمپ کھولنے کے بارے میں کچھ بھی پوچھیے · MDG Services",
     description:
-      "پیٹرول پمپ کھولنے کا ارادہ ہے؟ Dealer Kavach app میں Kavach Shuruaat آپ کے سوالوں کے جواب باضابطہ قواعد کی کتابوں سے دیتی ہے، ہندی یا انگریزی میں۔ ماہانہ {newPumpPrice} + GST۔",
+      "پیٹرول پمپ کھولنے کا ارادہ ہے؟ Dealer Kavach app میں Kavach Shuruaat آپ کے سوالوں کے جواب باضابطہ قواعد کی کتابوں سے دیتی ہے، ہندی یا انگریزی میں۔ {newPumpSale}",
     ogTitle: "Kavach Shuruaat: پیٹرول پمپ کھولنے کے بارے میں کچھ بھی پوچھیے",
   },
   name: "Kavach Shuruaat",
@@ -20,8 +20,8 @@ export const newPump: typeof EN = {
     heading: "پیٹرول پمپ کھولنے کا ارادہ ہے؟ کچھ بھی پوچھیے۔",
     intro:
       "Kavach Shuruaat پیٹرول پمپ کھولنے اور چلانے کے بارے میں آپ کے سوالوں کے جواب دیتی ہے، سادہ ہندی یا انگریزی میں، باضابطہ قواعد کی کتابوں سے۔ زمین، فاصلے، licence، ڈیلر کا انتخاب، تعمیر اور پمپ کا کھلنا: اسے ایسے پوچھیے جیسے کسی جاننے والے دوست سے پوچھتے۔",
-    price: "ماہانہ {newPumpPrice} + {newPumpGstPercent} GST",
-    priceNote: "کل ماہانہ {newPumpTotal}، autopay سے۔ پہلی ادائیگی ہوتے ہی یہ شروع ہو جاتا ہے۔",
+    price: "{newPumpOffer}",
+    priceNote: "{newPumpSale} {newPumpNothing}",
     storeLead: "مفت Dealer Kavach app لیجیے، پھر “I want to open a petrol pump” (ہندی میں “मुझे पेट्रोल पंप खोलना है”) چنیے۔",
     appStoreAria: "Kavach Shuruaat کے لیے App Store سے Dealer Kavach app لیجیے",
     playAria: "Kavach Shuruaat کے لیے Google Play سے Dealer Kavach app لیجیے",
@@ -91,16 +91,16 @@ export const newPump: typeof EN = {
   price: {
     heading: "کتنا خرچ آتا ہے",
     rows: [
-      ["Kavach Shuruaat، ایک مہینہ", "{newPumpPrice}"],
-      ["GST، {newPumpGstPercent} کے حساب سے", "{newPumpGst}"],
-      ["**آپ کی ماہانہ ادائیگی**", "**{newPumpTotal}**"],
+      ["Kavach Shuruaat، ایک مہینہ", "~~{newPumpPrice}~~"],
+      ["GST، {newPumpGstPercent} کے حساب سے", "~~{newPumpGst}~~"],
+      ["**آپ کی ماہانہ ادائیگی**", "**{newPumpFree}**"],
     ],
     headLabel: "ایک مہینے کے لیے",
     headAmount: "رقم",
     points: [
-      "ادائیگی autopay سے ہوتی ہے، اس لنک سے جو ہم WhatsApp یا SMS پر بھیجتے ہیں۔ app کے اندر کوئی ادائیگی نہیں ہوتی۔",
-      "پلان آپ کی پہلی ادائیگی ہوتے ہی شروع ہوتا ہے، اور مہینہ بہ مہینہ چلتا ہے۔",
-      "کسی بھی وقت منسوخ کیجیے۔ جس مہینے کی ادائیگی آپ نے کر دی ہو، اس کے آخر تک استعمال جاری رہتا ہے۔",
+      "{newPumpSale} {newPumpNothing}",
+      "{newPumpBegins}",
+      "{newPumpLater}",
       "جو مہینہ شروع ہو چکا ہو اس کی رقم واپس نہیں ہوتی، اور پہلے مہینے کی رقم واپسی بھی نہیں ہے۔ refund کی ہر درخواست ہماری ٹیم دیکھتی ہے۔ پورے قواعد [Refund پالیسی](route:/refund-policy) اور [شرائط و ضوابط](route:/terms) میں ہیں۔",
     ],
   },
@@ -114,12 +114,12 @@ export const newPump: typeof EN = {
       },
       { title: "ایک منٹ میں رجسٹر کیجیے", body: "اپنا نام، موبائل نمبر، ایک password اور اپنی ریاست دیجیے۔" },
       {
-        title: "ادائیگی کی تفصیل WhatsApp اور SMS پر لیجیے",
-        body: "ماہانہ {newPumpTotal} کا autopay لنک WhatsApp اور SMS پر آتا ہے۔ app کے اندر کوئی ادائیگی نہیں ہوتی۔",
+        title: "ابھی شروع کیجیے",
+        body: "{newPumpSale} {newPumpNothing}",
       },
       {
         title: "کچھ بھی پوچھیے",
-        body: "پہلی ادائیگی ہوتے ہی chat میں پوچھیے، ہندی، Hinglish یا انگریزی میں، کسی بھی وقت۔",
+        body: "chat میں ہندی، Hinglish یا انگریزی میں، کسی بھی وقت پوچھیے۔",
       },
     ],
   },
@@ -154,16 +154,16 @@ export const newPump: typeof EN = {
         a: "ہندی، Hinglish یا انگریزی۔ جواب اسی زبان میں آتا ہے جو آپ app میں استعمال کرتے ہیں۔",
       },
       {
-        q: "app کے اندر ادائیگی کیوں نہیں ہو سکتی؟",
-        a: "ادائیگی WhatsApp یا SMS پر آنے والے محفوظ لنک سے ہوتی ہے۔ اگر وہ کھو گیا ہو تو app میں دوبارہ مانگیے، اور وہ WhatsApp اور SMS پر دوبارہ آ جاتا ہے۔",
+        q: "کیا Kavach Shuruaat واقعی مفت ہے؟",
+        a: "اسپیشل سیل: کچھ وقت کے لیے مفت۔ کچھ بھی ادا نہیں کرنا، اور autopay لگانے کی بھی ضرورت نہیں۔",
       },
       {
-        q: "اگر میں لنک سے ادائیگی نہ کروں تو؟",
-        a: "آپ سے کچھ وصول نہیں کیا جاتا۔ 7 دن بعد بل بند ہو جاتا ہے اور پلان رکا رہتا ہے۔ جب آپ شروع کرنا چاہیں، app میں ادائیگی کی تفصیل دوبارہ مانگیے، اور وہ WhatsApp اور SMS پر آ جاتی ہے۔",
+        q: "سیل ختم ہونے پر کیا ہوگا؟",
+        a: "آگے چل کر اگر ہم پیسے لینا شروع کریں گے تو پہلے app میں اور WhatsApp پر بتائیں گے، اور آپ کی منظوری کے بغیر کچھ نہیں لیا جائے گا۔ ہم app میں بتا کر کبھی بھی سیل ختم کر سکتے ہیں۔ سیل ختم ہونے پر اگر آپ چارج کی منظوری نہیں دیتے تو جب تک آپ آگے چلنے کا فیصلہ نہ کریں، پلان رکا رہتا ہے۔",
       },
       {
-        q: "منسوخ کیسے کروں؟",
-        a: "ہمیں email کیجیے یا فون کیجیے، یا اپنے UPI app یا بینک سے autopay بند کر دیجیے۔ جس مہینے کی ادائیگی آپ نے کی ہے، اس کے آخر تک استعمال جاری رہتا ہے۔ شروع ہو چکے مہینے کی رقم واپس نہیں ہوتی۔",
+        q: "اسے استعمال کرنا بند کیسے کروں؟",
+        a: "بس پوچھنا بند کر دیجیے: روکنے کے لیے کوئی autopay نہیں ہے۔ اکاؤنٹ بند کروانا ہو تو ہمیں email کیجیے یا فون کیجیے۔",
       },
       {
         q: "میرا پیٹرول پمپ پہلے سے چل رہا ہے۔ کیا یہ میرے لیے ہے؟",
@@ -179,7 +179,7 @@ export const newPump: typeof EN = {
     kicker: "Dealer Kavach app میں نیا",
     title: "پیٹرول پمپ کھولنے کا ارادہ ہے؟",
     body: "Kavach Shuruaat پمپ کھولنے کے بارے میں ہر سوال کا جواب باضابطہ قواعد کی کتابوں سے دیتی ہے، ہندی یا انگریزی میں۔",
-    price: "ماہانہ {newPumpPrice} + GST",
+    price: "{newPumpOffer}",
     link: "Kavach Shuruaat دیکھیے",
   },
 

@@ -22,7 +22,7 @@ export const newPump = {
   meta: {
     title: "Kavach Shuruaat: petrol pump ತೆರೆಯುವ ಬಗ್ಗೆ ಏನು ಬೇಕಾದರೂ ಕೇಳಿ · MDG Services",
     description:
-      "petrol pump ತೆರೆಯಲು ಯೋಚಿಸುತ್ತಿದ್ದೀರಾ? Dealer Kavach app ನ Kavach Shuruaat ಅಧಿಕೃತ ನಿಯಮ ಪುಸ್ತಕಗಳಿಂದ ನಿಮ್ಮ ಪ್ರಶ್ನೆಗಳಿಗೆ ಹಿಂದಿ ಅಥವಾ ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ಉತ್ತರ ಕೊಡುತ್ತದೆ. ತಿಂಗಳಿಗೆ {newPumpPrice} + GST.",
+      "petrol pump ತೆರೆಯಲು ಯೋಚಿಸುತ್ತಿದ್ದೀರಾ? Dealer Kavach app ನ Kavach Shuruaat ಅಧಿಕೃತ ನಿಯಮ ಪುಸ್ತಕಗಳಿಂದ ನಿಮ್ಮ ಪ್ರಶ್ನೆಗಳಿಗೆ ಹಿಂದಿ ಅಥವಾ ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ಉತ್ತರ ಕೊಡುತ್ತದೆ. {newPumpSale}",
     ogTitle: "Kavach Shuruaat: petrol pump ತೆರೆಯುವ ಬಗ್ಗೆ ಏನು ಬೇಕಾದರೂ ಕೇಳಿ",
   },
   /** The product's name, as the app and the menu say it. */
@@ -33,8 +33,8 @@ export const newPump = {
     heading: "petrol pump ತೆರೆಯಲು ಯೋಚಿಸುತ್ತಿದ್ದೀರಾ? ಏನು ಬೇಕಾದರೂ ಕೇಳಿ.",
     intro:
       "petrol pump ತೆರೆಯುವ ಮತ್ತು ನಡೆಸುವ ಬಗ್ಗೆ ನಿಮ್ಮ ಪ್ರಶ್ನೆಗಳಿಗೆ Kavach Shuruaat ಅಧಿಕೃತ ನಿಯಮ ಪುಸ್ತಕಗಳಿಂದ ಸರಳ ಹಿಂದಿ ಅಥವಾ ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ಉತ್ತರ ಕೊಡುತ್ತದೆ. ಜಮೀನು, ದೂರದ ಮಿತಿ, licences, dealer ಆಯ್ಕೆ, ಕಟ್ಟುವುದು ಮತ್ತು ತೆರೆಯುವುದು. ವಿಷಯ ಗೊತ್ತಿರುವ ಸ್ನೇಹಿತರನ್ನು ಹೇಗೆ ಕೇಳುತ್ತೀರೋ ಹಾಗೆಯೇ ಕೇಳಿ.",
-    price: "ತಿಂಗಳಿಗೆ {newPumpPrice} + {newPumpGstPercent} GST",
-    priceNote: "ತಿಂಗಳಿಗೆ ಒಟ್ಟು {newPumpTotal}, autopay ಮೂಲಕ. ಮೊದಲ ಪಾವತಿ ಆದಾಗ ಶುರುವಾಗುತ್ತದೆ.",
+    price: "{newPumpOffer}",
+    priceNote: "{newPumpSale} {newPumpNothing}",
     storeLead: "ಉಚಿತ Dealer Kavach app ಪಡೆಯಿರಿ. ನಂತರ “I want to open a petrol pump” ಎಂಬುದನ್ನು ಆರಿಸಿ.",
     appStoreAria: "Kavach Shuruaat ಗಾಗಿ App Store ನಲ್ಲಿ Dealer Kavach app ಪಡೆಯಿರಿ",
     playAria: "Kavach Shuruaat ಗಾಗಿ Google Play ನಲ್ಲಿ Dealer Kavach app ಪಡೆಯಿರಿ",
@@ -109,16 +109,16 @@ export const newPump = {
   price: {
     heading: "ಬೆಲೆ ಎಷ್ಟು",
     rows: [
-      ["Kavach Shuruaat, ಒಂದು ತಿಂಗಳಿಗೆ", "{newPumpPrice}"],
-      ["{newPumpGstPercent} ದರದಲ್ಲಿ GST", "{newPumpGst}"],
-      ["**ತಿಂಗಳಿಗೆ ನೀವು ಕೊಡುವ ಹಣ**", "**{newPumpTotal}**"],
+      ["Kavach Shuruaat, ಒಂದು ತಿಂಗಳಿಗೆ", "~~{newPumpPrice}~~"],
+      ["{newPumpGstPercent} ದರದಲ್ಲಿ GST", "~~{newPumpGst}~~"],
+      ["**ತಿಂಗಳಿಗೆ ನೀವು ಕೊಡುವ ಹಣ**", "**{newPumpFree}**"],
     ] as [string, string][],
     headLabel: "ಒಂದು ತಿಂಗಳಿಗೆ",
     headAmount: "ಮೊತ್ತ",
     points: [
-      "WhatsApp ಅಥವಾ SMS ನಲ್ಲಿ ನಾವು ಕಳುಹಿಸುವ link ಮೂಲಕ autopay ಮಾಡಿ. app ಒಳಗೆ ಪಾವತಿ ಇಲ್ಲ.",
-      "ಮೊದಲ ಪಾವತಿ ಆದಾಗ ಯೋಜನೆ ಶುರುವಾಗುತ್ತದೆ. ತಿಂಗಳಿಂದ ತಿಂಗಳಿಗೆ ಮುಂದುವರಿಯುತ್ತದೆ.",
-      "ಯಾವಾಗ ಬೇಕಾದರೂ ರದ್ದು ಮಾಡಿ. ಹಣ ಕೊಟ್ಟ ತಿಂಗಳ ಕೊನೆಯವರೆಗೆ ಬಳಸಬಹುದು.",
+      "{newPumpSale} {newPumpNothing}",
+      "{newPumpBegins}",
+      "{newPumpLater}",
       "ಆರಂಭವಾದ ತಿಂಗಳ ಹಣ ವಾಪಸ್ ಸಿಗುವುದಿಲ್ಲ. ಮೊದಲ ತಿಂಗಳ ಹಣವೂ ವಾಪಸ್ ಸಿಗುವುದಿಲ್ಲ. ಹಣ ವಾಪಸ್ ಕೇಳುವ ಮನವಿಗಳನ್ನು ನಮ್ಮ ತಂಡ ನೋಡಿಕೊಳ್ಳುತ್ತದೆ. ಪೂರ್ಣ ನಿಯಮಗಳಿಗೆ [ಹಣ ವಾಪಸ್ ನೀತಿ](route:/refund-policy) ಮತ್ತು [ಷರತ್ತುಗಳು](route:/terms) ನೋಡಿ.",
     ],
   },
@@ -133,12 +133,12 @@ export const newPump = {
       },
       { title: "ಒಂದು ನಿಮಿಷದಲ್ಲಿ ನೋಂದಣಿ ಮಾಡಿ", body: "ನಿಮ್ಮ ಹೆಸರು, mobile ಸಂಖ್ಯೆ, password ಮತ್ತು ರಾಜ್ಯವನ್ನು ನೀಡಿ." },
       {
-        title: "WhatsApp ಮತ್ತು SMS ನಲ್ಲಿ ಪಾವತಿ ವಿವರಗಳನ್ನು ಪಡೆಯಿರಿ",
-        body: "ತಿಂಗಳಿಗೆ {newPumpTotal} ಪಾವತಿಸಲು autopay link WhatsApp ಮತ್ತು SMS ನಲ್ಲಿ ಬರುತ್ತದೆ. app ಒಳಗೆ ಪಾವತಿ ಇಲ್ಲ.",
+        title: "ತಕ್ಷಣ ಶುರು ಮಾಡಿ",
+        body: "{newPumpSale} {newPumpNothing}",
       },
       {
         title: "ಏನು ಬೇಕಾದರೂ ಕೇಳಿ",
-        body: "ಮೊದಲ ಪಾವತಿ ಆದ ಮೇಲೆ chat ನಲ್ಲಿ ಹಿಂದಿ, ಹಿಂಗ್ಲಿಷ್ ಅಥವಾ ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ಯಾವ ಸಮಯದಲ್ಲೂ ಕೇಳಿ.",
+        body: "chat ನಲ್ಲಿ ಹಿಂದಿ, ಹಿಂಗ್ಲಿಷ್ ಅಥವಾ ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ಯಾವ ಸಮಯದಲ್ಲೂ ಕೇಳಿ.",
       },
     ],
   },
@@ -173,16 +173,16 @@ export const newPump = {
         a: "ಹಿಂದಿ, ಹಿಂಗ್ಲಿಷ್ ಅಥವಾ ಇಂಗ್ಲಿಷ್. app ನಲ್ಲಿ ನೀವು ಬಳಸುವ ಭಾಷೆಯಲ್ಲೇ ಉತ್ತರ ಬರುತ್ತದೆ.",
       },
       {
-        q: "app ಒಳಗೆ ಏಕೆ ಪಾವತಿ ಮಾಡಲು ಆಗುವುದಿಲ್ಲ?",
-        a: "WhatsApp ಅಥವಾ SMS ನಲ್ಲಿ ಬರುವ ಸುರಕ್ಷಿತ link ಮೂಲಕ ಪಾವತಿ ಮಾಡಿ. ಅದು ಸಿಗದಿದ್ದರೆ app ನಲ್ಲಿ ಮತ್ತೆ ಕೇಳಿ. WhatsApp ಮತ್ತು SMS ನಲ್ಲಿ ಮತ್ತೆ ಬರುತ್ತದೆ.",
+        q: "Kavach Shuruaat ನಿಜವಾಗಿಯೂ ಉಚಿತವೇ?",
+        a: "ವಿಶೇಷ ಸೇಲ್: ಸ್ವಲ್ಪ ಕಾಲ ಉಚಿತ. ಏನನ್ನೂ ಪಾವತಿಸಬೇಕಿಲ್ಲ, autopay ಕೂಡ ಹೊಂದಿಸಬೇಕಿಲ್ಲ.",
       },
       {
-        q: "link ಮೂಲಕ ಪಾವತಿಸದಿದ್ದರೆ ಏನಾಗುತ್ತದೆ?",
-        a: "ಯಾವ ಶುಲ್ಕವೂ ಕಡಿತವಾಗುವುದಿಲ್ಲ. 7 ದಿನದ ನಂತರ bill ಮುಚ್ಚುತ್ತದೆ. ಯೋಜನೆ ತಾತ್ಕಾಲಿಕವಾಗಿ ನಿಂತಿರುತ್ತದೆ. ಶುರು ಮಾಡಬೇಕು ಎನಿಸಿದಾಗ app ನಲ್ಲಿ ಪಾವತಿ ವಿವರ ಮತ್ತೆ ಕೇಳಿ. ಅವು WhatsApp ಮತ್ತು SMS ನಲ್ಲಿ ಬರುತ್ತವೆ.",
+        q: "ಸೇಲ್ ಮುಗಿದಾಗ ಏನಾಗುತ್ತದೆ?",
+        a: "ಮುಂದೆ ನಾವು ಹಣ ತೆಗೆದುಕೊಳ್ಳಲು ಶುರು ಮಾಡಿದರೆ, ಮೊದಲು app ನಲ್ಲಿ ಮತ್ತು WhatsApp ನಲ್ಲಿ ತಿಳಿಸುತ್ತೇವೆ; ನೀವು ಒಪ್ಪಿಗೆ ನೀಡದ ಹೊರತು ಏನನ್ನೂ ಕಡಿತ ಮಾಡುವುದಿಲ್ಲ. ನಾವು app ನಲ್ಲಿ ತಿಳಿಸಿ ಸೇಲ್ ಅನ್ನು ಯಾವಾಗ ಬೇಕಾದರೂ ಮುಗಿಸಬಹುದು. ಸೇಲ್ ಮುಗಿದ ಮೇಲೆ ನೀವು ಶುಲ್ಕಕ್ಕೆ ಒಪ್ಪಿಗೆ ನೀಡದಿದ್ದರೆ, ನೀವು ಮುಂದುವರಿಸಲು ನಿರ್ಧರಿಸುವವರೆಗೆ plan ನಿಂತಿರುತ್ತದೆ.",
       },
       {
-        q: "ರದ್ದು ಮಾಡುವುದು ಹೇಗೆ?",
-        a: "ನಮಗೆ email ಕಳುಹಿಸಿ ಅಥವಾ ಕರೆ ಮಾಡಿ. ಇಲ್ಲವೇ UPI app ಅಥವಾ ಬ್ಯಾಂಕ್ ಮೂಲಕ autopay ನಿಲ್ಲಿಸಿ. ಹಣ ಕೊಟ್ಟ ತಿಂಗಳ ಕೊನೆಯವರೆಗೆ ಬಳಸಬಹುದು. ಆರಂಭವಾದ ತಿಂಗಳ ಹಣ ವಾಪಸ್ ಸಿಗುವುದಿಲ್ಲ.",
+        q: "ಇದನ್ನು ಬಳಸುವುದನ್ನು ನಿಲ್ಲಿಸುವುದು ಹೇಗೆ?",
+        a: "ಕೇಳುವುದನ್ನು ನಿಲ್ಲಿಸಿದರೆ ಸಾಕು: ನಿಲ್ಲಿಸಲು autopay ಏನೂ ಇಲ್ಲ. ಖಾತೆ ಮುಚ್ಚಬೇಕಿದ್ದರೆ ನಮಗೆ email ಕಳುಹಿಸಿ ಅಥವಾ ಕರೆ ಮಾಡಿ.",
       },
       {
         q: "ನಾನು ಈಗಾಗಲೇ petrol pump ನಡೆಸುತ್ತೇನೆ. ಇದು ನನಗೂ ಇದೆಯೇ?",
@@ -200,7 +200,7 @@ export const newPump = {
     kicker: "Dealer Kavach app ನಲ್ಲಿ ಹೊಸದು",
     title: "petrol pump ತೆರೆಯಲು ಯೋಚಿಸುತ್ತಿದ್ದೀರಾ?",
     body: "pump ತೆರೆಯುವ ಬಗ್ಗೆ ಯಾವುದೇ ಪ್ರಶ್ನೆಗೆ ಅಧಿಕೃತ ನಿಯಮ ಪುಸ್ತಕಗಳಿಂದ Kavach Shuruaat ಹಿಂದಿ ಅಥವಾ ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ಉತ್ತರ ಕೊಡುತ್ತದೆ.",
-    price: "ತಿಂಗಳಿಗೆ {newPumpPrice} + GST",
+    price: "{newPumpOffer}",
     link: "Kavach Shuruaat ನೋಡಿ",
   },
 

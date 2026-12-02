@@ -194,7 +194,7 @@ export const newPumpQuestions = {
     topText: "Ask it in Kavach Shuruaat, in Hindi or English, at any hour.",
     endTitle: "Your question is not here?",
     endText:
-      "Ask it in Kavach Shuruaat. It answers from the official rule books, in Hindi or English, at any hour, for {newPumpPrice} + GST a month. It explains the rules; the oil company decides who becomes a dealer.",
+      "Ask it in Kavach Shuruaat. It answers from the official rule books, in Hindi or English, at any hour. A special sale is on: it is free for a limited time. It explains the rules; the oil company decides who becomes a dealer.",
     button: "Ask your question in Kavach Shuruaat",
     about: "What Kavach Shuruaat is",
     phoneLine: "On a computer? Open mdgservices.in/new-pump on your phone, or search “Dealer Kavach” in your phone's app store.",

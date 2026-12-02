@@ -124,8 +124,8 @@ export const terms: DocPage = {
           "Kavach Shuruaat is a part of the Dealer Kavach app for people planning a petrol pump. It answers questions from official documents we hold. These points apply to it, on top of the rest of these terms.",
         ),
         ul([
-          "It costs {newPumpPrice} a month plus {newPumpGstPercent} GST ({newPumpTotal} in all), paid by autopay through Razorpay from a link we send on WhatsApp or SMS. There is no payment inside the app.",
-          "It starts when your first payment is done, and renews every month until you cancel or the autopay stops.",
+          "{newPumpSale} {newPumpUsual} {newPumpLater}",
+          "{newPumpBegins}",
           "You can cancel at any time. Your access continues to the end of the month you have paid for. A month that has started is not refunded, and there is no first-month money-back: the first-month money-back of Dealer's Kavach does not apply to Kavach Shuruaat.",
           "Refund requests are handled by our team, as the [Refund and cancellation policy](route:/refund-policy) sets out.",
           "If a monthly charge fails or the autopay is stopped, your access ends at the end of the month already paid for. You can start again from the app.",

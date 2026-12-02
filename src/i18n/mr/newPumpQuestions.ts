@@ -178,7 +178,7 @@ export const newPumpQuestions: typeof EN = {
     topText: "तो Kavach Shuruaat मध्ये विचारा, हिंदी किंवा इंग्रजीमध्ये, कोणत्याही वेळी.",
     endTitle: "आपला प्रश्न इथे नाही?",
     endText:
-      "तो Kavach Shuruaat मध्ये विचारा. ते अधिकृत नियमपुस्तकांवरून उत्तर देते, हिंदी किंवा इंग्रजीमध्ये, कोणत्याही वेळी, दरमहा {newPumpPrice} + GST साठी. ते नियम समजावून सांगते; dealer कोण होणार, हे तेल कंपनी ठरवते.",
+      "तो Kavach Shuruaat मध्ये विचारा. ते अधिकृत नियमपुस्तकांवरून उत्तर देते, हिंदी किंवा इंग्रजीमध्ये, कोणत्याही वेळी, काही काळासाठी मोफत. ते नियम समजावून सांगते; dealer कोण होणार, हे तेल कंपनी ठरवते.",
     button: "Kavach Shuruaat मध्ये आपला प्रश्न विचारा",
     about: "Kavach Shuruaat म्हणजे काय",
     phoneLine: "कॉम्प्युटरवर आहात? आपल्या फोनवर mdgservices.in/mr/new-pump उघडा, किंवा फोनच्या app store मध्ये “Dealer Kavach” शोधा.",

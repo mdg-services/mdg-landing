@@ -5,7 +5,7 @@ import { TOLL_FREE } from "../lib/tollFree";
 import { APP_STORE, PLAY_STORE } from "../lib/appStores";
 import { getT } from "../i18n/server";
 import { DOC_KEY } from "../i18n/doc";
-import { docFacts, fill, newPumpPrice } from "../lib/docText";
+import { docFacts, fill } from "../lib/docText";
 import { LANGUAGES, homeHref, pathFor, type CompanyRoute, type Lang } from "../i18n/lang";
 import { INDEXED_LANGS } from "../i18n/languages";
 import { APP_LANGUAGES_TEXT, APP_LANGUAGE_TAGS, SUPPORT_DESK_LANGUAGES } from "./claims";
@@ -141,7 +141,6 @@ export function kkJsonLd(lang: Lang) {
 export function newPumpJsonLd(lang: Lang) {
   const t = getT(lang).newPump;
   const url = `${SITE}${pathFor(lang, "/new-pump")}`;
-  const { total } = newPumpPrice();
   return {
     "@context": "https://schema.org",
     "@graph": [
@@ -164,17 +163,18 @@ export function newPumpJsonLd(lang: Lang) {
         provider: { "@id": `${SITE}/#org` },
         offers: {
           "@type": "Offer",
-          // the monthly total with GST, as the page prints it
-          price: (total / 100).toFixed(2),
+          // The sale (owner, 2 Dec 2026): free for a limited time, as the page prints it. The usual
+          // monthly total (NEW_PUMP, with GST) is back here the day the sale ends.
+          price: "0.00",
           priceCurrency: "INR",
           url,
-          // the same figure again, said to be per month and to include GST: search engines read
-          // priceSpecification as this offer's price, so a different figure here would contradict it
+          description: fill("{newPumpSale}", docFacts(lang)),
+          // the same figure again: search engines read priceSpecification as this offer's price,
+          // so a different figure here would contradict it
           priceSpecification: {
             "@type": "UnitPriceSpecification",
-            price: (total / 100).toFixed(2),
+            price: "0.00",
             priceCurrency: "INR",
-            valueAddedTaxIncluded: true,
             referenceQuantity: { "@type": "QuantitativeValue", value: 1, unitCode: "MON" },
           },
         },

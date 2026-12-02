@@ -175,7 +175,7 @@ export const newPumpQuestions: typeof EN = {
     topText: "Kavach Shuruaat-এ জিজ্ঞেস করুন, হিন্দি বা ইংরেজিতে, যে কোনো সময়।",
     endTitle: "আপনার প্রশ্ন এখানে নেই?",
     endText:
-      "Kavach Shuruaat-এ জিজ্ঞেস করুন। এটি official নিয়মের বই থেকে উত্তর দেয়, হিন্দি বা ইংরেজিতে, যে কোনো সময়। মাসে {newPumpPrice} + GST। এটি নিয়ম বুঝিয়ে দেয়; কে dealer হবেন, তা ঠিক করে তেল কোম্পানি।",
+      "Kavach Shuruaat-এ জিজ্ঞেস করুন। এটি official নিয়মের বই থেকে উত্তর দেয়, হিন্দি বা ইংরেজিতে, যে কোনো সময়। কিছু সময়ের জন্য বিনামূল্যে। এটি নিয়ম বুঝিয়ে দেয়; কে dealer হবেন, তা ঠিক করে তেল কোম্পানি।",
     button: "Kavach Shuruaat-এ আপনার প্রশ্ন জিজ্ঞেস করুন",
     about: "Kavach Shuruaat কী",
     phoneLine:

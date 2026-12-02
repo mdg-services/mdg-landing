@@ -63,12 +63,12 @@ export const pricing: typeof EN = {
           {
             kicker: "Dealer Kavach app ਵਿੱਚ",
             title: "Kavach Shuruaat",
-            price: "{newPumpPrice}",
-            priceNote: "ਮਹੀਨੇ ਦੇ, ਅਤੇ ਉੱਪਰੋਂ {newPumpGstPercent} GST (ਕੁੱਲ {newPumpTotal})",
-            body: "Petrol pump ਖੋਲ੍ਹਣ ਅਤੇ ਚਲਾਉਣ ਬਾਰੇ ਤੁਹਾਡੇ ਸਵਾਲਾਂ ਦੇ ਜਵਾਬ, ਅਧਿਕਾਰਤ ਨਿਯਮਾਂ ਦੀਆਂ ਕਿਤਾਬਾਂ ਤੋਂ। WhatsApp ਜਾਂ SMS 'ਤੇ ਭੇਜੇ link ਤੋਂ autopay ਨਾਲ payment; ਪਹਿਲਾ payment ਹੁੰਦੇ ਹੀ ਇਹ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ।",
+            price: "{newPumpFree}",
+            priceNote: "{newPumpWas} · {newPumpSale}",
+            body: "Kavach Shuruaat, pump ਖੋਲ੍ਹਣ ਬਾਰੇ ਕਿਸੇ ਵੀ ਸਵਾਲ ਦਾ ਜਵਾਬ ਅਧਿਕਾਰਤ ਨਿਯਮਾਂ ਦੀਆਂ ਕਿਤਾਬਾਂ ਵਿੱਚੋਂ ਦਿੰਦੀ ਹੈ, ਹਿੰਦੀ ਜਾਂ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ। {newPumpSale}",
             items: [
-              "ਜਦੋਂ ਚਾਹੋ ਰੱਦ ਕਰੋ; ਜਿਸ ਮਹੀਨੇ ਦੇ ਪੈਸੇ ਦਿੱਤੇ ਜਾ ਚੁੱਕੇ ਹਨ, ਉਸ ਦੇ ਅੰਤ ਤੱਕ ਵਰਤੋਂ ਚੱਲਦੀ ਹੈ",
-              "ਸ਼ੁਰੂ ਹੋ ਚੁੱਕੇ ਮਹੀਨੇ ਦੇ ਪੈਸੇ ਮੋੜੇ ਨਹੀਂ ਜਾਂਦੇ (ਪਹਿਲੇ ਮਹੀਨੇ ਦੇ ਪੈਸੇ ਵਾਪਸ ਕਰਨ ਦਾ ਵਾਅਦਾ ਸਿਰਫ਼ Dealer's Kavach ਲਈ ਹੈ)",
+              "{newPumpNothing}",
+              "{newPumpLater}",
               "ਤੁਹਾਡਾ pump ਖੁੱਲ੍ਹਣ ਅਤੇ Dealer's Kavach 'ਤੇ ਆਉਣ 'ਤੇ ਇਹ ਆਪਣੇ-ਆਪ ਬੰਦ ਹੋ ਜਾਂਦਾ ਹੈ",
               "ਆਮ ਜਾਣਕਾਰੀ, ਕਾਨੂੰਨੀ ਸਲਾਹ ਨਹੀਂ; ਇਸ ਨਾਲ dealership ਨਹੀਂ ਮਿਲਦੀ",
             ],
