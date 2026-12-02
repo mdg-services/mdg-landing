@@ -125,11 +125,12 @@
   browser's memory only until it closes. The Dealer Kavach chat is shown in the side
   panel by our own web app, and files a person drops into it are sent to our server as
   they would be from the app. For an outlet's owner, and for our staff, it can open the
-  outlet's IndianOil SDMS, IRAS or Bihar eMaaptaul account in a new browser tab, already
-  signed in: for each sign-in it receives that outlet's portal ID and password from our
+  outlet's portal account (IndianOil SDMS, IRAS or Bihar eMaaptaul; BPCL's IoT portal or
+  BROMA/eConnect; HPCL's Business Portal) in a new browser tab, already signed in: for each sign-in it receives that outlet's portal ID and password from our
   server and types them into the portal's own login page; it does not keep them, and
-  they are not shared with anyone else. Where the portal shows a picture code, it sends
-  the picture to our server to be read for that sign-in only. Before signing in, it logs
+  they are not shared with anyone else. Where IRAS or eMaaptaul shows a picture code, it
+  sends the picture to our server to be read for that sign-in only; for HPCL's and
+  eConnect's, the person types the code and nothing is sent. Before signing in, it logs
   that browser out of the same portal by clearing the portal's cookies and site data.
   When the opened tab is closed, it tells our server, so our automatic checks can use
   that login again. Our staff can also send a picture of a portal tab they opened this
