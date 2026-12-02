@@ -34,7 +34,7 @@ import { newPump } from "./newPump";
 import { newPumpQuestions } from "./newPumpQuestions";
 import { shuruaat } from "./shuruaat";
 
-/** Every visible string on mdgservices.in, in Kannada. See GLOSSARY.md beside this file for the terms; a native reader should go through it before the pages are promoted. */
+/** Every visible string on mdgservices.in, in Kannada. See GLOSSARY.md beside this file for the terms; see REVIEW.md for passages that still need a native reader. */
 export const kn: Dict = {
   meta,
   ui,

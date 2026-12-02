@@ -1,6 +1,21 @@
-import { nav as english } from "../en/nav";
-import type { nav as EN } from "../en/nav";
+import type { NavId } from "../../data/content";
 
-/* NOT YET TRANSLATED: this file reads the English words until a translator replaces it
-   (see LANGUAGES.md, step 4). `npm run lang:check` lists every file still in this state. */
-export const nav: typeof EN = english;
+export const nav = {
+  items: {
+    services: "App",
+    why: "మమ్మల్ని ఎందుకు ఎంచుకోవాలి",
+    process: "ఎలా పనిచేస్తుంది",
+    membership: "ధరలు",
+  } satisfies Record<NavId, string>,
+  /** The guides to the oil companies' dealer rules (/guides/). */
+  guides: "మార్గదర్శకాలు",
+  /** The home page's film section (#film): the two films on /film/short and /film. */
+  film: "వీడియో",
+  /* The two apps. "Products" opens a small menu with both. */
+  products: "మా ఉత్పత్తులు",
+  productsAria: "మా apps",
+  dealerKavach: { name: "Dealer's Kavach", note: "Paperwork, filings" },
+  khata: { name: "Khata Kavach", note: "Transporters కు credit fuel" },
+  /** New Pump Guide (ADR 0058): a feature of the Dealer Kavach app for people planning a pump. */
+  newPump: { name: "Kavach Shuruaat", note: "Petrol pump తెరవాలనుకునేవారి కోసం" },
+};

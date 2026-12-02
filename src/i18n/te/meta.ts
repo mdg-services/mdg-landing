@@ -1,6 +1,8 @@
-import { meta as english } from "../en/meta";
-import type { meta as EN } from "../en/meta";
-
-/* NOT YET TRANSLATED: this file reads the English words until a translator replaces it
-   (see LANGUAGES.md, step 4). `npm run lang:check` lists every file still in this state. */
-export const meta: typeof EN = english;
+export const meta = {
+  title: "Dealer's कवच · MDG Services: petrol pump paperwork చూసుకుంటుంది",
+  description:
+    "Dealer's कवच (Dealer's Kavach), MDG Services నుంచి. ఇది VRUOOM PRIVATE LIMITED brand. Petrol pump filings, renewals, inspections, రోజువారీ reports ఒకే app లో. Khata Kavach కూడా ఉంది. Paper coupons లేకుండానే credit fuel.",
+  ogTitle: "Dealer's कवच · MDG Services",
+  ogDescription:
+    "భారతదేశంలోని petrol pump dealers కోసం compliance software. ప్రతి గడువు, filing, రోజువారీ report ఒకే app లో, హిందీ, ఇంగ్లీషులో. 557 లెక్కల్లో 536 dealers చేతితో రాసిన పుస్తకాలతో సరిపోయాయి.",
+};

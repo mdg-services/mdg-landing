@@ -1,6 +1,44 @@
-import { faq as english } from "../en/faq";
-import type { faq as EN } from "../en/faq";
-
-/* NOT YET TRANSLATED: this file reads the English words until a translator replaces it
-   (see LANGUAGES.md, step 4). `npm run lang:check` lists every file still in this state. */
-export const faq: typeof EN = english;
+export const faq = {
+  sectionAria: "ಸಾಮಾನ್ಯ ಪ್ರಶ್ನೆಗಳು",
+  eyebrow: "ಸರಳ ಉತ್ತರಗಳು",
+  /** The headline carries a navy tail, so it is split to let the accent
+      land on a different part of the sentence in Hindi. */
+  headingLead: "ಕೆಲವು ಪ್ರಶ್ನೆಗಳು,",
+  headingAccent: "ಸರಳ ಉತ್ತರಗಳು.",
+  intro:
+    "ನಿಮ್ಮ ಪ್ರಶ್ನೆಗೆ ಉತ್ತರ ಸಿಗಲಿಲ್ಲವೇ? ಮೇಲಿನ ಸಂಖ್ಯೆಗೆ ಕರೆ ಮಾಡಿ ಅಥವಾ ನಮಗೆ ಬರೆಯಿರಿ. ಹಿಂದಿ ಅಥವಾ ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ಸರಳವಾಗಿ ಉತ್ತರಿಸುತ್ತೇವೆ. ಸಿದ್ಧ ಉತ್ತರ ಕಳಿಸುವುದಿಲ್ಲ.",
+  /** The six questions, in the order they are drawn. The number beside each
+      one is counted from this array, so the order is the display order.
+      OMC names (IndianOil, BPCL, HPCL) stay in Latin: that is how a dealer
+      sees them on every screen and every letterhead. */
+  items: [
+    {
+      q: "ಯಾವ OMC dealerships ಜೊತೆ ಕೆಲಸ ಮಾಡುತ್ತೀರಿ?",
+      a: "ಮೂರು ದೊಡ್ಡ ಕಂಪನಿಗಳಾದ IndianOil, BPCL ಮತ್ತು HPCL, ಜೊತೆಗೆ ಸಹಕಾರಿ outlets. ಒಂದೇ pump ಇರುವ dealerships ಮತ್ತು ಹಲವು outlets ನಡೆಸುವವರೂ ಸೇರಬಹುದು.",
+    },
+    {
+      q: "ಎಲ್ಲವನ್ನೂ ಒಟ್ಟಿಗೇ ಬದಲಾಯಿಸಬೇಕೇ?",
+      a: "ಇಲ್ಲ. ಹೆಚ್ಚಿನ dealers ಮೊದಲು ಒಂದು ಅಥವಾ ಎರಡು modules ಆರಂಭಿಸಿ, ಕೆಲಸ ಸರಾಗವಾದ ಮೇಲೆ ಇನ್ನಷ್ಟು ಸೇರಿಸುತ್ತಾರೆ. onboarding ಸಮಯದಲ್ಲಿ ಈಗಿನ ವ್ಯವಸ್ಥೆಯ ಜೊತೆಯಲ್ಲೇ ಇದು ನಡೆಯುತ್ತದೆ.",
+    },
+    {
+      q: "ಎಷ್ಟು ಬೇಗ ಶುರು ಮಾಡಬಹುದು?",
+      a: "ಬೆಲೆ ನಿಗದಿಯಾದ ಏಳು ದಿನದೊಳಗೆ onboarding ಮುಗಿಯುತ್ತದೆ. ಮೊದಲ ಸುತ್ತಿನ ತಪಾಸಣೆ ಮತ್ತು ದಾಖಲೆ ಸಲ್ಲಿಕೆ ಸಾಮಾನ್ಯವಾಗಿ ಎರಡು ವಾರದೊಳಗೆ ಮುಗಿಯುತ್ತದೆ.",
+    },
+    {
+      q: "ರಾತ್ರಿ ಏನಾದರೂ ಕೆಟ್ಟರೆ ಏನು ಮಾಡುತ್ತೀರಿ?",
+      a: "ಭಾನುವಾರ ಸೇರಿ ವಾರದ ಎಲ್ಲ ದಿನ ಬೆಳಿಗ್ಗೆ 9ರಿಂದ ರಾತ್ರಿ 9ರವರೆಗೆ ಕರೆ ಸ್ವೀಕರಿಸುತ್ತೇವೆ. ಆ ಸಮಯದ ಹೊರಗೆ ಬಂದ ವಿಷಯವನ್ನು ಮರುದಿನ ಬೆಳಿಗ್ಗೆ ಮೊದಲ ಕೆಲಸವಾಗಿ ನೋಡುತ್ತೇವೆ.",
+    },
+    {
+      q: "ಬೆಲೆ ಹೇಗೆ ನಿಗದಿ ಮಾಡುತ್ತೀರಿ?",
+      a: "ನೀವು ಬಳಸುವ modules ಮತ್ತು outlet ನ ಗಾತ್ರದ ಮೇಲೆ ಚಂದಾ ಅವಲಂಬಿಸಿದೆ. ಶುರು ಮಾಡುವ ಮೊದಲು ಬೆಲೆಯನ್ನು ಲಿಖಿತವಾಗಿ ನಿಗದಿ ಮಾಡುತ್ತೇವೆ. ಒಪ್ಪಂದದ ನಡುವೆ ಬೆಲೆ ಏರುವುದಿಲ್ಲ.",
+    },
+    {
+      q: "NDA ಗೆ ಸಹಿ ಮಾಡುತ್ತೀರಾ?",
+      a: "ಹೌದು, ನಿಮ್ಮ ಯಾವುದೇ ದಾಖಲೆ ನೋಡುವ ಮೊದಲೇ. ನಿಮ್ಮ dealership ನಲ್ಲೇ ಗೌಪ್ಯತೆ ಕಾಪಾಡುವ ನಿಯಮಗಳಿದ್ದರೆ ಅವುಗಳ ಪ್ರಕಾರವೂ ಕೆಲಸ ಮಾಡಬಹುದು.",
+    },
+    {
+      q: "transporters ಗೆ credit ಮೇಲೆ ಇಂಧನ ಕೊಡುವುದಕ್ಕೆ ಏನಾದರೂ ಇದೆಯೇ?",
+      a: "ಹೌದು. ನಿಮ್ಮ pump ಮತ್ತು ಅದರ transporters ನಡುವಿನ ಕಾಗದದ ಚೀಟಿಗಳ ಬದಲು Khata Kavach ಬಳಸಿ. ತುಂಬಿಸಿದ ಪ್ರತಿ ಬಾರಿಯೂ ಒಂದೇ ಸಾಲಿನಲ್ಲಿ ದಾಖಲೆ, ಎರಡೂ ಕಡೆಯವರಿಗೆ ಕಾಣುತ್ತದೆ. ಬೇಕಿದ್ದರೆ photo ಸೇರಿಸಬಹುದು, ಸಂಖ್ಯೆಯಿರುವ bills ಮಾಡಬಹುದು. ಅದರ ಪುಟ ನೋಡಿ.",
+    },
+  ],
+};

@@ -1,6 +1,20 @@
-import { films as english } from "../en/films";
-import type { films as EN } from "../en/films";
+/* The home page's film section: the two films on /film/short and /film, for a
+   visitor who came to the site on their own rather than from a WhatsApp invite.
+   Outcomes only. The films themselves are in Hindi in both languages.
 
-/* NOT YET TRANSLATED: this file reads the English words until a translator replaces it
-   (see LANGUAGES.md, step 4). `npm run lang:check` lists every file still in this state. */
-export const films: typeof EN = english;
+   `{min}` and `{chapters}` are filled in from src/film/films.json, so a re-cut
+   film never leaves an old running time on the home page. */
+export const films = {
+  sectionAria: "మా వీడియోలు",
+  eyebrow: "వీడియో చూడండి",
+  heading: "మీ pump కోసం Dealer's Kavach ఏం చేస్తుందో చూడండి.",
+  intro: "రెండు హిందీ వీడియోలు, హిందీ subtitles తో. ఏ phone లోనైనా చూడవచ్చు. App అవసరం లేదు.",
+  short: {
+    title: "40 సెకన్లలో",
+    note: "క్లుప్తంగా చూడండి",
+  },
+  full: {
+    title: "పూర్తి వీడియో",
+    note: "{min} నిమిషాలు, {chapters} భాగాలు",
+  },
+};
