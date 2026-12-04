@@ -36,7 +36,7 @@ export interface AnyPage {
   wave: number;
   /** Real searches this page answers. */
   queries: string[];
-  /** Explainer videos (ids like `gen-dod-clock`, without the -hi / -en suffix) shown on the page; each lives at /videos/<slug> (MDG only). */
+  /** Explainer videos (ids like `gen-dod-clock`, without the -hi / -en suffix) shown on the page; each lives at /videos/<slug> (MDG and Petrol pump guides). */
   videos?: string[];
   brief: string;
 }

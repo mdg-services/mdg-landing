@@ -38,6 +38,8 @@ import path from "node:path";
 import { gzipSync } from "node:zlib";
 import { funnelHref } from "../src/lib/funnel.ts";
 import { NEW_PUMP } from "../src/data/content.ts";
+import { PAGES as MDG_PAGES } from "../guide/inventory.ts";
+import { PUMP_PAGES } from "../pump-guide/inventory.ts";
 
 type Lang = "hi" | "en";
 const LANGS: Lang[] = ["hi", "en"];
@@ -90,6 +92,7 @@ const T = {
     play: "वीडियो चलाएँ",
     chapters: "वीडियो में क्या-क्या है",
     more: "और वीडियो",
+    read: "इस पर पूरा लेख पढ़ें",
     all: "सारे वीडियो",
     share: "WhatsApp पर भेजें",
     shareText: (title: string) => `${title}: MDG Services का छोटा वीडियो`,
@@ -117,6 +120,7 @@ const T = {
     play: "Play the video",
     chapters: "What is in the video",
     more: "More videos",
+    read: "Read the full article",
     all: "All videos",
     share: "Send on WhatsApp",
     shareText: (title: string) => `${title}: a short video from MDG Services`,
@@ -252,6 +256,7 @@ p{margin:0 0 14px}
 .ch button:hover{background:var(--panel)}
 .ch button[aria-current]{background:var(--panel2);font-weight:700}
 .ch time{flex:none;width:44px;font-size:15px;font-variant-numeric:tabular-nums;color:var(--dim)}
+.reads{list-style:none;margin:0 0 20px;padding:0}.reads li{margin:0 0 10px}.reads a{display:block;padding:12px 14px;border:1px solid var(--edge);border-radius:10px;font-weight:600;line-height:1.35;text-decoration:none}
 .more{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;list-style:none;margin:0 0 20px;padding:0}
 .more a,.grid a{display:block;text-decoration:none}
 .more img,.grid img{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:10px;background:var(--panel)}
@@ -327,6 +332,35 @@ function neighbours(all: CatalogVideo[], slug: string): CatalogVideo[] {
   return [1, 2, 3].map((k) => all[(i + k) % all.length]!);
 }
 
+/**
+ * The articles that show this video (guide/inventory.ts and pump-guide/inventory.ts
+ * list a page's `videos`), so a video page links back to every page it sits on and the
+ * two directions can never disagree. Hindi links only to a page with a Hindi twin.
+ */
+function articlesFor(source: string, lang: Lang): Array<{ href: string; title: string }> {
+  const out: Array<{ href: string; title: string }> = [];
+  const sets: Array<[typeof MDG_PAGES | typeof PUMP_PAGES, string]> = [
+    [MDG_PAGES, "guide/content"],
+    [PUMP_PAGES, "pump-guide/content"],
+  ];
+  for (const [pages, dir] of sets) {
+    for (const pg of pages as Array<{ id: string; path: string; hi: boolean; videos?: string[] }>) {
+      if (!pg.videos?.includes(source)) continue;
+      if (lang === "hi" && !pg.hi) continue;
+      let title = "";
+      try {
+        const md = readFileSync(path.join(process.cwd(), dir, lang, `${pg.id}.md`), "utf8");
+        const m = /^---json\s*([\s\S]*?)\n---/.exec(md);
+        title = m ? (JSON.parse(m[1]!) as { title?: string }).title || "" : "";
+      } catch {
+        continue; // no page in this language
+      }
+      if (title) out.push({ href: (lang === "hi" ? "/hi" : "") + pg.path, title });
+    }
+  }
+  return out;
+}
+
 function watchPage(all: CatalogVideo[], v: CatalogVideo, lang: Lang): string {
   const w: Words = T[lang];
   const c = v[lang];
@@ -371,6 +405,9 @@ function watchPage(all: CatalogVideo[], v: CatalogVideo, lang: Lang): string {
       return `<li><a href="${linkTo(o.slug, lang)}"><img src="${mediaUrl(oc.media, oc.media.thumb)}" width="240" height="426" loading="lazy" alt=""><span>${esc(oc.title)}</span></a></li>`;
     })
     .join("");
+  const reads = articlesFor(v.source, lang)
+    .map((a) => `<li><a href="${a.href}">${esc(a.title)}</a></li>`)
+    .join("");
   const wa = `https://wa.me/?text=${encodeURIComponent(`${w.shareText(c.title)}\n${self}`)}`;
 
   return `${head({ lang, title: c.title, desc, slug: v.slug, og: mediaUrl(m, m.og), ogType: "video.other", extra: video + crumbs, preload: poster })}
@@ -387,7 +424,7 @@ function watchPage(all: CatalogVideo[], v: CatalogVideo, lang: Lang): string {
 <p class="hint">${esc(w.listHint)}</p>
 <div class="acts"><a class="btn wa" href="${wa}" target="_blank" rel="noopener">${ICON.wa}${w.share}</a><a class="btn" href="${mediaUrl(m, m.low)}" download="${v.slug}-${lang}.mp4">${ICON.save}${w.save}</a></div>
 <p class="save">${esc(w.saveHint)}</p>
-<h2>${w.chapters}</h2>
+${reads ? `<h2>${w.read}</h2>\n<ul class="reads">${reads}</ul>\n` : ""}<h2>${w.chapters}</h2>
 <ol class="ch">${chapters}</ol>
 </div>
 </div>

@@ -109,6 +109,17 @@ export const VIDEOS: Record<string, { en: string; hi: string }> = {
   "gen-invoice-vs-decant": { en: "Invoice litres, dip litres", hi: "बिल के लीटर, डिप के लीटर" },
   "gen-water-dip": { en: "The water dip", hi: "पानी का डिप" },
   "gen-wall-papers": { en: "The wall before the books", hi: "पहले दीवार, फिर किताब" },
+  "gen-dod-clock": { en: "The three-day clock", hi: "तीन दिन की गिनती" },
+  "gen-supply-conditions": { en: "Seven conditions", hi: "सात शर्तें" },
+  "gen-declarations": { en: "Six declarations", hi: "छह घोषणाएँ" },
+  "gen-broken-dip": { en: "A zero is a reading", hi: "ज़ीरो भी एक रीडिंग है" },
+  "gen-mock-drill": { en: "The quarterly mock drill", hi: "तिमाही मॉक ड्रिल" },
+  "gen-shift-close": { en: "When your day closes", hi: "शिफ़्ट बंद करने का समय" },
+  "gen-cost-of-a-litre": { en: "What one litre costs", hi: "एक लीटर की क़ीमत" },
+  "gen-staff-rewards": { en: "A value for every job", hi: "हर काम की एक क़ीमत" },
+  "gen-water-ingress": { en: "The two-hour window", hi: "दो घंटे की खिड़की" },
+  "gen-ledger-lines": { en: "The lines that are not fuel", hi: "तेल के अलावा की लाइनें" },
+  "gen-equipment-audit": { en: "The electrical audit list", hi: "बिजली के ऑडिट की लिस्ट" },
 };
 
 export const PAGES: GuidePage[] = [
@@ -243,6 +254,7 @@ export const PAGES: GuidePage[] = [
   },
   {
     id: "density-register", pillar: "density", path: "/guides/density/density-register/", hi: true, type: "Template", wave: 3,
+    videos: ["gen-daily-books"],
     queries: ["density register", "petrol pump density register format"],
     clauses: "1.2(xiv), 1.4.1(c), 5.1.12, Annexure 1",
     brief: "The density register: what goes in it (Annexure 1 columns as printed — read the annexure page in the source), when entries are made (each receipt, after decant, every morning), how long to keep it (current and previous FY), and a filled example row set labelled as an example. Present the columns as a table the dealer can copy into a register.",
@@ -267,7 +279,7 @@ export const PAGES: GuidePage[] = [
     id: "stock-daily-register", pillar: "stock", path: "/guides/stock-variation/daily-stock-register/", hi: true, type: "Template", wave: 2,
     queries: ["petrol pump stock register", "petrol pump stock register excel", "petrol pump stock statement", "stock register format petrol pump"],
     clauses: "1.2(xiii), 1.3, 1.4.1(b), 1.4.2(d), 5.1.12",
-    videos: ["gen-cumulative-column", "gen-tanker-day"],
+    videos: ["gen-cumulative-column", "gen-tanker-day", "gen-prove-the-meter", "gen-shift-close"],
     brief: "The daily stock register provided by the company (1.3(ii)): morning meter readings and product and water dips of each tank recorded separately (1.3), water dip daily (1.4.1(b)), testing quantity recorded (1.4.2(d)), receipts entered after decant (1.2(xiii)), display of opening stock (1.3(i)). A model layout as a table labelled 'example layout' since MDG says the company provides the register. Keep for current and previous FY.",
   },
   {
@@ -323,6 +335,7 @@ export const PAGES: GuidePage[] = [
   },
   {
     id: "tanker-water-finding-paste", pillar: "tanker", path: "/guides/receiving-a-tanker/water-finding-paste/", hi: true, type: "Explainer", wave: 2,
+    videos: ["gen-water-dip"],
     queries: ["water finding paste", "water finding paste for ethanol", "water finding paste for diesel", "water finding paste for petroleum"],
     clauses: "1.2(vii), 1.4.1(b), 4.3(c)",
     brief: "MDG requires checking each compartment for water with water finding paste and, for ethanol-blended motor spirit, a suitable paste (1.2(vii)); daily water dip in RO tanks (1.4.1(b)); ethanol content check after water removal (4.3(c), Annexure 7 method). Explain why ordinary paste can mislead with ethanol blends (phase separation) only as general knowledge, clearly labelled. No brand recommendations.",
@@ -440,6 +453,7 @@ export const PAGES: GuidePage[] = [
   },
   {
     id: "company-water-in-tank", pillar: "company", path: "/guides/oil-company-duties/water-in-underground-tank/", hi: true, type: "Explainer", wave: 3,
+    videos: ["gen-water-dip"],
     queries: ["water in underground tank petrol pump", "water in petrol pump tank", "water found in petrol tank what to do", "ethanol check after water in tank"],
     clauses: "1.3, 1.4.1(b), 4.3(c), 4.4, Annexure 7",
     brief: "Water in the underground tank: daily water dip in the stock register and report at once to the controlling office (1.4.1(b)); morning dips (1.3); the maintenance representative's water dip on every visit and removal (4.4); seepage fixes: openings, packing, gaskets, caps (4.3(c)); for ethanol-blended petrol, ethanol content checked after the water is removed, stop sales and tell the office if outside range (4.3(c), name the standards only); suspected loss through a leak reported (4.3(c)). Link to the tanker short-dip/water page for water found in a tank lorry. About 350 words incl. 3-4 FAQs.",
@@ -566,6 +580,7 @@ export const PAGES: GuidePage[] = [
   },
   {
     id: "stock-what-is-dip", pillar: "stock", path: "/guides/stock-variation/what-is-dip/", hi: true, type: "Explainer", wave: 3,
+    videos: ["gen-dip-settle"],
     queries: ["what is dip in petrol pump", "petrol pump dip", "petrol pump dip chart", "dip rod petrol pump", "dip kya hota hai petrol pump"],
     clauses: "the stock-taking / dip clauses (5.1.11, the daily stock register clauses, water dip)",
     brief: "What 'dip' means at a pump: measuring the fuel height in the underground tank with a dip rod, reading the litres from the tank's calibration chart, and the water dip with water-finding paste. When MDG requires dips to be taken and recorded (with clauses), how the dip feeds the stock register and stock variation. Link the dip-chart calculator, daily stock register, water-finding paste, stock variation pages. Short.",
@@ -707,6 +722,7 @@ export const PAGES: GuidePage[] = [
   },
   {
     id: "tanker-documents-do-not-match", pillar: "tanker", path: "/guides/receiving-a-tanker/invoice-and-tanker-do-not-match/", hi: true, type: "Checklist", wave: 3,
+    videos: ["gen-invoice-vs-decant"],
     queries: ["tanker ka invoice se milan na ho to kya karna chahiye", "Tanker and invoice do not match: what to check and who to call"],
     clauses: "1.1, 1.2(ix), 1.5(vii), 2.2.1(iv), 2.3 Note (ii), 3.2",
     brief: "Answers what to do when the lorry or its papers do not match the invoice (density and seals have their own pages). MDG-tagged: the dealer matches tank lorry number, compartments and quantity, the time it left the supply point, and the dip rod with its calibration certificate (1.1); the supply location writes density, filling point, tank number and release time on the invoice (2.2.1(iv)); in doubt, contact the supply location or Area Field Officer for instructions (1.2(ix)); on a time or route deviation, tell the supply location before accepting and act on the company's instructions (1.5(vii), 2.3 Note (ii)). MDG does not say 'reject the load': state that it only sends the dealer for instructions; practice, labelled: note the mismatch, and the name and time of the person informed, on the invoice copy.",
@@ -791,12 +807,14 @@ export const PAGES: GuidePage[] = [
   },
   {
     id: "stock-book-and-dip-do-not-match", pillar: "stock", path: "/guides/stock-variation/book-and-dip-do-not-match/", hi: true, type: "Checklist", wave: 3,
+    videos: ["gen-cumulative-column"],
     queries: ["stock aur dip match nahi kar raha pehle kya check karein", "Book stock and dip stock do not match: what to check first"],
     clauses: "1.2(xi), 1.2(xiii), 1.3, 1.4.1(b), 1.4.2(d), 5.1.11, Annexure 9",
     brief: "Answers what to re-check when the book and the dip disagree. MDG-tagged entries to look at: morning meter readings and product and water dips taken separately (1.3); receipts entered after decanting (1.2(xiii)); short-dip make-up quantities recorded on the back of the invoice (1.2(xi)); the testing quantity recorded in the stock register (1.4.2(d)); then the allowances, which are 4% operational variation, evaporation or handling loss, and shrinkage or TVA only where applicable (5.1.11, Annexures 8-10), and the Annexure 9 comparison of book closing stock against dip. The order of checking is practice and labelled; point to the positive-vs-negative page for what happens beyond the limits.",
   },
   {
     id: "stock-four-percent-of-what", pillar: "stock", path: "/guides/stock-variation/four-percent-of-what/", hi: true, type: "Explainer", wave: 3,
+    videos: ["gen-stock-variation", "gen-inspection-window"],
     queries: ["4 percent stock variation kitne ka hota hai", "Stock variation 4%: four percent of what, and how the check is made"],
     clauses: "5.1.11, Annexure 9, Annexure 10",
     brief: "Answers four percent of what. MDG-tagged: 5.1.11 sets normal operational variation at 4% of tank stock; Annexure 9 shows the comparison as book closing stock against closing stock as per dip, within +/-4% of the dip figure; Annexure 10 says the TVA method is the same as Annexure 9. One made-up example, marked 'for example', with a round closing dip figure showing the 4% band only; MDG gives no worked example that combines the 4% with the loss percentages, so none is invented, and the reader is pointed to the calculator and the oil company.",
@@ -899,6 +917,7 @@ export const PAGES: GuidePage[] = [
   },
   {
     id: "penalties-sales-stopped-on-the-spot", pillar: "penalties", path: "/guides/penalties/when-sales-stop-on-the-spot/", hi: true, type: "Explainer", wave: 3,
+    videos: ["gen-supply-conditions"],
     queries: ["pump ki bikri turant kab band ho sakti hai", "When can sales be stopped on the spot at a petrol pump? Every trigger in MDG 2024"],
     clauses: "1.4.2(a), 1.4.2(d), 2.5(K), 4.3(b), 4.3(c), 5.1.2(a), 5.1.2(b), 5.1.3, 5.1.4, 5.1.9, 5.1.11, 7.4 Note (ii), 7.6.1(b)",
     brief: "Answers when sales can be stopped on the spot, as a table of triggers grouped by our own headings rather than chapter order. MDG-tagged: tampered W&M seal, totaliser or fittings suspend that dispensing unit (5.1.2(b), 5.1.3, 5.1.4); short delivery beyond the limit suspends that unit or nozzle (5.1.2(a)); missing reference density, positive stock variation beyond limits, and a density, filter paper or mobile lab clinical failure suspend all products pending samples (5.1.9, 5.1.11, 2.5(K), 7.4 Note (ii)); ethanol content out of range after water removal stops sales (4.3(c)); a major pipeline leak leads the representative to advise suspension (4.3(b)); negative variation lets sales continue unless the explanation fails (5.1.11). Say this is separate from the penalty suspensions of 8.3.",
@@ -911,6 +930,7 @@ export const PAGES: GuidePage[] = [
   },
   {
     id: "automation-atg-not-working", pillar: "automation", path: "/guides/automation/atg-not-working/", hi: true, type: "Explainer", wave: 3,
+    videos: ["gen-broken-dip"],
     queries: ["ATG band ya kharab ho jaye to kya karna chahiye", "ATG switched off or not working at an automated pump: what MDG 2024 says"],
     clauses: "1.5(viii), 4.2(a), 5.1.16(b), 5.1.16(c), 5.1.16 Note, 8.3(vii)",
     brief: "Answers what MDG says when the ATG is switched off or not working. MDG-tagged: an ATG switched off or non-operational without authorisation from the competent authority is irregularity 5.1.16(b); deliberately disabling any other automation component is (c), which excludes dispensing units, MPDs and ATGs; authorisation counts only by email or a signed letter from a company official and the dealer keeps it (5.1.16 Note); report any malfunction immediately and follow the company's direction (1.5(viii)); the company attends breakdowns of its own equipment and the dealer reports them promptly (4.2(a)); major, with the 8.3(vii) ladder and {{penalty-note}}. MDG does not define 'competent authority': say so.",

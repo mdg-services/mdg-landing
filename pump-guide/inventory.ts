@@ -34,6 +34,8 @@ export interface PumpPage {
   wave: 1 | 2 | 3;
   queries: string[];
   brief: string;
+  /** Explainer video ids (like `gen-dod-clock`, no -hi / -en suffix); each is the page /videos/<slug> on this site. */
+  videos?: string[];
 }
 
 export const PUMP_PILLARS: Record<PumpPillar, PillarMeta> = {
@@ -84,6 +86,7 @@ export const PUMP_PAGES: PumpPage[] = [
   },
   {
     id: "money-commission", pillar: "money", path: `${P}/money/dealer-commission/`, hi: true, type: "Explainer", wave: 1,
+    videos: ["gen-ledger-lines"],
     queries: ["petrol pump commission", "petrol pump income", "petrol pump profit", "dealer margin on petrol", "petrol pump owner profit", "is petrol pump profitable", "petrol pump profit margin", "petrol pump income per day", "petrol pump commission rate", "how much commission does petrol pump owner earn in india", "petrol pump mein profit kitna hota hai", "पेट्रोल पंप में कमाई कैसे होती है"],
     brief: "How a petrol pump dealer earns: the dealer commission (margin) is a fixed amount per kilolitre (or per litre) that the oil company pays on the petrol and diesel the dealer sells; who sets it and when it is revised; the latest revision with its date from a public primary source (Parliament answer, ministry or oil company statement), and what the commission has to cover (staff, power, losses, interest). Explain with one worked example using a made-up volume and the sourced rate. Say what the commission is not: not the sale price, not the profit. If no primary source for the latest figure can be found, give no figure and explain the mechanism and where the reader can see the current one. No income promises.",
   },
@@ -184,6 +187,7 @@ export const PUMP_PAGES: PumpPage[] = [
   },
   {
     id: "money-working-capital", pillar: "money", path: `${P}/money/working-capital/`, hi: true, type: "Explainer", wave: 2,
+    videos: ["gen-dod-clock"],
     queries: ["petrol pump working capital", "petrol pump cash requirement", "petrol pump stock payment", "petrol pump credit days", "petrol pump tanker payment", "working capital for petrol pump", "petrol pump cash flow"],
     brief: "Working capital at a petrol pump: why the business needs cash in hand before it earns, how a tanker load is paid for (in practice paid to the oil company before or on delivery), how long stock sits in the tank, what customer credit and card settlement do to cash, and the swings that catch a new dealer (a price rise makes the same load cost more, festival demand, a tanker that arrives early). Explain with one made-up worked example that says it is made up, using a stated tank size and a price the reader is told to replace with the day's own, never a real price presented as today's. Say that payment terms differ by oil company and to ask the company. No loan, tax or investment advice: say to ask a bank and a chartered accountant. Mark every practice point as practice. Sources: ppac.gov.in for the commission structure, Parliament answers on dealer payment terms where they exist.",
   },
@@ -214,11 +218,13 @@ export const PUMP_PAGES: PumpPage[] = [
   },
   {
     id: "safety-fire-extinguishers", pillar: "safety", path: `${P}/safety/fire-extinguishers/`, hi: true, type: "Explainer", wave: 2,
+    videos: ["gen-mock-drill"],
     queries: ["fire extinguisher at petrol pump", "fire extinguisher used in petrol pump", "petrol pump fire extinguisher", "fire extinguisher for petrol pump price", "fire fighting petrol pump", "what fire extinguisher for petrol", "petrol pump safety equipment"],
     brief: "Fire extinguishers at a petrol pump: which types are kept (dry chemical powder, foam, CO2 and why water is not used on a petrol fire), how many and where, the sand buckets and fire blanket, who checks them and how often, and that the rule comes from the PESO licence conditions and OISD standards. Give numbers only where the official text states them, with the source and date; otherwise say where the outlet's PESO licence and the oil company's checklist set them. No product prices. Sources: peso.gov.in (Petroleum Rules 2002 and licence conditions), oisd.gov.in standards for retail outlets, bis.gov.in for extinguisher standards.",
   },
   {
     id: "safety-earthing", pillar: "safety", path: `${P}/safety/earthing-and-bonding/`, hi: true, type: "Explainer", wave: 2,
+    videos: ["gen-equipment-audit"],
     queries: ["petrol pump earthing", "petrol pump earthing system", "petrol station earthing", "tanker earthing at petrol pump", "earthing and bonding petrol pump", "static electricity petrol pump", "earthing pit petrol pump"],
     brief: "Earthing and bonding at a petrol pump: why static electricity is a fire risk around petrol, what earthing and bonding mean in plain words, which parts are earthed (tanks, dispensers, pipelines, the canopy, electrical panels), why the tanker is earthed before it unloads, how earthing is tested and how often where an official text says so, and which rule or standard requires it. Every requirement with its source and the date checked; mark practice as practice. Sources: peso.gov.in (Petroleum Rules 2002 rules on electrical equipment and static), oisd.gov.in standards, the Central Electricity Authority regulations where relevant.",
   },
@@ -249,11 +255,13 @@ export const PUMP_PAGES: PumpPage[] = [
   },
   {
     id: "equipment-tank-gauge", pillar: "equipment", path: `${P}/equipment/tank-gauge/`, hi: true, type: "Explainer", wave: 2,
+    videos: ["gen-broken-dip"],
     queries: ["petrol pump tank level gauge", "dip stick petrol pump", "automatic tank gauge", "how stock is measured in petrol pump tank"],
     brief: "Tank level gauges and how stock is read: the dip rod and the automatic tank gauge, in plain words. Sources: oil company technical pages; standards (bis.gov.in, oisd.gov.in, peso.gov.in).",
   },
   {
     id: "running-attendant-duties", pillar: "running", path: `${P}/running/nozzle-attendant-duties/`, hi: true, type: "Explainer", wave: 2,
+    videos: ["gen-staff-rewards"],
     queries: ["petrol attendant duties", "petrol pump attendant work", "nozzle man duty petrol pump", "petrol pump worker job"],
     brief: "What a nozzle attendant does in a shift: the rules that bind the job (engine off, no smoking, zero on the display, a bill on request) with their sources, and the rest marked as practice. Sources: practice; PESO; Legal Metrology; oil company training material if public.",
   },
@@ -334,6 +342,7 @@ export const PUMP_PAGES: PumpPage[] = [
   },
   {
     id: "safety-tanker-unloading", pillar: "safety", path: `${P}/safety/tanker-unloading/`, hi: true, type: "Explainer", wave: 2,
+    videos: ["gen-decantation"],
     queries: ["petrol pump tanker unloading", "fuel tanker unloading procedures"],
     brief: "Scope: Tanker unloading at a petrol pump: the safety steps the rules and OISD ask for. Sources: OISD standards and guidelines (oisd.gov.in, read with curl); Petroleum Rules 2002 on indiacode.nic.in; PESO.",
   },
@@ -344,6 +353,7 @@ export const PUMP_PAGES: PumpPage[] = [
   },
   {
     id: "running-density-check", pillar: "running", path: `${P}/running/density-check/`, hi: true, type: "Explainer", wave: 2,
+    videos: ["gen-density-15"],
     queries: ["petrol pump par density kaise check kare", "what is density in petrol pump", "petrol pump par density kitni honi chahie"],
     brief: "Scope: Density at a petrol pump: what it is, how it is checked and what the number means. Sources: BIS IS 2796 and IS 1460 on bis.gov.in; Marketing discipline guidelines; PPAC; PIB; MoPNG.",
   },
@@ -454,6 +464,7 @@ export const PUMP_PAGES: PumpPage[] = [
   },
   {
     id: "running-display-boards", pillar: "running", path: `${P}/running/display-boards/`, hi: true, type: "Explainer", wave: 2,
+    videos: ["gen-wall-papers"],
     queries: ["petrol pump display board", "petrol pump rules and regulations for customers", "petrol pump ke niyam", "petrol pump rules in hindi", "petrol pump price display"],
     brief: "Scope: What a petrol pump must display: prices, density, timings and other boards. Sources: MDG 2024 (bharatpetroleum.in PDF): clause 1.6 and the display list (prices, density, working hours, contact numbers, complaint book, facilities); Legal Metrology rules if any apply; Petroleum Rules 2002 display conditions. Do not repeat the safety-signs page (safety signs live there); link to it.",
   },
@@ -489,6 +500,7 @@ export const PUMP_PAGES: PumpPage[] = [
   },
   {
     id: "running-dealer-records", pillar: "running", path: `${P}/running/dealer-records-and-registers/`, hi: true, type: "Explainer", wave: 2,
+    videos: ["gen-declarations", "gen-daily-books"],
     queries: ["petrol pump registers", "petrol pump records", "petrol pump stock register", "petrol pump dip register", "पेट्रोल पंप रजिस्टर"],
     brief: "Scope: Records and registers a petrol pump dealer must keep. Sources: MDG 2024 (bharatpetroleum.in PDF): records and registers clauses (stock, dip, sales, density, complaint book); Legal Metrology rules on registers if any; Petroleum Rules 2002 records conditions. If a register is not named in a primary source, leave it out.",
   },
@@ -529,6 +541,7 @@ export const PUMP_PAGES: PumpPage[] = [
   },
   {
     id: "running-water-in-fuel", pillar: "running", path: `${P}/running/water-in-fuel/`, hi: true, type: "Explainer", wave: 2,
+    videos: ["gen-water-ingress", "gen-water-dip"],
     queries: ["water in petrol pump tank", "water in petrol at pump what to do", "water finding paste", "petrol me pani"],
     brief: "Scope: Water in petrol or diesel: how a pump checks for it and what it does. Sources: Marketing Discipline Guidelines / MDG 2024 (oil company published); OISD; PESO; HPCL/BPCL quality control pages.",
   },
@@ -579,6 +592,7 @@ export const PUMP_PAGES: PumpPage[] = [
   },
   {
     id: "safety-emergency-response-plan", pillar: "safety", path: `${P}/safety/emergency-response-plan/`, hi: true, type: "Explainer", wave: 2,
+    videos: ["gen-mock-drill"],
     queries: ["petrol pump emergency plan", "petrol pump fire what to do", "emergency procedure petrol pump", "petrol pump aag lag jaye"],
     brief: "Scope: Emergency plan at a petrol pump: what to do in a fire or leak, and what to display. Sources: OISD standards (oisd.gov.in, read with curl); Petroleum Rules 2002; OMC dealer guidelines (MDG 2024) on emergency procedures and numbers; NDMA; only what is stated.",
   },
@@ -604,6 +618,7 @@ export const PUMP_PAGES: PumpPage[] = [
   },
   {
     id: "running-stock-loss", pillar: "running", path: `${P}/running/stock-loss-and-evaporation/`, hi: true, type: "Explainer", wave: 2,
+    videos: ["gen-cost-of-a-litre", "gen-stock-variation"],
     queries: ["petrol pump evaporation loss", "petrol pump stock loss allowed", "transit loss petrol pump", "petrol pump gain loss"],
     brief: "Scope: Stock loss and evaporation at a petrol pump: what is allowed. Sources: MDG 2024 guideline (oil company PDF): permissible losses, shortage claims, stock reconciliation; Legal Metrology rules on temperature correction if stated; PIB/Parliament answers. Only what is stated; link to density-check and short-delivery pages.",
   },
