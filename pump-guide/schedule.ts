@@ -65,6 +65,13 @@ const EARLY_2_DEC: ReadonlyArray<readonly [string, number]> = PUMP_PAGES.filter(
   (p) => [[p.path, EARLY_2_DEC_DAY], ...(p.hi ? [[`/hi${p.path}`, EARLY_2_DEC_DAY] as const] : [])] as const,
 );
 
+/** The day the second batch of state pages went live (7 Dec 2026, pump day 29). */
+const EARLY_7_DEC_DAY = 29;
+const EARLY_7_DEC_IDS = ["licences-state-west-bengal", "licences-state-karnataka", "licences-state-kerala"];
+const EARLY_7_DEC: ReadonlyArray<readonly [string, number]> = PUMP_PAGES.filter((p) => EARLY_7_DEC_IDS.includes(p.id)).flatMap(
+  (p) => [[p.path, EARLY_7_DEC_DAY], ...(p.hi ? [[`/hi${p.path}`, EARLY_7_DEC_DAY] as const] : [])] as const,
+);
+
 /**
  * Every pinned [path, day]: the calendar of 26 Nov, the pages the freeze command
  * has pinned since, and the early batch. A path listed twice keeps one entry
@@ -72,7 +79,7 @@ const EARLY_2_DEC: ReadonlyArray<readonly [string, number]> = PUMP_PAGES.filter(
  * given and a duplicate would put the page out twice.
  */
 const PUMP_PINNED: ReadonlyArray<readonly [string, number]> = [
-  ...new Map([...PUMP_CALENDAR_26_NOV, ...PUMP_PUBLISHED, ...EARLY_26_NOV, ...EARLY_2_DEC].map(([path, day]) => [path, day] as const)).entries(),
+  ...new Map([...PUMP_CALENDAR_26_NOV, ...PUMP_PUBLISHED, ...EARLY_26_NOV, ...EARLY_2_DEC, ...EARLY_7_DEC].map(([path, day]) => [path, day] as const)).entries(),
 ];
 
 /**

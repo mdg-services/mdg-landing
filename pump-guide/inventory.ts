@@ -900,6 +900,61 @@ export const PUMP_PAGES: PumpPage[] = [
     queries: ["petrol pump dealership gujarat", "petrol pump dealer chayan gujarat 2023", "petrol pump dealership advertisement 2026 gujarat", "indian oil petrol pump dealership in gujarat"],
     brief: "Scope: which offices handle a petrol pump in Gujarat: the PESO circle office that covers the state (order of 2 Aug 2021, contact page for the address), the state's legal metrology office and how to reach it, and the state pollution board; only facts opened on the day, no figure without a primary source, no state tax, fire or land rules unless an official page is found. Written 2 Dec 2026 as the pilot of state pages (local search). Sources: peso.gov.in, the state department sites, cpcb.nic.in.",
   },
+  {
+    id: "dealership-indian-oil", pillar: "dealership", path: `${P}/dealership/indian-oil/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["indian oil petrol pump dealership", "indian oil petrol pump dealership cost", "indian oil petrol pump dealership apply online", "indian oil petrol pump dealership cost in rural areas", "indian oil dealership application form 2026"],
+    brief: "Scope: Indian Oil petrol pump dealership: how to apply, who can apply and what it costs. Sources: petrolpumpdealerchayan.in (the common portal of the public sector oil companies: advertisements, brochure, fees); BPCL dealer selection brochure June 2023 and HPCL dealership page for the shared public sector terms; PPAC and Parliament answers for dated Indian Oil outlet counts; PIB. Never link iocl.com; name Indian Oil in words only. No cost figures unless stated on the portal or brochure with date; payment to anyone for a dealership is a fraud sign",
+  },
+  {
+    id: "dealership-mrpl", pillar: "dealership", path: `${P}/dealership/mrpl/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["mrpl petrol pump dealership", "mrpl petrol pump dealership apply online", "mrpl petrol pump dealership cost", "mrpl petrol pump full form", "mrpl petrol pump near me"],
+    brief: "Scope: MRPL petrol pump dealership: who runs it and how to apply. Sources: mrpl.co.in (company profile, retail outlet / dealership pages and notices); PIB and Parliament answers naming MRPL retail outlets (dated); PPAC retail outlet counts by company. Only what MRPL publishes; if no current dealership advertisement is published, say so and say where to watch",
+  },
+  {
+    id: "licences-state-uttar-pradesh", pillar: "licences", path: `${P}/licences/petrol-pump-licence-in-uttar-pradesh/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump dealership in up", "petrol pump licence in up", "petrol pump dealer chayan in up", "petrol pump licence kaise le uttar pradesh"],
+    brief: "Scope: Petrol pump licence in Uttar Pradesh: which offices handle it. Sources: peso.gov.in (circle office for Uttar Pradesh: order of 2 Aug 2021 and contact page; read with curl); the state legal metrology office site (official .gov.in / .nic.in); UP Pollution Control Board (uppcb.up.gov.in); cpcb.nic.in. Same pattern as the Maharashtra page: only facts opened on the day; no state tax, fire or land rules unless an official page is found",
+  },
+  {
+    id: "licences-state-bihar", pillar: "licences", path: `${P}/licences/petrol-pump-licence-in-bihar/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump dealership in bihar", "petrol pump licence bihar", "petrol pump dealer chayan in bihar", "gramin petrol pump dealership in bihar"],
+    brief: "Scope: Petrol pump licence in Bihar: which offices handle it. Sources: peso.gov.in (circle office covering Bihar: order of 2 Aug 2021 and contact page; read with curl); Bihar legal metrology office (official site); Bihar State Pollution Control Board (bspcb.bihar.gov.in); cpcb.nic.in. Same pattern as the Maharashtra page; only facts opened on the day",
+  },
+  {
+    id: "licences-state-rajasthan", pillar: "licences", path: `${P}/licences/petrol-pump-licence-in-rajasthan/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump dealership in rajasthan", "petrol pump licence rajasthan", "petrol pump dealer chayan in rajasthan 2023", "new petrol pump dealership in rajasthan"],
+    brief: "Scope: Petrol pump licence in Rajasthan: which offices handle it. Sources: peso.gov.in (circle office covering Rajasthan: order of 2 Aug 2021 and contact page; read with curl); Rajasthan legal metrology office (official site); Rajasthan State Pollution Control Board (environment.rajasthan.gov.in); cpcb.nic.in. Same pattern as the Maharashtra page; only facts opened on the day",
+  },
+  {
+    id: "running-women-staff", pillar: "running", path: `${P}/running/women-staff-and-night-shifts/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump female staff", "can women work night shift at petrol pump", "petrol pump night shift jobs", "women employees night shift rules india"],
+    brief: "Scope: Women staff at a petrol pump: night shifts, consent and safety under the labour codes. Sources: Occupational Safety, Health and Working Conditions Code 2020 (indiacode.nic.in; labour.gov.in) section on employment of women and night work conditions; PIB on the labour codes coming into force 21 Nov 2025; state rules only if an official page is found. Link to labour-codes and pf-esi pages; no advice",
+  },
+  {
+    id: "customers-fastag", pillar: "customers", path: `${P}/customers/fastag-at-petrol-pump/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["fastag petrol pump", "fastag available petrol pump near me", "can i pay for petrol with fastag", "fastag petrol pump list"],
+    brief: "Scope: FASTag at a petrol pump: buying one and paying for fuel with it. Sources: NPCI NETC FASTag pages (npci.org.in); IHMCL (ihmcl.co.in) and NHAI on where FASTag is sold; BPCL and HPCL pages on FASTag fuel payment if published; PIB. Only what sources state; link to pay-by-upi-or-card",
+  },
+  {
+    id: "fuels-winter-diesel", pillar: "fuels", path: `${P}/fuels/winter-grade-diesel/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["winter diesel", "winter diesel vs summer diesel", "diesel freezing in winter india", "winter grade diesel ladakh"],
+    brief: "Scope: Winter-grade diesel: why diesel thickens in the cold and where special diesel is sold. Sources: PIB releases on winter-grade diesel for Ladakh and high-altitude areas (dated); BIS IS 1460 listing on bis.gov.in (title and grade names only as listed); Parliament answers; oil company pages (HPCL/BPCL) if published. Never link iocl.com. Link to diesel-grades and bharat-stage-vi-fuel pages",
+  },
+  {
+    id: "licences-state-west-bengal", pillar: "licences", path: `${P}/licences/petrol-pump-licence-in-west-bengal/`, hi: true, type: "Explainer", wave: 3,
+    queries: ["how to get petrol pump licence in west bengal", "petrol pump licence in west bengal price", "petrol pump dealer chayan west bengal", "petrol pump dealership advertisement 2026 west bengal"],
+    brief: "Scope: which offices handle a petrol pump in West Bengal: the PESO circle office that covers the state (order of 2 Aug 2021, contact page for the address), the state's legal metrology office and how to reach it, and the state pollution board; only facts opened on the day, no figure without a primary source, no state tax, fire or land rules unless an official page is found. Written 7 Dec 2026, second batch of state pages (local search). Sources: peso.gov.in, the state department sites, cpcb.nic.in.",
+  },
+  {
+    id: "licences-state-karnataka", pillar: "licences", path: `${P}/licences/petrol-bunk-licence-in-karnataka/`, hi: true, type: "Explainer", wave: 3,
+    queries: ["petrol bunk license in karnataka", "petrol pump licence price in karnataka", "petrol pump dealer chayan karnataka 2023", "petrol pump dealership advertisement 2026 karnataka"],
+    brief: "Scope: which offices handle a petrol pump in Karnataka: the PESO circle office that covers the state (order of 2 Aug 2021, contact page for the address), the state's legal metrology office and how to reach it, and the state pollution board; only facts opened on the day, no figure without a primary source, no state tax, fire or land rules unless an official page is found. Written 7 Dec 2026, second batch of state pages (local search). Sources: peso.gov.in, the state department sites, cpcb.nic.in.",
+  },
+  {
+    id: "licences-state-kerala", pillar: "licences", path: `${P}/licences/petrol-pump-licence-in-kerala/`, hi: true, type: "Explainer", wave: 3,
+    queries: ["petrol pump dealership kerala", "petrol pump dealership advertisement 2026 kerala", "new petrol pump dealership in kerala", "mrpl petrol pump dealership kerala"],
+    brief: "Scope: which offices handle a petrol pump in Kerala: the PESO circle office that covers the state (order of 2 Aug 2021, contact page for the address), the state's legal metrology office and how to reach it, and the state pollution board; only facts opened on the day, no figure without a primary source, no state tax, fire or land rules unless an official page is found. Written 7 Dec 2026, second batch of state pages (local search). Sources: peso.gov.in, the state department sites, cpcb.nic.in.",
+  },
 ];
 
 applyTranslations(PUMP_PAGES, PUMP_TRANSLATIONS);
