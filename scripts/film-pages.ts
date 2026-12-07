@@ -336,7 +336,7 @@ const skip = (id: string, dir: -1 | 1, label: string) =>
   `<button type="button" class="sk" id="${id}" aria-label="${label}"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"${dir > 0 ? ' style="transform:scaleX(-1)"' : ""}><path d="M12 5V1L7 6l5 5V7a6 6 0 1 1-6 6H4a8 8 0 1 0 8-8z"/></svg><span>10</span></button>`;
 const seg = (label: string, id: string, items: Array<[string, string, string]>, hidden = false) =>
   `<div class="set" id="${id}"${hidden ? " hidden" : ""}><span>${label}</span><div class="seg" role="group" aria-label="${label}">${items
-    .map(([attr, val, text]) => `<button type="button" ${attr}="${val}" aria-pressed="false">${text}</button>`)
+    .map(([attr, val, text]) => `<button type="button" ${attr}="${val}"${attr === "data-al" ? ` lang="${val}" dir="auto"` : ""} aria-pressed="false">${text}</button>`)
     .join("")}</div></div>`;
 const mmss = (t: number) => {
   const s = Math.floor(t);
@@ -502,7 +502,7 @@ ${foot}</main>
   const tracks = langs.map((l, i) => `<track kind="captions" srclang="${l.lang}" label="${esc(l.name)}"${i ? "" : " default"} src="${f.base}/${l.captions}">`).join("");
   const picker = multi
     ? `<div class="pick" id="snd" data-pick hidden role="dialog" aria-labelledby="pick-t"><div class="card"><b id="pick-t">${w.pickTitle}</b><div class="opts">${langs
-        .map((l) => `<button type="button" data-al="${l.lang}" lang="${l.lang}">${esc(l.name)}</button>`)
+        .map((l) => `<button type="button" data-al="${l.lang}" lang="${l.lang}" dir="auto">${esc(l.name)}</button>`)
         .join("")}</div><p>${ICON.sound}${w.pickSub}</p></div></div>`
     : `<button type="button" class="snd" id="snd" hidden>${ICON.sound}${w.soundOn}</button>`;
   const chapterList = (f.chapters || []).map((c) => ({ t: c.t, title: chapterName(lang, c.title) }));

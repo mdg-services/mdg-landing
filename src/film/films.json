@@ -95,6 +95,18 @@
         },
         "mp4": "film-540.or-f038ef65.mp4",
         "captions": "captions.or-f038ef65.vtt"
+      },
+      {
+        "lang": "mr",
+        "name": "मराठी",
+        "hls": "mr-c808568f.m3u8",
+        "playlists": {
+          "hd": "mr-c808568f.hd.m3u8",
+          "sd": "mr-c808568f.sd.m3u8",
+          "lite": "mr-c808568f.lite.m3u8"
+        },
+        "mp4": "film-540.mr-c808568f.mp4",
+        "captions": "captions.mr-c808568f.vtt"
       }
     ]
   },
