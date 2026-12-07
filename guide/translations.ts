@@ -46,14 +46,14 @@ export const KK_TRANSLATIONS: TranslationSet = [
 ];
 
 export const PUMP_TRANSLATIONS: TranslationSet = [
-  { lang: "or", live: "2026-11-21", ids: ["hub","disclaimer","dealership","licences","money","dealership-eligibility","dealership-process","dealership-rural-outlet"] },
+  { lang: "or", live: "2026-11-21", ids: ["hub","disclaimer","dealership","licences","money","dealership-eligibility","dealership-process","dealership-rural-outlet","licences-state-odisha"] },
   { lang: "bn", live: "2026-12-02", ids: ["hub","disclaimer","dealership","money-commission","licences-state-west-bengal"] },
   { lang: "gu", live: "2026-12-02", ids: ["hub","disclaimer","dealership","money-commission","licences-state-gujarat"] },
   { lang: "kn", live: "2026-12-02", ids: ["hub","disclaimer","dealership","money-commission","licences-state-karnataka"] },
   { lang: "mr", live: "2026-12-02", ids: ["hub","disclaimer","dealership","money-commission","licences-state-maharashtra"] },
   { lang: "pa", live: "2026-12-02", ids: ["hub","disclaimer","dealership","money-commission"] },
   { lang: "ta", live: "2026-12-02", ids: ["hub","disclaimer","dealership","money-commission","licences-state-tamil-nadu"] },
-  { lang: "te", live: "2026-12-02", ids: ["hub","disclaimer","dealership","money-commission"] },
+  { lang: "te", live: "2026-12-02", ids: ["hub","disclaimer","dealership","money-commission","licences-state-telangana"] },
   { lang: "ur", live: "2026-12-02", ids: ["hub","disclaimer","dealership","money-commission"] },
   { lang: "ml", live: "2026-12-07", ids: ["licences-state-kerala"] },
 ];

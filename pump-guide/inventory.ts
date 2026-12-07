@@ -955,6 +955,21 @@ export const PUMP_PAGES: PumpPage[] = [
     queries: ["petrol pump dealership kerala", "petrol pump dealership advertisement 2026 kerala", "new petrol pump dealership in kerala", "mrpl petrol pump dealership kerala"],
     brief: "Scope: which offices handle a petrol pump in Kerala: the PESO circle office that covers the state (order of 2 Aug 2021, contact page for the address), the state's legal metrology office and how to reach it, and the state pollution board; only facts opened on the day, no figure without a primary source, no state tax, fire or land rules unless an official page is found. Written 7 Dec 2026, second batch of state pages (local search). Sources: peso.gov.in, the state department sites, cpcb.nic.in.",
   },
+  {
+    id: "licences-state-telangana", pillar: "licences", path: `${P}/licences/petrol-pump-licence-in-telangana/`, hi: true, type: "Explainer", wave: 3,
+    queries: ["petrol pump dealership telangana", "petrol bunk dealership in telangana", "petrol pump dealership advertisement 2026 telangana"],
+    brief: "Scope: which offices handle a petrol pump in Telangana: the PESO circle office that covers the state (order of 2 Aug 2021, contact page for the address), the state's legal metrology office and how to reach it, and the state pollution board; only facts opened on the day, no figure without a primary source, no state tax, fire or land rules unless an official page is found. Written 8 Dec 2026, third batch of state pages (local search). Sources: peso.gov.in, the state department sites, cpcb.nic.in.",
+  },
+  {
+    id: "licences-state-odisha", pillar: "licences", path: `${P}/licences/petrol-pump-licence-in-odisha/`, hi: true, type: "Explainer", wave: 3,
+    queries: ["petrol pump dealership odisha", "petrol pump license cost in odisha", "indian oil petrol pump dealership odisha", "petrol pump dealership advertisement 2026 odisha"],
+    brief: "Scope: which offices handle a petrol pump in Odisha: the PESO circle office that covers the state (order of 2 Aug 2021, contact page for the address), the state's legal metrology office and how to reach it, and the state pollution board; only facts opened on the day, no figure without a primary source, no state tax, fire or land rules unless an official page is found. Written 8 Dec 2026, third batch of state pages (local search). Sources: peso.gov.in, the state department sites, cpcb.nic.in.",
+  },
+  {
+    id: "licences-state-haryana", pillar: "licences", path: `${P}/licences/petrol-pump-licence-in-haryana/`, hi: true, type: "Explainer", wave: 3,
+    queries: ["petrol pump dealership haryana", "petrol pump dealer chayan haryana 2024", "petrol pump dealership advertisement 2026 haryana", "shell petrol pump dealership in haryana"],
+    brief: "Scope: which offices handle a petrol pump in Haryana: the PESO circle office that covers the state (order of 2 Aug 2021, contact page for the address), the state's legal metrology office and how to reach it, and the state pollution board; only facts opened on the day, no figure without a primary source, no state tax, fire or land rules unless an official page is found. Written 8 Dec 2026, third batch of state pages (local search). Sources: peso.gov.in, the state department sites, cpcb.nic.in.",
+  },
 ];
 
 applyTranslations(PUMP_PAGES, PUMP_TRANSLATIONS);
