@@ -107,6 +107,18 @@
         },
         "mp4": "film-540.mr-c808568f.mp4",
         "captions": "captions.mr-c808568f.vtt"
+      },
+      {
+        "lang": "bn",
+        "name": "বাংলা",
+        "hls": "bn-d6192fc5.m3u8",
+        "playlists": {
+          "hd": "bn-d6192fc5.hd.m3u8",
+          "sd": "bn-d6192fc5.sd.m3u8",
+          "lite": "bn-d6192fc5.lite.m3u8"
+        },
+        "mp4": "film-540.bn-d6192fc5.mp4",
+        "captions": "captions.bn-d6192fc5.vtt"
       }
     ]
   },
