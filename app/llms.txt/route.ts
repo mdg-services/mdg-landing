@@ -8,6 +8,7 @@ import { APP_LANGUAGES_TEXT } from "@/seo/claims";
 import { pageLangs } from "../../guide/calendar";
 import { docFacts, fill } from "@/lib/docText";
 import catalog from "@/videos/catalog.json";
+import { helpUrl, hubDescription, hubTitle, indexableVideos, pageDescription, pageHeading } from "@/help/model";
 
 /**
  * llms.txt: a plain list of the site's pages for AI assistants that read it,
@@ -105,6 +106,12 @@ export function GET(): Response {
     `  - हिंदी: ${line(v.hi.title, `${SITE}/videos/${v.slug}`, v.hi.subtitle)}`,
   ]);
 
+  // The Hindi complaint how-tos: the front page, then one page per video that is on YouTube.
+  const help = [
+    `- ${line(hubTitle, helpUrl(), hubDescription)}`,
+    ...indexableVideos().map((v) => `  - ${line(pageHeading(v), helpUrl(v.slug), pageDescription(v))}`),
+  ];
+
   const sections = SECTIONS.map(({ pillar, heading }) => {
     const lines = MDG.pages.filter((p) => p.pillar === pillar).flatMap((p) => entry(ctx, p.id));
     return lines.length ? `## ${heading}\n\n${lines.join("\n")}\n` : "";
@@ -138,6 +145,6 @@ export function GET(): Response {
     : "";
   const mdgLangs = names(guideLangs(ctx).filter((l) => l === "en" || l === "hi"));
   const otherGuideLangs = names(guideLangs(ctx).concat(guideLangs(kk), guideLangs(pump)).filter((l, i, a) => a.indexOf(l) === i && l !== "en" && l !== "hi"));
-  const text = `# MDG Services: Dealer's Kavach, Khata Kavach and plain-language guides\n\n> MDG Services (a brand of VRUOOM Private Limited, India) makes two apps: Dealer's Kavach, which keeps an Indian petrol pump dealer's filings, renewals, inspections and daily reports on time, and Khata Kavach, a shared account book between a petrol pump and its transporters. Inside the Dealer's Kavach app, Kavach Shuruaat is a paid rule-book chat for people planning a petrol pump: it explains the official rules and does not sell or arrange dealerships. It also publishes plain-language guides in ${mdgLangs}${otherGuideLangs ? `, and in ${otherGuideLangs}` : ""}: to the Marketing Discipline Guidelines 2024 (MDG 2024) for petrol pump dealers, and to giving fuel on credit. The MDG guides are not the official text: refer to the oil companies' official guidelines and circulars for accurate and current rules. MDG Services is a private company, not connected with IndianOil, BPCL, HPCL or any government body.\n\n## The company and the apps\n\n${company.join("\n")}\n\n${moreNote}## Short videos on running a pump\n\nOne-minute videos in Hindi and English on the daily rules of a petrol pump, each on its own page. Library: ${SITE}/videos\n\n${videos.join("\n")}\n\n${sections.join("\n")}${kkIntro}${kkSections.join("\n")}${pumpIntro}${pumpSections.join("\n")}`;
+  const text = `# MDG Services: Dealer's Kavach, Khata Kavach and plain-language guides\n\n> MDG Services (a brand of VRUOOM Private Limited, India) makes two apps: Dealer's Kavach, which keeps an Indian petrol pump dealer's filings, renewals, inspections and daily reports on time, and Khata Kavach, a shared account book between a petrol pump and its transporters. Inside the Dealer's Kavach app, Kavach Shuruaat is a paid rule-book chat for people planning a petrol pump: it explains the official rules and does not sell or arrange dealerships. It also publishes plain-language guides in ${mdgLangs}${otherGuideLangs ? `, and in ${otherGuideLangs}` : ""}: to the Marketing Discipline Guidelines 2024 (MDG 2024) for petrol pump dealers, and to giving fuel on credit. The MDG guides are not the official text: refer to the oil companies' official guidelines and circulars for accurate and current rules. MDG Services is a private company, not connected with IndianOil, BPCL, HPCL or any government body.\n\n## The company and the apps\n\n${company.join("\n")}\n\n${moreNote}## Short videos on running a pump\n\nOne-minute videos in Hindi and English on the daily rules of a petrol pump, each on its own page. Library: ${SITE}/videos\n\n${videos.join("\n")}\n\n## How to file a complaint on e-Mitra (Hindi pages)\n\nStep-by-step pages in Hindi, each with a video, on filing a dispenser (DU) or pump-facility (EFMS) complaint on the e-Mitra portal. Front page: ${helpUrl()}\n\n${help.join("\n")}\n\n${sections.join("\n")}${kkIntro}${kkSections.join("\n")}${pumpIntro}${pumpSections.join("\n")}`;
   return new Response(text, { headers: { "content-type": "text/plain; charset=utf-8" } });
 }

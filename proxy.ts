@@ -29,6 +29,9 @@
  *    address that is no video into a real 404, and sends the trailing-slash form
  *    to the one address.
  *
+ * 6. The help pages (/hi/help/, /hi/help/<slug>/): Hindi complaint how-tos. Like the
+ *    guides they keep their trailing slash; the form without one is sent to it.
+ *
  * Nothing else runs through here, and every page works the same with no cookie
  * at all.
  */
@@ -38,6 +41,7 @@ import { filmFile, filmLang, geoCookie, isFilmPath } from "./src/routing/film.ts
 import { isVideosPath, videoSlugOf, videosFile, videosLang } from "./src/routing/videos.ts";
 import { guideNow } from "./src/guides/clock.ts";
 import { guideGate, isGuidePath } from "./src/routing/guides.ts";
+import { isHelpPath } from "./src/routing/help.ts";
 import { langRedirect, siteRoute } from "./src/routing/site.ts";
 
 // Only the paths that need it. The matcher also takes the trailing-slash form
@@ -77,6 +81,9 @@ export const config = {
     "/petrol-pump/:path*",
     "/:lang(hi|bn|mr|te|ta|gu|ur|kn|or|ml|pa)/petrol-pump",
     "/:lang(hi|bn|mr|te|ta|gu|ur|kn|or|ml|pa)/petrol-pump/:path*",
+    // the Hindi complaint how-to pages: the front page and one address per video
+    "/hi/help",
+    "/hi/help/:slug",
     // a ?lang= on an address of another language is a choice too
     { source: "/:lang(hi|bn|mr|te|ta|gu|ur|kn|or|ml|pa)/:path*", has: [{ type: "query", key: "lang" }] },
     { source: "/:lang(hi|bn|mr|te|ta|gu|ur|kn|or|ml|pa)", has: [{ type: "query", key: "lang" }] },
@@ -97,6 +104,12 @@ export function proxy(request: NextRequest): NextResponse {
     const gate = guideGate(pathname, raw.search, guideNow());
     if (gate.kind === "redirect") return NextResponse.redirect(new URL(gate.to, request.url), 308);
     if (gate.kind === "notFound") return notFound(request);
+    return NextResponse.next();
+  }
+
+  // ── The help pages: one address each, with the trailing slash ─────────
+  if (isHelpPath(pathname)) {
+    if (!pathname.endsWith("/")) return NextResponse.redirect(new URL(`${pathname}/${raw.search}`, request.url), 308);
     return NextResponse.next();
   }
 

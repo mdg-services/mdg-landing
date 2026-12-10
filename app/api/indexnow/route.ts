@@ -5,6 +5,7 @@ import { KK_RELEASES, kkDayOf } from "../../../kk-guide/schedule.ts";
 import { PUMP_RELEASES, pumpDayOf } from "../../../pump-guide/schedule.ts";
 import { guideNow } from "@/guides/clock";
 import { json } from "@/lib/api";
+import { helpUrl, indexableVideos } from "@/help/model";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -21,6 +22,11 @@ export const maxDuration = 30;
  * their "related" and "in this section" links). Those pages refresh hourly, but
  * only when somebody asks, so without this the first visit after midnight India
  * time - the crawl IndexNow starts - would still be handed yesterday's list.
+ *
+ * The Hindi help pages (src/help) have no release calendar, so the daily run does
+ * not mention them. When a video is added to src/help/videos.json, after the
+ * deploy, call this route once with `?extra=help` (same CRON_SECRET header): it
+ * sends the front page and every help page whose video is on YouTube, and nothing else.
  *
  * The key is public by design: IndexNow checks it against
  * https://mdgservices.in/<key>.txt. Vercel signs cron calls with CRON_SECRET.
@@ -46,6 +52,15 @@ async function handler(req: Request): Promise<Response> {
   const secret = process.env.CRON_SECRET;
   if (!secret || req.headers.get("authorization") !== `Bearer ${secret}`) {
     return json({ ok: false, error: "Not allowed." }, 401);
+  }
+  if (new URL(req.url).searchParams.get("extra") === "help") {
+    const urlList = [helpUrl(), ...indexableVideos().map((v) => helpUrl(v.slug))];
+    const r = await fetch("https://api.indexnow.org/indexnow", {
+      method: "POST",
+      headers: { "content-type": "application/json; charset=utf-8" },
+      body: JSON.stringify({ host: HOST, key: KEY, keyLocation: `https://${HOST}/${KEY}.txt`, urlList }),
+    });
+    return json({ ok: r.ok, status: r.status, sent: urlList.length });
   }
   refreshGuideLists();
   const now = guideNow();

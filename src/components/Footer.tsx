@@ -5,6 +5,7 @@ import { BRAND, NEW_PUMP } from "../data/content";
 import { getT } from "../i18n/server";
 import { homeHref, pathFor, type Lang } from "../i18n/lang";
 import { hubHref } from "../guides/hubs";
+import { HELP_NAME, HELP_ROOT } from "../routing/help";
 
 /* The targets never change with the language; the labels are looked up by id. */
 const explore = ["services", "film", "why", "process", "contact"] as const;
@@ -87,6 +88,14 @@ export default function Footer({ lang }: { lang: Lang }) {
                   {t.footer.pumpGuide}
                 </a>
               </li>
+              {/* the Hindi complaint how-tos (src/help) are written in Hindi only, so only the Hindi footer links them; they keep a trailing slash, so this is a plain link */}
+              {lang === "hi" && (
+                <li>
+                  <a href={HELP_ROOT} className="link-quiet tap-pad text-navy-100 hover:text-white">
+                    {HELP_NAME}
+                  </a>
+                </li>
+              )}
             </ul>
           </div>
 

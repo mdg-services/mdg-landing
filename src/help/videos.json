@@ -1,0 +1,2054 @@
+[
+ {
+  "slug": "short-delivery",
+  "folder": "DU01-short-delivery",
+  "family": "du",
+  "nature": "Short delivery",
+  "hook": "डिस्पेंसर कम तेल दे रहा है?",
+  "titleEn": "Short Delivery",
+  "roman": "dispenser kam tel de raha hai",
+  "title": "DU Short Delivery Complaint Kaise Kare | e-Mitra पर डिस्पेंसर शिकायत",
+  "description": "डिस्पेंसर कम तेल दे रहा है? पेट्रोल पंप डीलर के लिए: e-Mitra पर डिस्पेंसर यूनिट (DU) की “Short delivery” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nDU complaint kaise kare: e-Mitra par “dispenser kam tel de raha hai” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Short delivery” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/short-delivery/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#DUComplaint #EMitra #PetrolPumpDealer #DealerKavach",
+  "tags": "du complaint kaise kare,short delivery complaint,du complaint kaise karein,e mitra complaint,e mitra par complaint kaise kare,petrol pump dealer,petrol pump complaint,dispenser complaint,dispenser kam tel de raha hai,ro maintenance,डीलर कवच,पेट्रोल पंप डीलर,DU शिकायत कैसे करें",
+  "steps": [
+   "ब्राउज़र खोलिए और ऊपर e-Mitra का पता लिखिए (पता वीडियो में दिखाया गया है)।",
+   "अपना 6 अंकों का SAP कोड और पासवर्ड डालिए।",
+   "नीचे का गणित का सवाल हल करके जवाब लिखिए और Sign in दबाइए।",
+   "बाईं तरफ के मेन्यू में RO Maintenance खोलिए और DU/Other Facilities Complaints दबाइए।",
+   "Retail Outlet Maintenance ▸ DU Complaints ▸ New Complaint खोलिए।",
+   "Complaint Category में Dispensing Unit/STP रहने दीजिए और Submit दबाइए।",
+   "अपने DU का सीरियल नंबर चुनिए।",
+   "Nature of Complaint में “Short delivery” चुनिए।",
+   "जितने नोज़ल नहीं चल रहे, वो संख्या लिखिए।",
+   "Remarks में एक लाइन लिखिए कि क्या दिक्कत है, जैसे: “Dispenser gives less than the set quantity”।",
+   "Submit दबाइए। शिकायत DU वेंडर तक पहुँचती है और उसका इंजीनियर आकर ठीक करता है।"
+  ],
+  "faq": [
+   {
+    "q": "Short Delivery की शिकायत कहाँ दर्ज होती है?",
+    "a": "e-Mitra पोर्टल पर, RO Maintenance ▸ DU Complaints ▸ New Complaint में।"
+   },
+   {
+    "q": "क्या यह शिकायत डीलर कवच से भी दर्ज करवा सकते हैं?",
+    "a": "हाँ। डीलर कवच पर रजिस्टर कीजिए और हमें बताइए कि क्या दिक्कत है, शिकायत हम दर्ज कर देंगे।"
+   }
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "title": "कम तेल दे रहा है? शिकायत ऐसे करें"
+   },
+   {
+    "t": 5.257,
+    "title": "ब्राउज़र में यह पता लिखिए"
+   },
+   {
+    "t": 15.782,
+    "title": "सैप कोड और पासवर्ड डालिए"
+   },
+   {
+    "t": 20.27,
+    "title": "सवाल हल करके Sign in"
+   },
+   {
+    "t": 25.594,
+    "title": "RO Maintenance DU/Other Facilities"
+   },
+   {
+    "t": 33.565,
+    "title": "Retail Outlet Maintenance"
+   },
+   {
+    "t": 37.496,
+    "title": "फिर DU Complaints"
+   },
+   {
+    "t": 40.312,
+    "title": "और New Complaint"
+   },
+   {
+    "t": 42.385,
+    "title": "कैटेगरी वही, फिर Submit"
+   },
+   {
+    "t": 47.106,
+    "title": "अपने DU का सीरियल नंबर"
+   },
+   {
+    "t": 50.154,
+    "title": "शिकायत की किस्म चुनिए"
+   },
+   {
+    "t": 54.549,
+    "title": "कितने नोज़ल नहीं चल रहे"
+   },
+   {
+    "t": 58.527,
+    "title": "रिमार्क्स में एक लाइन"
+   },
+   {
+    "t": 63.527,
+    "title": "फिर Submit"
+   }
+  ],
+  "duration": 87,
+  "youtubeId": "L00MIvtEhcE",
+  "pageUrl": "https://mdgservices.in/hi/help/short-delivery/"
+ },
+ {
+  "slug": "excess-delivery",
+  "folder": "DU02-excess-delivery",
+  "family": "du",
+  "nature": "Excess delivery",
+  "hook": "डिस्पेंसर ज़्यादा तेल दे रहा है?",
+  "titleEn": "Excess Delivery",
+  "roman": "dispenser zyada tel de raha hai",
+  "title": "DU Excess Delivery Complaint Kaise Kare | e-Mitra पर डिस्पेंसर शिकायत",
+  "description": "डिस्पेंसर ज़्यादा तेल दे रहा है? पेट्रोल पंप डीलर के लिए: e-Mitra पर डिस्पेंसर यूनिट (DU) की “Excess delivery” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nDU complaint kaise kare: e-Mitra par “dispenser zyada tel de raha hai” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Excess delivery” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/excess-delivery/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#DUComplaint #EMitra #PetrolPumpDealer #DealerKavach",
+  "tags": "du complaint kaise kare,excess delivery complaint,du complaint kaise karein,e mitra complaint,e mitra par complaint kaise kare,petrol pump dealer,petrol pump complaint,dispenser complaint,dispenser zyada tel de raha hai,ro maintenance,डीलर कवच,पेट्रोल पंप डीलर,DU शिकायत कैसे करें",
+  "steps": [
+   "ब्राउज़र खोलिए और ऊपर e-Mitra का पता लिखिए (पता वीडियो में दिखाया गया है)।",
+   "अपना 6 अंकों का SAP कोड और पासवर्ड डालिए।",
+   "नीचे का गणित का सवाल हल करके जवाब लिखिए और Sign in दबाइए।",
+   "बाईं तरफ के मेन्यू में RO Maintenance खोलिए और DU/Other Facilities Complaints दबाइए।",
+   "Retail Outlet Maintenance ▸ DU Complaints ▸ New Complaint खोलिए।",
+   "Complaint Category में Dispensing Unit/STP रहने दीजिए और Submit दबाइए।",
+   "अपने DU का सीरियल नंबर चुनिए।",
+   "Nature of Complaint में “Excess delivery” चुनिए।",
+   "जितने नोज़ल नहीं चल रहे, वो संख्या लिखिए।",
+   "Remarks में एक लाइन लिखिए कि क्या दिक्कत है, जैसे: “Dispenser gives more than the set quantity”।",
+   "Submit दबाइए। शिकायत DU वेंडर तक पहुँचती है और उसका इंजीनियर आकर ठीक करता है।"
+  ],
+  "faq": [
+   {
+    "q": "Excess Delivery की शिकायत कहाँ दर्ज होती है?",
+    "a": "e-Mitra पोर्टल पर, RO Maintenance ▸ DU Complaints ▸ New Complaint में।"
+   },
+   {
+    "q": "क्या यह शिकायत डीलर कवच से भी दर्ज करवा सकते हैं?",
+    "a": "हाँ। डीलर कवच पर रजिस्टर कीजिए और हमें बताइए कि क्या दिक्कत है, शिकायत हम दर्ज कर देंगे।"
+   }
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "title": "ज़्यादा तेल दे रहा है? शिकायत ऐसे करें"
+   },
+   {
+    "t": 5.396,
+    "title": "ब्राउज़र में यह पता लिखिए"
+   },
+   {
+    "t": 15.921,
+    "title": "सैप कोड और पासवर्ड डालिए"
+   },
+   {
+    "t": 20.41,
+    "title": "सवाल हल करके Sign in"
+   },
+   {
+    "t": 25.734,
+    "title": "RO Maintenance DU/Other Facilities"
+   },
+   {
+    "t": 33.705,
+    "title": "Retail Outlet Maintenance"
+   },
+   {
+    "t": 37.635,
+    "title": "फिर DU Complaints"
+   },
+   {
+    "t": 40.452,
+    "title": "और New Complaint"
+   },
+   {
+    "t": 42.525,
+    "title": "कैटेगरी वही, फिर Submit"
+   },
+   {
+    "t": 47.245,
+    "title": "अपने DU का सीरियल नंबर"
+   },
+   {
+    "t": 50.294,
+    "title": "शिकायत की किस्म चुनिए"
+   },
+   {
+    "t": 55.107,
+    "title": "कितने नोज़ल नहीं चल रहे"
+   },
+   {
+    "t": 59.084,
+    "title": "रिमार्क्स में एक लाइन"
+   },
+   {
+    "t": 64.084,
+    "title": "फिर Submit"
+   }
+  ],
+  "duration": 88,
+  "youtubeId": "JB7iqzvoMvU",
+  "pageUrl": "https://mdgservices.in/hi/help/excess-delivery/"
+ },
+ {
+  "slug": "slow-delivery",
+  "folder": "DU03-slow-delivery",
+  "family": "du",
+  "nature": "Slow delivery",
+  "hook": "डिस्पेंसर से तेल धीरे निकल रहा है?",
+  "titleEn": "Slow Delivery",
+  "roman": "dispenser se tel dheere nikal raha hai",
+  "title": "DU Slow Delivery Complaint Kaise Kare | e-Mitra पर डिस्पेंसर शिकायत",
+  "description": "डिस्पेंसर से तेल धीरे निकल रहा है? पेट्रोल पंप डीलर के लिए: e-Mitra पर डिस्पेंसर यूनिट (DU) की “Slow delivery” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nDU complaint kaise kare: e-Mitra par “dispenser se tel dheere nikal raha hai” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Slow delivery” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/slow-delivery/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#DUComplaint #EMitra #PetrolPumpDealer #DealerKavach",
+  "tags": "du complaint kaise kare,slow delivery complaint,du complaint kaise karein,e mitra complaint,e mitra par complaint kaise kare,petrol pump dealer,petrol pump complaint,dispenser complaint,dispenser se tel dheere nikal raha hai,ro maintenance,डीलर कवच,पेट्रोल पंप डीलर,DU शिकायत कैसे करें",
+  "steps": [
+   "ब्राउज़र खोलिए और ऊपर e-Mitra का पता लिखिए (पता वीडियो में दिखाया गया है)।",
+   "अपना 6 अंकों का SAP कोड और पासवर्ड डालिए।",
+   "नीचे का गणित का सवाल हल करके जवाब लिखिए और Sign in दबाइए।",
+   "बाईं तरफ के मेन्यू में RO Maintenance खोलिए और DU/Other Facilities Complaints दबाइए।",
+   "Retail Outlet Maintenance ▸ DU Complaints ▸ New Complaint खोलिए।",
+   "Complaint Category में Dispensing Unit/STP रहने दीजिए और Submit दबाइए।",
+   "अपने DU का सीरियल नंबर चुनिए।",
+   "Nature of Complaint में “Slow delivery” चुनिए।",
+   "जितने नोज़ल नहीं चल रहे, वो संख्या लिखिए।",
+   "Remarks में एक लाइन लिखिए कि क्या दिक्कत है, जैसे: “Fuel is coming out slowly”।",
+   "Submit दबाइए। शिकायत DU वेंडर तक पहुँचती है और उसका इंजीनियर आकर ठीक करता है।"
+  ],
+  "faq": [
+   {
+    "q": "Slow Delivery की शिकायत कहाँ दर्ज होती है?",
+    "a": "e-Mitra पोर्टल पर, RO Maintenance ▸ DU Complaints ▸ New Complaint में।"
+   },
+   {
+    "q": "क्या यह शिकायत डीलर कवच से भी दर्ज करवा सकते हैं?",
+    "a": "हाँ। डीलर कवच पर रजिस्टर कीजिए और हमें बताइए कि क्या दिक्कत है, शिकायत हम दर्ज कर देंगे।"
+   }
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "title": "तेल धीरे निकल रहा है? शिकायत ऐसे करें"
+   },
+   {
+    "t": 6.279,
+    "title": "ब्राउज़र में यह पता लिखिए"
+   },
+   {
+    "t": 16.804,
+    "title": "सैप कोड और पासवर्ड डालिए"
+   },
+   {
+    "t": 21.292,
+    "title": "सवाल हल करके Sign in"
+   },
+   {
+    "t": 26.616,
+    "title": "RO Maintenance DU/Other Facilities"
+   },
+   {
+    "t": 34.587,
+    "title": "Retail Outlet Maintenance"
+   },
+   {
+    "t": 38.518,
+    "title": "फिर DU Complaints"
+   },
+   {
+    "t": 41.334,
+    "title": "और New Complaint"
+   },
+   {
+    "t": 43.407,
+    "title": "कैटेगरी वही, फिर Submit"
+   },
+   {
+    "t": 48.127,
+    "title": "अपने DU का सीरियल नंबर"
+   },
+   {
+    "t": 51.176,
+    "title": "शिकायत की किस्म चुनिए"
+   },
+   {
+    "t": 56.453,
+    "title": "कितने नोज़ल नहीं चल रहे"
+   },
+   {
+    "t": 60.431,
+    "title": "रिमार्क्स में एक लाइन"
+   },
+   {
+    "t": 64.216,
+    "title": "फिर Submit"
+   }
+  ],
+  "duration": 88,
+  "youtubeId": "LgktpS4NcBk",
+  "pageUrl": "https://mdgservices.in/hi/help/slow-delivery/"
+ },
+ {
+  "slug": "meter-variation",
+  "folder": "DU04-meter-variation",
+  "family": "du",
+  "nature": "Meter variation",
+  "hook": "डिस्पेंसर के मीटर में अंतर आ रहा है?",
+  "titleEn": "Meter Variation",
+  "roman": "dispenser ke meter mein variation aa raha hai",
+  "title": "DU Meter Variation Complaint Kaise Kare | e-Mitra पर डिस्पेंसर शिकायत",
+  "description": "डिस्पेंसर के मीटर में अंतर आ रहा है? पेट्रोल पंप डीलर के लिए: e-Mitra पर डिस्पेंसर यूनिट (DU) की “Meter variation” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nDU complaint kaise kare: e-Mitra par “dispenser ke meter mein variation aa raha hai” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Meter variation” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/meter-variation/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#DUComplaint #EMitra #PetrolPumpDealer #DealerKavach",
+  "tags": "du complaint kaise kare,meter variation complaint,du complaint kaise karein,e mitra complaint,e mitra par complaint kaise kare,petrol pump dealer,petrol pump complaint,dispenser complaint,dispenser ke meter mein variation aa raha hai,ro maintenance,डीलर कवच,पेट्रोल पंप डीलर,DU शिकायत कैसे करें",
+  "steps": [
+   "ब्राउज़र खोलिए और ऊपर e-Mitra का पता लिखिए (पता वीडियो में दिखाया गया है)।",
+   "अपना 6 अंकों का SAP कोड और पासवर्ड डालिए।",
+   "नीचे का गणित का सवाल हल करके जवाब लिखिए और Sign in दबाइए।",
+   "बाईं तरफ के मेन्यू में RO Maintenance खोलिए और DU/Other Facilities Complaints दबाइए।",
+   "Retail Outlet Maintenance ▸ DU Complaints ▸ New Complaint खोलिए।",
+   "Complaint Category में Dispensing Unit/STP रहने दीजिए और Submit दबाइए।",
+   "अपने DU का सीरियल नंबर चुनिए।",
+   "Nature of Complaint में “Meter variation” चुनिए।",
+   "जितने नोज़ल नहीं चल रहे, वो संख्या लिखिए।",
+   "Remarks में एक लाइन लिखिए कि क्या दिक्कत है, जैसे: “Meter reading differs from the test measure”।",
+   "Submit दबाइए। शिकायत DU वेंडर तक पहुँचती है और उसका इंजीनियर आकर ठीक करता है।"
+  ],
+  "faq": [
+   {
+    "q": "Meter Variation की शिकायत कहाँ दर्ज होती है?",
+    "a": "e-Mitra पोर्टल पर, RO Maintenance ▸ DU Complaints ▸ New Complaint में।"
+   },
+   {
+    "q": "क्या यह शिकायत डीलर कवच से भी दर्ज करवा सकते हैं?",
+    "a": "हाँ। डीलर कवच पर रजिस्टर कीजिए और हमें बताइए कि क्या दिक्कत है, शिकायत हम दर्ज कर देंगे।"
+   }
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "title": "मीटर में अंतर आ रहा है? शिकायत ऐसे करें"
+   },
+   {
+    "t": 6.139,
+    "title": "ब्राउज़र में यह पता लिखिए"
+   },
+   {
+    "t": 16.664,
+    "title": "सैप कोड और पासवर्ड डालिए"
+   },
+   {
+    "t": 21.153,
+    "title": "सवाल हल करके Sign in"
+   },
+   {
+    "t": 26.477,
+    "title": "RO Maintenance DU/Other Facilities"
+   },
+   {
+    "t": 34.448,
+    "title": "Retail Outlet Maintenance"
+   },
+   {
+    "t": 38.378,
+    "title": "फिर DU Complaints"
+   },
+   {
+    "t": 41.195,
+    "title": "और New Complaint"
+   },
+   {
+    "t": 43.268,
+    "title": "कैटेगरी वही, फिर Submit"
+   },
+   {
+    "t": 47.988,
+    "title": "अपने DU का सीरियल नंबर"
+   },
+   {
+    "t": 51.037,
+    "title": "शिकायत की किस्म चुनिए"
+   },
+   {
+    "t": 56.221,
+    "title": "कितने नोज़ल नहीं चल रहे"
+   },
+   {
+    "t": 60.198,
+    "title": "रिमार्क्स में एक लाइन"
+   },
+   {
+    "t": 65.27,
+    "title": "फिर Submit"
+   }
+  ],
+  "duration": 89,
+  "youtubeId": "ZcZpuVID-uw",
+  "pageUrl": "https://mdgservices.in/hi/help/meter-variation/"
+ },
+ {
+  "slug": "auto-cut-off",
+  "folder": "DU05-auto-cut-off",
+  "family": "du",
+  "nature": "Auto cut off problem",
+  "hook": "नोज़ल का ऑटो कट-ऑफ नहीं चल रहा?",
+  "titleEn": "Auto Cut Off",
+  "roman": "nozzle ka auto cut off kaam nahi kar raha",
+  "title": "DU Auto Cut Off Complaint Kaise Kare | e-Mitra पर डिस्पेंसर शिकायत",
+  "description": "नोज़ल का ऑटो कट-ऑफ नहीं चल रहा? पेट्रोल पंप डीलर के लिए: e-Mitra पर डिस्पेंसर यूनिट (DU) की “Auto cut off problem” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nDU complaint kaise kare: e-Mitra par “nozzle ka auto cut off kaam nahi kar raha” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Auto cut off problem” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/auto-cut-off/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#DUComplaint #EMitra #PetrolPumpDealer #DealerKavach",
+  "tags": "du complaint kaise kare,auto cut off complaint,du complaint kaise karein,e mitra complaint,e mitra par complaint kaise kare,petrol pump dealer,petrol pump complaint,dispenser complaint,nozzle ka auto cut off kaam nahi kar raha,ro maintenance,डीलर कवच,पेट्रोल पंप डीलर,DU शिकायत कैसे करें",
+  "steps": [
+   "ब्राउज़र खोलिए और ऊपर e-Mitra का पता लिखिए (पता वीडियो में दिखाया गया है)।",
+   "अपना 6 अंकों का SAP कोड और पासवर्ड डालिए।",
+   "नीचे का गणित का सवाल हल करके जवाब लिखिए और Sign in दबाइए।",
+   "बाईं तरफ के मेन्यू में RO Maintenance खोलिए और DU/Other Facilities Complaints दबाइए।",
+   "Retail Outlet Maintenance ▸ DU Complaints ▸ New Complaint खोलिए।",
+   "Complaint Category में Dispensing Unit/STP रहने दीजिए और Submit दबाइए।",
+   "अपने DU का सीरियल नंबर चुनिए।",
+   "Nature of Complaint में “Auto cut off problem” चुनिए।",
+   "जितने नोज़ल नहीं चल रहे, वो संख्या लिखिए।",
+   "Remarks में एक लाइन लिखिए कि क्या दिक्कत है, जैसे: “Nozzle auto cut-off is not working”।",
+   "Submit दबाइए। शिकायत DU वेंडर तक पहुँचती है और उसका इंजीनियर आकर ठीक करता है।"
+  ],
+  "faq": [
+   {
+    "q": "Auto Cut Off की शिकायत कहाँ दर्ज होती है?",
+    "a": "e-Mitra पोर्टल पर, RO Maintenance ▸ DU Complaints ▸ New Complaint में।"
+   },
+   {
+    "q": "क्या यह शिकायत डीलर कवच से भी दर्ज करवा सकते हैं?",
+    "a": "हाँ। डीलर कवच पर रजिस्टर कीजिए और हमें बताइए कि क्या दिक्कत है, शिकायत हम दर्ज कर देंगे।"
+   }
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "title": "ऑटो कट-ऑफ नहीं चल रहा? शिकायत ऐसे करें"
+   },
+   {
+    "t": 6.279,
+    "title": "ब्राउज़र में यह पता लिखिए"
+   },
+   {
+    "t": 16.804,
+    "title": "सैप कोड और पासवर्ड डालिए"
+   },
+   {
+    "t": 21.292,
+    "title": "सवाल हल करके Sign in"
+   },
+   {
+    "t": 26.616,
+    "title": "RO Maintenance DU/Other Facilities"
+   },
+   {
+    "t": 34.587,
+    "title": "Retail Outlet Maintenance"
+   },
+   {
+    "t": 38.518,
+    "title": "फिर DU Complaints"
+   },
+   {
+    "t": 41.334,
+    "title": "और New Complaint"
+   },
+   {
+    "t": 43.407,
+    "title": "कैटेगरी वही, फिर Submit"
+   },
+   {
+    "t": 48.127,
+    "title": "अपने DU का सीरियल नंबर"
+   },
+   {
+    "t": 51.176,
+    "title": "शिकायत की किस्म चुनिए"
+   },
+   {
+    "t": 56.361,
+    "title": "कितने नोज़ल नहीं चल रहे"
+   },
+   {
+    "t": 60.338,
+    "title": "रिमार्क्स में एक लाइन"
+   },
+   {
+    "t": 64.766,
+    "title": "फिर Submit"
+   }
+  ],
+  "duration": 88,
+  "youtubeId": "3skaWRSpaqg",
+  "pageUrl": "https://mdgservices.in/hi/help/auto-cut-off/"
+ },
+ {
+  "slug": "nozzle-leak",
+  "folder": "DU06-nozzle-leak",
+  "family": "du",
+  "nature": "Nozzle /spout leak",
+  "hook": "नोज़ल से तेल टपक रहा है?",
+  "titleEn": "Nozzle Leak",
+  "roman": "nozzle se tel tapak raha hai",
+  "title": "DU Nozzle Leak Complaint Kaise Kare | e-Mitra पर डिस्पेंसर शिकायत",
+  "description": "नोज़ल से तेल टपक रहा है? पेट्रोल पंप डीलर के लिए: e-Mitra पर डिस्पेंसर यूनिट (DU) की “Nozzle /spout leak” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nDU complaint kaise kare: e-Mitra par “nozzle se tel tapak raha hai” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Nozzle /spout leak” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/nozzle-leak/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#DUComplaint #EMitra #PetrolPumpDealer #DealerKavach",
+  "tags": "du complaint kaise kare,nozzle leak complaint,du complaint kaise karein,e mitra complaint,e mitra par complaint kaise kare,petrol pump dealer,petrol pump complaint,dispenser complaint,nozzle se tel tapak raha hai,ro maintenance,डीलर कवच,पेट्रोल पंप डीलर,DU शिकायत कैसे करें",
+  "steps": [
+   "ब्राउज़र खोलिए और ऊपर e-Mitra का पता लिखिए (पता वीडियो में दिखाया गया है)।",
+   "अपना 6 अंकों का SAP कोड और पासवर्ड डालिए।",
+   "नीचे का गणित का सवाल हल करके जवाब लिखिए और Sign in दबाइए।",
+   "बाईं तरफ के मेन्यू में RO Maintenance खोलिए और DU/Other Facilities Complaints दबाइए।",
+   "Retail Outlet Maintenance ▸ DU Complaints ▸ New Complaint खोलिए।",
+   "Complaint Category में Dispensing Unit/STP रहने दीजिए और Submit दबाइए।",
+   "अपने DU का सीरियल नंबर चुनिए।",
+   "Nature of Complaint में “Nozzle /spout leak” चुनिए।",
+   "जितने नोज़ल नहीं चल रहे, वो संख्या लिखिए।",
+   "Remarks में एक लाइन लिखिए कि क्या दिक्कत है, जैसे: “Fuel is dripping from the nozzle spout”।",
+   "Submit दबाइए। शिकायत DU वेंडर तक पहुँचती है और उसका इंजीनियर आकर ठीक करता है।"
+  ],
+  "faq": [
+   {
+    "q": "Nozzle Leak की शिकायत कहाँ दर्ज होती है?",
+    "a": "e-Mitra पोर्टल पर, RO Maintenance ▸ DU Complaints ▸ New Complaint में।"
+   },
+   {
+    "q": "क्या यह शिकायत डीलर कवच से भी दर्ज करवा सकते हैं?",
+    "a": "हाँ। डीलर कवच पर रजिस्टर कीजिए और हमें बताइए कि क्या दिक्कत है, शिकायत हम दर्ज कर देंगे।"
+   }
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "title": "नोज़ल से तेल टपक रहा है? शिकायत ऐसे करें"
+   },
+   {
+    "t": 4.978,
+    "title": "ब्राउज़र में यह पता लिखिए"
+   },
+   {
+    "t": 15.503,
+    "title": "सैप कोड और पासवर्ड डालिए"
+   },
+   {
+    "t": 19.992,
+    "title": "सवाल हल करके Sign in"
+   },
+   {
+    "t": 25.316,
+    "title": "RO Maintenance DU/Other Facilities"
+   },
+   {
+    "t": 33.287,
+    "title": "Retail Outlet Maintenance"
+   },
+   {
+    "t": 37.217,
+    "title": "फिर DU Complaints"
+   },
+   {
+    "t": 40.034,
+    "title": "और New Complaint"
+   },
+   {
+    "t": 42.107,
+    "title": "कैटेगरी वही, फिर Submit"
+   },
+   {
+    "t": 46.827,
+    "title": "अपने DU का सीरियल नंबर"
+   },
+   {
+    "t": 49.876,
+    "title": "शिकायत की किस्म चुनिए"
+   },
+   {
+    "t": 55.71,
+    "title": "कितने नोज़ल नहीं चल रहे"
+   },
+   {
+    "t": 59.688,
+    "title": "रिमार्क्स में एक लाइन"
+   },
+   {
+    "t": 64.402,
+    "title": "फिर Submit"
+   }
+  ],
+  "duration": 88,
+  "youtubeId": "0vGPUS3Yq2E",
+  "pageUrl": "https://mdgservices.in/hi/help/nozzle-leak/"
+ },
+ {
+  "slug": "hose-pipe",
+  "folder": "DU07-hose-pipe",
+  "family": "du",
+  "nature": "Hose pipe",
+  "hook": "डिस्पेंसर का होज़ पाइप खराब है?",
+  "titleEn": "Hose Pipe",
+  "roman": "dispenser ka hose pipe kharab hai",
+  "title": "DU Hose Pipe Complaint Kaise Kare | e-Mitra पर डिस्पेंसर शिकायत",
+  "description": "डिस्पेंसर का होज़ पाइप खराब है? पेट्रोल पंप डीलर के लिए: e-Mitra पर डिस्पेंसर यूनिट (DU) की “Hose pipe” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nDU complaint kaise kare: e-Mitra par “dispenser ka hose pipe kharab hai” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Hose pipe” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/hose-pipe/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#DUComplaint #EMitra #PetrolPumpDealer #DealerKavach",
+  "tags": "du complaint kaise kare,hose pipe complaint,du complaint kaise karein,e mitra complaint,e mitra par complaint kaise kare,petrol pump dealer,petrol pump complaint,dispenser complaint,dispenser ka hose pipe kharab hai,ro maintenance,डीलर कवच,पेट्रोल पंप डीलर,DU शिकायत कैसे करें",
+  "steps": [
+   "ब्राउज़र खोलिए और ऊपर e-Mitra का पता लिखिए (पता वीडियो में दिखाया गया है)।",
+   "अपना 6 अंकों का SAP कोड और पासवर्ड डालिए।",
+   "नीचे का गणित का सवाल हल करके जवाब लिखिए और Sign in दबाइए।",
+   "बाईं तरफ के मेन्यू में RO Maintenance खोलिए और DU/Other Facilities Complaints दबाइए।",
+   "Retail Outlet Maintenance ▸ DU Complaints ▸ New Complaint खोलिए।",
+   "Complaint Category में Dispensing Unit/STP रहने दीजिए और Submit दबाइए।",
+   "अपने DU का सीरियल नंबर चुनिए।",
+   "Nature of Complaint में “Hose pipe” चुनिए।",
+   "जितने नोज़ल नहीं चल रहे, वो संख्या लिखिए।",
+   "Remarks में एक लाइन लिखिए कि क्या दिक्कत है, जैसे: “Hose pipe is damaged”।",
+   "Submit दबाइए। शिकायत DU वेंडर तक पहुँचती है और उसका इंजीनियर आकर ठीक करता है।"
+  ],
+  "faq": [
+   {
+    "q": "Hose Pipe की शिकायत कहाँ दर्ज होती है?",
+    "a": "e-Mitra पोर्टल पर, RO Maintenance ▸ DU Complaints ▸ New Complaint में।"
+   },
+   {
+    "q": "क्या यह शिकायत डीलर कवच से भी दर्ज करवा सकते हैं?",
+    "a": "हाँ। डीलर कवच पर रजिस्टर कीजिए और हमें बताइए कि क्या दिक्कत है, शिकायत हम दर्ज कर देंगे।"
+   }
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "title": "होज़ पाइप खराब है? शिकायत ऐसे करें"
+   },
+   {
+    "t": 5.443,
+    "title": "ब्राउज़र में यह पता लिखिए"
+   },
+   {
+    "t": 15.968,
+    "title": "सैप कोड और पासवर्ड डालिए"
+   },
+   {
+    "t": 20.456,
+    "title": "सवाल हल करके Sign in"
+   },
+   {
+    "t": 25.78,
+    "title": "RO Maintenance DU/Other Facilities"
+   },
+   {
+    "t": 33.751,
+    "title": "Retail Outlet Maintenance"
+   },
+   {
+    "t": 37.682,
+    "title": "फिर DU Complaints"
+   },
+   {
+    "t": 40.498,
+    "title": "और New Complaint"
+   },
+   {
+    "t": 42.571,
+    "title": "कैटेगरी वही, फिर Submit"
+   },
+   {
+    "t": 47.292,
+    "title": "अपने DU का सीरियल नंबर"
+   },
+   {
+    "t": 50.34,
+    "title": "शिकायत की किस्म चुनिए"
+   },
+   {
+    "t": 54.596,
+    "title": "कितने नोज़ल नहीं चल रहे"
+   },
+   {
+    "t": 58.573,
+    "title": "रिमार्क्स में एक लाइन"
+   },
+   {
+    "t": 62.002,
+    "title": "फिर Submit"
+   }
+  ],
+  "duration": 86,
+  "youtubeId": "-UAmKOO3v_4",
+  "pageUrl": "https://mdgservices.in/hi/help/hose-pipe/"
+ },
+ {
+  "slug": "printer-not-working",
+  "folder": "DU08-printer-not-working",
+  "family": "du",
+  "nature": "Printer not working",
+  "hook": "डिस्पेंसर का प्रिंटर नहीं चल रहा?",
+  "titleEn": "Printer Not Working",
+  "roman": "dispenser ka printer kaam nahi kar raha",
+  "title": "DU Printer Not Working Complaint Kaise Kare | e-Mitra पर डिस्पेंसर शिकायत",
+  "description": "डिस्पेंसर का प्रिंटर नहीं चल रहा? पेट्रोल पंप डीलर के लिए: e-Mitra पर डिस्पेंसर यूनिट (DU) की “Printer not working” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nDU complaint kaise kare: e-Mitra par “dispenser ka printer kaam nahi kar raha” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Printer not working” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/printer-not-working/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#DUComplaint #EMitra #PetrolPumpDealer #DealerKavach",
+  "tags": "du complaint kaise kare,printer not working complaint,du complaint kaise karein,e mitra complaint,e mitra par complaint kaise kare,petrol pump dealer,petrol pump complaint,dispenser complaint,dispenser ka printer kaam nahi kar raha,ro maintenance,डीलर कवच,पेट्रोल पंप डीलर,DU शिकायत कैसे करें",
+  "steps": [
+   "ब्राउज़र खोलिए और ऊपर e-Mitra का पता लिखिए (पता वीडियो में दिखाया गया है)।",
+   "अपना 6 अंकों का SAP कोड और पासवर्ड डालिए।",
+   "नीचे का गणित का सवाल हल करके जवाब लिखिए और Sign in दबाइए।",
+   "बाईं तरफ के मेन्यू में RO Maintenance खोलिए और DU/Other Facilities Complaints दबाइए।",
+   "Retail Outlet Maintenance ▸ DU Complaints ▸ New Complaint खोलिए।",
+   "Complaint Category में Dispensing Unit/STP रहने दीजिए और Submit दबाइए।",
+   "अपने DU का सीरियल नंबर चुनिए।",
+   "Nature of Complaint में “Printer not working” चुनिए।",
+   "जितने नोज़ल नहीं चल रहे, वो संख्या लिखिए।",
+   "Remarks में एक लाइन लिखिए कि क्या दिक्कत है, जैसे: “Dispenser printer is not working”।",
+   "Submit दबाइए। शिकायत DU वेंडर तक पहुँचती है और उसका इंजीनियर आकर ठीक करता है।"
+  ],
+  "faq": [
+   {
+    "q": "Printer Not Working की शिकायत कहाँ दर्ज होती है?",
+    "a": "e-Mitra पोर्टल पर, RO Maintenance ▸ DU Complaints ▸ New Complaint में।"
+   },
+   {
+    "q": "क्या यह शिकायत डीलर कवच से भी दर्ज करवा सकते हैं?",
+    "a": "हाँ। डीलर कवच पर रजिस्टर कीजिए और हमें बताइए कि क्या दिक्कत है, शिकायत हम दर्ज कर देंगे।"
+   }
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "title": "प्रिंटर नहीं चल रहा? शिकायत ऐसे करें"
+   },
+   {
+    "t": 4.607,
+    "title": "ब्राउज़र में यह पता लिखिए"
+   },
+   {
+    "t": 15.132,
+    "title": "सैप कोड और पासवर्ड डालिए"
+   },
+   {
+    "t": 19.62,
+    "title": "सवाल हल करके Sign in"
+   },
+   {
+    "t": 24.944,
+    "title": "RO Maintenance DU/Other Facilities"
+   },
+   {
+    "t": 32.915,
+    "title": "Retail Outlet Maintenance"
+   },
+   {
+    "t": 36.846,
+    "title": "फिर DU Complaints"
+   },
+   {
+    "t": 39.662,
+    "title": "और New Complaint"
+   },
+   {
+    "t": 41.735,
+    "title": "कैटेगरी वही, फिर Submit"
+   },
+   {
+    "t": 46.456,
+    "title": "अपने DU का सीरियल नंबर"
+   },
+   {
+    "t": 49.504,
+    "title": "शिकायत की किस्म चुनिए"
+   },
+   {
+    "t": 54.689,
+    "title": "कितने नोज़ल नहीं चल रहे"
+   },
+   {
+    "t": 58.666,
+    "title": "रिमार्क्स में एक लाइन"
+   },
+   {
+    "t": 62.952,
+    "title": "फिर Submit"
+   }
+  ],
+  "duration": 87,
+  "youtubeId": "qidy5ZCm9eY",
+  "pageUrl": "https://mdgservices.in/hi/help/printer-not-working/"
+ },
+ {
+  "slug": "register-not-working",
+  "folder": "DU09-register-not-working",
+  "family": "du",
+  "nature": "Register assembly not working",
+  "hook": "डिस्पेंसर का रजिस्टर नहीं चल रहा?",
+  "titleEn": "Register Not Working",
+  "roman": "dispenser ka register assembly kaam nahi kar raha",
+  "title": "DU Register Not Working Complaint Kaise Kare | e-Mitra पर डिस्पेंसर शिकायत",
+  "description": "डिस्पेंसर का रजिस्टर नहीं चल रहा? पेट्रोल पंप डीलर के लिए: e-Mitra पर डिस्पेंसर यूनिट (DU) की “Register assembly not working” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nDU complaint kaise kare: e-Mitra par “dispenser ka register assembly kaam nahi kar raha” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Register assembly not working” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/register-not-working/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#DUComplaint #EMitra #PetrolPumpDealer #DealerKavach",
+  "tags": "du complaint kaise kare,register not working complaint,du complaint kaise karein,e mitra complaint,e mitra par complaint kaise kare,petrol pump dealer,petrol pump complaint,dispenser complaint,dispenser ka register assembly kaam nahi kar raha,ro maintenance,डीलर कवच,पेट्रोल पंप डीलर,DU शिकायत कैसे करें",
+  "steps": [
+   "ब्राउज़र खोलिए और ऊपर e-Mitra का पता लिखिए (पता वीडियो में दिखाया गया है)।",
+   "अपना 6 अंकों का SAP कोड और पासवर्ड डालिए।",
+   "नीचे का गणित का सवाल हल करके जवाब लिखिए और Sign in दबाइए।",
+   "बाईं तरफ के मेन्यू में RO Maintenance खोलिए और DU/Other Facilities Complaints दबाइए।",
+   "Retail Outlet Maintenance ▸ DU Complaints ▸ New Complaint खोलिए।",
+   "Complaint Category में Dispensing Unit/STP रहने दीजिए और Submit दबाइए।",
+   "अपने DU का सीरियल नंबर चुनिए।",
+   "Nature of Complaint में “Register assembly not working” चुनिए।",
+   "जितने नोज़ल नहीं चल रहे, वो संख्या लिखिए।",
+   "Remarks में एक लाइन लिखिए कि क्या दिक्कत है, जैसे: “Register assembly is not working”।",
+   "Submit दबाइए। शिकायत DU वेंडर तक पहुँचती है और उसका इंजीनियर आकर ठीक करता है।"
+  ],
+  "faq": [
+   {
+    "q": "Register Not Working की शिकायत कहाँ दर्ज होती है?",
+    "a": "e-Mitra पोर्टल पर, RO Maintenance ▸ DU Complaints ▸ New Complaint में।"
+   },
+   {
+    "q": "क्या यह शिकायत डीलर कवच से भी दर्ज करवा सकते हैं?",
+    "a": "हाँ। डीलर कवच पर रजिस्टर कीजिए और हमें बताइए कि क्या दिक्कत है, शिकायत हम दर्ज कर देंगे।"
+   }
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "title": "रजिस्टर नहीं चल रहा? शिकायत ऐसे करें"
+   },
+   {
+    "t": 6.139,
+    "title": "ब्राउज़र में यह पता लिखिए"
+   },
+   {
+    "t": 16.664,
+    "title": "सैप कोड और पासवर्ड डालिए"
+   },
+   {
+    "t": 21.153,
+    "title": "सवाल हल करके Sign in"
+   },
+   {
+    "t": 26.477,
+    "title": "RO Maintenance DU/Other Facilities"
+   },
+   {
+    "t": 34.448,
+    "title": "Retail Outlet Maintenance"
+   },
+   {
+    "t": 38.378,
+    "title": "फिर DU Complaints"
+   },
+   {
+    "t": 41.195,
+    "title": "और New Complaint"
+   },
+   {
+    "t": 43.268,
+    "title": "कैटेगरी वही, फिर Submit"
+   },
+   {
+    "t": 47.988,
+    "title": "अपने DU का सीरियल नंबर"
+   },
+   {
+    "t": 51.037,
+    "title": "शिकायत की किस्म चुनिए"
+   },
+   {
+    "t": 56.5,
+    "title": "कितने नोज़ल नहीं चल रहे"
+   },
+   {
+    "t": 60.477,
+    "title": "रिमार्क्स में एक लाइन"
+   },
+   {
+    "t": 64.763,
+    "title": "फिर Submit"
+   }
+  ],
+  "duration": 88,
+  "youtubeId": "A9KsD6LRoME",
+  "pageUrl": "https://mdgservices.in/hi/help/register-not-working/"
+ },
+ {
+  "slug": "suction-failure",
+  "folder": "DU10-suction-failure",
+  "family": "du",
+  "nature": "Suction faliure",
+  "hook": "डिस्पेंसर तेल खींच नहीं रहा?",
+  "titleEn": "Suction Failure",
+  "roman": "dispenser tel kheench nahi raha",
+  "title": "DU Suction Failure Complaint Kaise Kare | e-Mitra पर डिस्पेंसर शिकायत",
+  "description": "डिस्पेंसर तेल खींच नहीं रहा? पेट्रोल पंप डीलर के लिए: e-Mitra पर डिस्पेंसर यूनिट (DU) की “Suction faliure” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nDU complaint kaise kare: e-Mitra par “dispenser tel kheench nahi raha” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Suction faliure” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/suction-failure/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#DUComplaint #EMitra #PetrolPumpDealer #DealerKavach",
+  "tags": "du complaint kaise kare,suction failure complaint,du complaint kaise karein,e mitra complaint,e mitra par complaint kaise kare,petrol pump dealer,petrol pump complaint,dispenser complaint,dispenser tel kheench nahi raha,ro maintenance,डीलर कवच,पेट्रोल पंप डीलर,DU शिकायत कैसे करें",
+  "steps": [
+   "ब्राउज़र खोलिए और ऊपर e-Mitra का पता लिखिए (पता वीडियो में दिखाया गया है)।",
+   "अपना 6 अंकों का SAP कोड और पासवर्ड डालिए।",
+   "नीचे का गणित का सवाल हल करके जवाब लिखिए और Sign in दबाइए।",
+   "बाईं तरफ के मेन्यू में RO Maintenance खोलिए और DU/Other Facilities Complaints दबाइए।",
+   "Retail Outlet Maintenance ▸ DU Complaints ▸ New Complaint खोलिए।",
+   "Complaint Category में Dispensing Unit/STP रहने दीजिए और Submit दबाइए।",
+   "अपने DU का सीरियल नंबर चुनिए।",
+   "Nature of Complaint में “Suction faliure” चुनिए।",
+   "जितने नोज़ल नहीं चल रहे, वो संख्या लिखिए।",
+   "Remarks में एक लाइन लिखिए कि क्या दिक्कत है, जैसे: “Pump is not sucking fuel”।",
+   "Submit दबाइए। शिकायत DU वेंडर तक पहुँचती है और उसका इंजीनियर आकर ठीक करता है।"
+  ],
+  "faq": [
+   {
+    "q": "Suction Failure की शिकायत कहाँ दर्ज होती है?",
+    "a": "e-Mitra पोर्टल पर, RO Maintenance ▸ DU Complaints ▸ New Complaint में।"
+   },
+   {
+    "q": "क्या यह शिकायत डीलर कवच से भी दर्ज करवा सकते हैं?",
+    "a": "हाँ। डीलर कवच पर रजिस्टर कीजिए और हमें बताइए कि क्या दिक्कत है, शिकायत हम दर्ज कर देंगे।"
+   }
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "title": "तेल खींच नहीं रहा? शिकायत ऐसे करें"
+   },
+   {
+    "t": 5.675,
+    "title": "ब्राउज़र में यह पता लिखिए"
+   },
+   {
+    "t": 16.2,
+    "title": "सैप कोड और पासवर्ड डालिए"
+   },
+   {
+    "t": 20.688,
+    "title": "सवाल हल करके Sign in"
+   },
+   {
+    "t": 26.012,
+    "title": "RO Maintenance DU/Other Facilities"
+   },
+   {
+    "t": 33.983,
+    "title": "Retail Outlet Maintenance"
+   },
+   {
+    "t": 37.914,
+    "title": "फिर DU Complaints"
+   },
+   {
+    "t": 40.73,
+    "title": "और New Complaint"
+   },
+   {
+    "t": 42.803,
+    "title": "कैटेगरी वही, फिर Submit"
+   },
+   {
+    "t": 47.524,
+    "title": "अपने DU का सीरियल नंबर"
+   },
+   {
+    "t": 50.572,
+    "title": "शिकायत की किस्म चुनिए"
+   },
+   {
+    "t": 55.292,
+    "title": "कितने नोज़ल नहीं चल रहे"
+   },
+   {
+    "t": 59.27,
+    "title": "रिमार्क्स में एक लाइन"
+   },
+   {
+    "t": 62.984,
+    "title": "फिर Submit"
+   }
+  ],
+  "duration": 87,
+  "youtubeId": "GDUgL9QvF8w",
+  "pageUrl": "https://mdgservices.in/hi/help/suction-failure/"
+ },
+ {
+  "slug": "water-ingress",
+  "folder": "EFMS01-water-ingress",
+  "family": "efms",
+  "nature": "Water ingress in Tank",
+  "hook": "टैंक में पानी आ गया है?",
+  "titleEn": "Water Ingress in Tank",
+  "roman": "tank mein paani aa gaya hai",
+  "title": "Water Ingress in Tank Complaint Kaise Kare | e-Mitra EFMS पर शिकायत",
+  "description": "टैंक में पानी आ गया है? पेट्रोल पंप डीलर के लिए: e-Mitra पर पंप की सुविधा (EFMS) की “Water ingress in Tank” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nEFMS complaint kaise kare: e-Mitra par “tank mein paani aa gaya hai” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Water ingress in Tank” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/water-ingress/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#EFMSComplaint #EMitra #PetrolPumpDealer #DealerKavach",
+  "tags": "efms complaint kaise kare,water ingress in tank complaint,efms complaint kaise karein,e mitra complaint,e mitra par complaint kaise kare,petrol pump dealer,petrol pump complaint,efms complaint,tank mein paani aa gaya hai,ro maintenance,डीलर कवच,पेट्रोल पंप डीलर,EFMS शिकायत कैसे करें",
+  "steps": [
+   "ब्राउज़र खोलिए और ऊपर e-Mitra का पता लिखिए (पता वीडियो में दिखाया गया है)।",
+   "अपना 6 अंकों का SAP कोड और पासवर्ड डालिए।",
+   "नीचे का गणित का सवाल हल करके जवाब लिखिए और Sign in दबाइए।",
+   "बाईं तरफ के मेन्यू में RO Maintenance खोलिए और EFMS (Other Facilities) Complaints दबाइए।",
+   "Retail Outlet Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint खोलिए।",
+   "“Select the Facility requiring maintenance” में “Storage Tank” चुनिए।",
+   "Nature of Complaint में “Water ingress in Tank” चुनिए।",
+   "Remark में एक लाइन लिखिए कि क्या दिक्कत है, जैसे: “Water found in the tank during the dip check”।",
+   "Whether sales stopped में YES चुनिए अगर इस वजह से बिक्री रुकी है (तब बंद प्रोडक्ट और नोज़ल की जानकारी भी भरनी होती है), वरना NO।",
+   "Submit दबाइए। शिकायत मेंटेनेंस टीम तक पहुँचती है। बाद में EFMS Complaint List में उसकी स्थिति देख सकते हैं।"
+  ],
+  "faq": [
+   {
+    "q": "Water Ingress in Tank की शिकायत कहाँ दर्ज होती है?",
+    "a": "e-Mitra पोर्टल पर, RO Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint में।"
+   },
+   {
+    "q": "क्या यह शिकायत डीलर कवच से भी दर्ज करवा सकते हैं?",
+    "a": "हाँ। डीलर कवच पर रजिस्टर कीजिए और हमें बताइए कि क्या दिक्कत है, शिकायत हम दर्ज कर देंगे।"
+   }
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "title": "टैंक में पानी आ गया? शिकायत ऐसे करें"
+   },
+   {
+    "t": 4.467,
+    "title": "ब्राउज़र में यह पता लिखिए"
+   },
+   {
+    "t": 14.993,
+    "title": "सैप कोड और पासवर्ड डालिए"
+   },
+   {
+    "t": 19.481,
+    "title": "सवाल हल करके Sign in"
+   },
+   {
+    "t": 24.805,
+    "title": "RO Maintenance EFMS"
+   },
+   {
+    "t": 33.147,
+    "title": "Retail Outlet Maintenance"
+   },
+   {
+    "t": 37.078,
+    "title": "फिर EFMS"
+   },
+   {
+    "t": 41.195,
+    "title": "और New Complaint"
+   },
+   {
+    "t": 43.268,
+    "title": "सुविधा चुनिए Storage Tank"
+   },
+   {
+    "t": 46.966,
+    "title": "शिकायत की किस्म चुनिए"
+   },
+   {
+    "t": 51.826,
+    "title": "रिमार्क्स में एक लाइन"
+   },
+   {
+    "t": 56.969,
+    "title": "बिक्री रुकी हो तो YES चुनिए"
+   },
+   {
+    "t": 68.33,
+    "title": "फिर Submit"
+   }
+  ],
+  "duration": 95,
+  "youtubeId": null,
+  "pageUrl": "https://mdgservices.in/hi/help/water-ingress/"
+ },
+ {
+  "slug": "pipeline-suction-failure",
+  "folder": "EFMS02-pipeline-suction-failure",
+  "family": "efms",
+  "nature": "Pipeline Suction Failure",
+  "hook": "पाइपलाइन में सक्शन फेल्योर है?",
+  "titleEn": "Pipeline Suction Failure",
+  "roman": "pipeline mein suction failure hai",
+  "title": "Pipeline Suction Failure Complaint Kaise Kare | e-Mitra EFMS पर शिकायत",
+  "description": "पाइपलाइन में सक्शन फेल्योर है? पेट्रोल पंप डीलर के लिए: e-Mitra पर पंप की सुविधा (EFMS) की “Pipeline Suction Failure” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nEFMS complaint kaise kare: e-Mitra par “pipeline mein suction failure hai” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Pipeline Suction Failure” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/pipeline-suction-failure/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#EFMSComplaint #EMitra #PetrolPumpDealer #DealerKavach",
+  "tags": "efms complaint kaise kare,pipeline suction failure complaint,efms complaint kaise karein,e mitra complaint,e mitra par complaint kaise kare,petrol pump dealer,petrol pump complaint,efms complaint,pipeline mein suction failure hai,ro maintenance,डीलर कवच,पेट्रोल पंप डीलर,EFMS शिकायत कैसे करें",
+  "steps": [
+   "ब्राउज़र खोलिए और ऊपर e-Mitra का पता लिखिए (पता वीडियो में दिखाया गया है)।",
+   "अपना 6 अंकों का SAP कोड और पासवर्ड डालिए।",
+   "नीचे का गणित का सवाल हल करके जवाब लिखिए और Sign in दबाइए।",
+   "बाईं तरफ के मेन्यू में RO Maintenance खोलिए और EFMS (Other Facilities) Complaints दबाइए।",
+   "Retail Outlet Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint खोलिए।",
+   "“Select the Facility requiring maintenance” में “Pipeline” चुनिए।",
+   "Nature of Complaint में “Pipeline Suction Failure” चुनिए।",
+   "Remark में एक लाइन लिखिए कि क्या दिक्कत है, जैसे: “Suction failure in the product pipeline”।",
+   "Whether sales stopped में YES चुनिए अगर इस वजह से बिक्री रुकी है (तब बंद प्रोडक्ट और नोज़ल की जानकारी भी भरनी होती है), वरना NO।",
+   "Submit दबाइए। शिकायत मेंटेनेंस टीम तक पहुँचती है। बाद में EFMS Complaint List में उसकी स्थिति देख सकते हैं।"
+  ],
+  "faq": [
+   {
+    "q": "Pipeline Suction Failure की शिकायत कहाँ दर्ज होती है?",
+    "a": "e-Mitra पोर्टल पर, RO Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint में।"
+   },
+   {
+    "q": "क्या यह शिकायत डीलर कवच से भी दर्ज करवा सकते हैं?",
+    "a": "हाँ। डीलर कवच पर रजिस्टर कीजिए और हमें बताइए कि क्या दिक्कत है, शिकायत हम दर्ज कर देंगे।"
+   }
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "title": "पाइपलाइन में सक्शन फेल्योर? शिकायत ऐसे करें"
+   },
+   {
+    "t": 5.257,
+    "title": "ब्राउज़र में यह पता लिखिए"
+   },
+   {
+    "t": 15.782,
+    "title": "सैप कोड और पासवर्ड डालिए"
+   },
+   {
+    "t": 20.27,
+    "title": "सवाल हल करके Sign in"
+   },
+   {
+    "t": 25.594,
+    "title": "RO Maintenance EFMS"
+   },
+   {
+    "t": 33.937,
+    "title": "Retail Outlet Maintenance"
+   },
+   {
+    "t": 37.868,
+    "title": "फिर EFMS"
+   },
+   {
+    "t": 41.984,
+    "title": "और New Complaint"
+   },
+   {
+    "t": 44.057,
+    "title": "सुविधा चुनिए Pipeline"
+   },
+   {
+    "t": 48.313,
+    "title": "शिकायत की किस्म चुनिए"
+   },
+   {
+    "t": 53.266,
+    "title": "रिमार्क्स में एक लाइन"
+   },
+   {
+    "t": 58.051,
+    "title": "बिक्री रुकी हो तो YES चुनिए"
+   },
+   {
+    "t": 69.413,
+    "title": "फिर Submit"
+   }
+  ],
+  "duration": 96,
+  "youtubeId": null,
+  "pageUrl": "https://mdgservices.in/hi/help/pipeline-suction-failure/"
+ },
+ {
+  "slug": "product-pipeline-leakage",
+  "folder": "EFMS03-product-pipeline-leakage",
+  "family": "efms",
+  "nature": "Product Pipeline Leakage",
+  "hook": "पाइपलाइन से तेल लीक हो रहा है?",
+  "titleEn": "Pipeline Leakage",
+  "roman": "pipeline se tel leak ho raha hai",
+  "title": "Pipeline Leakage Complaint Kaise Kare | e-Mitra EFMS पर शिकायत",
+  "description": "पाइपलाइन से तेल लीक हो रहा है? पेट्रोल पंप डीलर के लिए: e-Mitra पर पंप की सुविधा (EFMS) की “Product Pipeline Leakage” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nEFMS complaint kaise kare: e-Mitra par “pipeline se tel leak ho raha hai” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Product Pipeline Leakage” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/product-pipeline-leakage/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#EFMSComplaint #EMitra #PetrolPumpDealer #DealerKavach",
+  "tags": "efms complaint kaise kare,pipeline leakage complaint,efms complaint kaise karein,e mitra complaint,e mitra par complaint kaise kare,petrol pump dealer,petrol pump complaint,efms complaint,pipeline se tel leak ho raha hai,ro maintenance,डीलर कवच,पेट्रोल पंप डीलर,EFMS शिकायत कैसे करें",
+  "steps": [
+   "ब्राउज़र खोलिए और ऊपर e-Mitra का पता लिखिए (पता वीडियो में दिखाया गया है)।",
+   "अपना 6 अंकों का SAP कोड और पासवर्ड डालिए।",
+   "नीचे का गणित का सवाल हल करके जवाब लिखिए और Sign in दबाइए।",
+   "बाईं तरफ के मेन्यू में RO Maintenance खोलिए और EFMS (Other Facilities) Complaints दबाइए।",
+   "Retail Outlet Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint खोलिए।",
+   "“Select the Facility requiring maintenance” में “Pipeline” चुनिए।",
+   "Nature of Complaint में “Product Pipeline Leakage” चुनिए।",
+   "Remark में एक लाइन लिखिए कि क्या दिक्कत है, जैसे: “Product is leaking from the underground pipeline”।",
+   "Whether sales stopped में YES चुनिए अगर इस वजह से बिक्री रुकी है (तब बंद प्रोडक्ट और नोज़ल की जानकारी भी भरनी होती है), वरना NO।",
+   "Submit दबाइए। शिकायत मेंटेनेंस टीम तक पहुँचती है। बाद में EFMS Complaint List में उसकी स्थिति देख सकते हैं।"
+  ],
+  "faq": [
+   {
+    "q": "Pipeline Leakage की शिकायत कहाँ दर्ज होती है?",
+    "a": "e-Mitra पोर्टल पर, RO Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint में।"
+   },
+   {
+    "q": "क्या यह शिकायत डीलर कवच से भी दर्ज करवा सकते हैं?",
+    "a": "हाँ। डीलर कवच पर रजिस्टर कीजिए और हमें बताइए कि क्या दिक्कत है, शिकायत हम दर्ज कर देंगे।"
+   }
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "title": "पाइपलाइन से तेल लीक हो रहा? शिकायत ऐसे करें"
+   },
+   {
+    "t": 4.746,
+    "title": "ब्राउज़र में यह पता लिखिए"
+   },
+   {
+    "t": 15.271,
+    "title": "सैप कोड और पासवर्ड डालिए"
+   },
+   {
+    "t": 19.759,
+    "title": "सवाल हल करके Sign in"
+   },
+   {
+    "t": 25.083,
+    "title": "RO Maintenance EFMS"
+   },
+   {
+    "t": 33.426,
+    "title": "Retail Outlet Maintenance"
+   },
+   {
+    "t": 37.357,
+    "title": "फिर EFMS"
+   },
+   {
+    "t": 41.473,
+    "title": "और New Complaint"
+   },
+   {
+    "t": 43.546,
+    "title": "सुविधा चुनिए Pipeline"
+   },
+   {
+    "t": 47.802,
+    "title": "शिकायत की किस्म चुनिए"
+   },
+   {
+    "t": 53.126,
+    "title": "रिमार्क्स में एक लाइन"
+   },
+   {
+    "t": 58.555,
+    "title": "बिक्री रुकी हो तो YES चुनिए"
+   },
+   {
+    "t": 69.916,
+    "title": "फिर Submit"
+   }
+  ],
+  "duration": 97,
+  "youtubeId": null,
+  "pageUrl": "https://mdgservices.in/hi/help/product-pipeline-leakage/"
+ },
+ {
+  "slug": "check-valve-faulty",
+  "folder": "EFMS04-check-valve-faulty",
+  "family": "efms",
+  "nature": "Check Valve faulty",
+  "hook": "चेक वाल्व खराब है?",
+  "titleEn": "Check Valve Faulty",
+  "roman": "check valve kharab hai",
+  "title": "Check Valve Faulty Complaint Kaise Kare | e-Mitra EFMS पर शिकायत",
+  "description": "चेक वाल्व खराब है? पेट्रोल पंप डीलर के लिए: e-Mitra पर पंप की सुविधा (EFMS) की “Check Valve faulty” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nEFMS complaint kaise kare: e-Mitra par “check valve kharab hai” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Check Valve faulty” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/check-valve-faulty/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#EFMSComplaint #EMitra #PetrolPumpDealer #DealerKavach",
+  "tags": "efms complaint kaise kare,check valve faulty complaint,efms complaint kaise karein,e mitra complaint,e mitra par complaint kaise kare,petrol pump dealer,petrol pump complaint,efms complaint,check valve kharab hai,ro maintenance,डीलर कवच,पेट्रोल पंप डीलर,EFMS शिकायत कैसे करें",
+  "steps": [
+   "ब्राउज़र खोलिए और ऊपर e-Mitra का पता लिखिए (पता वीडियो में दिखाया गया है)।",
+   "अपना 6 अंकों का SAP कोड और पासवर्ड डालिए।",
+   "नीचे का गणित का सवाल हल करके जवाब लिखिए और Sign in दबाइए।",
+   "बाईं तरफ के मेन्यू में RO Maintenance खोलिए और EFMS (Other Facilities) Complaints दबाइए।",
+   "Retail Outlet Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint खोलिए।",
+   "“Select the Facility requiring maintenance” में “Pipeline” चुनिए।",
+   "Nature of Complaint में “Check Valve faulty” चुनिए।",
+   "Remark में एक लाइन लिखिए कि क्या दिक्कत है, जैसे: “Check valve is faulty”।",
+   "Whether sales stopped में YES चुनिए अगर इस वजह से बिक्री रुकी है (तब बंद प्रोडक्ट और नोज़ल की जानकारी भी भरनी होती है), वरना NO।",
+   "Submit दबाइए। शिकायत मेंटेनेंस टीम तक पहुँचती है। बाद में EFMS Complaint List में उसकी स्थिति देख सकते हैं।"
+  ],
+  "faq": [
+   {
+    "q": "Check Valve Faulty की शिकायत कहाँ दर्ज होती है?",
+    "a": "e-Mitra पोर्टल पर, RO Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint में।"
+   },
+   {
+    "q": "क्या यह शिकायत डीलर कवच से भी दर्ज करवा सकते हैं?",
+    "a": "हाँ। डीलर कवच पर रजिस्टर कीजिए और हमें बताइए कि क्या दिक्कत है, शिकायत हम दर्ज कर देंगे।"
+   }
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "title": "चेक वाल्व खराब है? शिकायत ऐसे करें"
+   },
+   {
+    "t": 4.235,
+    "title": "ब्राउज़र में यह पता लिखिए"
+   },
+   {
+    "t": 14.76,
+    "title": "सैप कोड और पासवर्ड डालिए"
+   },
+   {
+    "t": 19.249,
+    "title": "सवाल हल करके Sign in"
+   },
+   {
+    "t": 24.573,
+    "title": "RO Maintenance EFMS"
+   },
+   {
+    "t": 32.915,
+    "title": "Retail Outlet Maintenance"
+   },
+   {
+    "t": 36.846,
+    "title": "फिर EFMS"
+   },
+   {
+    "t": 40.962,
+    "title": "और New Complaint"
+   },
+   {
+    "t": 43.036,
+    "title": "सुविधा चुनिए Pipeline"
+   },
+   {
+    "t": 47.292,
+    "title": "शिकायत की किस्म चुनिए"
+   },
+   {
+    "t": 52.941,
+    "title": "रिमार्क्स में एक लाइन"
+   },
+   {
+    "t": 56.441,
+    "title": "बिक्री रुकी हो तो YES चुनिए"
+   },
+   {
+    "t": 67.802,
+    "title": "फिर Submit"
+   }
+  ],
+  "duration": 95,
+  "youtubeId": null,
+  "pageUrl": "https://mdgservices.in/hi/help/check-valve-faulty/"
+ },
+ {
+  "slug": "vent-pipe-choked",
+  "folder": "EFMS05-vent-pipe-choked",
+  "family": "efms",
+  "nature": "Vent Pipe Choked",
+  "hook": "टैंक का वेंट पाइप चोक है?",
+  "titleEn": "Tank Vent Pipe Choked",
+  "roman": "tank ka vent pipe choke ho gaya hai",
+  "title": "Tank Vent Pipe Choked Complaint Kaise Kare | e-Mitra EFMS पर शिकायत",
+  "description": "टैंक का वेंट पाइप चोक है? पेट्रोल पंप डीलर के लिए: e-Mitra पर पंप की सुविधा (EFMS) की “Vent Pipe Choked” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nEFMS complaint kaise kare: e-Mitra par “tank ka vent pipe choke ho gaya hai” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Vent Pipe Choked” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/vent-pipe-choked/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#EFMSComplaint #EMitra #PetrolPumpDealer #DealerKavach",
+  "tags": "efms complaint kaise kare,tank vent pipe choked complaint,efms complaint kaise karein,e mitra complaint,e mitra par complaint kaise kare,petrol pump dealer,petrol pump complaint,efms complaint,tank ka vent pipe choke ho gaya hai,ro maintenance,डीलर कवच,पेट्रोल पंप डीलर,EFMS शिकायत कैसे करें",
+  "steps": [
+   "ब्राउज़र खोलिए और ऊपर e-Mitra का पता लिखिए (पता वीडियो में दिखाया गया है)।",
+   "अपना 6 अंकों का SAP कोड और पासवर्ड डालिए।",
+   "नीचे का गणित का सवाल हल करके जवाब लिखिए और Sign in दबाइए।",
+   "बाईं तरफ के मेन्यू में RO Maintenance खोलिए और EFMS (Other Facilities) Complaints दबाइए।",
+   "Retail Outlet Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint खोलिए।",
+   "“Select the Facility requiring maintenance” में “Storage Tank” चुनिए।",
+   "Nature of Complaint में “Vent Pipe Choked” चुनिए।",
+   "Remark में एक लाइन लिखिए कि क्या दिक्कत है, जैसे: “Tank vent pipe is choked”।",
+   "Whether sales stopped में YES चुनिए अगर इस वजह से बिक्री रुकी है (तब बंद प्रोडक्ट और नोज़ल की जानकारी भी भरनी होती है), वरना NO।",
+   "Submit दबाइए। शिकायत मेंटेनेंस टीम तक पहुँचती है। बाद में EFMS Complaint List में उसकी स्थिति देख सकते हैं।"
+  ],
+  "faq": [
+   {
+    "q": "Tank Vent Pipe Choked की शिकायत कहाँ दर्ज होती है?",
+    "a": "e-Mitra पोर्टल पर, RO Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint में।"
+   },
+   {
+    "q": "क्या यह शिकायत डीलर कवच से भी दर्ज करवा सकते हैं?",
+    "a": "हाँ। डीलर कवच पर रजिस्टर कीजिए और हमें बताइए कि क्या दिक्कत है, शिकायत हम दर्ज कर देंगे।"
+   }
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "title": "वेंट पाइप चोक है? शिकायत ऐसे करें"
+   },
+   {
+    "t": 5.35,
+    "title": "ब्राउज़र में यह पता लिखिए"
+   },
+   {
+    "t": 15.875,
+    "title": "सैप कोड और पासवर्ड डालिए"
+   },
+   {
+    "t": 20.363,
+    "title": "सवाल हल करके Sign in"
+   },
+   {
+    "t": 25.687,
+    "title": "RO Maintenance EFMS"
+   },
+   {
+    "t": 34.03,
+    "title": "Retail Outlet Maintenance"
+   },
+   {
+    "t": 37.96,
+    "title": "फिर EFMS"
+   },
+   {
+    "t": 42.077,
+    "title": "और New Complaint"
+   },
+   {
+    "t": 44.15,
+    "title": "सुविधा चुनिए Storage Tank"
+   },
+   {
+    "t": 47.849,
+    "title": "शिकायत की किस्म चुनिए"
+   },
+   {
+    "t": 52.662,
+    "title": "रिमार्क्स में एक लाइन"
+   },
+   {
+    "t": 56.376,
+    "title": "बिक्री रुकी हो तो YES चुनिए"
+   },
+   {
+    "t": 67.737,
+    "title": "फिर Submit"
+   }
+  ],
+  "duration": 95,
+  "youtubeId": null,
+  "pageUrl": "https://mdgservices.in/hi/help/vent-pipe-choked/"
+ },
+ {
+  "slug": "manhole-chamber-damaged",
+  "folder": "EFMS06-manhole-chamber-damaged",
+  "family": "efms",
+  "nature": "Manhole Chambers damaged",
+  "hook": "टैंक का मैनहोल चैंबर टूटा है?",
+  "titleEn": "Manhole Chamber Damaged",
+  "roman": "tank ka manhole chamber toot gaya hai",
+  "title": "Manhole Chamber Damaged Complaint Kaise Kare | e-Mitra EFMS पर शिकायत",
+  "description": "टैंक का मैनहोल चैंबर टूटा है? पेट्रोल पंप डीलर के लिए: e-Mitra पर पंप की सुविधा (EFMS) की “Manhole Chambers damaged” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nEFMS complaint kaise kare: e-Mitra par “tank ka manhole chamber toot gaya hai” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Manhole Chambers damaged” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/manhole-chamber-damaged/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#EFMSComplaint #EMitra #PetrolPumpDealer #DealerKavach",
+  "tags": "efms complaint kaise kare,manhole chamber damaged complaint,efms complaint kaise karein,e mitra complaint,e mitra par complaint kaise kare,petrol pump dealer,petrol pump complaint,efms complaint,tank ka manhole chamber toot gaya hai,ro maintenance,डीलर कवच,पेट्रोल पंप डीलर,EFMS शिकायत कैसे करें",
+  "steps": [
+   "ब्राउज़र खोलिए और ऊपर e-Mitra का पता लिखिए (पता वीडियो में दिखाया गया है)।",
+   "अपना 6 अंकों का SAP कोड और पासवर्ड डालिए।",
+   "नीचे का गणित का सवाल हल करके जवाब लिखिए और Sign in दबाइए।",
+   "बाईं तरफ के मेन्यू में RO Maintenance खोलिए और EFMS (Other Facilities) Complaints दबाइए।",
+   "Retail Outlet Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint खोलिए।",
+   "“Select the Facility requiring maintenance” में “Storage Tank” चुनिए।",
+   "Nature of Complaint में “Manhole Chambers damaged” चुनिए।",
+   "Remark में एक लाइन लिखिए कि क्या दिक्कत है, जैसे: “Tank manhole chamber is damaged”।",
+   "Whether sales stopped में YES चुनिए अगर इस वजह से बिक्री रुकी है (तब बंद प्रोडक्ट और नोज़ल की जानकारी भी भरनी होती है), वरना NO।",
+   "Submit दबाइए। शिकायत मेंटेनेंस टीम तक पहुँचती है। बाद में EFMS Complaint List में उसकी स्थिति देख सकते हैं।"
+  ],
+  "faq": [
+   {
+    "q": "Manhole Chamber Damaged की शिकायत कहाँ दर्ज होती है?",
+    "a": "e-Mitra पोर्टल पर, RO Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint में।"
+   },
+   {
+    "q": "क्या यह शिकायत डीलर कवच से भी दर्ज करवा सकते हैं?",
+    "a": "हाँ। डीलर कवच पर रजिस्टर कीजिए और हमें बताइए कि क्या दिक्कत है, शिकायत हम दर्ज कर देंगे।"
+   }
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "title": "मैनहोल चैंबर टूटा है? शिकायत ऐसे करें"
+   },
+   {
+    "t": 5.861,
+    "title": "ब्राउज़र में यह पता लिखिए"
+   },
+   {
+    "t": 16.386,
+    "title": "सैप कोड और पासवर्ड डालिए"
+   },
+   {
+    "t": 20.874,
+    "title": "सवाल हल करके Sign in"
+   },
+   {
+    "t": 26.198,
+    "title": "RO Maintenance EFMS"
+   },
+   {
+    "t": 34.541,
+    "title": "Retail Outlet Maintenance"
+   },
+   {
+    "t": 38.471,
+    "title": "फिर EFMS"
+   },
+   {
+    "t": 42.588,
+    "title": "और New Complaint"
+   },
+   {
+    "t": 44.661,
+    "title": "सुविधा चुनिए Storage Tank"
+   },
+   {
+    "t": 48.36,
+    "title": "शिकायत की किस्म चुनिए"
+   },
+   {
+    "t": 54.148,
+    "title": "रिमार्क्स में एक लाइन"
+   },
+   {
+    "t": 58.362,
+    "title": "बिक्री रुकी हो तो YES चुनिए"
+   },
+   {
+    "t": 69.723,
+    "title": "फिर Submit"
+   }
+  ],
+  "duration": 97,
+  "youtubeId": null,
+  "pageUrl": "https://mdgservices.in/hi/help/manhole-chamber-damaged/"
+ },
+ {
+  "slug": "camlock-leakage",
+  "folder": "EFMS07-camlock-leakage",
+  "family": "efms",
+  "nature": "Camlock Coupling Leakage",
+  "hook": "कैमलॉक कपलिंग से तेल लीक हो रहा है?",
+  "titleEn": "Camlock Coupling Leakage",
+  "roman": "camlock coupling se leakage ho rahi hai",
+  "title": "Camlock Coupling Leakage Complaint Kaise Kare | e-Mitra EFMS पर शिकायत",
+  "description": "कैमलॉक कपलिंग से तेल लीक हो रहा है? पेट्रोल पंप डीलर के लिए: e-Mitra पर पंप की सुविधा (EFMS) की “Camlock Coupling Leakage” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nEFMS complaint kaise kare: e-Mitra par “camlock coupling se leakage ho rahi hai” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Camlock Coupling Leakage” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/camlock-leakage/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#EFMSComplaint #EMitra #PetrolPumpDealer #DealerKavach",
+  "tags": "efms complaint kaise kare,camlock coupling leakage complaint,efms complaint kaise karein,e mitra complaint,e mitra par complaint kaise kare,petrol pump dealer,petrol pump complaint,efms complaint,camlock coupling se leakage ho rahi hai,ro maintenance,डीलर कवच,पेट्रोल पंप डीलर,EFMS शिकायत कैसे करें",
+  "steps": [
+   "ब्राउज़र खोलिए और ऊपर e-Mitra का पता लिखिए (पता वीडियो में दिखाया गया है)।",
+   "अपना 6 अंकों का SAP कोड और पासवर्ड डालिए।",
+   "नीचे का गणित का सवाल हल करके जवाब लिखिए और Sign in दबाइए।",
+   "बाईं तरफ के मेन्यू में RO Maintenance खोलिए और EFMS (Other Facilities) Complaints दबाइए।",
+   "Retail Outlet Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint खोलिए।",
+   "“Select the Facility requiring maintenance” में “Storage Tank” चुनिए।",
+   "Nature of Complaint में “Camlock Coupling Leakage” चुनिए।",
+   "Remark में एक लाइन लिखिए कि क्या दिक्कत है, जैसे: “Camlock coupling is leaking”।",
+   "Whether sales stopped में YES चुनिए अगर इस वजह से बिक्री रुकी है (तब बंद प्रोडक्ट और नोज़ल की जानकारी भी भरनी होती है), वरना NO।",
+   "Submit दबाइए। शिकायत मेंटेनेंस टीम तक पहुँचती है। बाद में EFMS Complaint List में उसकी स्थिति देख सकते हैं।"
+  ],
+  "faq": [
+   {
+    "q": "Camlock Coupling Leakage की शिकायत कहाँ दर्ज होती है?",
+    "a": "e-Mitra पोर्टल पर, RO Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint में।"
+   },
+   {
+    "q": "क्या यह शिकायत डीलर कवच से भी दर्ज करवा सकते हैं?",
+    "a": "हाँ। डीलर कवच पर रजिस्टर कीजिए और हमें बताइए कि क्या दिक्कत है, शिकायत हम दर्ज कर देंगे।"
+   }
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "title": "कैमलॉक कपलिंग लीक हो रही? शिकायत ऐसे करें"
+   },
+   {
+    "t": 5.907,
+    "title": "ब्राउज़र में यह पता लिखिए"
+   },
+   {
+    "t": 16.432,
+    "title": "सैप कोड और पासवर्ड डालिए"
+   },
+   {
+    "t": 20.92,
+    "title": "सवाल हल करके Sign in"
+   },
+   {
+    "t": 26.244,
+    "title": "RO Maintenance EFMS"
+   },
+   {
+    "t": 34.587,
+    "title": "Retail Outlet Maintenance"
+   },
+   {
+    "t": 38.518,
+    "title": "फिर EFMS"
+   },
+   {
+    "t": 42.634,
+    "title": "और New Complaint"
+   },
+   {
+    "t": 44.707,
+    "title": "सुविधा चुनिए Storage Tank"
+   },
+   {
+    "t": 48.406,
+    "title": "शिकायत की किस्म चुनिए"
+   },
+   {
+    "t": 54.241,
+    "title": "रिमार्क्स में एक लाइन"
+   },
+   {
+    "t": 58.169,
+    "title": "बिक्री रुकी हो तो YES चुनिए"
+   },
+   {
+    "t": 69.531,
+    "title": "फिर Submit"
+   }
+  ],
+  "duration": 97,
+  "youtubeId": null,
+  "pageUrl": "https://mdgservices.in/hi/help/camlock-leakage/"
+ },
+ {
+  "slug": "earthing-faulty",
+  "folder": "EFMS08-earthing-faulty",
+  "family": "efms",
+  "nature": "Earthing/ Bonding faulty",
+  "hook": "टैंक की अर्थिंग खराब है?",
+  "titleEn": "Tank Earthing Faulty",
+  "roman": "tank ki earthing kharab hai",
+  "title": "Tank Earthing Faulty Complaint Kaise Kare | e-Mitra EFMS पर शिकायत",
+  "description": "टैंक की अर्थिंग खराब है? पेट्रोल पंप डीलर के लिए: e-Mitra पर पंप की सुविधा (EFMS) की “Earthing/ Bonding faulty” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nEFMS complaint kaise kare: e-Mitra par “tank ki earthing kharab hai” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Earthing/ Bonding faulty” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/earthing-faulty/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#EFMSComplaint #EMitra #PetrolPumpDealer #DealerKavach",
+  "tags": "efms complaint kaise kare,tank earthing faulty complaint,efms complaint kaise karein,e mitra complaint,e mitra par complaint kaise kare,petrol pump dealer,petrol pump complaint,efms complaint,tank ki earthing kharab hai,ro maintenance,डीलर कवच,पेट्रोल पंप डीलर,EFMS शिकायत कैसे करें",
+  "steps": [
+   "ब्राउज़र खोलिए और ऊपर e-Mitra का पता लिखिए (पता वीडियो में दिखाया गया है)।",
+   "अपना 6 अंकों का SAP कोड और पासवर्ड डालिए।",
+   "नीचे का गणित का सवाल हल करके जवाब लिखिए और Sign in दबाइए।",
+   "बाईं तरफ के मेन्यू में RO Maintenance खोलिए और EFMS (Other Facilities) Complaints दबाइए।",
+   "Retail Outlet Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint खोलिए।",
+   "“Select the Facility requiring maintenance” में “Storage Tank” चुनिए।",
+   "Nature of Complaint में “Earthing/ Bonding faulty” चुनिए।",
+   "Remark में एक लाइन लिखिए कि क्या दिक्कत है, जैसे: “Earthing and bonding of the tank is faulty”।",
+   "Whether sales stopped में YES चुनिए अगर इस वजह से बिक्री रुकी है (तब बंद प्रोडक्ट और नोज़ल की जानकारी भी भरनी होती है), वरना NO।",
+   "Submit दबाइए। शिकायत मेंटेनेंस टीम तक पहुँचती है। बाद में EFMS Complaint List में उसकी स्थिति देख सकते हैं।"
+  ],
+  "faq": [
+   {
+    "q": "Tank Earthing Faulty की शिकायत कहाँ दर्ज होती है?",
+    "a": "e-Mitra पोर्टल पर, RO Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint में।"
+   },
+   {
+    "q": "क्या यह शिकायत डीलर कवच से भी दर्ज करवा सकते हैं?",
+    "a": "हाँ। डीलर कवच पर रजिस्टर कीजिए और हमें बताइए कि क्या दिक्कत है, शिकायत हम दर्ज कर देंगे।"
+   }
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "title": "अर्थिंग खराब है? शिकायत ऐसे करें"
+   },
+   {
+    "t": 4.746,
+    "title": "ब्राउज़र में यह पता लिखिए"
+   },
+   {
+    "t": 15.271,
+    "title": "सैप कोड और पासवर्ड डालिए"
+   },
+   {
+    "t": 19.759,
+    "title": "सवाल हल करके Sign in"
+   },
+   {
+    "t": 25.083,
+    "title": "RO Maintenance EFMS"
+   },
+   {
+    "t": 33.426,
+    "title": "Retail Outlet Maintenance"
+   },
+   {
+    "t": 37.357,
+    "title": "फिर EFMS"
+   },
+   {
+    "t": 41.473,
+    "title": "और New Complaint"
+   },
+   {
+    "t": 43.546,
+    "title": "सुविधा चुनिए Storage Tank"
+   },
+   {
+    "t": 47.245,
+    "title": "शिकायत की किस्म चुनिए"
+   },
+   {
+    "t": 53.312,
+    "title": "रिमार्क्स में एक लाइन"
+   },
+   {
+    "t": 58.312,
+    "title": "बिक्री रुकी हो तो YES चुनिए"
+   },
+   {
+    "t": 69.673,
+    "title": "फिर Submit"
+   }
+  ],
+  "duration": 97,
+  "youtubeId": null,
+  "pageUrl": "https://mdgservices.in/hi/help/earthing-faulty/"
+ },
+ {
+  "slug": "hoarding-lights",
+  "folder": "EFMS09-hoarding-lights",
+  "family": "efms",
+  "nature": "Hoarding Lights Faulty",
+  "hook": "होर्डिंग की लाइट खराब है?",
+  "titleEn": "Hoarding Light Faulty",
+  "roman": "hoarding ki light kharab hai",
+  "title": "Hoarding Light Faulty Complaint Kaise Kare | e-Mitra EFMS पर शिकायत",
+  "description": "होर्डिंग की लाइट खराब है? पेट्रोल पंप डीलर के लिए: e-Mitra पर पंप की सुविधा (EFMS) की “Hoarding Lights Faulty” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nEFMS complaint kaise kare: e-Mitra par “hoarding ki light kharab hai” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Hoarding Lights Faulty” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/hoarding-lights/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#EFMSComplaint #EMitra #PetrolPumpDealer #DealerKavach",
+  "tags": "efms complaint kaise kare,hoarding light faulty complaint,efms complaint kaise karein,e mitra complaint,e mitra par complaint kaise kare,petrol pump dealer,petrol pump complaint,efms complaint,hoarding ki light kharab hai,ro maintenance,डीलर कवच,पेट्रोल पंप डीलर,EFMS शिकायत कैसे करें",
+  "steps": [
+   "ब्राउज़र खोलिए और ऊपर e-Mitra का पता लिखिए (पता वीडियो में दिखाया गया है)।",
+   "अपना 6 अंकों का SAP कोड और पासवर्ड डालिए।",
+   "नीचे का गणित का सवाल हल करके जवाब लिखिए और Sign in दबाइए।",
+   "बाईं तरफ के मेन्यू में RO Maintenance खोलिए और EFMS (Other Facilities) Complaints दबाइए।",
+   "Retail Outlet Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint खोलिए।",
+   "“Select the Facility requiring maintenance” में “Hoarding” चुनिए।",
+   "Nature of Complaint में “Hoarding Lights Faulty” चुनिए।",
+   "Remark में एक लाइन लिखिए कि क्या दिक्कत है, जैसे: “Hoarding lights are not working”।",
+   "Whether sales stopped में YES चुनिए अगर इस वजह से बिक्री रुकी है (तब बंद प्रोडक्ट और नोज़ल की जानकारी भी भरनी होती है), वरना NO।",
+   "Submit दबाइए। शिकायत मेंटेनेंस टीम तक पहुँचती है। बाद में EFMS Complaint List में उसकी स्थिति देख सकते हैं।"
+  ],
+  "faq": [
+   {
+    "q": "Hoarding Light Faulty की शिकायत कहाँ दर्ज होती है?",
+    "a": "e-Mitra पोर्टल पर, RO Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint में।"
+   },
+   {
+    "q": "क्या यह शिकायत डीलर कवच से भी दर्ज करवा सकते हैं?",
+    "a": "हाँ। डीलर कवच पर रजिस्टर कीजिए और हमें बताइए कि क्या दिक्कत है, शिकायत हम दर्ज कर देंगे।"
+   }
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "title": "होर्डिंग की लाइट खराब है? शिकायत ऐसे करें"
+   },
+   {
+    "t": 4.282,
+    "title": "ब्राउज़र में यह पता लिखिए"
+   },
+   {
+    "t": 14.807,
+    "title": "सैप कोड और पासवर्ड डालिए"
+   },
+   {
+    "t": 19.295,
+    "title": "सवाल हल करके Sign in"
+   },
+   {
+    "t": 24.619,
+    "title": "RO Maintenance EFMS"
+   },
+   {
+    "t": 32.962,
+    "title": "Retail Outlet Maintenance"
+   },
+   {
+    "t": 36.892,
+    "title": "फिर EFMS"
+   },
+   {
+    "t": 41.009,
+    "title": "और New Complaint"
+   },
+   {
+    "t": 43.082,
+    "title": "सुविधा चुनिए Hoarding"
+   },
+   {
+    "t": 46.874,
+    "title": "शिकायत की किस्म चुनिए"
+   },
+   {
+    "t": 51.826,
+    "title": "रिमार्क्स में एक लाइन"
+   },
+   {
+    "t": 56.04,
+    "title": "बिक्री रुकी हो तो YES चुनिए"
+   },
+   {
+    "t": 67.401,
+    "title": "फिर Submit"
+   }
+  ],
+  "duration": 94,
+  "youtubeId": null,
+  "pageUrl": "https://mdgservices.in/hi/help/hoarding-lights/"
+ },
+ {
+  "slug": "hoarding-damage",
+  "folder": "EFMS10-hoarding-damage",
+  "family": "efms",
+  "nature": "Hoarding structural damage",
+  "hook": "होर्डिंग टूट-फूट गई है?",
+  "titleEn": "Hoarding Damage",
+  "roman": "hoarding toot-phoot gayi hai",
+  "title": "Hoarding Damage Complaint Kaise Kare | e-Mitra EFMS पर शिकायत",
+  "description": "होर्डिंग टूट-फूट गई है? पेट्रोल पंप डीलर के लिए: e-Mitra पर पंप की सुविधा (EFMS) की “Hoarding structural damage” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nEFMS complaint kaise kare: e-Mitra par “hoarding toot-phoot gayi hai” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Hoarding structural damage” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/hoarding-damage/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#EFMSComplaint #EMitra #PetrolPumpDealer #DealerKavach",
+  "tags": "efms complaint kaise kare,hoarding damage complaint,efms complaint kaise karein,e mitra complaint,e mitra par complaint kaise kare,petrol pump dealer,petrol pump complaint,efms complaint,hoarding toot-phoot gayi hai,ro maintenance,डीलर कवच,पेट्रोल पंप डीलर,EFMS शिकायत कैसे करें",
+  "steps": [
+   "ब्राउज़र खोलिए और ऊपर e-Mitra का पता लिखिए (पता वीडियो में दिखाया गया है)।",
+   "अपना 6 अंकों का SAP कोड और पासवर्ड डालिए।",
+   "नीचे का गणित का सवाल हल करके जवाब लिखिए और Sign in दबाइए।",
+   "बाईं तरफ के मेन्यू में RO Maintenance खोलिए और EFMS (Other Facilities) Complaints दबाइए।",
+   "Retail Outlet Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint खोलिए।",
+   "“Select the Facility requiring maintenance” में “Hoarding” चुनिए।",
+   "Nature of Complaint में “Hoarding structural damage” चुनिए।",
+   "Remark में एक लाइन लिखिए कि क्या दिक्कत है, जैसे: “Hoarding structure is damaged”।",
+   "Whether sales stopped में YES चुनिए अगर इस वजह से बिक्री रुकी है (तब बंद प्रोडक्ट और नोज़ल की जानकारी भी भरनी होती है), वरना NO।",
+   "Submit दबाइए। शिकायत मेंटेनेंस टीम तक पहुँचती है। बाद में EFMS Complaint List में उसकी स्थिति देख सकते हैं।"
+  ],
+  "faq": [
+   {
+    "q": "Hoarding Damage की शिकायत कहाँ दर्ज होती है?",
+    "a": "e-Mitra पोर्टल पर, RO Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint में।"
+   },
+   {
+    "q": "क्या यह शिकायत डीलर कवच से भी दर्ज करवा सकते हैं?",
+    "a": "हाँ। डीलर कवच पर रजिस्टर कीजिए और हमें बताइए कि क्या दिक्कत है, शिकायत हम दर्ज कर देंगे।"
+   }
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "title": "होर्डिंग टूट-फूट गई है? शिकायत ऐसे करें"
+   },
+   {
+    "t": 4.746,
+    "title": "ब्राउज़र में यह पता लिखिए"
+   },
+   {
+    "t": 15.271,
+    "title": "सैप कोड और पासवर्ड डालिए"
+   },
+   {
+    "t": 19.759,
+    "title": "सवाल हल करके Sign in"
+   },
+   {
+    "t": 25.083,
+    "title": "RO Maintenance EFMS"
+   },
+   {
+    "t": 33.426,
+    "title": "Retail Outlet Maintenance"
+   },
+   {
+    "t": 37.357,
+    "title": "फिर EFMS"
+   },
+   {
+    "t": 41.473,
+    "title": "और New Complaint"
+   },
+   {
+    "t": 43.546,
+    "title": "सुविधा चुनिए Hoarding"
+   },
+   {
+    "t": 47.338,
+    "title": "शिकायत की किस्म चुनिए"
+   },
+   {
+    "t": 52.569,
+    "title": "रिमार्क्स में एक लाइन"
+   },
+   {
+    "t": 56.64,
+    "title": "बिक्री रुकी हो तो YES चुनिए"
+   },
+   {
+    "t": 68.002,
+    "title": "फिर Submit"
+   }
+  ],
+  "duration": 95,
+  "youtubeId": null,
+  "pageUrl": "https://mdgservices.in/hi/help/hoarding-damage/"
+ },
+ {
+  "slug": "monolith-lights",
+  "folder": "EFMS11-monolith-lights",
+  "family": "efms",
+  "nature": "Monolith/ Unipole Lights not working",
+  "hook": "मोनोलिथ की लाइट नहीं जल रही?",
+  "titleEn": "Monolith Light Not Working",
+  "roman": "monolith ki light nahi jal rahi",
+  "title": "Monolith Light Not Working Complaint Kaise Kare | e-Mitra EFMS पर शिकायत",
+  "description": "मोनोलिथ की लाइट नहीं जल रही? पेट्रोल पंप डीलर के लिए: e-Mitra पर पंप की सुविधा (EFMS) की “Monolith/ Unipole Lights not working” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nEFMS complaint kaise kare: e-Mitra par “monolith ki light nahi jal rahi” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Monolith/ Unipole Lights not working” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/monolith-lights/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#EFMSComplaint #EMitra #PetrolPumpDealer #DealerKavach",
+  "tags": "efms complaint kaise kare,monolith light not working complaint,efms complaint kaise karein,e mitra complaint,e mitra par complaint kaise kare,petrol pump dealer,petrol pump complaint,efms complaint,monolith ki light nahi jal rahi,ro maintenance,डीलर कवच,पेट्रोल पंप डीलर,EFMS शिकायत कैसे करें",
+  "steps": [
+   "ब्राउज़र खोलिए और ऊपर e-Mitra का पता लिखिए (पता वीडियो में दिखाया गया है)।",
+   "अपना 6 अंकों का SAP कोड और पासवर्ड डालिए।",
+   "नीचे का गणित का सवाल हल करके जवाब लिखिए और Sign in दबाइए।",
+   "बाईं तरफ के मेन्यू में RO Maintenance खोलिए और EFMS (Other Facilities) Complaints दबाइए।",
+   "Retail Outlet Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint खोलिए।",
+   "“Select the Facility requiring maintenance” में “Monolith/ Unipole” चुनिए।",
+   "Nature of Complaint में “Monolith/ Unipole Lights not working” चुनिए।",
+   "Remark में एक लाइन लिखिए कि क्या दिक्कत है, जैसे: “Monolith lights are not working”।",
+   "Whether sales stopped में YES चुनिए अगर इस वजह से बिक्री रुकी है (तब बंद प्रोडक्ट और नोज़ल की जानकारी भी भरनी होती है), वरना NO।",
+   "Submit दबाइए। शिकायत मेंटेनेंस टीम तक पहुँचती है। बाद में EFMS Complaint List में उसकी स्थिति देख सकते हैं।"
+  ],
+  "faq": [
+   {
+    "q": "Monolith Light Not Working की शिकायत कहाँ दर्ज होती है?",
+    "a": "e-Mitra पोर्टल पर, RO Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint में।"
+   },
+   {
+    "q": "क्या यह शिकायत डीलर कवच से भी दर्ज करवा सकते हैं?",
+    "a": "हाँ। डीलर कवच पर रजिस्टर कीजिए और हमें बताइए कि क्या दिक्कत है, शिकायत हम दर्ज कर देंगे।"
+   }
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "title": "मोनोलिथ की लाइट नहीं जल रही? शिकायत ऐसे करें"
+   },
+   {
+    "t": 5.025,
+    "title": "ब्राउज़र में यह पता लिखिए"
+   },
+   {
+    "t": 15.55,
+    "title": "सैप कोड और पासवर्ड डालिए"
+   },
+   {
+    "t": 20.038,
+    "title": "सवाल हल करके Sign in"
+   },
+   {
+    "t": 25.362,
+    "title": "RO Maintenance EFMS"
+   },
+   {
+    "t": 33.705,
+    "title": "Retail Outlet Maintenance"
+   },
+   {
+    "t": 37.635,
+    "title": "फिर EFMS"
+   },
+   {
+    "t": 41.752,
+    "title": "और New Complaint"
+   },
+   {
+    "t": 43.825,
+    "title": "सुविधा चुनिए Monolith/ Unipole"
+   },
+   {
+    "t": 48.36,
+    "title": "शिकायत की किस्म चुनिए"
+   },
+   {
+    "t": 55.541,
+    "title": "रिमार्क्स में एक लाइन"
+   },
+   {
+    "t": 59.756,
+    "title": "बिक्री रुकी हो तो YES चुनिए"
+   },
+   {
+    "t": 71.117,
+    "title": "फिर Submit"
+   }
+  ],
+  "duration": 98,
+  "youtubeId": null,
+  "pageUrl": "https://mdgservices.in/hi/help/monolith-lights/"
+ },
+ {
+  "slug": "high-mast-panel",
+  "folder": "EFMS12-high-mast-panel",
+  "family": "efms",
+  "nature": "Panel Damaged",
+  "hook": "हाई मास्ट का पैनल खराब है?",
+  "titleEn": "High Mast Panel Damaged",
+  "roman": "high mast ka panel kharab hai",
+  "title": "High Mast Panel Damaged Complaint Kaise Kare | e-Mitra EFMS पर शिकायत",
+  "description": "हाई मास्ट का पैनल खराब है? पेट्रोल पंप डीलर के लिए: e-Mitra पर पंप की सुविधा (EFMS) की “Panel Damaged” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nEFMS complaint kaise kare: e-Mitra par “high mast ka panel kharab hai” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Panel Damaged” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/high-mast-panel/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#EFMSComplaint #EMitra #PetrolPumpDealer #DealerKavach",
+  "tags": "efms complaint kaise kare,high mast panel damaged complaint,efms complaint kaise karein,e mitra complaint,e mitra par complaint kaise kare,petrol pump dealer,petrol pump complaint,efms complaint,high mast ka panel kharab hai,ro maintenance,डीलर कवच,पेट्रोल पंप डीलर,EFMS शिकायत कैसे करें",
+  "steps": [
+   "ब्राउज़र खोलिए और ऊपर e-Mitra का पता लिखिए (पता वीडियो में दिखाया गया है)।",
+   "अपना 6 अंकों का SAP कोड और पासवर्ड डालिए।",
+   "नीचे का गणित का सवाल हल करके जवाब लिखिए और Sign in दबाइए।",
+   "बाईं तरफ के मेन्यू में RO Maintenance खोलिए और EFMS (Other Facilities) Complaints दबाइए।",
+   "Retail Outlet Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint खोलिए।",
+   "“Select the Facility requiring maintenance” में “High Mast” चुनिए।",
+   "Nature of Complaint में “Panel Damaged” चुनिए।",
+   "Remark में एक लाइन लिखिए कि क्या दिक्कत है, जैसे: “High mast panel is damaged”।",
+   "Whether sales stopped में YES चुनिए अगर इस वजह से बिक्री रुकी है (तब बंद प्रोडक्ट और नोज़ल की जानकारी भी भरनी होती है), वरना NO।",
+   "Submit दबाइए। शिकायत मेंटेनेंस टीम तक पहुँचती है। बाद में EFMS Complaint List में उसकी स्थिति देख सकते हैं।"
+  ],
+  "faq": [
+   {
+    "q": "High Mast Panel Damaged की शिकायत कहाँ दर्ज होती है?",
+    "a": "e-Mitra पोर्टल पर, RO Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint में।"
+   },
+   {
+    "q": "क्या यह शिकायत डीलर कवच से भी दर्ज करवा सकते हैं?",
+    "a": "हाँ। डीलर कवच पर रजिस्टर कीजिए और हमें बताइए कि क्या दिक्कत है, शिकायत हम दर्ज कर देंगे।"
+   }
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "title": "हाई मास्ट का पैनल खराब है? शिकायत ऐसे करें"
+   },
+   {
+    "t": 4.792,
+    "title": "ब्राउज़र में यह पता लिखिए"
+   },
+   {
+    "t": 15.318,
+    "title": "सैप कोड और पासवर्ड डालिए"
+   },
+   {
+    "t": 19.806,
+    "title": "सवाल हल करके Sign in"
+   },
+   {
+    "t": 25.13,
+    "title": "RO Maintenance EFMS"
+   },
+   {
+    "t": 33.472,
+    "title": "Retail Outlet Maintenance"
+   },
+   {
+    "t": 37.403,
+    "title": "फिर EFMS"
+   },
+   {
+    "t": 41.52,
+    "title": "और New Complaint"
+   },
+   {
+    "t": 43.593,
+    "title": "सुविधा चुनिए High Mast"
+   },
+   {
+    "t": 47.431,
+    "title": "शिकायत की किस्म चुनिए"
+   },
+   {
+    "t": 51.919,
+    "title": "रिमार्क्स में एक लाइन"
+   },
+   {
+    "t": 55.776,
+    "title": "बिक्री रुकी हो तो YES चुनिए"
+   },
+   {
+    "t": 67.137,
+    "title": "फिर Submit"
+   }
+  ],
+  "duration": 94,
+  "youtubeId": null,
+  "pageUrl": "https://mdgservices.in/hi/help/high-mast-panel/"
+ }
+]

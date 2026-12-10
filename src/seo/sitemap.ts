@@ -18,6 +18,7 @@ import { DEFAULT_LANG, INDEXED_LANGS, isIndexed, type Lang } from "../i18n/langu
 import { SITE_PAGES } from "../../guide/copy.ts";
 import { ALL, SITE, contextAt, lastModified, releasesOn } from "../guides/model";
 import { VIDEO_SLUGS } from "../routing/videos";
+import { HELP_LANG, helpUrl, indexableVideos } from "../help/model";
 
 /** Addresses in one sitemap file. */
 export const MAX_URLS = 10_000;
@@ -57,6 +58,8 @@ export function entriesForLang(lang: Lang, now: Date = guideNow()): SitemapEntry
     });
   }
   if (lang === DEFAULT_LANG) for (const p of OTHER_PAGES) out.push({ url: abs(p) });
+  // the Hindi complaint how-tos (src/help): the front page, and each page whose video is on YouTube (the rest are noindex)
+  if (lang === HELP_LANG) for (const url of [helpUrl(), ...indexableVideos().map((v) => helpUrl(v.slug))]) out.push({ url });
 
   for (const col of ALL) {
     const ctx = contextAt(col, now);
