@@ -62,6 +62,15 @@ list above. The route files are shared (`app/[lang]/…`).
    then the usual `vercel --prod --yes --force`. Hreflang tags, the sitemap and
    `llms.txt` pick the language up by themselves. Pages go in the sitemap the
    day they are live; Google finds them from there.
+7. **Audit the live site after the deploy.** After every deploy that adds a
+   language, a route or a wave of guide pages, run `npm run audit:site -- --only <code>`
+   (then, at most once a day and after 07:30 India time, the full run without
+   `--only`). It reads the sitemap and fetches every page it lists: any page that
+   is not 200, a wrong canonical, hreflang that does not match the sitemap or
+   point back, a wrong `html lang` or `dir`, an English title on a native page or
+   broken JSON-LD makes it exit 1. In November 79 Hindi pages answered 404 for
+   nine days and nobody knew; this is the check that would have said so.
+   `npm run check:hreflang` checks the guide pages' x-default rule offline.
 
 ## Rules that hold for every language
 

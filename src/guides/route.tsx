@@ -94,7 +94,9 @@ export function guideMetadata(col: Collection, r: AnyRelease): Metadata {
             languages: {
               [lang]: r.path,
               ...Object.fromEntries(twins.map((v) => [v.lang, v.href])),
-              "x-default": pathOf(page, DEFAULT_LANG),
+              // English when the page is live in English; until then the page itself, as the sitemap says
+              // (an x-default that points at a page not yet released is a 404 to a search engine).
+              "x-default": lang === DEFAULT_LANG || twins.some((v) => v.lang === DEFAULT_LANG) ? pathOf(page, DEFAULT_LANG) : r.path,
             },
           }
         : {}),
