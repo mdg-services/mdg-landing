@@ -2745,5 +2745,749 @@
   "titleHi": "पेट्रोल पंप सीएनजी मेंटेनेंस काम की शिकायत कैसे दर्ज करें | e-Mitra EFMS",
   "youtubeId": "zmqrrpj0-bo",
   "pageUrl": "https://mdgservices.in/hi/help/cng-maintenance/"
+ },
+ {
+  "slug": "automation-maintenance",
+  "folder": "EFMS20-automation-maintenance",
+  "family": "efms",
+  "nature": "Automation Related Maintenance Work",
+  "hook": "ऑटोमेशन सिस्टम में कुछ ठीक कराना है?",
+  "titleEn": "Automation Maintenance Work",
+  "roman": "automation ka maintenance kaam karwana hai",
+  "title": "Petrol Pump Automation Maintenance Work Complaint Kaise Kare | e-Mitra EFMS शिकायत",
+  "description": "ऑटोमेशन सिस्टम में कुछ ठीक कराना है? पेट्रोल पंप डीलर के लिए: e-Mitra पर पंप की सुविधा (EFMS) की “Automation Related Maintenance Work” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nEFMS complaint kaise kare: e-Mitra par “automation ka maintenance kaam karwana hai” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Automation Related Maintenance Work” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/automation-maintenance/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#EFMSComplaint #EMitra #PetrolPumpDealer #DealerKavach",
+  "descriptionFull": "ऑटोमेशन सिस्टम में कुछ ठीक कराना है? पेट्रोल पंप डीलर के लिए: e-Mitra पर पंप की सुविधा (EFMS) की “Automation Related Maintenance Work” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nEFMS complaint kaise kare: e-Mitra par “automation ka maintenance kaam karwana hai” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Automation Related Maintenance Work” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/automation-maintenance/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#EFMSComplaint #EMitra #PetrolPumpDealer #DealerKavach\n\nवेबसाइट: https://mdgservices.in/hi?utm_source=youtube&utm_medium=video\nDealer Kavach ऐप (Android): https://play.google.com/store/apps/details?id=in.mdgservices.dealerkavach\nDealer Kavach ऐप (iPhone): https://apps.apple.com/in/app/dealer-kavach/id6828100923\nटोल-फ्री: 1800-891-3496 (सुबह 9 से रात 9, हर दिन)\n\nMDG Services, VRUOOM PRIVATE LIMITED (गुरुग्राम) का ब्रांड है।\n#DealerKavach #PetrolPump #MDGServices",
+  "tags": "efms complaint kaise kare,automation maintenance work complaint,efms complaint kaise karein,e mitra complaint,e mitra par complaint kaise kare,petrol pump dealer,petrol pump complaint,efms complaint,automation ka maintenance kaam karwana hai,ro maintenance,डीलर कवच,पेट्रोल पंप डीलर,EFMS शिकायत कैसे करें",
+  "steps": [
+   "ब्राउज़र खोलिए और ऊपर e-Mitra का पता लिखिए (पता वीडियो में दिखाया गया है)।",
+   "अपना 6 अंकों का SAP कोड और पासवर्ड डालिए।",
+   "नीचे का गणित का सवाल हल करके जवाब लिखिए और Sign in दबाइए।",
+   "बाईं तरफ के मेन्यू में RO Maintenance खोलिए और EFMS (Other Facilities) Complaints दबाइए।",
+   "Retail Outlet Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint खोलिए।",
+   "“Select the Facility requiring maintenance” में “Automation Related Maintenance Work” चुनिए।",
+   "Nature of Complaint में “Automation Related Maintenance Work” चुनिए।",
+   "Remark में एक लाइन लिखिए कि क्या दिक्कत है, जैसे: “Automation system needs maintenance work”।",
+   "Whether sales stopped में YES चुनिए अगर इस वजह से बिक्री रुकी है (तब बंद प्रोडक्ट और नोज़ल की जानकारी भी भरनी होती है), वरना NO।",
+   "Submit दबाइए। शिकायत मेंटेनेंस टीम तक पहुँचती है। बाद में EFMS Complaint List में उसकी स्थिति देख सकते हैं।"
+  ],
+  "faq": [
+   {
+    "q": "Automation Maintenance Work की शिकायत कहाँ दर्ज होती है?",
+    "a": "e-Mitra पोर्टल पर, RO Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint में।"
+   },
+   {
+    "q": "क्या यह शिकायत डीलर कवच से भी दर्ज करवा सकते हैं?",
+    "a": "हाँ। डीलर कवच पर रजिस्टर कीजिए और हमें बताइए कि क्या दिक्कत है, शिकायत हम दर्ज कर देंगे।"
+   }
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "title": "ऑटोमेशन का काम ठीक कराना है? शिकायत ऐसे करें"
+   },
+   {
+    "t": 6.046,
+    "title": "ब्राउज़र में यह पता लिखिए"
+   },
+   {
+    "t": 16.572,
+    "title": "सैप कोड और पासवर्ड डालिए"
+   },
+   {
+    "t": 21.06,
+    "title": "सवाल हल करके Sign in"
+   },
+   {
+    "t": 26.384,
+    "title": "RO Maintenance EFMS"
+   },
+   {
+    "t": 34.726,
+    "title": "Retail Outlet Maintenance"
+   },
+   {
+    "t": 38.657,
+    "title": "फिर EFMS"
+   },
+   {
+    "t": 42.774,
+    "title": "और New Complaint"
+   },
+   {
+    "t": 44.847,
+    "title": "सुविधा चुनिए Automation Related Maintenance Work"
+   },
+   {
+    "t": 49.663,
+    "title": "शिकायत की किस्म चुनिए"
+   },
+   {
+    "t": 55.452,
+    "title": "रिमार्क्स में एक लाइन"
+   },
+   {
+    "t": 60.309,
+    "title": "बिक्री रुकी हो तो YES चुनिए"
+   },
+   {
+    "t": 71.67,
+    "title": "फिर Submit"
+   }
+  ],
+  "duration": 99,
+  "titleHi": "पेट्रोल पंप ऑटोमेशन मेंटेनेंस काम की शिकायत कैसे दर्ज करें | e-Mitra EFMS",
+  "youtubeId": null,
+  "pageUrl": "https://mdgservices.in/hi/help/automation-maintenance/"
+ },
+ {
+  "slug": "electrical-audit-compliance",
+  "folder": "EFMS21-electrical-audit-compliance",
+  "family": "efms",
+  "nature": "Electrical Audit Compliance",
+  "hook": "इलेक्ट्रिकल ऑडिट की कमियाँ ठीक करानी हैं?",
+  "titleEn": "Electrical Audit Compliance",
+  "roman": "electrical audit ki kamiyan theek karwani hain",
+  "title": "Petrol Pump Electrical Audit Compliance Complaint Kaise Kare | e-Mitra EFMS शिकायत",
+  "description": "इलेक्ट्रिकल ऑडिट की कमियाँ ठीक करानी हैं? पेट्रोल पंप डीलर के लिए: e-Mitra पर पंप की सुविधा (EFMS) की “Electrical Audit Compliance” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nEFMS complaint kaise kare: e-Mitra par “electrical audit ki kamiyan theek karwani hain” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Electrical Audit Compliance” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/electrical-audit-compliance/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#EFMSComplaint #EMitra #PetrolPumpDealer #DealerKavach",
+  "descriptionFull": "इलेक्ट्रिकल ऑडिट की कमियाँ ठीक करानी हैं? पेट्रोल पंप डीलर के लिए: e-Mitra पर पंप की सुविधा (EFMS) की “Electrical Audit Compliance” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nEFMS complaint kaise kare: e-Mitra par “electrical audit ki kamiyan theek karwani hain” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Electrical Audit Compliance” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/electrical-audit-compliance/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#EFMSComplaint #EMitra #PetrolPumpDealer #DealerKavach\n\nवेबसाइट: https://mdgservices.in/hi?utm_source=youtube&utm_medium=video\nDealer Kavach ऐप (Android): https://play.google.com/store/apps/details?id=in.mdgservices.dealerkavach\nDealer Kavach ऐप (iPhone): https://apps.apple.com/in/app/dealer-kavach/id6828100923\nटोल-फ्री: 1800-891-3496 (सुबह 9 से रात 9, हर दिन)\n\nMDG Services, VRUOOM PRIVATE LIMITED (गुरुग्राम) का ब्रांड है।\n#DealerKavach #PetrolPump #MDGServices",
+  "tags": "efms complaint kaise kare,electrical audit compliance complaint,efms complaint kaise karein,e mitra complaint,e mitra par complaint kaise kare,petrol pump dealer,petrol pump complaint,efms complaint,electrical audit ki kamiyan theek karwani hain,ro maintenance,डीलर कवच,पेट्रोल पंप डीलर,EFMS शिकायत कैसे करें",
+  "steps": [
+   "ब्राउज़र खोलिए और ऊपर e-Mitra का पता लिखिए (पता वीडियो में दिखाया गया है)।",
+   "अपना 6 अंकों का SAP कोड और पासवर्ड डालिए।",
+   "नीचे का गणित का सवाल हल करके जवाब लिखिए और Sign in दबाइए।",
+   "बाईं तरफ के मेन्यू में RO Maintenance खोलिए और EFMS (Other Facilities) Complaints दबाइए।",
+   "Retail Outlet Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint खोलिए।",
+   "“Select the Facility requiring maintenance” में “Electrical Audit” चुनिए।",
+   "Nature of Complaint में “Electrical Audit Compliance” चुनिए।",
+   "Remark में एक लाइन लिखिए कि क्या दिक्कत है, जैसे: “Electrical audit points need to be fixed”।",
+   "Whether sales stopped में YES चुनिए अगर इस वजह से बिक्री रुकी है (तब बंद प्रोडक्ट और नोज़ल की जानकारी भी भरनी होती है), वरना NO।",
+   "Submit दबाइए। शिकायत मेंटेनेंस टीम तक पहुँचती है। बाद में EFMS Complaint List में उसकी स्थिति देख सकते हैं।"
+  ],
+  "faq": [
+   {
+    "q": "Electrical Audit Compliance की शिकायत कहाँ दर्ज होती है?",
+    "a": "e-Mitra पोर्टल पर, RO Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint में।"
+   },
+   {
+    "q": "क्या यह शिकायत डीलर कवच से भी दर्ज करवा सकते हैं?",
+    "a": "हाँ। डीलर कवच पर रजिस्टर कीजिए और हमें बताइए कि क्या दिक्कत है, शिकायत हम दर्ज कर देंगे।"
+   }
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "title": "ऑडिट की कमियाँ ठीक करानी हैं? शिकायत ऐसे करें"
+   },
+   {
+    "t": 6,
+    "title": "ब्राउज़र में यह पता लिखिए"
+   },
+   {
+    "t": 16.525,
+    "title": "सैप कोड और पासवर्ड डालिए"
+   },
+   {
+    "t": 21.013,
+    "title": "सवाल हल करके Sign in"
+   },
+   {
+    "t": 26.337,
+    "title": "RO Maintenance EFMS"
+   },
+   {
+    "t": 34.68,
+    "title": "Retail Outlet Maintenance"
+   },
+   {
+    "t": 38.611,
+    "title": "फिर EFMS"
+   },
+   {
+    "t": 42.727,
+    "title": "और New Complaint"
+   },
+   {
+    "t": 44.8,
+    "title": "सुविधा चुनिए Electrical Audit"
+   },
+   {
+    "t": 49.149,
+    "title": "शिकायत की किस्म चुनिए"
+   },
+   {
+    "t": 54.52,
+    "title": "रिमार्क्स में एक लाइन"
+   },
+   {
+    "t": 59.377,
+    "title": "बिक्री रुकी हो तो YES चुनिए"
+   },
+   {
+    "t": 70.738,
+    "title": "फिर Submit"
+   }
+  ],
+  "duration": 98,
+  "titleHi": "पेट्रोल पंप इलेक्ट्रिकल ऑडिट कम्प्लायंस की शिकायत कैसे दर्ज करें | e-Mitra EFMS",
+  "youtubeId": null,
+  "pageUrl": "https://mdgservices.in/hi/help/electrical-audit-compliance/"
+ },
+ {
+  "slug": "others-storage-tank",
+  "folder": "EFMS22-others-storage-tank",
+  "family": "efms",
+  "nature": "Others",
+  "hook": "टैंक की कोई और दिक्कत है?",
+  "titleEn": "Tank Other Problem",
+  "roman": "tank ki koi aur dikkat hai",
+  "title": "Petrol Pump Tank Other Problem Complaint Kaise Kare | e-Mitra EFMS शिकायत",
+  "description": "टैंक की कोई और दिक्कत है? पेट्रोल पंप डीलर के लिए: e-Mitra पर पंप की सुविधा (EFMS) की “Others” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nEFMS complaint kaise kare: e-Mitra par “tank ki koi aur dikkat hai” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Others” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/others-storage-tank/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#EFMSComplaint #EMitra #PetrolPumpDealer #DealerKavach",
+  "descriptionFull": "टैंक की कोई और दिक्कत है? पेट्रोल पंप डीलर के लिए: e-Mitra पर पंप की सुविधा (EFMS) की “Others” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nEFMS complaint kaise kare: e-Mitra par “tank ki koi aur dikkat hai” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Others” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/others-storage-tank/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#EFMSComplaint #EMitra #PetrolPumpDealer #DealerKavach\n\nवेबसाइट: https://mdgservices.in/hi?utm_source=youtube&utm_medium=video\nDealer Kavach ऐप (Android): https://play.google.com/store/apps/details?id=in.mdgservices.dealerkavach\nDealer Kavach ऐप (iPhone): https://apps.apple.com/in/app/dealer-kavach/id6828100923\nटोल-फ्री: 1800-891-3496 (सुबह 9 से रात 9, हर दिन)\n\nMDG Services, VRUOOM PRIVATE LIMITED (गुरुग्राम) का ब्रांड है।\n#DealerKavach #PetrolPump #MDGServices",
+  "tags": "efms complaint kaise kare,tank other problem complaint,efms complaint kaise karein,e mitra complaint,e mitra par complaint kaise kare,petrol pump dealer,petrol pump complaint,efms complaint,tank ki koi aur dikkat hai,ro maintenance,डीलर कवच,पेट्रोल पंप डीलर,EFMS शिकायत कैसे करें",
+  "steps": [
+   "ब्राउज़र खोलिए और ऊपर e-Mitra का पता लिखिए (पता वीडियो में दिखाया गया है)।",
+   "अपना 6 अंकों का SAP कोड और पासवर्ड डालिए।",
+   "नीचे का गणित का सवाल हल करके जवाब लिखिए और Sign in दबाइए।",
+   "बाईं तरफ के मेन्यू में RO Maintenance खोलिए और EFMS (Other Facilities) Complaints दबाइए।",
+   "Retail Outlet Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint खोलिए।",
+   "“Select the Facility requiring maintenance” में “Storage Tank” चुनिए।",
+   "Nature of Complaint में “Others” चुनिए।",
+   "Remark में एक लाइन लिखिए कि क्या दिक्कत है, जैसे: “Other problem at the tank, details given here”।",
+   "Whether sales stopped में YES चुनिए अगर इस वजह से बिक्री रुकी है (तब बंद प्रोडक्ट और नोज़ल की जानकारी भी भरनी होती है), वरना NO।",
+   "Submit दबाइए। शिकायत मेंटेनेंस टीम तक पहुँचती है। बाद में EFMS Complaint List में उसकी स्थिति देख सकते हैं।"
+  ],
+  "faq": [
+   {
+    "q": "Tank Other Problem की शिकायत कहाँ दर्ज होती है?",
+    "a": "e-Mitra पोर्टल पर, RO Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint में।"
+   },
+   {
+    "q": "क्या यह शिकायत डीलर कवच से भी दर्ज करवा सकते हैं?",
+    "a": "हाँ। डीलर कवच पर रजिस्टर कीजिए और हमें बताइए कि क्या दिक्कत है, शिकायत हम दर्ज कर देंगे।"
+   }
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "title": "टैंक की कोई और दिक्कत? शिकायत ऐसे करें"
+   },
+   {
+    "t": 5.675,
+    "title": "ब्राउज़र में यह पता लिखिए"
+   },
+   {
+    "t": 16.2,
+    "title": "सैप कोड और पासवर्ड डालिए"
+   },
+   {
+    "t": 20.688,
+    "title": "सवाल हल करके Sign in"
+   },
+   {
+    "t": 26.012,
+    "title": "RO Maintenance EFMS"
+   },
+   {
+    "t": 34.355,
+    "title": "Retail Outlet Maintenance"
+   },
+   {
+    "t": 38.286,
+    "title": "फिर EFMS"
+   },
+   {
+    "t": 42.402,
+    "title": "और New Complaint"
+   },
+   {
+    "t": 44.475,
+    "title": "सुविधा चुनिए Storage Tank"
+   },
+   {
+    "t": 48.174,
+    "title": "शिकायत की किस्म चुनिए"
+   },
+   {
+    "t": 52.662,
+    "title": "रिमार्क्स में एक लाइन"
+   },
+   {
+    "t": 57.876,
+    "title": "बिक्री रुकी हो तो YES चुनिए"
+   },
+   {
+    "t": 69.237,
+    "title": "फिर Submit"
+   }
+  ],
+  "duration": 96,
+  "titleHi": "पेट्रोल पंप टैंक की दूसरी (अन्य) समस्या की शिकायत कैसे दर्ज करें | e-Mitra EFMS",
+  "youtubeId": null,
+  "pageUrl": "https://mdgservices.in/hi/help/others-storage-tank/"
+ },
+ {
+  "slug": "others-pipeline",
+  "folder": "EFMS23-others-pipeline",
+  "family": "efms",
+  "nature": "Others",
+  "hook": "पाइपलाइन की कोई और दिक्कत है?",
+  "titleEn": "Pipeline Other Problem",
+  "roman": "pipeline ki koi aur dikkat hai",
+  "title": "Petrol Pump Pipeline Other Problem Complaint Kaise Kare | e-Mitra EFMS शिकायत",
+  "description": "पाइपलाइन की कोई और दिक्कत है? पेट्रोल पंप डीलर के लिए: e-Mitra पर पंप की सुविधा (EFMS) की “Others” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nEFMS complaint kaise kare: e-Mitra par “pipeline ki koi aur dikkat hai” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Others” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/others-pipeline/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#EFMSComplaint #EMitra #PetrolPumpDealer #DealerKavach",
+  "descriptionFull": "पाइपलाइन की कोई और दिक्कत है? पेट्रोल पंप डीलर के लिए: e-Mitra पर पंप की सुविधा (EFMS) की “Others” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nEFMS complaint kaise kare: e-Mitra par “pipeline ki koi aur dikkat hai” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Others” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/others-pipeline/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#EFMSComplaint #EMitra #PetrolPumpDealer #DealerKavach\n\nवेबसाइट: https://mdgservices.in/hi?utm_source=youtube&utm_medium=video\nDealer Kavach ऐप (Android): https://play.google.com/store/apps/details?id=in.mdgservices.dealerkavach\nDealer Kavach ऐप (iPhone): https://apps.apple.com/in/app/dealer-kavach/id6828100923\nटोल-फ्री: 1800-891-3496 (सुबह 9 से रात 9, हर दिन)\n\nMDG Services, VRUOOM PRIVATE LIMITED (गुरुग्राम) का ब्रांड है।\n#DealerKavach #PetrolPump #MDGServices",
+  "tags": "efms complaint kaise kare,pipeline other problem complaint,efms complaint kaise karein,e mitra complaint,e mitra par complaint kaise kare,petrol pump dealer,petrol pump complaint,efms complaint,pipeline ki koi aur dikkat hai,ro maintenance,डीलर कवच,पेट्रोल पंप डीलर,EFMS शिकायत कैसे करें",
+  "steps": [
+   "ब्राउज़र खोलिए और ऊपर e-Mitra का पता लिखिए (पता वीडियो में दिखाया गया है)।",
+   "अपना 6 अंकों का SAP कोड और पासवर्ड डालिए।",
+   "नीचे का गणित का सवाल हल करके जवाब लिखिए और Sign in दबाइए।",
+   "बाईं तरफ के मेन्यू में RO Maintenance खोलिए और EFMS (Other Facilities) Complaints दबाइए।",
+   "Retail Outlet Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint खोलिए।",
+   "“Select the Facility requiring maintenance” में “Pipeline” चुनिए।",
+   "Nature of Complaint में “Others” चुनिए।",
+   "Remark में एक लाइन लिखिए कि क्या दिक्कत है, जैसे: “Other problem in the pipeline, details given here”।",
+   "Whether sales stopped में YES चुनिए अगर इस वजह से बिक्री रुकी है (तब बंद प्रोडक्ट और नोज़ल की जानकारी भी भरनी होती है), वरना NO।",
+   "Submit दबाइए। शिकायत मेंटेनेंस टीम तक पहुँचती है। बाद में EFMS Complaint List में उसकी स्थिति देख सकते हैं।"
+  ],
+  "faq": [
+   {
+    "q": "Pipeline Other Problem की शिकायत कहाँ दर्ज होती है?",
+    "a": "e-Mitra पोर्टल पर, RO Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint में।"
+   },
+   {
+    "q": "क्या यह शिकायत डीलर कवच से भी दर्ज करवा सकते हैं?",
+    "a": "हाँ। डीलर कवच पर रजिस्टर कीजिए और हमें बताइए कि क्या दिक्कत है, शिकायत हम दर्ज कर देंगे।"
+   }
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "title": "पाइपलाइन की कोई और दिक्कत? शिकायत ऐसे करें"
+   },
+   {
+    "t": 5.303,
+    "title": "ब्राउज़र में यह पता लिखिए"
+   },
+   {
+    "t": 15.829,
+    "title": "सैप कोड और पासवर्ड डालिए"
+   },
+   {
+    "t": 20.317,
+    "title": "सवाल हल करके Sign in"
+   },
+   {
+    "t": 25.641,
+    "title": "RO Maintenance EFMS"
+   },
+   {
+    "t": 33.983,
+    "title": "Retail Outlet Maintenance"
+   },
+   {
+    "t": 37.914,
+    "title": "फिर EFMS"
+   },
+   {
+    "t": 42.031,
+    "title": "और New Complaint"
+   },
+   {
+    "t": 44.104,
+    "title": "सुविधा चुनिए Pipeline"
+   },
+   {
+    "t": 48.36,
+    "title": "शिकायत की किस्म चुनिए"
+   },
+   {
+    "t": 52.848,
+    "title": "रिमार्क्स में एक लाइन"
+   },
+   {
+    "t": 58.348,
+    "title": "बिक्री रुकी हो तो YES चुनिए"
+   },
+   {
+    "t": 69.709,
+    "title": "फिर Submit"
+   }
+  ],
+  "duration": 97,
+  "titleHi": "पेट्रोल पंप पाइपलाइन की दूसरी (अन्य) समस्या की शिकायत कैसे दर्ज करें | e-Mitra EFMS",
+  "youtubeId": null,
+  "pageUrl": "https://mdgservices.in/hi/help/others-pipeline/"
+ },
+ {
+  "slug": "others-dispensing-unit",
+  "folder": "EFMS24-others-dispensing-unit",
+  "family": "efms",
+  "nature": "Others",
+  "hook": "डिस्पेंसर की कोई और दिक्कत है?",
+  "titleEn": "Dispenser Other Problem",
+  "roman": "dispenser ki koi aur dikkat hai",
+  "title": "Petrol Pump Dispenser Other Problem Complaint Kaise Kare | e-Mitra EFMS शिकायत",
+  "description": "डिस्पेंसर की कोई और दिक्कत है? पेट्रोल पंप डीलर के लिए: e-Mitra पर पंप की सुविधा (EFMS) की “Others” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nEFMS complaint kaise kare: e-Mitra par “dispenser ki koi aur dikkat hai” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Others” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/others-dispensing-unit/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#EFMSComplaint #EMitra #PetrolPumpDealer #DealerKavach",
+  "descriptionFull": "डिस्पेंसर की कोई और दिक्कत है? पेट्रोल पंप डीलर के लिए: e-Mitra पर पंप की सुविधा (EFMS) की “Others” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nEFMS complaint kaise kare: e-Mitra par “dispenser ki koi aur dikkat hai” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Others” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/others-dispensing-unit/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#EFMSComplaint #EMitra #PetrolPumpDealer #DealerKavach\n\nवेबसाइट: https://mdgservices.in/hi?utm_source=youtube&utm_medium=video\nDealer Kavach ऐप (Android): https://play.google.com/store/apps/details?id=in.mdgservices.dealerkavach\nDealer Kavach ऐप (iPhone): https://apps.apple.com/in/app/dealer-kavach/id6828100923\nटोल-फ्री: 1800-891-3496 (सुबह 9 से रात 9, हर दिन)\n\nMDG Services, VRUOOM PRIVATE LIMITED (गुरुग्राम) का ब्रांड है।\n#DealerKavach #PetrolPump #MDGServices",
+  "tags": "efms complaint kaise kare,dispenser other problem complaint,efms complaint kaise karein,e mitra complaint,e mitra par complaint kaise kare,petrol pump dealer,petrol pump complaint,efms complaint,dispenser ki koi aur dikkat hai,ro maintenance,डीलर कवच,पेट्रोल पंप डीलर,EFMS शिकायत कैसे करें",
+  "steps": [
+   "ब्राउज़र खोलिए और ऊपर e-Mitra का पता लिखिए (पता वीडियो में दिखाया गया है)।",
+   "अपना 6 अंकों का SAP कोड और पासवर्ड डालिए।",
+   "नीचे का गणित का सवाल हल करके जवाब लिखिए और Sign in दबाइए।",
+   "बाईं तरफ के मेन्यू में RO Maintenance खोलिए और EFMS (Other Facilities) Complaints दबाइए।",
+   "Retail Outlet Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint खोलिए।",
+   "“Select the Facility requiring maintenance” में “Dispensing Unit” चुनिए।",
+   "Nature of Complaint में “Others” चुनिए।",
+   "Remark में एक लाइन लिखिए कि क्या दिक्कत है, जैसे: “Other problem in the dispenser, details given here”।",
+   "Whether sales stopped में YES चुनिए अगर इस वजह से बिक्री रुकी है (तब बंद प्रोडक्ट और नोज़ल की जानकारी भी भरनी होती है), वरना NO।",
+   "Submit दबाइए। शिकायत मेंटेनेंस टीम तक पहुँचती है। बाद में EFMS Complaint List में उसकी स्थिति देख सकते हैं।"
+  ],
+  "faq": [
+   {
+    "q": "Dispenser Other Problem की शिकायत कहाँ दर्ज होती है?",
+    "a": "e-Mitra पोर्टल पर, RO Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint में।"
+   },
+   {
+    "q": "क्या यह शिकायत डीलर कवच से भी दर्ज करवा सकते हैं?",
+    "a": "हाँ। डीलर कवच पर रजिस्टर कीजिए और हमें बताइए कि क्या दिक्कत है, शिकायत हम दर्ज कर देंगे।"
+   }
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "title": "डिस्पेंसर की कोई और दिक्कत? शिकायत ऐसे करें"
+   },
+   {
+    "t": 5.21,
+    "title": "ब्राउज़र में यह पता लिखिए"
+   },
+   {
+    "t": 15.736,
+    "title": "सैप कोड और पासवर्ड डालिए"
+   },
+   {
+    "t": 20.224,
+    "title": "सवाल हल करके Sign in"
+   },
+   {
+    "t": 25.548,
+    "title": "RO Maintenance EFMS"
+   },
+   {
+    "t": 33.89,
+    "title": "Retail Outlet Maintenance"
+   },
+   {
+    "t": 37.821,
+    "title": "फिर EFMS"
+   },
+   {
+    "t": 41.938,
+    "title": "और New Complaint"
+   },
+   {
+    "t": 44.011,
+    "title": "सुविधा चुनिए Dispensing Unit"
+   },
+   {
+    "t": 48.127,
+    "title": "शिकायत की किस्म चुनिए"
+   },
+   {
+    "t": 52.616,
+    "title": "रिमार्क्स में एक लाइन"
+   },
+   {
+    "t": 58.187,
+    "title": "बिक्री रुकी हो तो YES चुनिए"
+   },
+   {
+    "t": 69.548,
+    "title": "फिर Submit"
+   }
+  ],
+  "duration": 97,
+  "titleHi": "पेट्रोल पंप डिस्पेंसर की दूसरी (अन्य) समस्या की शिकायत कैसे दर्ज करें | e-Mitra EFMS",
+  "youtubeId": null,
+  "pageUrl": "https://mdgservices.in/hi/help/others-dispensing-unit/"
+ },
+ {
+  "slug": "others-hoarding",
+  "folder": "EFMS25-others-hoarding",
+  "family": "efms",
+  "nature": "Others",
+  "hook": "होर्डिंग की कोई और दिक्कत है?",
+  "titleEn": "Hoarding Other Problem",
+  "roman": "hoarding ki koi aur dikkat hai",
+  "title": "Petrol Pump Hoarding Other Problem Complaint Kaise Kare | e-Mitra EFMS शिकायत",
+  "description": "होर्डिंग की कोई और दिक्कत है? पेट्रोल पंप डीलर के लिए: e-Mitra पर पंप की सुविधा (EFMS) की “Others” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nEFMS complaint kaise kare: e-Mitra par “hoarding ki koi aur dikkat hai” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Others” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/others-hoarding/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#EFMSComplaint #EMitra #PetrolPumpDealer #DealerKavach",
+  "descriptionFull": "होर्डिंग की कोई और दिक्कत है? पेट्रोल पंप डीलर के लिए: e-Mitra पर पंप की सुविधा (EFMS) की “Others” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nEFMS complaint kaise kare: e-Mitra par “hoarding ki koi aur dikkat hai” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Others” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/others-hoarding/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#EFMSComplaint #EMitra #PetrolPumpDealer #DealerKavach\n\nवेबसाइट: https://mdgservices.in/hi?utm_source=youtube&utm_medium=video\nDealer Kavach ऐप (Android): https://play.google.com/store/apps/details?id=in.mdgservices.dealerkavach\nDealer Kavach ऐप (iPhone): https://apps.apple.com/in/app/dealer-kavach/id6828100923\nटोल-फ्री: 1800-891-3496 (सुबह 9 से रात 9, हर दिन)\n\nMDG Services, VRUOOM PRIVATE LIMITED (गुरुग्राम) का ब्रांड है।\n#DealerKavach #PetrolPump #MDGServices",
+  "tags": "efms complaint kaise kare,hoarding other problem complaint,efms complaint kaise karein,e mitra complaint,e mitra par complaint kaise kare,petrol pump dealer,petrol pump complaint,efms complaint,hoarding ki koi aur dikkat hai,ro maintenance,डीलर कवच,पेट्रोल पंप डीलर,EFMS शिकायत कैसे करें",
+  "steps": [
+   "ब्राउज़र खोलिए और ऊपर e-Mitra का पता लिखिए (पता वीडियो में दिखाया गया है)।",
+   "अपना 6 अंकों का SAP कोड और पासवर्ड डालिए।",
+   "नीचे का गणित का सवाल हल करके जवाब लिखिए और Sign in दबाइए।",
+   "बाईं तरफ के मेन्यू में RO Maintenance खोलिए और EFMS (Other Facilities) Complaints दबाइए।",
+   "Retail Outlet Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint खोलिए।",
+   "“Select the Facility requiring maintenance” में “Hoarding” चुनिए।",
+   "Nature of Complaint में “Others” चुनिए।",
+   "Remark में एक लाइन लिखिए कि क्या दिक्कत है, जैसे: “Other problem with the hoarding, details given here”।",
+   "Whether sales stopped में YES चुनिए अगर इस वजह से बिक्री रुकी है (तब बंद प्रोडक्ट और नोज़ल की जानकारी भी भरनी होती है), वरना NO।",
+   "Submit दबाइए। शिकायत मेंटेनेंस टीम तक पहुँचती है। बाद में EFMS Complaint List में उसकी स्थिति देख सकते हैं।"
+  ],
+  "faq": [
+   {
+    "q": "Hoarding Other Problem की शिकायत कहाँ दर्ज होती है?",
+    "a": "e-Mitra पोर्टल पर, RO Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint में।"
+   },
+   {
+    "q": "क्या यह शिकायत डीलर कवच से भी दर्ज करवा सकते हैं?",
+    "a": "हाँ। डीलर कवच पर रजिस्टर कीजिए और हमें बताइए कि क्या दिक्कत है, शिकायत हम दर्ज कर देंगे।"
+   }
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "title": "होर्डिंग की कोई और दिक्कत? शिकायत ऐसे करें"
+   },
+   {
+    "t": 4.514,
+    "title": "ब्राउज़र में यह पता लिखिए"
+   },
+   {
+    "t": 15.039,
+    "title": "सैप कोड और पासवर्ड डालिए"
+   },
+   {
+    "t": 19.527,
+    "title": "सवाल हल करके Sign in"
+   },
+   {
+    "t": 24.851,
+    "title": "RO Maintenance EFMS"
+   },
+   {
+    "t": 33.194,
+    "title": "Retail Outlet Maintenance"
+   },
+   {
+    "t": 37.125,
+    "title": "फिर EFMS"
+   },
+   {
+    "t": 41.241,
+    "title": "और New Complaint"
+   },
+   {
+    "t": 43.314,
+    "title": "सुविधा चुनिए Hoarding"
+   },
+   {
+    "t": 47.106,
+    "title": "शिकायत की किस्म चुनिए"
+   },
+   {
+    "t": 51.594,
+    "title": "रिमार्क्स में एक लाइन"
+   },
+   {
+    "t": 57.237,
+    "title": "बिक्री रुकी हो तो YES चुनिए"
+   },
+   {
+    "t": 68.598,
+    "title": "फिर Submit"
+   }
+  ],
+  "duration": 96,
+  "titleHi": "पेट्रोल पंप होर्डिंग की दूसरी (अन्य) समस्या की शिकायत कैसे दर्ज करें | e-Mitra EFMS",
+  "youtubeId": null,
+  "pageUrl": "https://mdgservices.in/hi/help/others-hoarding/"
+ },
+ {
+  "slug": "others-monolith",
+  "folder": "EFMS26-others-monolith",
+  "family": "efms",
+  "nature": "Others",
+  "hook": "मोनोलिथ की कोई और दिक्कत है?",
+  "titleEn": "Monolith Other Problem",
+  "roman": "monolith ki koi aur dikkat hai",
+  "title": "Petrol Pump Monolith Other Problem Complaint Kaise Kare | e-Mitra EFMS शिकायत",
+  "description": "मोनोलिथ की कोई और दिक्कत है? पेट्रोल पंप डीलर के लिए: e-Mitra पर पंप की सुविधा (EFMS) की “Others” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nEFMS complaint kaise kare: e-Mitra par “monolith ki koi aur dikkat hai” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Others” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/others-monolith/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#EFMSComplaint #EMitra #PetrolPumpDealer #DealerKavach",
+  "descriptionFull": "मोनोलिथ की कोई और दिक्कत है? पेट्रोल पंप डीलर के लिए: e-Mitra पर पंप की सुविधा (EFMS) की “Others” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nEFMS complaint kaise kare: e-Mitra par “monolith ki koi aur dikkat hai” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Others” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/others-monolith/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#EFMSComplaint #EMitra #PetrolPumpDealer #DealerKavach\n\nवेबसाइट: https://mdgservices.in/hi?utm_source=youtube&utm_medium=video\nDealer Kavach ऐप (Android): https://play.google.com/store/apps/details?id=in.mdgservices.dealerkavach\nDealer Kavach ऐप (iPhone): https://apps.apple.com/in/app/dealer-kavach/id6828100923\nटोल-फ्री: 1800-891-3496 (सुबह 9 से रात 9, हर दिन)\n\nMDG Services, VRUOOM PRIVATE LIMITED (गुरुग्राम) का ब्रांड है।\n#DealerKavach #PetrolPump #MDGServices",
+  "tags": "efms complaint kaise kare,monolith other problem complaint,efms complaint kaise karein,e mitra complaint,e mitra par complaint kaise kare,petrol pump dealer,petrol pump complaint,efms complaint,monolith ki koi aur dikkat hai,ro maintenance,डीलर कवच,पेट्रोल पंप डीलर,EFMS शिकायत कैसे करें",
+  "steps": [
+   "ब्राउज़र खोलिए और ऊपर e-Mitra का पता लिखिए (पता वीडियो में दिखाया गया है)।",
+   "अपना 6 अंकों का SAP कोड और पासवर्ड डालिए।",
+   "नीचे का गणित का सवाल हल करके जवाब लिखिए और Sign in दबाइए।",
+   "बाईं तरफ के मेन्यू में RO Maintenance खोलिए और EFMS (Other Facilities) Complaints दबाइए।",
+   "Retail Outlet Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint खोलिए।",
+   "“Select the Facility requiring maintenance” में “Monolith/ Unipole” चुनिए।",
+   "Nature of Complaint में “Others” चुनिए।",
+   "Remark में एक लाइन लिखिए कि क्या दिक्कत है, जैसे: “Other problem with the monolith, details given here”।",
+   "Whether sales stopped में YES चुनिए अगर इस वजह से बिक्री रुकी है (तब बंद प्रोडक्ट और नोज़ल की जानकारी भी भरनी होती है), वरना NO।",
+   "Submit दबाइए। शिकायत मेंटेनेंस टीम तक पहुँचती है। बाद में EFMS Complaint List में उसकी स्थिति देख सकते हैं।"
+  ],
+  "faq": [
+   {
+    "q": "Monolith Other Problem की शिकायत कहाँ दर्ज होती है?",
+    "a": "e-Mitra पोर्टल पर, RO Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint में।"
+   },
+   {
+    "q": "क्या यह शिकायत डीलर कवच से भी दर्ज करवा सकते हैं?",
+    "a": "हाँ। डीलर कवच पर रजिस्टर कीजिए और हमें बताइए कि क्या दिक्कत है, शिकायत हम दर्ज कर देंगे।"
+   }
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "title": "मोनोलिथ की कोई और दिक्कत? शिकायत ऐसे करें"
+   },
+   {
+    "t": 4.328,
+    "title": "ब्राउज़र में यह पता लिखिए"
+   },
+   {
+    "t": 14.853,
+    "title": "सैप कोड और पासवर्ड डालिए"
+   },
+   {
+    "t": 19.341,
+    "title": "सवाल हल करके Sign in"
+   },
+   {
+    "t": 24.665,
+    "title": "RO Maintenance EFMS"
+   },
+   {
+    "t": 33.008,
+    "title": "Retail Outlet Maintenance"
+   },
+   {
+    "t": 36.939,
+    "title": "फिर EFMS"
+   },
+   {
+    "t": 41.055,
+    "title": "और New Complaint"
+   },
+   {
+    "t": 43.129,
+    "title": "सुविधा चुनिए Monolith/ Unipole"
+   },
+   {
+    "t": 47.663,
+    "title": "शिकायत की किस्म चुनिए"
+   },
+   {
+    "t": 52.151,
+    "title": "रिमार्क्स में एक लाइन"
+   },
+   {
+    "t": 57.794,
+    "title": "बिक्री रुकी हो तो YES चुनिए"
+   },
+   {
+    "t": 69.155,
+    "title": "फिर Submit"
+   }
+  ],
+  "duration": 96,
+  "titleHi": "पेट्रोल पंप मोनोलिथ की दूसरी (अन्य) समस्या की शिकायत कैसे दर्ज करें | e-Mitra EFMS",
+  "youtubeId": null,
+  "pageUrl": "https://mdgservices.in/hi/help/others-monolith/"
+ },
+ {
+  "slug": "others-high-mast",
+  "folder": "EFMS27-others-high-mast",
+  "family": "efms",
+  "nature": "Others",
+  "hook": "हाई मास्ट की कोई और दिक्कत है?",
+  "titleEn": "High Mast Other Problem",
+  "roman": "high mast ki koi aur dikkat hai",
+  "title": "Petrol Pump High Mast Other Problem Complaint Kaise Kare | e-Mitra EFMS शिकायत",
+  "description": "हाई मास्ट की कोई और दिक्कत है? पेट्रोल पंप डीलर के लिए: e-Mitra पर पंप की सुविधा (EFMS) की “Others” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nEFMS complaint kaise kare: e-Mitra par “high mast ki koi aur dikkat hai” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Others” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/others-high-mast/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#EFMSComplaint #EMitra #PetrolPumpDealer #DealerKavach",
+  "descriptionFull": "हाई मास्ट की कोई और दिक्कत है? पेट्रोल पंप डीलर के लिए: e-Mitra पर पंप की सुविधा (EFMS) की “Others” शिकायत कैसे दर्ज करें, एक-एक स्टेप में।\n\nEFMS complaint kaise kare: e-Mitra par “high mast ki koi aur dikkat hai” ki complaint kaise darj karein, Hindi mein step by step.\n\nइस वीडियो में: पोर्टल तक कैसे पहुँचें, साइन इन, मेन्यू, शिकायत की किस्म “Others” चुनना, रिमार्क्स लिखना और सबमिट करना।\n\nलिखे हुए स्टेप: https://mdgservices.in/hi/help/others-high-mast/\n\nये सारे स्टेप खुद करने की ज़रूरत नहीं है: डीलर कवच पर रजिस्टर कीजिए, हमें बस बता दीजिए, आपकी शिकायत हम दर्ज कर देंगे।\nरजिस्टर करें: https://mdgservices.in/register\n\nवीडियो में दिखाए गए नंबर और नाम उदाहरण हैं।\n\n#EFMSComplaint #EMitra #PetrolPumpDealer #DealerKavach\n\nवेबसाइट: https://mdgservices.in/hi?utm_source=youtube&utm_medium=video\nDealer Kavach ऐप (Android): https://play.google.com/store/apps/details?id=in.mdgservices.dealerkavach\nDealer Kavach ऐप (iPhone): https://apps.apple.com/in/app/dealer-kavach/id6828100923\nटोल-फ्री: 1800-891-3496 (सुबह 9 से रात 9, हर दिन)\n\nMDG Services, VRUOOM PRIVATE LIMITED (गुरुग्राम) का ब्रांड है।\n#DealerKavach #PetrolPump #MDGServices",
+  "tags": "efms complaint kaise kare,high mast other problem complaint,efms complaint kaise karein,e mitra complaint,e mitra par complaint kaise kare,petrol pump dealer,petrol pump complaint,efms complaint,high mast ki koi aur dikkat hai,ro maintenance,डीलर कवच,पेट्रोल पंप डीलर,EFMS शिकायत कैसे करें",
+  "steps": [
+   "ब्राउज़र खोलिए और ऊपर e-Mitra का पता लिखिए (पता वीडियो में दिखाया गया है)।",
+   "अपना 6 अंकों का SAP कोड और पासवर्ड डालिए।",
+   "नीचे का गणित का सवाल हल करके जवाब लिखिए और Sign in दबाइए।",
+   "बाईं तरफ के मेन्यू में RO Maintenance खोलिए और EFMS (Other Facilities) Complaints दबाइए।",
+   "Retail Outlet Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint खोलिए।",
+   "“Select the Facility requiring maintenance” में “High Mast” चुनिए।",
+   "Nature of Complaint में “Others” चुनिए।",
+   "Remark में एक लाइन लिखिए कि क्या दिक्कत है, जैसे: “Other problem with the high mast, details given here”।",
+   "Whether sales stopped में YES चुनिए अगर इस वजह से बिक्री रुकी है (तब बंद प्रोडक्ट और नोज़ल की जानकारी भी भरनी होती है), वरना NO।",
+   "Submit दबाइए। शिकायत मेंटेनेंस टीम तक पहुँचती है। बाद में EFMS Complaint List में उसकी स्थिति देख सकते हैं।"
+  ],
+  "faq": [
+   {
+    "q": "High Mast Other Problem की शिकायत कहाँ दर्ज होती है?",
+    "a": "e-Mitra पोर्टल पर, RO Maintenance ▸ EFMS (Other Facilities) Complaints ▸ New Complaint में।"
+   },
+   {
+    "q": "क्या यह शिकायत डीलर कवच से भी दर्ज करवा सकते हैं?",
+    "a": "हाँ। डीलर कवच पर रजिस्टर कीजिए और हमें बताइए कि क्या दिक्कत है, शिकायत हम दर्ज कर देंगे।"
+   }
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "title": "हाई मास्ट की कोई और दिक्कत? शिकायत ऐसे करें"
+   },
+   {
+    "t": 4.653,
+    "title": "ब्राउज़र में यह पता लिखिए"
+   },
+   {
+    "t": 15.178,
+    "title": "सैप कोड और पासवर्ड डालिए"
+   },
+   {
+    "t": 19.666,
+    "title": "सवाल हल करके Sign in"
+   },
+   {
+    "t": 24.99,
+    "title": "RO Maintenance EFMS"
+   },
+   {
+    "t": 33.333,
+    "title": "Retail Outlet Maintenance"
+   },
+   {
+    "t": 37.264,
+    "title": "फिर EFMS"
+   },
+   {
+    "t": 41.38,
+    "title": "और New Complaint"
+   },
+   {
+    "t": 43.454,
+    "title": "सुविधा चुनिए High Mast"
+   },
+   {
+    "t": 47.292,
+    "title": "शिकायत की किस्म चुनिए"
+   },
+   {
+    "t": 51.78,
+    "title": "रिमार्क्स में एक लाइन"
+   },
+   {
+    "t": 57.494,
+    "title": "बिक्री रुकी हो तो YES चुनिए"
+   },
+   {
+    "t": 68.855,
+    "title": "फिर Submit"
+   }
+  ],
+  "duration": 96,
+  "titleHi": "पेट्रोल पंप हाई मास्ट की दूसरी (अन्य) समस्या की शिकायत कैसे दर्ज करें | e-Mitra EFMS",
+  "youtubeId": null,
+  "pageUrl": "https://mdgservices.in/hi/help/others-high-mast/"
  }
 ]
