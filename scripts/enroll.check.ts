@@ -305,6 +305,16 @@ describe("the registration hand-off", () => {
     assert.deepEqual(await enroll.processEnrollment(fresh()), { ok: true, status: 200, account: "waiting" });
   });
 
+  it("only confirms current app registration when an account is usable", async () => {
+    answers.push({ status: 201, account: "waiting" }, { status: 201, account: "ready" });
+    const input = { source: "app", consentWhatsApp: true } as const;
+    const waiting = await enroll.processEnrollment(fresh(input));
+    assert.equal(waiting.status, 502);
+    assert.equal(waiting.ok, false);
+    assert.equal(printed.filter((line) => line.includes("[mailer:dev]")).length, 1);
+    assert.deepEqual(await enroll.processEnrollment(fresh(input)), { ok: true, status: 200, account: "ready" });
+  });
+
   it("words the emails by it: a ready account's welcome links the app, and the team is told there is nothing to approve", () => {
     const data = { ...form, lang: "en" as const } as unknown as Parameters<Templates["welcomeEmail"]>[0];
     const ready = templates.welcomeEmail(data, "ready").text;
