@@ -1015,6 +1015,41 @@ export const PUMP_PAGES: PumpPage[] = [
     queries: ["petrol pump dealership punjab", "petrol pump licence punjab", "petrol pump dealership advertisement 2026 punjab"],
     brief: "Scope: which offices handle a petrol pump in Punjab: the PESO circle office that covers the state (order of 2 Aug 2021, contact page for the Chandigarh sub-circle address) and the state pollution board; the state legal metrology website could not be opened on 12 Dec 2026, so that office, its fee and every unsourced state rule are left out and the page says so. Written 12 Dec 2026, fourth state page batch (local search). Sources: peso.gov.in, ppcb.punjab.gov.in, cpcb.nic.in.",
   },
+  {
+    id: "licences-state-assam", pillar: "licences", path: `${P}/licences/petrol-pump-licence-in-assam/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump licence in assam", "petrol pump dealership assam", "petrol pump licence price in assam", "petrol pump dealership advertisement in assam"],
+    brief: "Scope: Petrol pump licence in Assam: which offices handle it. Sources: peso.gov.in (circle office covering Assam: order of 2 Aug 2021 and contact page; read with curl); Assam legal metrology office (official .gov.in / .nic.in site); Pollution Control Board Assam (pcbassam.org or official site); cpcb.nic.in. Same pattern as the Bihar page; only facts opened on the day; no state tax, fire or land rules unless an official page is found",
+  },
+  {
+    id: "licences-state-jharkhand", pillar: "licences", path: `${P}/licences/petrol-pump-licence-in-jharkhand/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump dealership in jharkhand", "petrol pump dealer chayan jharkhand", "petrol pump licence jharkhand"],
+    brief: "Scope: Petrol pump licence in Jharkhand: which offices handle it. Sources: peso.gov.in (circle office covering Jharkhand: order of 2 Aug 2021 and contact page; read with curl); Jharkhand legal metrology office (official site); Jharkhand State Pollution Control Board (jspcb.nic.in or official site); cpcb.nic.in. Same pattern as the Bihar page; only facts opened on the day",
+  },
+  {
+    id: "licences-state-chhattisgarh", pillar: "licences", path: `${P}/licences/petrol-pump-licence-in-chhattisgarh/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump dealership in chhattisgarh", "petrol pump licence chhattisgarh", "petrol pump dealership advertisement chhattisgarh"],
+    brief: "Scope: Petrol pump licence in Chhattisgarh: which offices handle it. Sources: peso.gov.in (circle office covering Chhattisgarh: order of 2 Aug 2021 and contact page; read with curl); Chhattisgarh legal metrology office (official site); Chhattisgarh Environment Conservation Board (enviscecb.org or official site); cpcb.nic.in. Same pattern as the Bihar page; only facts opened on the day",
+  },
+  {
+    id: "running-itr-business-code", pillar: "running", path: `${P}/running/income-tax-business-code-for-petrol-pump/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump itr code", "petrol pump business code in income tax", "petrol pump income tax code", "petrol pump income tax return"],
+    brief: "Scope: Which business code a petrol pump uses in the income tax return. Sources: Income Tax Department list of business codes for ITR (incometax.gov.in, the ITR forms and instructions for the current assessment year; the code for retail sale of automotive fuel); Income-tax Act sections only as the official forms state them. No tax advice; say ask a chartered accountant. Link to tds-on-dealer-commission, gst, is-a-petrol-pump-an-msme",
+  },
+  {
+    id: "running-fssai-food-at-pump", pillar: "running", path: `${P}/running/fssai-for-food-at-petrol-pump/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["fssai licence for petrol pump shop", "fssai registration convenience store", "food licence for petrol pump", "fssai basic registration limit"],
+    brief: "Scope: Selling food or drinks at a petrol pump shop: FSSAI registration or licence. Sources: FSS Act 2006 and FSS (Licensing and Registration of Food Businesses) Regulations 2011 with amendments (fssai.gov.in, indiacode.nic.in) for the registration and licence turnover limits; FoSCoS portal (foscos.fssai.gov.in) for how to apply. Only what sources state, dated. Link to non-fuel-retail",
+  },
+  {
+    id: "fuels-cng-station-types", pillar: "fuels", path: `${P}/fuels/cng-mother-online-and-daughter-stations/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["cng mother station", "cng daughter booster station", "daughter booster cng station meaning", "cng online station", "cng mother station meaning"],
+    brief: "Scope: CNG mother, online and daughter booster stations: what each one is. Sources: PNGRB technical standards for CNG (T4S) regulations (pngrb.gov.in); PESO Gas Cylinder Rules 2016 / CNG dispensing station guidelines (peso.gov.in, read with curl); PIB releases on CNG station numbers (dated); city gas company EOIs only as examples. Link to cng-and-ev-charging, cng-station-dealership, cng-station-licence",
+  },
+  {
+    id: "fuels-light-diesel-oil", pillar: "fuels", path: `${P}/fuels/light-diesel-oil-vs-diesel/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["light diesel oil", "ldo vs hsd", "ldo and hsd difference", "light diesel oil uses", "light diesel oil price in india"],
+    brief: "Scope: Light diesel oil (LDO) and high speed diesel (HSD): how they differ. Sources: BIS listing of IS 15770 (light diesel oil) and IS 1460 (diesel) on bis.gov.in (titles only as listed); PPAC pages on LDO prices and consumption (ppac.gov.in); HPCL and BPCL LDO product pages (hindustanpetroleum.com, bharatpetroleum.in); MS and HSD Order 2005 / Parliament answers on LDO misuse if published. Never link iocl.com. Link to diesel-grades and kerosene",
+  },
 ];
 
 applyTranslations(PUMP_PAGES, PUMP_TRANSLATIONS);
