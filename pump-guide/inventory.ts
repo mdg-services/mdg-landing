@@ -1050,6 +1050,46 @@ export const PUMP_PAGES: PumpPage[] = [
     queries: ["light diesel oil", "ldo vs hsd", "ldo and hsd difference", "light diesel oil uses", "light diesel oil price in india"],
     brief: "Scope: Light diesel oil (LDO) and high speed diesel (HSD): how they differ. Sources: BIS listing of IS 15770 (light diesel oil) and IS 1460 (diesel) on bis.gov.in (titles only as listed); PPAC pages on LDO prices and consumption (ppac.gov.in); HPCL and BPCL LDO product pages (hindustanpetroleum.com, bharatpetroleum.in); MS and HSD Order 2005 / Parliament answers on LDO misuse if published. Never link iocl.com. Link to diesel-grades and kerosene",
   },
+  {
+    id: "licences-state-uttarakhand", pillar: "licences", path: `${P}/licences/petrol-pump-licence-in-uttarakhand/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump dealership in uttarakhand", "petrol pump licence uttarakhand", "petrol pump dealer chayan uttarakhand"],
+    brief: "Scope: Petrol pump licence in Uttarakhand: which offices handle it. Sources: peso.gov.in circle office order of 2 Aug 2021 and contact page (read with curl); the state's official legal metrology office site; the state's official pollution board site; cpcb.nic.in 2016 classification. Same pattern as the Assam page; only facts opened on the day; no state tax, fire or land rules unless an official page is found",
+  },
+  {
+    id: "licences-state-himachal-pradesh", pillar: "licences", path: `${P}/licences/petrol-pump-licence-in-himachal-pradesh/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump dealership in himachal pradesh", "petrol pump licence himachal pradesh", "petrol pump himachal pradesh"],
+    brief: "Scope: Petrol pump licence in Himachal Pradesh: which offices handle it. Sources: peso.gov.in circle office order of 2 Aug 2021 and contact page (read with curl); the state's official legal metrology office site; the state's official pollution board site; cpcb.nic.in 2016 classification. Same pattern as the Assam page; only facts opened on the day; no state tax, fire or land rules unless an official page is found",
+  },
+  {
+    id: "licences-state-jammu-kashmir", pillar: "licences", path: `${P}/licences/petrol-pump-licence-in-jammu-and-kashmir/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump dealership jammu and kashmir", "petrol pump dealership in jammu", "petrol pump dealership advertisement jammu and kashmir"],
+    brief: "Scope: Petrol pump licence in Jammu and Kashmir: which offices handle it. Sources: peso.gov.in circle office order of 2 Aug 2021 and contact page (read with curl); the state's official legal metrology office site; the state's official pollution board site; cpcb.nic.in 2016 classification. Same pattern as the Assam page; only facts opened on the day; no state tax, fire or land rules unless an official page is found",
+  },
+  {
+    id: "money-cash-rules", pillar: "money", path: `${P}/money/cash-rules-for-petrol-pump-dealers/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump cash limit", "section 269st petrol pump", "cash payment limit business", "cash sale limit income tax"],
+    brief: "Scope: Cash at a petrol pump: the income tax rules on taking and paying cash. Sources: Income-tax Act 1961 sections 269ST, 269SS, 269T and 40A(3) and rule 6DD as published on incometax.gov.in / indiacode.nic.in (note the Income-tax Act 2025 and its start date if the official site states it); CBDT circulars on 269ST. No tax advice; say ask a chartered accountant. Link to working-capital, pay-by-upi-or-card, tds-on-dealer-commission",
+  },
+  {
+    id: "running-job-age-qualification", pillar: "running", path: `${P}/running/petrol-pump-job-age-and-qualification/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump job age limit", "petrol pump job qualification", "petrol pump job requirements", "petrol pump par job kaise kare"],
+    brief: "Scope: Petrol pump job: minimum age and qualification, and what the law says. Sources: Child and Adolescent Labour (Prohibition and Regulation) Act 1986 and its Schedule (indiacode.nic.in / labour.gov.in): age limits and whether petroleum or flammable work is a listed hazardous occupation; Petroleum Rules 2002 on persons employed; OSH Code 2020 if in force; oil company published guidelines on attendants. Qualification only if a source states it. Link to attendant-duties, manager-duties, labour-codes, women-staff",
+  },
+  {
+    id: "fuels-consumption-india", pillar: "fuels", path: `${P}/fuels/petrol-and-diesel-consumption-in-india/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol consumption in india per day", "petrol consumption in india per year", "petrol consumption in india year wise", "diesel consumption in india", "petrol consumption in india per day in litres"],
+    brief: "Scope: How much petrol and diesel India uses: per day, per month and per year. Sources: PPAC consumption tables (ppac.gov.in) and PPAC Ready Reckoner or monthly snapshot; PIB or Parliament answers with dated figures. State tonnes as published; show any litre conversion as our own sum with the density used and its source. Link to pumps-by-state, diesel-grades, e20",
+  },
+  {
+    id: "site-forest-clearance", pillar: "site", path: `${P}/site/forest-noc-for-petrol-pump/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["forest noc for petrol pump", "petrol pump forest clearance", "forest clearance for approach road petrol pump"],
+    brief: "Scope: Forest NOC for a petrol pump: when forest clearance is needed. Sources: Van (Sanrakshan Evam Samvardhan) Adhiniyam 1980 and 2023 rules (indiacode.nic.in, moef.gov.in, parivesh.nic.in); the ministry's consolidated guidelines, handbook or clarifications that name petrol pumps or approach access on roadside strip plantation; HPCL land notice on forest land. Link to highway-access, environmental-clearance, agricultural-land, offer-land",
+  },
+  {
+    id: "fuels-battery-swapping", pillar: "fuels", path: `${P}/fuels/ev-battery-swapping-station-guidelines/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["ev battery swapping station", "ev battery swapping station cost", "ev battery swapping station franchise", "ev battery swapping stations in india"],
+    brief: "Scope: EV battery swapping station: the guidelines and who can set one up. Sources: Ministry of Power battery swapping and charging station guidelines of 10 January 2025 (powermin.gov.in / beeindia.gov.in); PM E-Drive operational guidelines on swapping stations; PIB releases and Parliament answers. No cost figure unless officially published. Do not repeat the EV charging guidelines page; link to it and to cng-and-ev-charging",
+  },
 ];
 
 applyTranslations(PUMP_PAGES, PUMP_TRANSLATIONS);
