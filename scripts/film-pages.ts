@@ -33,6 +33,7 @@ import path from "node:path";
 import { gzipSync } from "node:zlib";
 import { minify, transformWithOxc } from "vite";
 import { APP_STORE, APPLE_MARK_PATH, PLAY_MARK_PATHS, PLAY_STORE } from "../src/lib/appStores";
+import { LINKEDIN, YOUTUBE_EN, YOUTUBE_HI } from "../src/data/youtube";
 
 type FilmId = "kavach" | "kavach-short";
 type Lang = "hi" | "en";
@@ -483,7 +484,7 @@ ${video}${live ? `<link rel="preconnect" href="${MEDIA_ORIGIN}" crossorigin>\n<l
 </head><body>
 <header><a href="/" aria-label="MDG Services"><img src="/film/mark.png" width="32" height="32" alt=""></a><div><h1>${esc(title)}</h1><p>${esc(desc)}</p></div>${toggle}</header>
 <main>`;
-  const foot = `<footer><a href="/">mdgservices.in</a> · <a href="/privacy">${w.privacy}</a></footer>`;
+  const foot = `<footer><a href="/">mdgservices.in</a> · <a href="/privacy">${w.privacy}</a> · <a href="${LINKEDIN}" rel="me noopener" target="_blank">LinkedIn</a> · <a href="${YOUTUBE_HI}" rel="me noopener" target="_blank">YouTube हिन्दी</a> · <a href="${YOUTUBE_EN}" rel="me noopener" target="_blank">YouTube English</a></footer>`;
 
   if (!live) {
     // the film is still being made: a calm placeholder, and the way to the full film

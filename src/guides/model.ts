@@ -21,6 +21,7 @@ import { loadAll, type PageContent } from "./content.ts";
 import { esc } from "./tags.ts";
 import { ALL, COLLECTIONS, KK, MDG, PUMP } from "./collections.ts";
 import { slugOfSource, videoPath } from "../routing/videos.ts";
+import { YT_BY_PAGE, youtubeFor } from "../data/youtube.ts";
 import type { AnyPage, AnyRelease, Collection, CollectionKey, Crumb, Lang, PillarMeta } from "./collection.ts";
 
 export type { Lang, PageContent, AnyPage, AnyRelease, Collection, CollectionKey, Crumb };
@@ -270,6 +271,8 @@ export interface PageModel {
   children: { heading: string; cards: Card[] }[];
   related: Card[];
   videos: { href: string; title: string }[];
+  /** the page's video on our YouTube channel (in the page's language), when there is one */
+  youtube: { href: string; title: string } | null;
   pillarLinks: { href: string; label: string }[];
   disclaimerHref: string | null;
   updatesHref: string | null;
@@ -365,6 +368,9 @@ export function buildPageModel(ctx: Ctx, r: AnyRelease): PageModel {
     // (the explainers are in Hindi and English: any other language reads the Hindi one)
     .map((v) => ({ href: videoPath(slugOfSource(v), lang), title: col.videoTitles?.[lang]?.[v] || col.videos[v][lang === "en" ? "en" : "hi"] }));
 
+  const ytHref = youtubeFor(YT_BY_PAGE[pathOf(page, "en")], lang);
+  const youtube = ytHref ? { href: ytHref, title: c.title } : null;
+
   const pillarLinks: PageModel["pillarLinks"] = [];
   for (const k of topics(col)) {
     const tgt = target(ctx, col.pillars[k].main, lang);
@@ -387,6 +393,7 @@ export function buildPageModel(ctx: Ctx, r: AnyRelease): PageModel {
     children,
     related,
     videos,
+    youtube,
     pillarLinks,
     disclaimerHref: target(ctx, "disclaimer", lang)?.href ?? null,
     updatesHref: col.updatesId ? (target(ctx, col.updatesId, lang)?.href ?? null) : null,

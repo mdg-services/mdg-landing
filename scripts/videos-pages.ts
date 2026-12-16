@@ -38,6 +38,7 @@ import path from "node:path";
 import { gzipSync } from "node:zlib";
 import { funnelHref } from "../src/lib/funnel.ts";
 import { NEW_PUMP } from "../src/data/content.ts";
+import { LINKEDIN, YOUTUBE_EN, YOUTUBE_HI, YT_BY_SLUG, watchUrl } from "../src/data/youtube.ts";
 import { PAGES as MDG_PAGES } from "../guide/inventory.ts";
 import { PUMP_PAGES } from "../pump-guide/inventory.ts";
 
@@ -93,6 +94,9 @@ const T = {
     chapters: "वीडियो में क्या-क्या है",
     more: "और वीडियो",
     read: "इस पर पूरा लेख पढ़ें",
+    onYoutube: "यूट्यूब पर भी देखें",
+    watchYoutube: "यूट्यूब पर देखें",
+    channelYoutube: "हमारा यूट्यूब चैनल",
     all: "सारे वीडियो",
     share: "WhatsApp पर भेजें",
     shareText: (title: string) => `${title}: MDG Services का छोटा वीडियो`,
@@ -121,6 +125,9 @@ const T = {
     chapters: "What is in the video",
     more: "More videos",
     read: "Read the full article",
+    onYoutube: "Also on YouTube",
+    watchYoutube: "Watch on YouTube",
+    channelYoutube: "Our YouTube channel",
     all: "All videos",
     share: "Send on WhatsApp",
     shareText: (title: string) => `${title}: a short video from MDG Services`,
@@ -319,7 +326,7 @@ ${opts.extra ?? ""}${opts.preload ? `<link rel="preload" as="image" href="${opts
 function foot(lang: Lang): string {
   const w = T[lang];
   return `</main>
-<footer><a href="/">mdgservices.in</a> · <a href="/privacy">${w.privacy}</a></footer>
+<footer><a href="/">mdgservices.in</a> · <a href="/privacy">${w.privacy}</a> · <a href="${LINKEDIN}" rel="me noopener" target="_blank">LinkedIn</a> · <a href="${YOUTUBE_HI}" rel="me noopener" target="_blank">YouTube हिन्दी</a> · <a href="${YOUTUBE_EN}" rel="me noopener" target="_blank">YouTube English</a></footer>
 </body></html>
 `;
 }
@@ -374,6 +381,10 @@ function watchPage(all: CatalogVideo[], v: CatalogVideo, lang: Lang): string {
     ch: c.chapters.map((x) => x.t),
     s: { slow: w.slow, err: w.err },
   };
+  // the same video on our YouTube channel, in this page's language, when it is public there
+  const ytIds = YT_BY_SLUG[v.slug];
+  const ytId = lang === "en" ? ytIds?.en : ytIds?.hi;
+  const ytUrl = ytId ? watchUrl(ytId) : "";
   const video = jsonLd({
     "@context": "https://schema.org",
     "@type": "VideoObject",
@@ -384,6 +395,7 @@ function watchPage(all: CatalogVideo[], v: CatalogVideo, lang: Lang): string {
     duration: isoDuration(c.duration),
     contentUrl: absolute(mediaUrl(m, m.high)),
     inLanguage: lang,
+    ...(ytUrl ? { sameAs: [ytUrl] } : {}),
     publisher: { "@type": "Organization", name: "MDG Services", url: SITE, logo: { "@type": "ImageObject", url: `${SITE}/film/mark.png` } },
   });
   const crumbs = jsonLd({
@@ -424,7 +436,7 @@ function watchPage(all: CatalogVideo[], v: CatalogVideo, lang: Lang): string {
 <p class="hint">${esc(w.listHint)}</p>
 <div class="acts"><a class="btn wa" href="${wa}" target="_blank" rel="noopener">${ICON.wa}${w.share}</a><a class="btn" href="${mediaUrl(m, m.low)}" download="${v.slug}-${lang}.mp4">${ICON.save}${w.save}</a></div>
 <p class="save">${esc(w.saveHint)}</p>
-${reads ? `<h2>${w.read}</h2>\n<ul class="reads">${reads}</ul>\n` : ""}<h2>${w.chapters}</h2>
+${reads ? `<h2>${w.read}</h2>\n<ul class="reads">${reads}</ul>\n` : ""}<h2>${w.onYoutube}</h2>\n<ul class="reads">${ytUrl ? `<li><a href="${ytUrl}" rel="noopener" target="_blank">${w.watchYoutube}</a></li>` : ""}<li><a href="${lang === "en" ? YOUTUBE_EN : YOUTUBE_HI}" rel="me noopener" target="_blank">${w.channelYoutube}</a></li></ul>\n<h2>${w.chapters}</h2>
 <ol class="ch">${chapters}</ol>
 </div>
 </div>
@@ -462,6 +474,7 @@ function libraryPage(all: CatalogVideo[], lang: Lang): string {
 <h1 style="margin-top:8px">${esc(w.listTitle)}</h1>
 <p class="sub">${esc(desc)}</p>
 <p class="hint">${esc(w.listHint)}</p>
+<p class="hint"><a href="${lang === "en" ? YOUTUBE_EN : YOUTUBE_HI}" rel="me noopener" target="_blank">${w.channelYoutube}</a></p>
 <ul class="grid">${items}</ul>
 <div class="join"><p>${esc(w.brand)}</p><div class="acts" style="margin:0"><a class="btn pri" href="${joinHref(lang)}">${w.join}</a><a class="btn" href="${TOLL_FREE_TEL}">${ICON.phone}${w.call}: ${TOLL_FREE_SHOWN}</a></div></div>
 ${shuruaatCard(lang)}${foot(lang)}`;
