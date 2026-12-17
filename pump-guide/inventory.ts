@@ -1090,6 +1090,46 @@ export const PUMP_PAGES: PumpPage[] = [
     queries: ["ev battery swapping station", "ev battery swapping station cost", "ev battery swapping station franchise", "ev battery swapping stations in india"],
     brief: "Scope: EV battery swapping station: the guidelines and who can set one up. Sources: Ministry of Power battery swapping and charging station guidelines of 10 January 2025 (powermin.gov.in / beeindia.gov.in); PM E-Drive operational guidelines on swapping stations; PIB releases and Parliament answers. No cost figure unless officially published. Do not repeat the EV charging guidelines page; link to it and to cng-and-ev-charging",
   },
+  {
+    id: "licences-state-delhi", pillar: "licences", path: `${P}/licences/petrol-pump-licence-in-delhi/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump licence in delhi", "petrol pump dealership delhi", "petrol pump licence delhi fire noc", "delhi petrol pump licence fee"],
+    brief: "Scope: Petrol pump licence in Delhi: which offices handle it. Sources: peso.gov.in (circle office covering Delhi: order of 2 Aug 2021 and contact page; read with curl); Delhi legal metrology department (official delhi.gov.in site); Delhi Pollution Control Committee (dpcc.delhigovt.nic.in); cpcb.nic.in. Same pattern as the Assam page; only facts opened on the day; no state tax, fire or land rules unless an official page is found",
+  },
+  {
+    id: "licences-state-goa", pillar: "licences", path: `${P}/licences/petrol-pump-licence-in-goa/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump licence in goa", "petrol pump dealership goa", "goa petrol pump licence process", "goa petrol pump noc"],
+    brief: "Scope: Petrol pump licence in Goa: which offices handle it. Sources: peso.gov.in (circle office covering Goa: order of 2 Aug 2021 and contact page; read with curl); Goa legal metrology office (official goa.gov.in site); Goa State Pollution Control Board (goaspcb.gov.in); cpcb.nic.in. Same pattern as the Assam page; only facts opened on the day; no state tax, fire or land rules unless an official page is found",
+  },
+  {
+    id: "licences-state-tripura", pillar: "licences", path: `${P}/licences/petrol-pump-licence-in-tripura/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump licence in tripura", "petrol pump dealership tripura", "tripura petrol pump licence process", "tripura petrol pump noc"],
+    brief: "Scope: Petrol pump licence in Tripura: which offices handle it. Sources: peso.gov.in (circle office covering Tripura: order of 2 Aug 2021 and contact page; read with curl); Tripura legal metrology office (official tripura.gov.in site); Tripura State Pollution Control Board (official site); cpcb.nic.in. Same pattern as the Assam page; only facts opened on the day; no state tax, fire or land rules unless an official page is found",
+  },
+  {
+    id: "money-petrol-price-history", pillar: "money", path: `${P}/money/petrol-and-diesel-price-in-india-year-wise/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol price in india year wise", "petrol price history india", "diesel price history india", "petrol price in 2014 vs now", "petrol price in india since 2000"],
+    brief: "Scope: Petrol and diesel price in India year wise: Delhi retail price history. Sources: PPAC (ppac.gov.in) retail selling price history tables for Delhi, and the price build-up; PIB or Parliament answers with dated prices. State prices exactly as published with their dates; no averages or forecasts. Link to petrol-price-build-up, petrol-diesel-price-deregulation, why-fuel-price-changes-daily",
+  },
+  {
+    id: "running-essential-commodities-act", pillar: "running", path: `${P}/running/essential-commodities-act-and-petrol-pumps/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["essential commodities act petrol pump", "petrol hoarding law india", "petrol black marketing penalty", "petroleum control order hoarding"],
+    brief: "Scope: Essential Commodities Act and petrol pumps: stock, hoarding and black marketing. Sources: Essential Commodities Act 1955 (indiacode.nic.in) sections 3, 7 and the Schedule entry on petroleum products; MS HSD Control Order 2005 (petroleum.nic.in / egazette); Parliament answers on hoarding. Penalties only as the Act states them. No legal advice. Link to ms-hsd-control-order, can-a-petrol-pump-refuse-fuel, marketing-discipline-guidelines",
+  },
+  {
+    id: "fuels-auto-lpg", pillar: "fuels", path: `${P}/fuels/auto-lpg/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["auto lpg in india", "auto lpg station", "auto lpg dispensing station licence", "autogas india", "lpg for cars india"],
+    brief: "Scope: Auto LPG in India: what it is and where it can be filled. Sources: MoPNG notifications and PIB on auto LPG; Gas Cylinders Rules 2016 and Static and Mobile Pressure Vessels Rules (peso.gov.in / indiacode.nic.in); Motor Vehicles Act rules on LPG kits (morth.gov.in); PPAC auto LPG data. No price or availability claims unless published and dated. Link to cng-and-ev-charging, 5-kg-lpg-cylinder-at-petrol-pump",
+  },
+  {
+    id: "safety-hazardous-driving-licence", pillar: "safety", path: `${P}/safety/hazardous-goods-driving-licence/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["hazardous driving licence", "hazardous driving licence in india", "hazardous driving licence validity", "hazardous driving licence apply", "tanker driver licence"],
+    brief: "Scope: Hazardous goods driving licence for tanker drivers: what the motor vehicle rules ask. Sources: Central Motor Vehicles Rules 1989 rule 9 and rules 129-137 on dangerous goods (morth.gov.in / indiacode.nic.in); Petroleum Rules 2002 transport chapter (peso.gov.in). Only what the rules state; fees and test details only if on an official page that day. Link to tanker-unloading, petroleum-tanker-licence",
+  },
+  {
+    id: "equipment-lightning-protection", pillar: "equipment", path: `${P}/equipment/lightning-protection/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["lightning protection petrol pump", "lightning arrestor petrol station", "petrol pump thunderstorm safety", "canopy lightning"],
+    brief: "Scope: Lightning protection for a petrol pump: what the standards ask. Sources: OISD standards on retail outlets (oisd.gov.in, read with curl and pdftotext); PESO conditions; BIS IS/IEC 62305 only if a bis.gov.in page states it. Only clauses opened that day. Link to earthing-and-bonding, oisd-standards-for-retail-outlets, flameproof-electrical-fittings",
+  },
 ];
 
 applyTranslations(PUMP_PAGES, PUMP_TRANSLATIONS);
