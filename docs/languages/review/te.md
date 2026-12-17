@@ -4,7 +4,7 @@ No native reader has checked this text. Every page below went through: writer, b
 
 ## Held pages (0): not released, failed four rounds
 
-## Minor points the judge noted on released pages (108)
+## Minor points the judge noted on released pages (110)
 
 - guide/hub: "want to" became "need to" (a mild duty)
 - guide/hub: "పాఠం" for "text" is bookish; the back-translation shows "acceptance form"
@@ -98,6 +98,8 @@ No native reader has checked this text. Every page below went through: writer, b
 - pump-guide/money-commission: ఊహించిన reads as guessed or estimated, as if they were close to real figures; the point is that they are invented only to show the method.
 - pump-guide/money-commission: Adds the word 'extra'; English only says 'with'. Meaning is almost certainly the same, but it is slightly more definite.
 - pump-guide/money-commission: Glossary's top search is 'పెట్రోల్ బంక్ కమీషన్ ఎంత'; the inserted 'dealer' dilutes the exact search phrase.
+- pump-guide/licences-peso: '(NSWS)లో' attaches a case ending directly to a closing bracket, contrary to the te glossary rule ('Never put an ending on a closing bracket').
+- pump-guide/licences-peso: Minor glossary term divergences without loss of meaning: 'జిల్లా అధికార సంస్థ' instead of 'జిల్లా అధికారి' (District Authority), 'ఉద్దేశ లేఖ' instead of 'ఉద్దేశ పత్రం (LOI)' (letter of intent), and 'స్థల పటం'/'ఏర్పాటు పటం' instead of 'ప్లాన్'/'లేఅవుట్' (plan/layout).
 - kk-guide/hub: Clumsy: the "so that" clause is read as a separate statement; back-translation says "so that afterwards the accounts match", it works but reads machine-like.
 - kk-guide/hub: "తెర" for screen is bookish; "Today" left in Latin although glossary says nothing else is Latin except the listed items.
 - kk-guide/hub: "full tank" is English and not on the glossary Latin list.

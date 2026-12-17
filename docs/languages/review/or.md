@@ -4,7 +4,7 @@ No native reader has checked this text. Every page below went through: writer, b
 
 ## Held pages (0): not released, failed four rounds
 
-## Minor points the judge noted on released pages (101)
+## Minor points the judge noted on released pages (91)
 
 - guide/glossary: 'guideline' is left in Latin, but it is not on the Latin list; the glossary gives ନିର୍ଦ୍ଦେଶାବଳୀ for generic guidelines.
 - guide/glossary: The glossary wants Latin digits for durations (5 ବର୍ଷ). Also ଦୁଇଟି is spelled out in two other entries where 2ଟି is the house style.
@@ -25,11 +25,8 @@ No native reader has checked this text. Every page below went through: writer, b
 - guide/density: Future/polite form ଲେଖିବେ is softer than the duty form ...ଲେଖିବାକୁ ହେବ per glossary.
 - guide/density: Acceptable but "ମାପ" is used for density, measure and reading in the same page; reader may blur them.
 - guide/density: Drops the word density and dealer; less searchable.
-- guide/density-range: ନିର୍ଦ୍ଦେଶ means an instruction; the blind back-translation read it as 'direction'. A standard's specification is better as ମାନଦଣ୍ଡ or ବିନିର୍ଦ୍ଦେଶ.
-- guide/density-range: Range became ସୀମା (limit); back-translation says 'limit'. Harmless, but heading reads slightly abrupt.
-- guide/density-range: A document is referred to as ସେ (he/she).
-- guide/density-range: Dispensed became sold; same practical meaning.
-- guide/density-range: Glossary fuses a case ending to a digit or unit with a hyphen; the page writes it as a separate word everywhere.
+- guide/density-range: Glossary fuses case endings to digits/units with a hyphen (15°C-ରେ), whereas the description leaves a space.
+- guide/density-range: Glossary uses ପରୀକ୍ଷା for 'test' and ଯାଞ୍ଚ କରିବା for 'check'; back-translation gives 'testing standard'. Meaning is clear.
 - guide/sampling: 'ଚୁକ୍ତି' alone (contract) loses 'dealership agreement'; back-translation read it as 'under contract' and it can attach to the sampling instead of the dealers.
 - guide/sampling: 'territory' and 'regional' both become ଅଞ୍ଚଳ-based words; back-translation gave 'region or regional office', so the territory office is blurred.
 - guide/sampling: In Odia 'ଏକା' often means 'alone/only'; 'same' is clearer as ସମାନ or ଏକ ହିଁ. Also sentence starts with lowercase Latin 'lab'.
@@ -38,14 +35,7 @@ No native reader has checked this text. Every page below went through: writer, b
 - guide/tools-density-at-15: Back-translation read 'region's field officer'; the official title is area field officer, ଅଞ୍ଚଳ is ambiguous.
 - guide/tools-density-at-15: ବନାଇ is colloquial/odd; reads as 'built' readings.
 - guide/tools-density-at-15: Terse; 'helper' could be read as a person.
-- guide/tools-litres-to-kg: Glossary says litre stays Latin (5 litre, ପ୍ରତି litre). Page mixes litre and ଲିଟର.
-- guide/tools-litres-to-kg: button stays Latin per glossary.
-- guide/tools-litres-to-kg: calculator stays Latin; title also drops 'litres to kg'.
-- guide/tools-litres-to-kg: Unit litre dropped from the result.
-- guide/tools-litres-to-kg: 'in kg' dropped; next sentence gives kg.
-- guide/tools-litres-to-kg: Literal, bookish.
-- guide/tools-litres-to-kg: Volume in litres is called ପରିମାଣ (quantity); understandable, glossary term.
-- guide/tools-litres-to-kg: Glossary fuses a case ending to a digit or unit with a hyphen; the page writes it as a separate word everywhere.
+- guide/tools-litres-to-kg: Drops 'own' ('your invoice's density' instead of 'your own invoice'); harmless and natural in a short meta description.
 - guide/tools-5-litre-test: Glossary says dispensing unit is dispenser; "unit" and "stamp" are English words not in the core list.
 - guide/tools-5-litre-test: Back-translation says "kept closed"; "off" (out of service) is clear enough but could read as shut.
 - guide/tools-5-litre-test: "for an inspector's finding" becomes "printed for the inspector"; the point that the range applies to an inspector finding is slightly less exact.

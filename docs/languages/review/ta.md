@@ -2,29 +2,9 @@
 
 No native reader has checked this text. Every page below went through: writer, blind back-translation, meaning judge, deterministic checker (see docs/languages/CHARTER.md).
 
-## Held pages (2): not released, failed four rounds
+## Held pages (0): not released, failed four rounds
 
-### guide/stock-variation
-- major: 'குறைவான வேறுபாடு' / 'கூடுதல் வேறுபாடு' read as a smaller or larger difference (size), not a minus or plus variation (direction). The terms are used before the page defines them, so a dealer can misread which case the '4% வரை' wording and the calculator rule cover. The glossary fixes 'stock-ல் குறைவு' and 'stock-ல் கூடுதல்'. (suggested: Use the glossary terms: 'stock-ல் குறைவு ஏற்பட்டால், பிரிவு வரம்பை ‘4% வரை’ என்று எழுதுகிறது ... stock-ல் கூடுதல் இருந்தால் அவை எப்படிப் பொருந்தும் ... stock-ல் கூடுதலை 4%-க்கு மட்டுமே எதிராக வைத்துப் பார்க்கிறது.')
-- minor: Bare 'ரத்து' with no object; the glossary term is 'dealership ரத்து'. In the answer and FAQ the reader is not told what is cancelled. (suggested: Write 'dealership ரத்து' in the answer and FAQ 3.)
-- minor: 'products' became 'fuel'; a small narrowing of scope. (suggested: Use 'எல்லா பொருட்களின் விற்பனையும்' or keep 'products' as the English does.)
-- minor: Literal 'what is the price'; sounds odd for penalties. (suggested: 'இதனால் ஏற்படும் விளைவு' or 'என்ன தண்டனை நடவடிக்கை'.)
-- minor: Glossary gives 'அனுமதிக்கப்பட்ட இழப்பு' for loss allowance; plain 'அனுமதி' also means permission. (suggested: Use 'அனுமதிக்கப்பட்ட இழப்பு' in the heading and first column.)
-- minor: The glossary says nothing outside its Latin lists may stay Latin; 'shrinkage' has an everyday Tamil word. The checker still passed. (suggested: Consider 'சுருக்க இழப்பு' for shrinkage, or add it to the glossary Latin list.)
-- minor: 'எல்லை' (border) is a stiff fit for 'what it covers'. (suggested: 'வரம்பும் அது எதற்குப் பொருந்தும் என்பதும்'.)
-- minor: Search phrase kept in English; the glossary form is 'stock வேறுபாடு'. (suggested: 'பெட்ரோல் பங்க்கில் stock வேறுபாடு என்றால் என்ன?')
-
-### pump-guide/licences-peso
-- major: The Tamil is correct on a careful read, but the blind back-translation still read it as 'valid until 31 December of the year of issue', a different and shorter duration. The nested clause 'எத்தனை ஆண்டுகளுக்கு வழங்கப்படுகிறதோ அந்தக் காலத்தின்' is heavy and easy to misread; the validity period is a licence-critical fact. (suggested: லைசென்ஸ் வழங்கப்படும் கடைசி ஆண்டின் டிசம்பர் 31 அன்று முடிவடையும்; அதிகபட்சம் மூன்று ஆண்டுகளுக்கு வழங்கப்படும் {{Petroleum Rules 2002, rule 142}}.)
-- minor: 'குறித்து வையுங்கள்' can be read as 'note it down'; the duty is to display or mark it on the premises. (suggested: லைசென்ஸ் எண்ணை வளாகத்தில் தெளிவாக எழுதி வையுங்கள்.)
-- minor: Not a phrase dealers use; they say Letter of Intent or LOI. (suggested: Letter of Intent (LOI) கடிதம், or keep Latin with a short Tamil gloss.)
-- minor: Singular 'officer' for a statutory authority; slightly off. (suggested: மாவட்ட ஆட்சியர் அலுவலகம் / மாவட்ட நிர்வாகம், consistently.)
-- minor: Plain-sounding but not the trade word; may be unclear. (suggested: vent pipe (வென்ட் குழாய்))
-- minor: The list is split by a colon and ends with a stretched 'ஆகியவற்றுடன்'; reads like a literal copy of the English order. (suggested: Rephrase: NOC, ..., tank சோதனைச் சான்றிதழ் ஆகியவற்றுடன் லைசென்ஸ் வழங்க விண்ணப்பியுங்கள்.)
-- minor: Heavy, literal 'is based on' construction. (suggested: Use 'லைசென்ஸ் பெற்றே பெட்ரோல் பங்க் எரிபொருளைச் சேமிக்கலாம்'.)
-- minor: A job title left in Latin; glossary allows Latin only for names and acronyms. (suggested: Optionally 'வெடிபொருள் கட்டுப்பாட்டாளர் (Controller of Explosives)' at first use.)
-
-## Minor points the judge noted on released pages (129)
+## Minor points the judge noted on released pages (134)
 
 - guide/hub: தரம் also means fuel quality on the same site pages; 'grade' could be misread as quality.
 - guide/hub: 'இன்னும்' reads like 'more'; back-translation says 'up to earlier guidelines'.
@@ -59,6 +39,8 @@ No native reader has checked this text. Every page below went through: writer, b
 - guide/density-range: Not in the glossary's Latin lists; nothing else may be Latin. The checker did not flag them.
 - guide/density-range: Adds 'must' to a descriptive line (clause cited does require it).
 - guide/density-range: 'வெளியேறிய' (came out) is vague; the 50 litre minimum itself is kept.
+- guide/stock-variation: Uses straight double quotes ("கூடுதல்", "குறைவு") instead of single curly quotes (‘கூடுதல்’, ‘குறைவு’) specified by the Tamil glossary.
+- guide/stock-variation: Keeps 'shrinkage' and 'physical' (in 'physical stock') in Latin script although neither is on the Tamil glossary's Latin list.
 - guide/receiving-a-tanker: Back-translation read 'inlet covers'; 'நுழைவு மூடி' does not clearly say manhole cover.
 - guide/receiving-a-tanker: 'சான்று அளவு' reads as 'certificate level'; back-translation came out that way. The proof level is the mark used to prove the dip rod.
 - guide/receiving-a-tanker: 'W&M' is unexplained; back-translation garbled it into 'weights ... department marks'.
@@ -135,6 +117,9 @@ No native reader has checked this text. Every page below went through: writer, b
 - pump-guide/money-commission: The mention of an example is dropped, and "billable" price is just "price".
 - pump-guide/money-commission: Awkward, unnatural heading.
 - pump-guide/money-commission: Transliteration not in the glossary.
+- pump-guide/licences-peso: Uses 'NOC' directly without spelling out 'தடையில்லாச் சான்றிதழ் (NOC)' on first mention per the Tamil glossary (mirrors the English original).
+- pump-guide/licences-peso: Renders 'three calendar years' as 'மூன்று காலண்டர் ஆண்டுகளுக்கு' rather than the Tamil glossary's 'ஜனவரி முதல் டிசம்பர் வரையிலான ஆண்டு' phrasing.
+- pump-guide/licences-peso: Renders English indicative 'applies for the licence' as 'விண்ணப்பிக்க வேண்டும்' ('must apply'), a minor modality shift that remains factually accurate for the mandatory sequence.
 - kk-guide/hub: Case ending after a Latin word does not follow the glossary short form (-உம்).
 - kk-guide/hub: Glossary: balance is மீதித் தொகை; நிலுவை is outstanding. Meaning is close but not exact.
 - kk-guide/hub: "copy" (take and use as is) is softened to "use yourself".

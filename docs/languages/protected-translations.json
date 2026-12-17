@@ -1,0 +1,14 @@
+{
+  "protected": [
+    { "dir": "pump-guide", "lang": "or", "live": "2026-11-21", "ids": ["licences-state-odisha"] },
+    { "dir": "pump-guide", "lang": "bn", "live": "2026-12-02", "ids": ["licences-state-west-bengal"] },
+    { "dir": "pump-guide", "lang": "gu", "live": "2026-12-02", "ids": ["licences-state-gujarat"] },
+    { "dir": "pump-guide", "lang": "kn", "live": "2026-12-02", "ids": ["licences-state-karnataka"] },
+    { "dir": "pump-guide", "lang": "mr", "live": "2026-12-02", "ids": ["licences-state-maharashtra"] },
+    { "dir": "pump-guide", "lang": "pa", "live": "2026-12-02", "ids": ["licences-state-punjab"] },
+    { "dir": "pump-guide", "lang": "ta", "live": "2026-12-02", "ids": ["licences-state-tamil-nadu"] },
+    { "dir": "pump-guide", "lang": "te", "live": "2026-12-02", "ids": ["licences-state-telangana"] },
+    { "dir": "pump-guide", "lang": "ml", "live": "2026-12-07", "ids": ["licences-state-kerala"] }
+  ],
+  "held": []
+}

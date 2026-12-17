@@ -20,16 +20,16 @@ export type TranslationSet = ReadonlyArray<Translation>;
 
 export const MDG_TRANSLATIONS: TranslationSet = [
   { lang: "or", live: "2026-11-21", ids: ["hub","disclaimer","density-petrol","density-diesel","mdg-summary","penalties","stock-variation","inspection","receiving-a-tanker","density-by-state","mdg-questions-answers"] },
-  { lang: "bn", live: "2026-12-02", ids: ["hub","disclaimer","tools-density-check","tools-density-chart","tools-litres-kg-table","density","mdg-summary","penalties","stock-variation","inspection"] },
-  { lang: "gu", live: "2026-12-02", ids: ["hub","disclaimer","tools-density-check","tools-density-chart","tools-litres-kg-table","density","mdg-summary","penalties","stock-variation","inspection"] },
-  { lang: "kn", live: "2026-12-02", ids: ["hub","disclaimer","tools-density-check","tools-density-chart","tools-litres-kg-table","density","mdg-summary","penalties","stock-variation","inspection"] },
-  { lang: "ml", live: "2026-12-02", ids: ["disclaimer","tools-density-check","tools-density-chart","tools-litres-kg-table","density","penalties","stock-variation","inspection"] },
-  { lang: "mr", live: "2026-12-02", ids: ["hub","disclaimer","tools-density-check","tools-density-chart","tools-litres-kg-table","density","mdg-summary","penalties","stock-variation","inspection"] },
-  { lang: "or", live: "2026-12-02", ids: ["tools-density-check","tools-density-chart","tools-litres-kg-table","density","tools-5-litre-test","density-by-company","density-e20","tools-density-at-15","glossary","density-premium-petrol","tools-dip-chart","sampling","inspection-show-cause-notice"] },
-  { lang: "pa", live: "2026-12-02", ids: ["hub","disclaimer","tools-density-check","tools-density-chart","penalties","stock-variation","inspection"] },
-  { lang: "ta", live: "2026-12-02", ids: ["hub","disclaimer","tools-density-check","tools-density-chart","tools-litres-kg-table","density","mdg-summary","penalties","inspection","tools-5-litre-test","receiving-a-tanker","density-by-state","density-by-company"] },
-  { lang: "te", live: "2026-12-02", ids: ["hub","disclaimer","tools-density-check","tools-density-chart","tools-litres-kg-table","density","mdg-summary","penalties","stock-variation","inspection","tools-5-litre-test","receiving-a-tanker","density-by-state","density-by-company"] },
-  { lang: "ur", live: "2026-12-02", ids: ["hub","disclaimer","tools-density-check","tools-density-chart","tools-litres-kg-table","density","mdg-summary","penalties","stock-variation","inspection","tools-5-litre-test","receiving-a-tanker","density-by-state","density-by-company"] },
+  { lang: "bn", live: "2026-12-02", ids: ["hub","disclaimer","density-petrol","density-diesel","density-range","tools-density-check","tools-density-chart","tools-litres-to-kg","tools-litres-kg-table","density","mdg-summary","penalties","stock-variation","inspection"] },
+  { lang: "gu", live: "2026-12-02", ids: ["hub","disclaimer","density-petrol","density-diesel","density-range","tools-density-check","tools-density-chart","tools-litres-to-kg","tools-litres-kg-table","density","mdg-summary","penalties","stock-variation","inspection"] },
+  { lang: "kn", live: "2026-12-02", ids: ["hub","disclaimer","density-petrol","density-diesel","density-range","tools-density-check","tools-density-chart","tools-litres-to-kg","tools-litres-kg-table","density","mdg-summary","penalties","stock-variation","inspection"] },
+  { lang: "ml", live: "2026-12-02", ids: ["hub","disclaimer","density-petrol","density-diesel","density-range","tools-density-check","tools-density-chart","tools-litres-to-kg","tools-litres-kg-table","density","mdg-summary","penalties","stock-variation","inspection"] },
+  { lang: "mr", live: "2026-12-02", ids: ["hub","disclaimer","density-petrol","density-diesel","density-range","tools-density-check","tools-density-chart","tools-litres-to-kg","tools-litres-kg-table","density","mdg-summary","penalties","stock-variation","inspection"] },
+  { lang: "or", live: "2026-12-02", ids: ["density-range","tools-density-check","tools-density-chart","tools-litres-to-kg","tools-litres-kg-table","density","tools-5-litre-test","density-by-company","density-e20","tools-density-at-15","glossary","density-premium-petrol","tools-dip-chart","sampling","inspection-show-cause-notice"] },
+  { lang: "pa", live: "2026-12-02", ids: ["hub","disclaimer","density-petrol","density-diesel","density-range","tools-density-check","tools-density-chart","tools-litres-to-kg","tools-litres-kg-table","density","mdg-summary","penalties","stock-variation","inspection"] },
+  { lang: "ta", live: "2026-12-02", ids: ["hub","disclaimer","density-petrol","density-diesel","density-range","tools-density-check","tools-density-chart","tools-litres-to-kg","tools-litres-kg-table","density","mdg-summary","penalties","stock-variation","inspection","tools-5-litre-test","receiving-a-tanker","density-by-state","density-by-company"] },
+  { lang: "te", live: "2026-12-02", ids: ["hub","disclaimer","density-petrol","density-diesel","density-range","tools-density-check","tools-density-chart","tools-litres-to-kg","tools-litres-kg-table","density","mdg-summary","penalties","stock-variation","inspection","tools-5-litre-test","receiving-a-tanker","density-by-state","density-by-company"] },
+  { lang: "ur", live: "2026-12-02", ids: ["hub","disclaimer","density-petrol","density-diesel","density-range","tools-density-check","tools-density-chart","tools-litres-to-kg","tools-litres-kg-table","density","mdg-summary","penalties","stock-variation","inspection","tools-5-litre-test","receiving-a-tanker","density-by-state","density-by-company"] },
 ];
 
 export const KK_TRANSLATIONS: TranslationSet = [
@@ -50,11 +50,12 @@ export const PUMP_TRANSLATIONS: TranslationSet = [
   { lang: "bn", live: "2026-12-02", ids: ["hub","disclaimer","dealership","money-commission","licences-state-west-bengal"] },
   { lang: "gu", live: "2026-12-02", ids: ["hub","disclaimer","dealership","money-commission","licences-state-gujarat"] },
   { lang: "kn", live: "2026-12-02", ids: ["hub","disclaimer","dealership","money-commission","licences-state-karnataka"] },
+  { lang: "ml", live: "2026-12-02", ids: ["hub","disclaimer","dealership","money-commission"] },
   { lang: "mr", live: "2026-12-02", ids: ["hub","disclaimer","dealership","money-commission","licences-state-maharashtra"] },
   { lang: "pa", live: "2026-12-02", ids: ["hub","disclaimer","dealership","money-commission","licences-state-punjab"] },
-  { lang: "ta", live: "2026-12-02", ids: ["hub","disclaimer","dealership","money-commission","licences-state-tamil-nadu"] },
-  { lang: "te", live: "2026-12-02", ids: ["hub","disclaimer","dealership","money-commission","licences-state-telangana"] },
-  { lang: "ur", live: "2026-12-02", ids: ["hub","disclaimer","dealership","money-commission"] },
+  { lang: "ta", live: "2026-12-02", ids: ["hub","disclaimer","dealership","money-commission","licences-peso","licences-state-tamil-nadu"] },
+  { lang: "te", live: "2026-12-02", ids: ["hub","disclaimer","dealership","money-commission","licences-peso","licences-state-telangana"] },
+  { lang: "ur", live: "2026-12-02", ids: ["hub","disclaimer","dealership","money-commission","licences-peso"] },
   { lang: "ml", live: "2026-12-07", ids: ["licences-state-kerala"] },
 ];
 

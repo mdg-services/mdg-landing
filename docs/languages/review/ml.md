@@ -2,43 +2,12 @@
 
 No native reader has checked this text. Every page below went through: writer, blind back-translation, meaning judge, deterministic checker (see docs/languages/CHARTER.md).
 
-## Held pages (4): not released, failed four rounds
+## Held pages (0): not released, failed four rounds
 
-### pump-guide/hub
-- minor: check.mjs fails the page with 'uses the glossary's avoided form "dealers"'. The substring "dealers" matches the start of the correct Latin word "dealership" (and "dealers-distributors" in a URL). This is a checker false positive, but the rule makes checkerOk false, so the verdict is fail until the checker is fixed (whole-word match, ignore URLs). (suggested: Fix check.mjs AVOID matching to whole words outside URLs, then re-run.)
-- minor: 'വാതക' means gas; the equipment is vapour recovery (ബാഷ്പം). A dealer may read it as gas recovery. (suggested: ബാഷ്പ വീണ്ടെടുക്കൽ സംവിധാനം)
-- checker: uses the glossary's avoided form "dealers"
+## Minor points the judge noted on released pages (86)
 
-### pump-guide/disclaimer
-- minor: check.mjs fails the page with 'uses the glossary's avoided form "dealers"'. The substring "dealers" matches the start of the correct Latin word "dealership" (and "dealers-distributors" in a URL). This is a checker false positive, but the rule makes checkerOk false, so the verdict is fail until the checker is fixed (whole-word match, ignore URLs). (suggested: Fix check.mjs AVOID matching to whole words outside URLs, then re-run.)
-- minor: Transliterated English word that few readers use; reads machine-made. (suggested: പൂർണ അറിയിപ്പിലെ / താഴെയുള്ള പൂർണ വിവരണത്തിലെ)
-- minor: Other pages translate 'approvals' as അനുമതി (glossary); here അംഗീകാരം. (suggested: ലൈസൻസ്, അനുമതി)
-- minor: Loanword + ചെയ്യുക where a native verb exists (glossary rule). (suggested: മുൻകൂട്ടി ഉറപ്പിച്ചുനൽകുകയോ (or ഒഴിവാക്കി 'വിൽക്കുകയോ അനുവദിക്കുകയോ ഏർപ്പാടാക്കുകയോ'))
-- minor: Document title is translated and reordered, while the same kind of title stays in English elsewhere (first bullet, hub). 'brochure' is Latin although not on the glossary's Latin list. (suggested: Keep the document name in English as in the first bullet; if needed write ലഘുലേഖ/ബ്രോഷർ for the common noun.)
-- checker: uses the glossary's avoided form "dealers"
-
-### pump-guide/dealership
-- minor: check.mjs fails the page with 'uses the glossary's avoided form "dealers"'. The substring "dealers" matches the start of the correct Latin word "dealership" (and "dealers-distributors" in a URL). This is a checker false positive, but the rule makes checkerOk false, so the verdict is fail until the checker is fixed (whole-word match, ignore URLs). (suggested: Fix check.mjs AVOID matching to whole words outside URLs, then re-run.)
-- minor: -ണം makes a description of the route into a must; the English states how it is done. (suggested: ഓൺലൈനായി അപേക്ഷിക്കുന്നു / അപേക്ഷിക്കാം)
-- minor: ലേലം means auction (back-translator wrote 'auction'); a tender-style bid is closer to ടെൻഡർ/ക്വട്ടേഷൻ. Meaning is close enough not to mislead. (suggested: Keep ലേലം but confirm with the glossary owner; 'ലേലം തുറക്കൽ' could be 'ബിഡ് തുറക്കൽ'.)
-- minor: The 10-day limit now attaches only to the payment; the English is ambiguous but can cover both. (suggested: 10 ദിവസത്തിനകം രേഖകൾ അപ്ലോഡ് ചെയ്യുകയും സെക്യൂരിറ്റി ഡെപ്പോസിറ്റിന്റെ 10% അടയ്ക്കുകയും ചെയ്യുന്നു (only if the brochure covers both).)
-- minor: Latin word that is not on the glossary's Latin list. (suggested: ബ്രോഷർ (script) or ലഘുലേഖ)
-- minor: 'അപേക്ഷ തുറക്കുക' is a literal calque; people ask whether applications are being accepted. (suggested: 2026-ൽ പെട്രോൾ പമ്പ് dealership-ന് അപേക്ഷ സ്വീകരിക്കുന്നുണ്ടോ?)
-- checker: uses the glossary's avoided form "dealers"
-- checker: uses the glossary's avoided form "outlets"
-
-### pump-guide/money-commission
-- minor: check.mjs fails the page with 'uses the glossary's avoided form "dealers"'. The substring "dealers" matches the start of the correct Latin word "dealership" (and "dealers-distributors" in a URL). This is a checker false positive, but the rule makes checkerOk false, so the verdict is fail until the checker is fixed (whole-word match, ignore URLs). (suggested: Fix check.mjs AVOID matching to whole words outside URLs, then re-run.)
-- major: 'GST കൂടാതെ' is ambiguous in Malayalam: it can mean 'plus GST' or 'without GST'. Whether the fee includes or excludes 18% GST changes the amount a dealer pays. The back-translator happened to read it as 'plus'; a Kerala reader can read it the other way. (suggested: ... പട്ടികപ്പെടുത്തുന്നു; ഇതിനു പുറമേ 18% GST ബാധകമാണ്)
-- minor: Glossary says never attach a suffix to Rs amounts; a detached 'ഉം' after a figure reads oddly and is hard to parse in a rate. (suggested: KL-ന് Rs 3,144.03, കൂടെ ഉൽപ്പന്നത്തിന്റെ ... വിലയുടെ 0.870%)
-- minor: Glossary: margin is typed in script (മാർജിൻ), not Latin. (suggested: dealer മാർജിൻ)
-- minor: 'slab' and 'credit note' left in Latin though not on the glossary's Latin list; 'slab' is not an everyday word for Kerala dealers. (suggested: credit note stays only if the glossary adds it; write സ്ലാബ് അടിസ്ഥാനത്തിലുള്ള ഇൻസെന്റീവ്, ക്രെഡിറ്റ് നോട്ട് വഴി)
-- minor: Loanword + ചെയ്യുക calque; a reader may not see that this is the price on which the bill is raised. (suggested: ബില്ലിൽ ചേർക്കുന്ന വില (once explained, keep it consistent))
-- minor: 'staff' became 'staff salaries', narrower than the English (staff costs). (suggested: ജീവനക്കാർക്കുള്ള ചെലവ്, വൈദ്യുതി, നഷ്ടങ്ങൾ, പലിശ)
-- checker: uses the glossary's avoided form "dealers"
-
-## Minor points the judge noted on released pages (71)
-
+- guide/hub: Uses Latin 'test' in 'test പട്ടികകൾ'; 'test' is not on the ml glossary Kept-in-Latin list and should be Malayalam 'ടെസ്റ്റ് പട്ടികകൾ'.
+- guide/hub: 'അംഗീകാര ഫോമിൽ' for 'acknowledgement form' back-translates as 'approval form'; slightly ambiguous though contextually clear.
 - guide/disclaimer: "guide" is kept in Latin letters but is not on the glossary Latin list; also unnatural for a Kerala reader. Used 3 times.
 - guide/disclaimer: "ക്ലോസ്" is an English loan; glossary uses ചട്ടം for rule. Also "അടുത്തു" is vague.
 - guide/disclaimer: "അവസാനം" can be read as "at the end of the page" (the back-translation did), not "most recently".
@@ -93,6 +62,19 @@ No native reader has checked this text. Every page below went through: writer, b
 - guide/tools-litres-kg-table: Rounded became approximate; the page also says the litres-to-kg figures are exact, so the contrast is slightly blurred.
 - guide/tools-litres-kg-table: Slightly stiff; says approximate where English says a guide figure.
 - guide/tools-litres-kg-table: Mixed Latin and transliterated word; point is not in glossary.
+- guide/mdg-summary: 'nozzle-ും' and 'tank-ും' attach the vowel sign directly to the hyphen instead of writing '-ഉം' ('nozzle-ഉം', 'tank-ഉം') per the ml glossary.
+- guide/mdg-summary: Keeps non-Kept-list common words in Latin ('retail' in 'retail outlet', 'circular', and 'load-ന്റെ') instead of Malayalam script ('ചില്ലറ വിൽപ്പന outlet', 'സർക്കുലർ', 'ലോഡ്').
+- pump-guide/hub: The qualifier 'for India' / 'in India' in the English title, metaTitle, description, and answer is omitted in Malayalam.
+- pump-guide/hub: Small phrasing nits: 'നിങ്ങളുടെ സംശയത്തിൽ നിന്ന് തുടങ്ങുക' ('from your doubt' for 'with the question you have'), double '-ആണ്' in 'ആർക്കാണ് എന്താണ് ചുമതല', and bookish 'ഹ്രസ്വ ഉത്തരങ്ങൾ' instead of 'ചെറിയ ഉത്തരങ്ങൾ'.
+- pump-guide/disclaimer: Omits 'never' ('വിൽക്കുന്നില്ല' for 'never sells') and 'anything out of date' ('പരിശോധിച്ച് തിരുത്തുന്നു' for 'check facts and correct anything out of date').
+- pump-guide/disclaimer: 'Every fact names its source' is softened slightly to 'ഓരോ വിവരത്തിനും ഉറവിടമുണ്ട്' ('Every piece of information has a source').
+- pump-guide/disclaimer: Keeps non-glossary Latin words 'retail' and 'brochure' in Malayalam prose ('retail outlet-കൾക്കുള്ള dealer തിരഞ്ഞെടുപ്പിന്റെ brochure').
+- pump-guide/dealership: Omits 'in India' from the English title, metaTitle, and description.
+- pump-guide/dealership: Keeps non-glossary Latin word 'brochure' in Malayalam prose, and writes year-before-month ('2023 ജൂണിലെ') instead of month-before-year per the glossary.
+- pump-guide/dealership: Uses straight double quotes around "രജിസ്ട്രേഷൻ ചാർജ്" instead of typographic “ ... ” per the glossary.
+- pump-guide/money-commission: Places detached 'ഉം' after currency and percentage figures (e.g. 'Rs 3,144.03 ഉം', '0.870% ഉം') instead of following them with a full Malayalam word as preferred by the glossary.
+- pump-guide/money-commission: Keeps non-glossary Latin terms 'credit note' and 'slab' in Malayalam prose, and writes '2023 ജൂണിലെ' (year before month) instead of 'ജൂൺ 2023'.
+- pump-guide/money-commission: Renders 'billable price' as 'ബിൽ ചെയ്യുന്ന വില' ('billed price') and uses straight quotes around "a" and "b" instead of typographic “ ... ”.
 - kk-guide/hub: "Starting arrangement" is a clumsy way to say "by default"; the blind back-translation turned the sentence into "naturally there is no credit", so the setting is not clear.
 - kk-guide/hub: "Suspicious" suggests fraud; the English only says the fill looks wrong or odd.
 - kk-guide/hub: Amber is rendered as yellow. Harmless; the checker accepts it.

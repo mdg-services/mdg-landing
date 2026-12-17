@@ -2,9 +2,12 @@
 /**
  * Writes guide/translations.ts from the pages that are DONE (see status.mjs) and the release plan.
  *
- *   node scripts/lang-content/build-translations.mjs [--start 2026-12-08] [--first 20] [--per-day 40] [--together] [--dry]
+ *   node scripts/lang-content/build-translations.mjs [--start 2026-12-08] [--first 20] [--per-day 40] [--together] [--dry] [--out <file>] [--protected <file>] [--drop lang:dir/id,...]
  *
  * --together opens every language on the start day (no stagger), for a release the owner wants all at once.
+ * --out <file> writes to another path instead of guide/translations.ts.
+ * --protected <file> merges hand-added protected entries (default docs/languages/protected-translations.json).
+ * --drop <items> allows deliberate removal of pages already in guide/translations.ts (comma-separated or repeated).
  *
  * Release plan (decision D10: waves, never thousands of pages in one hour):
  *   - each language has its own start date (languages are staggered by a day or two, see STAGGER);
@@ -16,7 +19,7 @@
  * Odia's first 19 pages keep their live date of 21 Nov 2026.
  * The file is plain data: proxy.ts imports it through the calendars (no Node APIs).
  */
-import { readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { allStates } from "./status.mjs";
@@ -24,10 +27,29 @@ import { allStates } from "./status.mjs";
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, "../..");
 const arg = (n, d) => (process.argv.includes(n) ? process.argv[process.argv.indexOf(n) + 1] : d);
+const argsAll = (n) => {
+  const out = [];
+  for (let i = 0; i < process.argv.length; i++) {
+    if (process.argv[i] === n && process.argv[i + 1]) out.push(...process.argv[i + 1].split(",").map((x) => x.trim()).filter(Boolean));
+  }
+  return out;
+};
 const START = arg("--start", "2026-12-08");
 const FIRST = Number(arg("--first", 20));
 const PER_DAY = Number(arg("--per-day", 40));
 const dry = process.argv.includes("--dry");
+const outPath = arg("--out", null) ? path.resolve(arg("--out", null)) : path.join(root, "guide/translations.ts");
+const protectedArg = arg("--protected", null);
+const protectedPath = protectedArg ? path.resolve(protectedArg) : path.join(root, "docs/languages/protected-translations.json");
+const dropSet = new Set(argsAll("--drop"));
+
+if (protectedArg && !existsSync(protectedPath)) {
+  console.error(`protected file not found: ${protectedPath}`);
+  process.exit(1);
+}
+const protData = existsSync(protectedPath) ? JSON.parse(readFileSync(protectedPath, "utf8")) : { protected: [], held: [] };
+const heldSet = new Set((protData.held || []).map((h) => `${h.lang}:${h.dir}/${h.id}`));
+
 // start offsets in days after START: groups of languages open together so Google meets a few new languages a day
 const STAGGER_PLAN = { bn: 0, ta: 0, te: 1, mr: 1, kn: 2, gu: 2, ml: 3, pa: 3, ur: 4, or: 0 };
 const STAGGER = process.argv.includes("--together") ? Object.fromEntries(Object.keys(STAGGER_PLAN).map((c) => [c, 0])) : STAGGER_PLAN;
@@ -40,7 +62,7 @@ const COLLECTION_VAR = { guide: "MDG_TRANSLATIONS", "pump-guide": "PUMP_TRANSLAT
 const sets = { guide: [], "pump-guide": [], "kk-guide": [] };
 const perDayCount = {};
 for (const code of Object.keys(STAGGER)) {
-  const done = priority.filter((p) => states[code][`${p.dir}/${p.id}`]?.state === "done");
+  const done = priority.filter((p) => states[code][`${p.dir}/${p.id}`]?.state === "done" && !heldSet.has(`${code}:${p.dir}/${p.id}`));
   const legacy = priority.filter((p) => states[code][`${p.dir}/${p.id}`]?.state === "legacy");
   const byKey = new Map();
   const put = (lang, date, dir, id) => {
@@ -58,6 +80,53 @@ for (const code of Object.keys(STAGGER)) {
     put(code, date, p.dir, p.id);
   });
   for (const e of byKey.values()) sets[e.dir].push(e);
+}
+
+// Merge protected entries (e.g., native state pages not in priority.json)
+for (const entry of protData.protected || []) {
+  for (const id of entry.ids || []) {
+    const contentFile = path.join(root, entry.dir, "content", entry.lang, `${id}.md`);
+    if (!existsSync(contentFile)) {
+      console.error(`refusing to write: protected page missing on disk: ${entry.lang}:${entry.dir}/${id}`);
+      process.exit(1);
+    }
+  }
+  const bucket = sets[entry.dir]?.find((x) => x.lang === entry.lang && x.live === entry.live);
+  if (bucket) {
+    for (const id of entry.ids || []) {
+      if (!bucket.ids.includes(id)) {
+        bucket.ids.push(id);
+        perDayCount[entry.live] = (perDayCount[entry.live] || 0) + 1;
+      }
+    }
+  } else if (sets[entry.dir]) {
+    sets[entry.dir].push({ lang: entry.lang, live: entry.live, dir: entry.dir, ids: [...(entry.ids || [])] });
+    perDayCount[entry.live] = (perDayCount[entry.live] || 0) + (entry.ids || []).length;
+  }
+}
+
+// Guard: refuse to drop any page currently in checked-in guide/translations.ts unless listed in --drop
+const checkedInPath = path.join(root, "guide/translations.ts");
+if (existsSync(checkedInPath)) {
+  const existingSrc = readFileSync(checkedInPath, "utf8");
+  const existingTriples = new Set();
+  for (const [dir, varName] of Object.entries(COLLECTION_VAR)) {
+    const blockMatch = new RegExp(`export const ${varName}: TranslationSet = \\[([\\s\\S]*?)\\];`).exec(existingSrc);
+    if (!blockMatch) continue;
+    for (const m of blockMatch[1].matchAll(/\{\s*lang:\s*"([^"]+)",\s*live:\s*"([^"]+)",\s*ids:\s*(\[[^\]]*\])\s*\}/g)) {
+      const ids = JSON.parse(m[3]);
+      for (const id of ids) existingTriples.add(`${m[1]}:${dir}/${id}`);
+    }
+  }
+  const nextTriples = new Set();
+  for (const dir of Object.keys(sets)) {
+    for (const e of sets[dir]) for (const id of e.ids) nextTriples.add(`${e.lang}:${dir}/${id}`);
+  }
+  const lost = [...existingTriples].filter((t) => !nextTriples.has(t) && !dropSet.has(t));
+  if (lost.length) {
+    console.error(`refusing to write: ${lost.length} existing translation(s) would be lost (pass --drop to allow):\n  ${lost.join("\n  ")}`);
+    process.exit(1);
+  }
 }
 const out = [];
 out.push(`/**
@@ -100,6 +169,6 @@ export function applyTranslations<P extends { id: string; more?: Lang[] }>(pages
 const days = Object.entries(perDayCount).sort();
 console.log("pages released per day (all languages):", days.map(([d, n]) => `${d}:${n}`).join("  "));
 if (!dry) {
-  writeFileSync(path.join(root, "guide/translations.ts"), out.join("\n"));
-  console.log("guide/translations.ts written");
+  writeFileSync(outPath, out.join("\n"));
+  console.log(`${path.relative(root, outPath) || outPath} written`);
 }

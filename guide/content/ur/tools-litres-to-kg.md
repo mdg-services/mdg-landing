@@ -1,8 +1,8 @@
 ---json
 {
   "title": "1 litre ڈیزل کتنے kg کا: تقریباً 0.83 kg (پیٹرول تقریباً 0.75 kg)، litre سے kg کا حساب",
-  "metaTitle": "1 litre ڈیزل کتنے kg کا (0.83): litre سے kg",
-  "description": "1 litre ڈیزل کا وزن تقریباً 0.83 kg اور 1 litre پیٹرول کا تقریباً 0.75 kg ہوتا ہے۔ litre سے kg یا kg سے litre نکالیں، اپنی invoice کی density سے۔",
+  "metaTitle": "ڈیزل اور پیٹرول کے لیے litre سے kg calculator",
+  "description": "اپنے invoice کی density استعمال کرتے ہوئے ڈیزل اور پیٹرول کے لیے litre سے kg یا kg سے litre بدلیں، MDG density حد کے مطابق kg کے جدول کے ساتھ۔",
   "answer": "1 litre ڈیزل کا وزن تقریباً 0.83 kg اور 1 litre پیٹرول کا تقریباً 0.75 kg ہوتا ہے۔ صحیح قدر density سے نکلتی ہے: kg = litre × density (kg/m³) ÷ 1,000۔ Marketing Discipline Guidelines 2024 (MDG 2024) تیل کمپنیوں کے وہ قاعدے ہیں جو وہ اپنے dealer کے لیے بناتی ہیں۔ ان میں 15°C پر ڈیزل 810 سے 845 kg/m³ اور پیٹرول 720 سے 775 kg/m³ درج ہے {{7.6}}۔ یعنی ایک litre ڈیزل کا وزن 0.810 سے 0.845 kg اور پیٹرول کا وزن 0.720 سے 0.775 kg ہوتا ہے۔",
   "faq": [
     { "q": "1 litre ڈیزل کتنے kg کا ہوتا ہے؟", "a": "تقریباً 0.83 kg۔ MDG 2024 میں 15°C پر ڈیزل 810 سے 845 kg/m³ درج ہے، یعنی ایک litre کا وزن 0.810 سے 0.845 kg ہوتا ہے {{7.6}}۔ آپ کے اپنے مال کا صحیح وزن معلوم کرنے کے لیے اپنے invoice میں لکھی ہوئی density بھی دیکھ لیں۔" },

@@ -2,19 +2,9 @@
 
 No native reader has checked this text. Every page below went through: writer, blind back-translation, meaning judge, deterministic checker (see docs/languages/CHARTER.md).
 
-## Held pages (1): not released, failed four rounds
+## Held pages (0): not released, failed four rounds
 
-### pump-guide/licences-peso
-- critical: A must (deadline duty) became a should. The glossary reserves چاہیے for advice; the blind back-translation also gave 'must', so a reader may take either. The next clause (double fee) makes this a real deadline. (suggested: درخواست ختم ہونے سے 30 دن پہلے PESO تک پہنچنا ضروری ہے، اور دیر سے آنے والی درخواست پر فیس دگنی لگتی ہے)
-- minor: Faithful but awkward; the back-translator read it as 'until the end of the year in which it is given', which is wrong (the English means the last year granted, up to three years). (suggested: لائسنس جس آخری سال تک دیا جائے، اس سال کی 31 دسمبر تک چلتا ہے، اور زیادہ سے زیادہ تین سال کے لیے مل سکتا ہے)
-- minor: Back-translation gave 'up to three years'; 'تک' can read as a maximum. (suggested: PESO اسے تین سال کے لیے مانتا ہے)
-- minor: Reads as the application not being renewed; back-translation turned it into 'is not a renewal'. Clearer to say the licence is not renewed. (suggested: ختم ہونے کے ایک سال سے زیادہ بعد آنے والی درخواست پر لائسنس کی تجدید نہیں ہوتی)
-- minor: Back-translated as 'water reservoir'; narrower than a lake, pond or river. (suggested: جھیل، تالاب یا کوئی اور آبی ذخیرہ)
-- minor: Glossary says nothing outside the core list, additions and acronyms stays Latin; 'station' and the post title are Latin. (suggested: CNG اسٹیشن؛ Controller of Explosives could become 'دھماکہ خیز مادوں کا کنٹرولر' (keep Latin in brackets if preferred))
-- minor: Back-translation 'write the licence number and put it up' is slightly different from marking it at the site; acceptable. (suggested: لائسنس کا نمبر احاطے میں نمایاں جگہ پر لکھیں)
-- minor: Correct per glossary (should); back-translation said 'must' only because of the blind reader, no change needed. (suggested: none)
-
-## Minor points the judge noted on released pages (97)
+## Minor points the judge noted on released pages (100)
 
 - guide/hub: رسید reads as a receipt (bill); an acknowledgement of receiving the guidelines is meant.
 - guide/hub: وقت means time of day; the link is about the time limits and steps.
@@ -95,6 +85,9 @@ No native reader has checked this text. Every page below went through: writer, b
 - pump-guide/dealership: ضمانت can be read as a guarantee; dealers say ڈپازٹ
 - pump-guide/money-commission: Slightly colloquial for a technical term
 - pump-guide/money-commission: Understandable but unusual
+- pump-guide/licences-peso: Translates 'District Authority' as 'ضلع کے مجاز افسر' ('authorized officer of the district') rather than the Urdu glossary's 'ضلع کا متعلقہ افسر'.
+- pump-guide/licences-peso: Writes unit 'میٹر' in Urdu script instead of Latin 'metre' (while 'kilolitre' stays in Latin).
+- pump-guide/licences-peso: Minor Latin-script/glossary style variances: 'CNG station' keeps 'station' in Latin, 'MSMEs' retains English plural '-s', and Step 1 writes 'ارادے کا خط (Letter of intent)' instead of 'LOI (ارادے کا خط)'.
 - kk-guide/hub: 'تحریریں' (writings) is a stilted word for guides; blind back-translation read it as 'writings'
 - kk-guide/hub: Literal, machine-sounding
 - kk-guide/hub: Glossary term is 'حد سے باہر'

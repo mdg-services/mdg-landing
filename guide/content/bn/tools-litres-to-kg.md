@@ -1,8 +1,8 @@
 ---json
 {
   "title": "1 litre ডিজেলে কত kg: প্রায় 0.83 kg (পেট্রোল প্রায় 0.75 kg), litre থেকে kg ক্যালকুলেটর",
-  "metaTitle": "1 litre ডিজেলে কত kg (0.83): litre থেকে kg",
-  "description": "1 litre ডিজেলের ওজন প্রায় 0.83 kg, 1 litre পেট্রোলের প্রায় 0.75 kg। নিজের invoice-এর density দিয়ে litre থেকে kg বা kg থেকে litre হিসাব করুন।",
+  "metaTitle": "ডিজেল ও পেট্রোলের litre থেকে kg ক্যালকুলেটর",
+  "description": "নিজের invoice-এর density দিয়ে ডিজেল ও পেট্রোলের litre থেকে kg বা kg থেকে litre বদলান, সঙ্গে MDG density পরিসর জুড়ে kg-এর ছক।",
   "answer": "1 litre ডিজেলের ওজন প্রায় 0.83 kg, আর 1 litre পেট্রোলের প্রায় 0.75 kg। ঠিক মান পাওয়া যায় density থেকে: kg = litre × density (kg/m³) ÷ 1,000। Marketing Discipline Guidelines 2024 (MDG 2024) হল তেল কোম্পানির নিজেদের dealer-দের জন্য নিয়ম; সেখানে 15°C-এ ডিজেল 810 থেকে 845 kg/m³ এবং পেট্রোল 720 থেকে 775 kg/m³ {{7.6}}। অর্থাৎ প্রতি litre-এ ডিজেলের ওজন 0.810 থেকে 0.845 kg আর পেট্রোলের ওজন 0.720 থেকে 0.775 kg হয়।",
   "faq": [
     { "q": "1 litre ডিজেলে কত kg হয়?", "a": "প্রায় 0.83 kg। MDG 2024 অনুযায়ী 15°C-এ ডিজেলের density 810 থেকে 845 kg/m³, অর্থাৎ এক litre-এর ওজন 0.810 থেকে 0.845 kg {{7.6}}। আপনার চালানের ঠিক মান কত, তা জানা যাবে invoice-এর density থেকে।" },

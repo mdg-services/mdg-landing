@@ -1,8 +1,8 @@
 ---json
 {
   "title": "1 litre ਡੀਜ਼ਲ ਦੇ ਕਿੰਨੇ kg: ਲਗਭਗ 0.83 kg (ਪੈਟਰੋਲ ਲਗਭਗ 0.75 kg), litre ਤੋਂ kg ਦਾ ਹਿਸਾਬ",
-  "metaTitle": "1 litre ਡੀਜ਼ਲ ਦੇ ਕਿੰਨੇ kg (0.83): litre ਤੋਂ kg",
-  "description": "1 litre ਡੀਜ਼ਲ ਦਾ ਵਜ਼ਨ ਲਗਭਗ 0.83 kg ਅਤੇ 1 litre ਪੈਟਰੋਲ ਦਾ ਲਗਭਗ 0.75 kg ਹੁੰਦਾ ਹੈ। litre ਤੋਂ kg ਜਾਂ kg ਤੋਂ litre ਬਦਲੋ, ਆਪਣੇ invoice ਵਿੱਚ ਲਿਖੀ density ਨਾਲ ਹਿਸਾਬ ਲਾਓ।",
+  "metaTitle": "ਡੀਜ਼ਲ ਤੇ ਪੈਟਰੋਲ ਲਈ litre ਤੋਂ kg ਹਿਸਾਬ",
+  "description": "ਆਪਣੇ invoice ਦੀ density ਵਰਤ ਕੇ ਡੀਜ਼ਲ ਤੇ ਪੈਟਰੋਲ ਲਈ litre ਤੋਂ kg ਜਾਂ kg ਤੋਂ litre ਬਦਲੋ, ਨਾਲ MDG density ਦੀ ਪੂਰੀ ਹੱਦ ਵਿੱਚ kg ਦੀ ਸਾਰਣੀ ਵੀ ਵੇਖੋ।",
   "answer": "1 litre ਡੀਜ਼ਲ ਦਾ ਵਜ਼ਨ ਲਗਭਗ 0.83 kg ਅਤੇ 1 litre ਪੈਟਰੋਲ ਦਾ ਲਗਭਗ 0.75 kg ਹੁੰਦਾ ਹੈ। ਸਹੀ ਅੰਕ ਤੇਲ ਦੀ density ਤੋਂ ਨਿਕਲਦਾ ਹੈ, ਹਿਸਾਬ ਇਹ ਹੈ: kg = litre × density (kg/m³) ÷ 1,000। Marketing Discipline Guidelines 2024 (MDG 2024), ਤੇਲ ਕੰਪਨੀਆਂ ਦੇ ਆਪਣੇ dealer ਲਈ ਨਿਯਮ, 15°C ’ਤੇ ਡੀਜ਼ਲ ਦੀ density 810 ਤੋਂ 845 kg/m³ ਅਤੇ ਪੈਟਰੋਲ ਦੀ 720 ਤੋਂ 775 kg/m³ ਦੱਸਦੇ ਹਨ {{7.6}}। ਮਤਲਬ ਡੀਜ਼ਲ ਦੇ ਇੱਕ litre ਦਾ ਵਜ਼ਨ 0.810 ਤੋਂ 0.845 kg ਬਣਦਾ ਹੈ ਅਤੇ ਪੈਟਰੋਲ ਦੇ ਇੱਕ litre ਦਾ 0.720 ਤੋਂ 0.775 kg।",
   "faq": [
     { "q": "1 litre ਡੀਜ਼ਲ ਦੇ ਕਿੰਨੇ kg ਹੁੰਦੇ ਹਨ?", "a": "ਲਗਭਗ 0.83 kg। MDG 2024 ਮੁਤਾਬਕ 15°C ’ਤੇ ਡੀਜ਼ਲ ਦੀ ਹੱਦ 810 ਤੋਂ 845 kg/m³ ਹੈ, ਇਸ ਲਈ ਇੱਕ litre ਦਾ ਵਜ਼ਨ 0.810 ਤੋਂ 0.845 kg ਬਣਦਾ ਹੈ {{7.6}}। ਤੁਹਾਡੇ ਆਪਣੇ ਮਾਲ ਦਾ ਸਹੀ ਅੰਕ ਜਾਣਨ ਲਈ ਉਸ ਦੇ invoice ਵਿੱਚ ਲਿਖੀ density ਵੇਖੋ।" },

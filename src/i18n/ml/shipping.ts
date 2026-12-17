@@ -3,10 +3,10 @@ import type { shipping as EN } from "../en/shipping";
 
 /* /ml/shipping. A translation of the English page; the English text is the binding one (docs.bindingNotice). */
 export const shipping: typeof EN = {
-  pageTitle: "Shipping and delivery · MDG Services",
+  pageTitle: "Shipping-ഉം delivery-യും · MDG Services",
   metaDescription:
     "Dealer's Kavach, Khata Kavach എന്നിവ online software ആണ്. ഒന്നും അയയ്ക്കുന്നില്ല, delivery fee ഇല്ല. നിങ്ങളുടെ outlet ഒരുക്കിക്കഴിയുമ്പോൾ ഉപയോഗം തുടങ്ങും.",
-  eyebrow: "Shipping and delivery",
+  eyebrow: "Shipping-ഉം delivery-യും",
   eyebrowDeva: undefined,
   heading: "അയയ്ക്കാൻ ഒന്നുമില്ല. ഉപയോഗം online ആയി തുടങ്ങും.",
   intro:

@@ -4,7 +4,7 @@ No native reader has checked this text. Every page below went through: writer, b
 
 ## Held pages (0): not released, failed four rounds
 
-## Minor points the judge noted on released pages (96)
+## Minor points the judge noted on released pages (103)
 
 - guide/hub: 'An officer's rules' loses that it is an authority (body) with its own rules; blind back-translation reads 'an officer's rules'.
 - guide/hub: 'How the grades are made' is vague and slightly unnatural.
@@ -24,6 +24,9 @@ No native reader has checked this text. Every page below went through: writer, b
 - guide/inspection: The noun (records) is dropped, so the sentence is elliptical and hard to read.
 - guide/inspection: Acceptable, but glossary uses ਲਾਜ਼ਮੀ for duties; 'ਬਣਦਾ ਹੈ' is softer and the back-translator read it as 'has to be given'.
 - guide/inspection: 'ਟਿੱਪਣੀ' means remark/comment, not a warning note; the other two are bookish.
+- guide/density: "calculator" is left in Latin letters outside the glossary kept list.
+- guide/density: Bold lead-in "**Register।**" followed by vague "ਇਸ ਦੇ ਰਿਕਾਰਡ", and "ਫਾਰਮੈਟ" is transliterated.
+- guide/density: Repeats "ਉਤਾਰਨ ਤੋਂ ਬਾਅਦ" twice in one sentence and uses transliterated "ਰੀਡਿੰਗ".
 - guide/density-range: "dispensed" became "sold" (ਵਿਕ). The 50 litre minimum is kept; the verb is slightly different.
 - guide/density-range: The same word ਮਿਆਰ is used for the IS standard and for the range as a specification; ਨਿਰਧਾਰਨ is heavy Sanskrit.
 - guide/density-range: Literal and a little awkward.
@@ -62,6 +65,10 @@ No native reader has checked this text. Every page below went through: writer, b
 - guide/tools-density-check: Glossary uses "ਛੋਟ" for a discount; for a relaxation of a limit "ਢਿੱਲ" is clearer.
 - guide/tools-density-check: "ਖੇਤਰੀ" means regional (Hindi-flavoured); the back-translation says "regional officer", so the field officer sense drifted.
 - guide/tools-density-check: "ਮਨਘੜਤ" sounds like fabricated or invented, a little negative.
+- guide/tools-litres-kg-table: First column header is "ਮਾਤਰਾ" (Quantity) instead of "litre" as in the English "Litres".
+- guide/tools-litres-kg-table: "blend" in "B8 ਤੋਂ B20 blend ਵਾਲੇ ਡੀਜ਼ਲ" is kept in Latin letters outside the glossary kept list.
+- guide/mdg-summary: "ਲੇਬਲ" is a transliterated English word where Punjabi "ਪਰਚੀ" exists.
+- guide/mdg-summary: "ਪਿਛਲੇ ਨਿਯਮਾਂ ਸਮੇਤ" renders singular "the previous guideline" in the plural.
 - pump-guide/hub: The blind back-translation read ਅਧਿਕਾਰਤ as 'government', so some readers may take it as a government claim. The English only says official source and the Punjabi matches it, but it is the one word that drifted.
 - pump-guide/hub: Trailing 'ਇਹ ਪੜ੍ਹੋ' after a link title reads stiff and literal.
 - pump-guide/hub: ਦੁਆਉਣਾ is a Hindi-leaning spelling; Punjabi usually says ਦਿਵਾਉਣਾ, and the disclaimer page uses ਦਿਵਾਉਣ.

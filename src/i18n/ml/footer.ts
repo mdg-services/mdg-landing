@@ -43,7 +43,7 @@ export const footer: typeof EN = {
   policies: {
     terms: "നിബന്ധനകളും വ്യവസ്ഥകളും",
     refund: "പണം തിരികെ നൽകലും റദ്ദാക്കലും",
-    shipping: "Shipping and delivery",
+    shipping: "Shipping-ഉം delivery-യും",
   },
 
   reachHeading: "ഞങ്ങളെ ബന്ധപ്പെടാൻ",

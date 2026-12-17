@@ -142,6 +142,21 @@ export function glossaryAvoid(code) {
   return out;
 }
 
+export function hasAvoidedForm(text, form) {
+  const cleaned = text
+    .replace(/\]\(@[^)]*\)/g, "] ")
+    .replace(/\]\((?:https?:|mailto:|tel:)[^)]*\)/g, "] ")
+    .replace(/(?:https?:\/\/|mailto:|tel:)[^\s)>"]+/g, " ")
+    .replace(/[\w.+-]+@[\w-]+\.[\w.-]+/g, " ");
+  if (/^[A-Za-z0-9'’.\s-]+$/.test(form) && /[A-Za-z]/.test(form)) {
+    const escaped = form.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    const pre = /^[A-Za-z]/.test(form) ? "(?<![A-Za-z])" : "";
+    const post = /[A-Za-z]$/.test(form) ? "(?![A-Za-z])" : "";
+    return new RegExp(`${pre}${escaped}${post}`).test(cleaned);
+  }
+  return cleaned.includes(form);
+}
+
 export function coreFactor(code) {
   // the language registry's wordFactor once lang-site-core has merged it; our proposal until then
   try {
@@ -277,7 +292,7 @@ export function checkPage(code, dir, id, manifestEntry) {
     if (re.test(allTr) && !re.test(allEn)) bad(`contains a forbidden word (${re}); say what the reader gets, never how the work is done`);
   }
   for (const form of glossaryAvoid(code)) {
-    if (allTr.replace(/\]\(@[^)]*\)/g, "] ").includes(form)) bad(`uses the glossary's avoided form "${form}"`);
+    if (hasAvoidedForm(allTr, form)) bad(`uses the glossary's avoided form "${form}"`);
   }
 
   // length
