@@ -2,6 +2,7 @@ import Link from "next/link";
 import { LogoFullWhite } from "./Brand";
 import CallUs from "./CallUs";
 import { BRAND, NEW_PUMP } from "../data/content";
+import { LINKEDIN, YOUTUBE_EN, YOUTUBE_HI } from "../data/youtube";
 import { getT } from "../i18n/server";
 import { homeHref, pathFor, type Lang } from "../i18n/lang";
 import { hubHref } from "../guides/hubs";
@@ -181,6 +182,22 @@ export default function Footer({ lang }: { lang: Lang }) {
               <li>
                 <a href={`mailto:${BRAND.email}`} className="link-quiet tap-pad text-navy-100 hover:text-white">
                   {BRAND.email}
+                </a>
+              </li>
+              {/* the company's own profiles: brand names, so the same in every language; `me` tells search engines they are ours */}
+              <li>
+                <a href={LINKEDIN} target="_blank" rel="me noopener" className="link-quiet tap-pad text-navy-100 hover:text-white">
+                  LinkedIn
+                </a>
+              </li>
+              <li>
+                <a href={YOUTUBE_HI} target="_blank" rel="me noopener" className="link-quiet tap-pad text-navy-100 hover:text-white">
+                  YouTube <span className="deva">हिन्दी</span>
+                </a>
+              </li>
+              <li>
+                <a href={YOUTUBE_EN} target="_blank" rel="me noopener" className="link-quiet tap-pad text-navy-100 hover:text-white">
+                  YouTube English
                 </a>
               </li>
             </ul>

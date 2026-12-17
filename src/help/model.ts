@@ -57,7 +57,7 @@ export interface HelpVideo {
 }
 
 /** The day the ten DU videos went up; used for a video whose own `uploadDate` is not in the file. */
-export const UPLOAD_DATE = "2026-12-09";
+export const UPLOAD_DATE = "2026-12-09T00:00:00+05:30";
 
 export const HELP_LANG = "hi" as const;
 /** Every address here keeps its trailing slash, like the guides' (HELP_ROOT is the front page's). */

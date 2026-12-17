@@ -51,7 +51,7 @@ export const PUMP_TRANSLATIONS: TranslationSet = [
   { lang: "gu", live: "2026-12-02", ids: ["hub","disclaimer","dealership","money-commission","licences-state-gujarat"] },
   { lang: "kn", live: "2026-12-02", ids: ["hub","disclaimer","dealership","money-commission","licences-state-karnataka"] },
   { lang: "mr", live: "2026-12-02", ids: ["hub","disclaimer","dealership","money-commission","licences-state-maharashtra"] },
-  { lang: "pa", live: "2026-12-02", ids: ["hub","disclaimer","dealership","money-commission"] },
+  { lang: "pa", live: "2026-12-02", ids: ["hub","disclaimer","dealership","money-commission","licences-state-punjab"] },
   { lang: "ta", live: "2026-12-02", ids: ["hub","disclaimer","dealership","money-commission","licences-state-tamil-nadu"] },
   { lang: "te", live: "2026-12-02", ids: ["hub","disclaimer","dealership","money-commission","licences-state-telangana"] },
   { lang: "ur", live: "2026-12-02", ids: ["hub","disclaimer","dealership","money-commission"] },

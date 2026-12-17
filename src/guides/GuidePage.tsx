@@ -209,7 +209,7 @@ export default function GuidePage({ ctx, release }: { ctx: Ctx; release: AnyRele
             </div>
           )}
 
-          {m.videos.length > 0 && (
+          {(m.videos.length > 0 || m.youtube) && (
             <section className="guide-section">
               <h2 className="guide-h2">{t.watch}</h2>
               <div className="grid gap-3 sm:grid-cols-2">
@@ -221,6 +221,15 @@ export default function GuidePage({ ctx, release }: { ctx: Ctx; release: AnyRele
                     </strong>
                   </a>
                 ))}
+                {/* the same topic as a video on our YouTube channel ("YouTube" is the brand name, so the same in every language) */}
+                {m.youtube && (
+                  <a href={m.youtube.href} target="_blank" rel="noopener" className="guide-card group">
+                    <span className="eyebrow guide-label">YouTube · {t.video}</span>
+                    <strong className={`mt-3 block font-display text-[17px] font-semibold leading-snug text-ink ${look.cardHover}`}>
+                      {m.youtube.title}
+                    </strong>
+                  </a>
+                )}
               </div>
             </section>
           )}

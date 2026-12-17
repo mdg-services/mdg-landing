@@ -54,8 +54,8 @@ const TOO_MANY = "Too many requests just now. Please call us instead.";
  * - The internal notification always goes to `ENROLLMENT_NOTIFY_TO`.
  * - The welcome email is sent only when the registration was saved and the
  *   dealer supplied an address.
- * - The two emails are sent concurrently; if either fails the whole call
- *   rejects so the caller can surface a retry.
+ * - The emails are sent concurrently. App registration remains successful when
+ *   account creation succeeded but email delivery failed.
  *
  * New Pump Guide's sign-up (ADR 0058, `kind: "planner"`, the app's "I want to
  * open a petrol pump" form) comes through here too, with the same limits, the
@@ -119,14 +119,18 @@ export async function processEnrollment(
   // already failed.
   const settled = await Promise.allSettled(jobs);
   const failedEmail = settled.find((r) => r.status === "rejected");
-  if (failedEmail) {
+  const appOutlet = parsed.kind === "outlet" && opensInApp(parsed.form);
+  if (failedEmail && !appOutlet) {
     for (const takeBack of undo) takeBack();
     throw failedEmail.reason;
   }
+  if (failedEmail) console.error("[enroll] app registration email delivery failed");
   // Not undone: the visitor's retries stay counted, so a registration that
   // cannot be saved cannot turn the team's inbox into a stream either.
   if (handOff === "busy") return { ok: false, status: 429, error: TOO_MANY };
-  if (handOff === "failed") return { ok: false, status: 502, error: NOT_REGISTERED };
+  if (handOff === "failed" || (appOutlet && account === "waiting")) {
+    return { ok: false, status: 502, error: NOT_REGISTERED };
+  }
   return { ok: true, status: 200, account };
 }
 
@@ -147,6 +151,10 @@ function parseForm(input: unknown): Parsed {
   return parsed.success ? { ok: true, kind: "outlet", form: parsed.data } : { ok: false, issues: parsed.error.flatten().fieldErrors };
 }
 
+function opensInApp(form: EnrollmentSubmission): boolean {
+  return form.source === "app" && !!form.password && form.consentWhatsApp === true;
+}
+
 type Registered = { handOff: EnrollHandOff; account: EnrollAccount; jobs: Array<Promise<void>>; closed?: boolean };
 
 /** An outlet's registration: the hand-off, the team's mail and the dealer's welcome, as it always was. */
@@ -164,7 +172,7 @@ async function registerOutlet(form: EnrollmentSubmission, submittedAt: string, u
   ];
   // The welcome says "your enrolment is in" and what comes next. Said to
   // someone who was just shown an error, it would be false.
-  if (data.email && handOff === "ok") {
+  if (data.email && handOff === "ok" && (!opensInApp(form) || account !== "waiting")) {
     jobs.push(sendTemplate(welcomeEmail(data, account), data.email));
   }
   return { handOff, account, jobs };

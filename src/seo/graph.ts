@@ -3,6 +3,7 @@ import { BRAND, OFFICE } from "../data/content";
 import { NEW_PUMP_QUESTION_GROUPS } from "../data/newPumpQuestions";
 import { TOLL_FREE } from "../lib/tollFree";
 import { APP_STORE, PLAY_STORE } from "../lib/appStores";
+import { SAME_AS } from "../data/youtube";
 import { getT } from "../i18n/server";
 import { DOC_KEY } from "../i18n/doc";
 import { docFacts, fill } from "../lib/docText";
@@ -28,6 +29,7 @@ export function homeJsonLd(lang: Lang) {
         name: "MDG Services",
         legalName: "VRUOOM PRIVATE LIMITED",
         url: `${SITE}/`,
+        sameAs: SAME_AS,
         logo: `${SITE}/logo-mark.png`,
         description:
           `Apps for India's petrol pump dealers and the transporters who buy from them, in ${APP_LANGUAGES_TEXT}: Dealer's Kavach and Khata Kavach.`,
@@ -95,6 +97,7 @@ export function kkJsonLd(lang: Lang) {
         name: "MDG Services",
         legalName: "VRUOOM PRIVATE LIMITED",
         url: `${SITE}/`,
+        sameAs: SAME_AS,
       },
       {
         "@type": "SoftwareApplication",
@@ -150,6 +153,7 @@ export function newPumpJsonLd(lang: Lang) {
         name: "MDG Services",
         legalName: "VRUOOM PRIVATE LIMITED",
         url: `${SITE}/`,
+        sameAs: SAME_AS,
       },
       {
         "@type": "Service",
@@ -264,6 +268,7 @@ export function companyJsonLd(lang: Lang, route: CompanyRoute) {
         name: "MDG Services",
         legalName: BRAND.legalName,
         url: `${SITE}/`,
+        sameAs: SAME_AS,
         ...(full
           ? {
               foundingDate: "2021-10-13",
