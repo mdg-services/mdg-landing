@@ -363,9 +363,9 @@ export function GrievanceNumber({
         }
       >
         {refs.map((ref) => (
-          <span key={ref} className="select-all">
+          <bdi key={ref} dir="ltr" className="select-all">
             {ref}
-          </span>
+          </bdi>
         ))}
       </p>
       <p

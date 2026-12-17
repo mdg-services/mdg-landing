@@ -15,7 +15,7 @@ export const assist: typeof EN = {
     langAria: "જવાબની ભાષા",
     loading: "ખોલી રહ્યા છીએ",
     greeting:
-      "marketing guidelines વિશે અથવા MDG Services શું કરે છે તે વિશે મને કંઈ પણ પૂછો. હું હિન્દી કે અંગ્રેજીમાં જવાબ આપું છું.",
+      "marketing guidelines વિશે અથવા MDG Services શું કરે છે તે વિશે મને કંઈ પણ પૂછો.",
     hint: "નીચે લખો, mic દબાવીને બોલો, અથવા સીધી વાતચીત માટે Talk live દબાવો.",
   },
 

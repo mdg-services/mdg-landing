@@ -933,30 +933,30 @@ html[data-indic] .num-deva {
    same three corrections are repeated here, scoped to the panel
    instead, and applied whichever language the page is in.
    ───────────────────────────────────────────────────────────── */
-.assist-hi h2,
-.assist-hi h3 {
+.assist-indic h2,
+.assist-indic h3 {
   letter-spacing: normal !important;
   line-height: 1.3;
 }
 
-.assist-hi .font-mono,
-.assist-hi .mono {
+.assist-indic .font-mono,
+.assist-indic .mono {
   letter-spacing: 0.04em !important;
 }
 
 /* Vowel marks hang above the line, so the compact leading the
    panel uses for Latin has to relax. */
-.assist-hi p,
-.assist-hi button,
-.assist-hi span,
-.assist-hi label,
-.assist-hi textarea,
-.assist-hi input {
+.assist-indic p,
+.assist-indic button,
+.assist-indic span,
+.assist-indic label,
+.assist-indic textarea,
+.assist-indic input {
   line-height: 1.6;
 }
 
 /* Digits and the timer are numbers, not sentences. */
-.assist-hi .num {
+.assist-indic .num {
   letter-spacing: normal !important;
   line-height: 1.4;
 }

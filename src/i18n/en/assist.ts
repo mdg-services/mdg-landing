@@ -37,7 +37,7 @@ export const assist = {
     loading: "Opening",
     /** Shown above the first message, so nobody has to guess what to ask. */
     greeting:
-      "Ask me anything about the marketing guidelines, or about what MDG Services does. I answer in Hindi or English.",
+      "Ask me anything about the marketing guidelines, or about what MDG Services does.",
     /** The three ways in, spelled out under the greeting. */
     hint: "Type below, tap the mic and speak, or tap Talk live for a real conversation.",
   },

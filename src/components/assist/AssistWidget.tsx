@@ -3,7 +3,9 @@
 import Image from "next/image";
 import { Suspense, lazy, useCallback, useEffect, useState } from "react";
 import { useLang } from "../../i18n/client";
-import { assistDict } from "./dict";
+import { assist as enAssist } from "../../i18n/en/assist";
+import { assist as hiAssist } from "../../i18n/hi/assist";
+import { assist as orAssist } from "../../i18n/or/assist";
 import { ASSIST_BOT_SRC } from "./assets";
 import { onAssistCallRequested } from "../../lib/assistCall";
 import { isGuidesPath, useOnGuides } from "../../lib/onGuides";
@@ -61,7 +63,8 @@ const CARD_WIDTH_PX = 640;
 const isKkPath = (pathname: string) => /^\/khata-kavach\/?$/.test(stripPrefix(pathname));
 
 export default function AssistWidget({ startWithCall = false }: { startWithCall?: boolean }) {
-  const d = assistDict(useLang().lang);
+  const lang = useLang().lang;
+  const d = lang === "hi" ? hiAssist : lang === "or" ? orAssist : enAssist;
   // `startWithCall`: the visitor asked for a call before this loaded, so it opens already dialling.
   const [open, setOpen] = useState(startWithCall);
   /**

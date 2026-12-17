@@ -37,7 +37,7 @@ export const assist = {
     loading: "తెరుస్తున్నాం",
     /** Shown above the first message, so nobody has to guess what to ask. */
     greeting:
-      "Marketing guidelines గురించి లేదా MDG Services చేసే పనుల గురించి అడగండి. హిందీ లేదా ఇంగ్లీషులో జవాబు దొరుకుతుంది.",
+      "Marketing guidelines గురించి లేదా MDG Services చేసే పనుల గురించి అడగండి.",
     /** The three ways in, spelled out under the greeting. */
     hint: "కింద రాయండి, mic నొక్కి మాట్లాడండి లేదా నేరుగా మాట్లాడటానికి ఆ బటన్ నొక్కండి.",
   },

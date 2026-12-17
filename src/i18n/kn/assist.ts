@@ -37,7 +37,7 @@ export const assist = {
     loading: "ತೆರೆಯುತ್ತಿದೆ",
     /** Shown above the first message, so nobody has to guess what to ask. */
     greeting:
-      "Marketing Discipline Guidelines ಬಗ್ಗೆ ಅಥವಾ MDG Services ಏನು ಮಾಡುತ್ತದೆ ಎಂದು ಕೇಳಿ. ಹಿಂದಿ ಅಥವಾ ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ಉತ್ತರ ಕೊಡುತ್ತೇನೆ.",
+      "Marketing Discipline Guidelines ಬಗ್ಗೆ ಅಥವಾ MDG Services ಏನು ಮಾಡುತ್ತದೆ ಎಂದು ಕೇಳಿ.",
     /** The three ways in, spelled out under the greeting. */
     hint: "ಕೆಳಗೆ ಬರೆಯಿರಿ, mic ಒತ್ತಿ ಹೇಳಿ ಅಥವಾ ನೇರವಾಗಿ ಮಾತನಾಡಲು Talk live ಒತ್ತಿ.",
   },

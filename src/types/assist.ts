@@ -18,8 +18,10 @@
 
 import type { GrievanceCategory } from "../data/content";
 
-/** The two languages the assistant speaks. Mirrors the site's own toggle. */
-export type AssistLang = "hi" | "en";
+/** The languages available for speech, and the full set of typed chat languages. */
+export const ASSIST_BASE_LANGS = ["hi", "en"] as const;
+export type AssistBaseLang = (typeof ASSIST_BASE_LANGS)[number];
+export type AssistLang = AssistBaseLang | "bn" | "mr" | "te" | "ta" | "gu" | "kn" | "or" | "ml" | "pa" | "ur";
 
 /** Why a call or a session stopped. */
 export type AssistEndReason =
@@ -42,10 +44,11 @@ export interface AssistPublicConfig {
   /** Free call slots right now, so the Call button can say "busy" before it is pressed. */
   callSlotsFree: number;
   langs: AssistLang[];
+  voiceLangs?: AssistBaseLang[];
   maxVoiceNoteMs: number;
   maxCallMs: number;
   /** The line the visitor must be shown before a call starts, in both languages. */
-  recordingNotice: Record<AssistLang, string>;
+  recordingNotice: Record<AssistBaseLang, string>;
   /**
    * True when the widget may ask for a live-transcript key, so a visitor sees
    * their words appear as they speak. A nicety on top of the voice note, never
@@ -128,6 +131,7 @@ export interface AssistGrievanceResult {
   duplicate: boolean;
   /** The assistant's confirmation, in the visitor's language, number included. */
   reply: string;
+  lang?: AssistLang;
 }
 
 /** The one detail the assistant is asking for right now. */
@@ -146,6 +150,7 @@ export interface AssistLead {
 export interface AssistLeadResult {
   lead: AssistLead;
   reply: string;
+  lang?: AssistLang;
 }
 
 /** Live-call state, server to widget. */

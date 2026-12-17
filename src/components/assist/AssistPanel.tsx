@@ -30,16 +30,17 @@ import {
   sendVoice,
   submitLead,
 } from "../../lib/assistApi";
-import { LANG_LABEL } from "../../i18n/lang";
+import { LANGUAGES, LANG_LABEL } from "../../i18n/lang";
 import { useLang } from "../../i18n/client";
 import type { GrievanceCategory } from "../../data/content";
-import type {
-  AssistAppPromo,
-  AssistGrievanceResult,
-  AssistLang,
-  AssistLeadField,
-  AssistPublicConfig,
-  AssistTurnResult,
+import {
+  ASSIST_BASE_LANGS,
+  type AssistAppPromo,
+  type AssistGrievanceResult,
+  type AssistLang,
+  type AssistLeadField,
+  type AssistPublicConfig,
+  type AssistTurnResult,
 } from "../../types/assist";
 
 /**
@@ -62,6 +63,7 @@ type Msg = {
   id: number;
   role: "visitor" | "assistant";
   text: string;
+  lang?: AssistLang;
   /** Visitor messages we transcribed rather than read. */
   transcribed?: boolean;
   audioUrl?: string;
@@ -110,13 +112,21 @@ export default function AssistPanel({
   const site = useLang();
   const reduced = useReducedMotion() ?? false;
 
-  const [lang, setLang] = useState<AssistLang>(site.lang === "hi" ? "hi" : "en");
+  const [selectedLang, setLang] = useState<AssistLang>(site.lang);
+  const [config, setConfig] = useState<AssistPublicConfig | null>(null);
+  const availableLangs: readonly AssistLang[] = config?.langs ?? ASSIST_BASE_LANGS;
+  const pageOption = site.lang !== "en" && availableLangs.includes(site.lang) ? site.lang : "hi";
+  const languageOptions: AssistLang[] = ["en", pageOption];
+  const enabledOptions = languageOptions.filter((code) => availableLangs.includes(code));
+  const lang = enabledOptions.includes(selectedLang) ? selectedLang : "en";
+  const voiceLangs: readonly AssistLang[] = config?.voiceLangs ?? ASSIST_BASE_LANGS;
+  const voiceEnabled = voiceLangs.includes(lang);
+  const mayTranslate = availableLangs.some((code) => !voiceLangs.includes(code));
   const d = assistDict(lang);
 
   const [messages, setMessages] = useState<Msg[]>([]);
   const [input, setInput] = useState("");
   const [busy, setBusy] = useState(false);
-  const [config, setConfig] = useState<AssistPublicConfig | null>(null);
   const [error, setError] = useState<string | null>(null);
   /** Set once a failure means the assistant itself cannot serve this visitor. */
   const [apiDown, setApiDown] = useState(false);
@@ -341,6 +351,7 @@ export default function AssistPanel({
       const id = push({
         role: "assistant",
         text: res.text,
+        lang: res.lang,
         audioUrl: res.audioUrl,
         audioMs: res.audioMs,
         // What they said is what the form opens with: the transcript for a
@@ -381,13 +392,13 @@ export default function AssistPanel({
     push({ role: "visitor", text });
     setBusy(true);
     try {
-      applyResult(await sendMessage(text, lang), text);
+      applyResult(await sendMessage(text, lang, mayTranslate), text);
     } catch (err) {
       handleFailure(err);
     } finally {
       setBusy(false);
     }
-  }, [input, busy, lang, d, push, applyResult, handleFailure]);
+  }, [input, busy, lang, mayTranslate, d, push, applyResult, handleFailure]);
 
   /* ── Speaking ─────────────────────────────────────────────────────────── */
 
@@ -411,7 +422,7 @@ export default function AssistPanel({
    * becomes the question, and every failure inside it is silent. See
    * `useLiveTranscript`.
    */
-  const live = useLiveTranscript({ enabled: config?.liveTranscript ?? false, lang });
+  const live = useLiveTranscript({ enabled: voiceEnabled && config?.liveTranscript === true, lang });
 
   const voice = useVoiceNote({
     maxMs: config?.maxVoiceNoteMs ?? DEFAULT_VOICE_MS,
@@ -501,18 +512,20 @@ export default function AssistPanel({
           },
           lang,
         );
-        if (wantsCall && values.mobile) {
-          await requestCallback(
+        const acknowledgment = wantsCall && values.mobile
+          ? await requestCallback(
             {
               mobile: values.mobile,
               name: values.name || undefined,
               place: values.place || undefined,
             },
             lang,
-          );
-        }
+          )
+          : saved;
         done(wantsCall ? "callback" : "lead");
-        if (saved.reply) push({ role: "assistant", text: saved.reply });
+        if (acknowledgment.reply) {
+          push({ role: "assistant", text: acknowledgment.reply, lang: acknowledgment.lang ?? lang });
+        }
       } catch (err) {
         const code = err instanceof AssistError ? err.code : "UNKNOWN";
         // Going too fast is worth saying so about; the visitor can press
@@ -565,6 +578,7 @@ export default function AssistPanel({
       push({
         role: "assistant",
         text: result.reply || d.grievance.filedFallback.replace("{ref}", result.ref),
+        lang: result.lang,
         filed: result.ref,
       });
     },
@@ -573,9 +587,9 @@ export default function AssistPanel({
 
   /* ── Starting a call ──────────────────────────────────────────────────── */
 
-  const canRecord = micSupported();
+  const canRecord = voiceEnabled && micSupported();
   const callOffered = canRecord && config?.callEnabled !== false;
-  const linesBusyNow = config !== null && config.callEnabled && config.callSlotsFree <= 0;
+  const linesBusyNow = voiceEnabled && config !== null && config.callEnabled && config.callSlotsFree <= 0;
 
   /**
    * Dial for a visitor who asked for a call from the page.
@@ -653,11 +667,10 @@ export default function AssistPanel({
         aria-labelledby="assist-title"
         tabIndex={-1}
         lang={lang}
+        dir={LANGUAGES[lang].dir}
         className={
           "assist-enter fixed inset-0 z-[70] flex flex-col bg-white outline-none sm:inset-auto sm:bottom-24 sm:right-6 sm:h-[38rem] sm:max-h-[calc(100vh_-_9rem)] sm:w-[23.5rem] sm:rounded-2xl sm:border sm:border-ink-hairline sm:shadow-lift" +
-          // The page's Devanagari rules key off html[data-lang]. The panel has
-          // its own language toggle, so it carries its own scope class.
-          (lang === "hi" ? " assist-hi" : "")
+          (LANGUAGES[lang].indic ? " assist-indic" : "")
         }
       >
         {/* ── Header ── */}
@@ -693,25 +706,27 @@ export default function AssistPanel({
             {/* The call was opened in a language and the server answers in
                 that one, so switching mid-call would promise something that
                 does not happen. It comes back when the call ends. */}
-            {!call.active && (
+            {!call.active && enabledOptions.length > 1 && (
               <div
                 role="group"
                 aria-label={d.panel.langAria}
                 className="inline-flex items-center rounded-full border border-ink-hairline bg-white p-[3px]"
               >
-                {(["en", "hi"] as const).map((code) => (
+                {enabledOptions.map((code) => (
                   <button
                     key={code}
                     type="button"
                     lang={code}
+                    dir={LANGUAGES[code].dir}
                     aria-pressed={lang === code}
+                    disabled={voice.state !== "idle"}
                     onClick={() => setLang(code)}
                     className={
                       "rounded-full px-2.5 py-1 text-[12px] font-semibold leading-[1.5] transition-colors duration-200 " +
                       (lang === code ? "bg-navy-700 text-white" : "text-ink-muted")
                     }
                   >
-                    {code === "en" ? "EN" : LANG_LABEL.hi}
+                    {code === "en" ? "EN" : LANG_LABEL[code]}
                   </button>
                 ))}
               </div>
@@ -765,7 +780,9 @@ export default function AssistPanel({
             <div ref={listRef} className="flex-1 overflow-y-auto overscroll-contain px-4 py-4">
               <div className="rounded-2xl bg-paper-warm p-3.5">
                 <p className="text-[14px] leading-[1.65] text-ink-soft">{d.panel.greeting}</p>
-                <p className="mt-2 text-[12.5px] leading-[1.5] text-ink-muted">{d.panel.hint}</p>
+                {voiceEnabled && (
+                  <p className="mt-2 text-[12.5px] leading-[1.5] text-ink-muted">{d.panel.hint}</p>
+                )}
                 {/* For the visitor who came to complain and said nothing the
                     assistant could catch. Opens the same form, with nothing
                     chosen. */}
@@ -787,15 +804,15 @@ export default function AssistPanel({
                   m.role === "visitor" ? (
                     <div key={m.id} className="max-w-[85%] self-end">
                       {m.transcribed && (
-                        <p className="mb-1 text-right font-mono text-[10px] uppercase tracking-[0.16em] text-ink-muted">
+                        <p className="mb-1 text-end font-mono text-[10px] uppercase tracking-[0.16em] text-ink-muted">
                           {d.chat.heard}
                         </p>
                       )}
-                      <p className="rounded-2xl rounded-br-md bg-navy-700 px-3.5 py-2.5 text-[14.5px] leading-[1.6] text-white">
+                      <p dir="auto" className="rounded-2xl rounded-ee-md bg-navy-700 px-3.5 py-2.5 text-[14.5px] leading-[1.6] text-white">
                         {m.text}
                       </p>
                       {m.transcribed && (
-                        <p className="mt-1 text-right text-[11.5px] leading-[1.45] text-ink-muted">
+                        <p className="mt-1 text-end text-[11.5px] leading-[1.45] text-ink-muted">
                           {d.chat.heardNote}
                         </p>
                       )}
@@ -803,10 +820,14 @@ export default function AssistPanel({
                   ) : (
                     <Fragment key={m.id}>
                       <div className="max-w-[90%] self-start">
-                        <p className="rounded-2xl rounded-bl-md border border-ink-hairline bg-white px-3.5 py-2.5 text-[14.5px] leading-[1.65] text-ink">
+                        <p
+                          lang={m.lang}
+                          dir={m.lang ? LANGUAGES[m.lang].dir : "auto"}
+                          className="rounded-2xl rounded-es-md border border-ink-hairline bg-white px-3.5 py-2.5 text-[14.5px] leading-[1.65] text-ink"
+                        >
                           {m.text}
                         </p>
-                        {m.audioUrl && <VoiceNote src={m.audioUrl} d={d} knownMs={m.audioMs} />}
+                        {voiceEnabled && m.audioUrl && <VoiceNote src={m.audioUrl} d={d} knownMs={m.audioMs} />}
                       </div>
 
                       {/* The visitor sounded like they were complaining about us.
@@ -829,14 +850,14 @@ export default function AssistPanel({
                 )}
 
                 {busy && (
-                  <p className="self-start rounded-2xl rounded-bl-md border border-ink-hairline bg-white px-3.5 py-2.5 text-[14px] text-ink-muted">
+                  <p className="self-start rounded-2xl rounded-es-md border border-ink-hairline bg-white px-3.5 py-2.5 text-[14px] text-ink-muted">
                     {d.chat.thinking}
                   </p>
                 )}
               </div>
 
               {/* Microphone trouble. Never a file picker, never the camera. */}
-              {micNotice && (
+              {voiceEnabled && micNotice && (
                 <div role="alert" className="mt-3 rounded-2xl border border-gold-300 bg-gold-50 p-3.5">
                   <p className="font-display text-[15px] font-semibold text-ink">
                     {micNotice === "denied"
@@ -917,7 +938,7 @@ export default function AssistPanel({
                 <div role="alert" className="mt-3 rounded-2xl border border-gold-300 bg-gold-50 p-3.5">
                   <p className="text-[13.5px] leading-[1.6] text-ink-soft">{error}</p>
                   {/* the way out is the toll-free number: the site takes no call-back requests */}
-                  {stuck && <CallNow d={d} />}
+                  {stuck && voiceEnabled && <CallNow d={d} />}
                 </div>
               )}
 
@@ -926,9 +947,16 @@ export default function AssistPanel({
                 <div className="mt-3 rounded-2xl border border-ink-hairline bg-paper-warm p-3.5">
                   <p className="font-display text-[15px] font-semibold text-ink">{d.fallback.title}</p>
                   <p className="mt-1 text-[13.5px] leading-[1.6] text-ink-soft">{d.fallback.body}</p>
-                  {/* The assistant is up and simply did not know this one, so
-                      a call reaches somebody who does. */}
-                  <CallNow d={d} />
+                  {voiceEnabled ? <CallNow d={d} /> : (
+                    <button
+                      type="button"
+                      onClick={() => setLead({ escalate: true })}
+                      aria-label={d.lead.openAria}
+                      className="mt-2 rounded-full bg-navy-700 px-4 py-2 text-[13px] font-semibold text-white"
+                    >
+                      {d.lead.open}
+                    </button>
+                  )}
                 </div>
               )}
 
@@ -1015,6 +1043,7 @@ export default function AssistPanel({
                     half-spoken one competing for one box helps nobody. */}
                 <textarea
                   ref={inputRef}
+                  dir="auto"
                   value={listening ? live.text : input}
                   rows={1}
                   maxLength={CHAR_LIMIT}
@@ -1062,7 +1091,7 @@ export default function AssistPanel({
                       : "bg-navy-700 text-white")
                   }
                 >
-                  <Icon name="arrow" size={17} />
+                  <span className="rtl:-scale-x-100"><Icon name="arrow" size={17} /></span>
                 </button>
               </div>
 
@@ -1107,7 +1136,7 @@ export default function AssistPanel({
                 )}
 
                 {charsLeft < CHARS_WARN_AT && (
-                  <span className="num ml-auto text-[12px] text-ink-muted">
+                  <span className="num ms-auto text-[12px] text-ink-muted">
                     {d.composer.charsLeft.replace("{n}", String(charsLeft))}
                   </span>
                 )}

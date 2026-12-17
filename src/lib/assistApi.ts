@@ -57,7 +57,7 @@ export function assistSocketOrigin(): string {
 }
 
 /** How long we wait before deciding the network has swallowed a request. */
-const TIMEOUT_MS = { normal: 45_000, voice: 90_000 } as const;
+const TIMEOUT_MS = { normal: 45_000, translated: 90_000, voice: 90_000 } as const;
 
 /** How long to wait before the single retry a rate-limited request gets. */
 const RATE_LIMIT_BACKOFF_MS = 1_500;
@@ -269,9 +269,14 @@ export function getConfig(): Promise<AssistPublicConfig> {
 }
 
 /** A typed question. */
-export function sendMessage(text: string, lang: AssistLang): Promise<AssistTurnResult> {
+export function sendMessage(
+  text: string,
+  lang: AssistLang,
+  mayTranslate = false,
+): Promise<AssistTurnResult> {
   return authed<AssistTurnResult>("/assist/message", (token) => jsonInit(token, { text, lang }), {
     lang,
+    timeoutMs: mayTranslate ? TIMEOUT_MS.translated : TIMEOUT_MS.normal,
   });
 }
 
@@ -288,7 +293,7 @@ export function sendMessage(text: string, lang: AssistLang): Promise<AssistTurnR
 export function sendVoice(blob: Blob, ms: number, lang: AssistLang): Promise<AssistTurnResult> {
   const type = blob.type || "audio/webm";
   return authed<AssistTurnResult>(
-    `/assist/voice?ms=${Math.max(1, Math.round(ms))}`,
+    `/assist/voice?lang=${lang}&ms=${Math.max(1, Math.round(ms))}`,
     (token) => ({
       method: "POST",
       headers: { "Content-Type": type, Authorization: `Bearer ${token}` },
@@ -307,7 +312,7 @@ export function sendVoice(blob: Blob, ms: number, lang: AssistLang): Promise<Ass
  */
 export function liveTranscriptToken(lang: AssistLang): Promise<AssistLiveTranscriptToken> {
   return authed<AssistLiveTranscriptToken>(
-    "/assist/voice/live-token",
+    `/assist/voice/live-token?lang=${lang}`,
     (token) => ({ method: "POST", headers: { Authorization: `Bearer ${token}` } }),
     { lang, timeoutMs: 6_000, retryOnRateLimit: false },
   );
@@ -329,8 +334,8 @@ export function submitLead(fields: LeadFields, lang: AssistLang): Promise<Assist
 export function escalate(
   fields: { mobile: string; name?: string; place?: string; reason?: string },
   lang: AssistLang,
-): Promise<{ reply: string }> {
-  return authed<{ reply: string }>("/assist/escalate", (token) => jsonInit(token, fields), {
+): Promise<{ reply: string; lang?: AssistLang }> {
+  return authed<{ reply: string; lang?: AssistLang }>("/assist/escalate", (token) => jsonInit(token, fields), {
     lang,
   });
 }

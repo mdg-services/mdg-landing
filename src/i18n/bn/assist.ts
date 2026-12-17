@@ -17,7 +17,7 @@ export const assist: typeof EN = {
     langAria: "উত্তরের ভাষা",
     loading: "খুলছে",
     greeting:
-      "marketing guideline নিয়ে যা খুশি আমাকে জিজ্ঞেস করুন, অথবা MDG Services কী কাজ করে তা নিয়ে। আমি হিন্দি বা ইংরেজিতে উত্তর দিই।",
+      "marketing guideline নিয়ে যা খুশি আমাকে জিজ্ঞেস করুন, অথবা MDG Services কী কাজ করে তা নিয়ে।",
     hint: "নীচে লিখুন, mic চাপুন আর বলুন, অথবা সত্যিকারের কথোপকথনের জন্য “সরাসরি কথা বলুন” চাপুন।",
   },
 
