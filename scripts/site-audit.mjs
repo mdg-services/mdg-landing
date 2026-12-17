@@ -166,7 +166,23 @@ class Stop extends Error {}
 let badInARow = 0;
 
 async function get(url) {
-  const res = await fetch(url, { redirect: "manual", headers: { "user-agent": USER_AGENT } });
+  // A dropped connection is tried twice more after a pause; one that never answers counts as a refusal
+  // and is reported as status 0, so a single network hiccup does not end a run of hundreds of pages.
+  let res;
+  for (let attempt = 0; ; attempt += 1) {
+    try {
+      res = await fetch(url, { redirect: "manual", headers: { "user-agent": USER_AGENT } });
+      break;
+    } catch (err) {
+      if (attempt < 2) {
+        await sleep(2000 * (attempt + 1));
+        continue;
+      }
+      badInARow += 1;
+      if (badInARow >= MAX_BAD_IN_A_ROW) throw new Stop(`${MAX_BAD_IN_A_ROW} failures in a row (last: no answer from ${url})`);
+      return { status: 0, location: null, body: "", error: String(err.cause?.code ?? err.message) };
+    }
+  }
   if (res.status === 402) throw new Stop(`402 from ${url}: the hosting team is blocked; stop and tell the owner`);
   if (res.status === 403 || res.status === 429 || res.status >= 500) {
     badInARow += 1;
