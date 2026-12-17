@@ -695,12 +695,11 @@ export default function AssistPanel({
             >
               {d.panel.title}
             </h2>
-            {/* Not truncated: the Hindi line is longer than the English one
-                and an ellipsis on the first thing a dealer reads is a poor
-                greeting. It wraps to two lines instead. */}
-            <p className="mt-0.5 text-[12.5px] leading-[1.45] text-ink-muted">
-              {d.panel.subtitle}
-            </p>
+            {voiceEnabled && (
+              <p className="mt-0.5 text-[12.5px] leading-[1.45] text-ink-muted">
+                {d.panel.subtitle}
+              </p>
+            )}
           </div>
           <div className="flex shrink-0 items-center gap-2">
             {/* The call was opened in a language and the server answers in
