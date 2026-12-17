@@ -121,6 +121,7 @@ export default function AssistPanel({
   const lang = enabledOptions.includes(selectedLang) ? selectedLang : "en";
   const voiceLangs: readonly AssistLang[] = config?.voiceLangs ?? ASSIST_BASE_LANGS;
   const voiceEnabled = voiceLangs.includes(lang);
+  const callLanguageEnabled = (config?.callLangs ?? voiceLangs).includes(lang);
   const mayTranslate = availableLangs.some((code) => !voiceLangs.includes(code));
   const d = assistDict(lang);
 
@@ -162,6 +163,10 @@ export default function AssistPanel({
    * there for a forecourt where the speaker is hard to hear.
    */
   const [caption, setCaption] = useState<string | null>(null);
+  const [callHandoff, setCallHandoff] = useState<{
+    action: NonNullable<AssistTurnResult["callHandoff"]>;
+    heard?: string;
+  } | null>(null);
   /** True once the visitor has touched the composer. Stops the typed hint. */
   const [composerTouched, setComposerTouched] = useState(false);
 
@@ -185,7 +190,10 @@ export default function AssistPanel({
     // back either: reading your own sentence off a screen mid-call is the
     // walkie-talkie feeling this change exists to remove.
     onHeard: () => undefined,
-    onReply: (r) => setCaption(r.text),
+    onReply: (r) => {
+      setCaption(r.text);
+      if (r.callHandoff) setCallHandoff({ action: r.callHandoff, heard: r.heard });
+    },
     // Asked and answered out loud. The form is for typing; putting it on
     // screen mid-call gives somebody a keyboard to fill in while they are
     // talking, which is exactly the wrong thing to hand them.
@@ -587,9 +595,10 @@ export default function AssistPanel({
 
   /* ── Starting a call ──────────────────────────────────────────────────── */
 
-  const canRecord = voiceEnabled && micSupported();
-  const callOffered = canRecord && config?.callEnabled !== false;
-  const linesBusyNow = voiceEnabled && config !== null && config.callEnabled && config.callSlotsFree <= 0;
+  const micAvailable = micSupported();
+  const canRecord = voiceEnabled && micAvailable;
+  const callOffered = callLanguageEnabled && micAvailable && config?.callEnabled !== false;
+  const linesBusyNow = callLanguageEnabled && config !== null && config.callEnabled && config.callSlotsFree <= 0;
 
   /**
    * Dial for a visitor who asked for a call from the page.
@@ -760,7 +769,25 @@ export default function AssistPanel({
                stale. Taking it away is what makes this read as a line rather
                than as a screen. */
             caption={call.talking ? null : caption}
-            noticeText={call.notice?.text ?? null}
+            noticeText={call.notice ? (
+              call.notice.text ||
+              (call.notice.kind === "time-warning" ? d.call.remaining.replace("{time}", "2:00")
+                : call.notice.kind === "abuse-warning" ? d.errors.blocked
+                : d.voice.silent)
+            ) : null}
+            handoff={callHandoff ? {
+              label: callHandoff.action.kind === "grievance" ? d.grievance.offerAction : d.lead.open,
+              open: () => {
+                call.hangUp("visitor-left");
+                if (callHandoff.action.kind === "grievance") {
+                  openGrievance({ category: callHandoff.action.category, message: callHandoff.heard ?? "" });
+                } else {
+                  setLeadDone(null);
+                  setLead({ escalate: true });
+                }
+                setCallHandoff(null);
+              },
+            } : undefined}
             grievanceRefs={call.grievanceRefs}
             talking={call.talking}
             muted={call.muted}
@@ -1122,6 +1149,7 @@ export default function AssistPanel({
                     onClick={() => {
                       setError(null);
                       setCaption(null);
+                      setCallHandoff(null);
                       void call.connect();
                     }}
                     aria-label={d.call.startAria}

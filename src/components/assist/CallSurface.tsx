@@ -40,6 +40,7 @@ export default function CallSurface({
   remainingMs,
   caption,
   noticeText,
+  handoff,
   grievanceRefs,
   talking,
   muted,
@@ -59,6 +60,7 @@ export default function CallSurface({
   /** The last thing the assistant said, in one line. */
   caption: string | null;
   noticeText: string | null;
+  handoff?: { label: string; open: () => void };
   /** Grievances registered on this call. Kept on screen for the whole of it. */
   grievanceRefs: string[];
   talking: boolean;
@@ -182,6 +184,16 @@ export default function CallSurface({
         <p className="mb-3 text-center text-[13px] leading-[1.5] text-gold-200">
           {lost ? d.call.lost : noticeText}
         </p>
+      )}
+
+      {handoff && !lost && (
+        <button
+          type="button"
+          onClick={handoff.open}
+          className="mb-3 w-full rounded-full bg-white px-5 py-2.5 text-[14px] font-semibold text-navy-900"
+        >
+          {handoff.label}
+        </button>
       )}
 
       {/* ── Hold to talk, for a forecourt no meter can read ── */}

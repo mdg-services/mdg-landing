@@ -45,6 +45,7 @@ export interface AssistPublicConfig {
   callSlotsFree: number;
   langs: AssistLang[];
   voiceLangs?: AssistBaseLang[];
+  callLangs?: AssistLang[];
   maxVoiceNoteMs: number;
   maxCallMs: number;
   /** The line the visitor must be shown before a call starts, in both languages. */
@@ -98,6 +99,7 @@ export interface AssistTurnResult {
   deflected: boolean;
   /** Set when the assistant wants the visitor's details next. */
   asksFor?: AssistLeadField;
+  callHandoff?: { kind: 'callback' } | { kind: 'grievance'; category: GrievanceCategory };
   /**
    * Set when the visitor is complaining about MDG itself, not asking a
    * question. The widget offers to register it as a grievance.
