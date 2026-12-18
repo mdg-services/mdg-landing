@@ -5,11 +5,11 @@
   "description": "Which PESO office covers Tripura, where the state lists weights and measures verification, and the pollution board's siting guidelines, as on 17 December 2026.",
   "answer": "For a petrol pump in Tripura, the PESO office that covers the state is the Guwahati Circle, which has no sub-circle under it {{PESO order 2 Aug 2021}}. Tripura's state portal lists verification of weights and measures under its Legal Metrology department {{Tripura State Portal}}. The Tripura State Pollution Control Board issued guidelines for new petrol pumps on 11 November 2021 {{TSPCB notification 11 Nov 2021}}. Ask each office in writing.",
   "faq": [
-    { "q": "How to get a petrol pump licence in Tripura?", "a": "A pump's storage licence comes from PESO, whose Guwahati Circle covers Tripura {{PESO order 2 Aug 2021}}. The steps are the same in every state: see [PESO licence](@licences-peso)." },
-    { "q": "Which PESO office covers Tripura?", "a": "The Guwahati Circle, whose area also includes Arunachal Pradesh, Assam, Manipur, Meghalaya, Mizoram and Nagaland {{PESO order 2 Aug 2021}}. Its address is under the table {{PESO contact page}}." },
-    { "q": "What are the Tripura pollution board's rules for a new petrol pump?", "a": "The board's guidelines say a new pump shall not be within 50 metres of a school, and ordinarily not within 50 metres of a surface water body, never under 30 metres {{TSPCB notification 11 Nov 2021}}." },
-    { "q": "Does a petrol pump need pollution board consent in Tripura?", "a": "CPCB's 2016 list says fuel outlets that only dispense may be exempted from consent management {{CPCB classification 2016}}. Whether Tripura applies this to your pump is for the board to answer: ask it in writing." },
-    { "q": "How to get a petrol pump dealership in Tripura?", "a": "Only through an oil company's own advertisement. Paying anyone for one is a fraud sign: see [selection process](@dealership-process)." }
+    { "q": "How to get a petrol pump licence in Tripura?", "a": "PESO issues the storage licence; Guwahati Circle covers Tripura {{PESO order 2 Aug 2021}}. Steps match every state: [PESO licence](@licences-peso)." },
+    { "q": "Which PESO office covers Tripura?", "a": "Guwahati Circle, covering Arunachal Pradesh, Assam, Manipur, Meghalaya, Mizoram, Nagaland and Tripura {{PESO order 2 Aug 2021}}. Address below {{PESO contact page}}." },
+    { "q": "What are the Tripura pollution board's rules for a new petrol pump?", "a": "A new pump cannot be within 50 metres of a school, or ordinarily 50 metres of a surface water body (never under 30 metres) {{TSPCB notification 11 Nov 2021}}." },
+    { "q": "Does a petrol pump need pollution board consent in Tripura?", "a": "CPCB's 2016 list noted outlets that only dispense may be exempted {{CPCB classification 2016}}; its January 2025 list has no line for them {{CPCB classification 2025}}. As on 18 December 2026, the Environment Ministry's 8 July 2026 White list includes fuel dispensing only without servicing, repairing or painting {{MoEFCC GSR 598(E) 8 Jul 2026}}. Ask Tripura's board in writing." },
+    { "q": "How to get a petrol pump dealership in Tripura?", "a": "Only via an oil company's own advertisement. Paying anyone is a fraud sign: [selection process](@dealership-process)." }
   ],
   "related": ["licences-peso", "licences-state-assam", "equipment-metrology", "licences-pollution", "dealership-process"],
   "updated": "2026-12-17"
@@ -29,29 +29,31 @@ PESO's Guwahati Circle office is at Building no. 216, 2nd floor, Chandmari, Guwa
 
 ## What does the state's legal metrology side say?
 
-The state portal lists "Certificate for Verification of Weights & Measures and Its Renewal" as a service of the Legal Metrology department {{Tripura State Portal}}. The portal page gives no fee or timeline, so none is stated here.
+The state portal lists "Certificate for Verification of Weights & Measures and Its Renewal" under Legal Metrology {{Tripura State Portal}}. No fee or timeline is given, so none is stated.
 
 ## What do the pollution board's guidelines say?
 
-On 11 November 2021 the board issued guidelines for setting up new petrol pumps, in force until further notification {{TSPCB notification 11 Nov 2021}}. They say:
+Guidelines issued on 11 November 2021 remain in force until further notification {{TSPCB notification 11 Nov 2021}}:
 
-- A new retail outlet shall not be within 50 metres of a school, measured from the fill point, dispensing unit or vent pipe, whichever is nearest.
-- It shall ordinarily not be within 50 metres of a surface water body, and in no case under 30 metres.
-- It shall not be within 50 metres, or 30 metres where there are constraints, of a hospital of 10 beds and above, or of a residential area designated under local laws.
+- No new outlet within 50 metres of a school (nearest of fill point, dispenser or vent pipe).
+- Ordinarily not within 50 metres of a surface water body, never under 30 metres.
+- Not within 50 metres (30 metres if constrained) of a 10-bed+ hospital or designated residential area.
 
-These points are from {{TSPCB notification 11 Nov 2021}}. On consent, the board's site explains consent to establish and to operate under the Air and Water Acts {{TSPCB consent page}}. CPCB's 2016 list says outlets that only dispense may be exempted from consent management {{CPCB classification 2016}}. Ask the board in writing and keep the reply. We state no fee.
+These rules are from {{TSPCB notification 11 Nov 2021}}. On consent, the board's site covers Air and Water Act consent {{TSPCB consent page}}. CPCB's 2016 list noted such outlets may be exempted {{CPCB classification 2016}}, its January 2025 list has no line for them {{CPCB classification 2025}}, and as on 18 December 2026 the Environment Ministry's 8 July 2026 White list includes "Fuel dispensing unit only without automobile servicing, repairing and painting" {{MoEFCC GSR 598(E) 8 Jul 2026}} (see [pollution consent](@licences-pollution)). Ask the board in writing and keep the reply; no fee stated.
 
 ## What is the same in every state?
 
-How often dispensers are re-verified is set by central rules: see [legal metrology](@equipment-metrology). A dealership is applied for through an oil company's own advertisement: see [selection process](@dealership-process). For the next state, see [Assam](@licences-state-assam).
+Central rules set dispenser re-verification intervals: [legal metrology](@equipment-metrology). Dealerships come via oil-company advertisements: [selection process](@dealership-process). Next state: [Assam](@licences-state-assam).
 
 ## What this page does not cover
 
-State fuel tax, fire clearance, land-use and road-access permissions differ by state and district. We found no official page we could cite, so none is stated. Ask the district authority and your oil company.
+No citable official page was found for state fuel tax, fire, land-use or road permissions, so none is stated. Ask the district authority and your oil company.
 
 ## Where this comes from
 
-- [PESO order on circle offices](https://peso.gov.in/web/sites/default/files/2023-09/JURISDICTION_OF_CIRCLE_OFFICES.pdf): which circle covers which state.
+- [PESO order on circle offices](https://peso.gov.in/web/sites/default/files/2023-09/JURISDICTION_OF_CIRCLE_OFFICES.pdf): circle coverage.
 - [PESO contact page](https://peso.gov.in/web/en/contact-us): circle addresses.
-- [Tripura State Portal, weights and measures service](https://tripura.gov.in/certificate-verification-weights-measures-and-its-renewal-0): Legal Metrology listing.
-- [TSPCB petrol pump guidelines](https://tspcb.tripura.gov.in/storage/bsk-pdf-manager/2023/07/Siting_Criteria_Petrol_Pump.pdf): notification of 11 November 2021.
+- [Tripura State Portal, weights and measures](https://tripura.gov.in/certificate-verification-weights-measures-and-its-renewal-0): Legal Metrology listing.
+- [TSPCB petrol pump guidelines](https://tspcb.tripura.gov.in/storage/bsk-pdf-manager/2023/07/Siting_Criteria_Petrol_Pump.pdf): 11 November 2021 notification.
+- [CPCB classification 2025](https://oldwebsite.cpcb.gov.in/openpdffile.php?id=UHVibGljYXRpb25GaWxlLzQ3NTBfMTczOTM2MzIwOV9tZWRpYXBob3RvODQ1OC5wZGY=): January 2025 list.
+- [MoEFCC G.S.R. 598(E), 8 July 2026](https://egazette.gov.in/WriteReadData/2026/274367.pdf): Air Act White schedule.

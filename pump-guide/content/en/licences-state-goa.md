@@ -3,19 +3,19 @@
   "title": "Petrol pump licence in Goa: which offices handle it",
   "metaTitle": "Petrol pump licence in Goa: who handles it",
   "description": "Which PESO office covers Goa, who verifies and stamps a pump's dispensers and how often, and where pollution consent is applied for, as on 17 December 2026.",
-  "answer": "For a petrol pump in Goa, the PESO office that covers the state is the West Circle, Mumbai {{PESO order 2 Aug 2021}}. Fuel dispensers are verified by the state's Assistant Controller, Legal Metrology, and the certificate is valid for 1 year {{Goa Legal Metrology FAQs}}. Whether a pump needs pollution consent is decided by the Goa State Pollution Control Board, so ask it in writing {{CPCB classification 2016}}.",
+  "answer": "For a petrol pump in Goa, PESO's West Circle, Mumbai covers the state {{PESO order 2 Aug 2021}}. Fuel dispensers are verified by the Assistant Controller, Legal Metrology, with 1-year validity {{Goa Legal Metrology FAQs}}. On pollution consent, ask the Goa State Pollution Control Board in writing: CPCB's January 2025 list has no line for pumps that only dispense {{CPCB classification 2025}}, while the Environment Ministry's 8 July 2026 White list includes fuel dispensing only without servicing, repairing or painting {{MoEFCC GSR 598(E) 8 Jul 2026}}.",
   "faq": [
-    { "q": "How to get a petrol pump licence in Goa?", "a": "A pump's storage licence comes from PESO, whose West Circle at Mumbai covers Goa {{PESO order 2 Aug 2021}}. The steps and papers are the same in every state: see [PESO licence](@licences-peso). The dealership itself comes only from an oil company's own advertisement." },
-    { "q": "Which PESO office covers Goa?", "a": "The West Circle, Mumbai, whose area also includes Maharashtra {{PESO order 2 Aug 2021}}. It is at A-1 and A-2 Wing, 5th Floor, C.G.O. Complex, CBD Belapur, Navi Mumbai {{PESO contact page}}." },
-    { "q": "What is the petrol pump licence fee in Goa?", "a": "We did not find a fee on a page we could cite as on 17 December 2026, so this page states none. The current licence fees are on the PESO site: see [PESO licence](@licences-peso). Ask the oil company about its own charges." },
-    { "q": "Who stamps petrol pump dispensers in Goa and how often?", "a": "The Assistant Controller, Legal Metrology verifies fuel dispensers, and a dispenser's certificate is valid for 1 year {{Goa Legal Metrology FAQs}}. Apply through the Goa Online portal {{Goa Legal Metrology site}}. The general rules are in [legal metrology](@equipment-metrology)." },
-    { "q": "How to get a petrol pump dealership in Goa, and where are the advertisements?", "a": "A dealership comes only from an oil company's own advertisement, on that company's own site and in newspapers. Paying anyone for one is a fraud sign: see [selection process](@dealership-process)." }
+    { "q": "How to get a petrol pump licence in Goa?", "a": "PESO issues the storage licence; West Circle, Mumbai covers Goa {{PESO order 2 Aug 2021}}. Steps match every state: [PESO licence](@licences-peso). Dealerships come only via oil-company ads." },
+    { "q": "Which PESO office covers Goa?", "a": "West Circle, Mumbai, covering Goa and Maharashtra {{PESO order 2 Aug 2021}}, at A-1 and A-2 Wing, 5th Floor, C.G.O. Complex, CBD Belapur, Navi Mumbai {{PESO contact page}}." },
+    { "q": "What is the petrol pump licence fee in Goa?", "a": "No citable fee page found as on 17 December 2026, so none is stated. Current fees are on PESO's site: [PESO licence](@licences-peso). Ask the oil company about its charges." },
+    { "q": "Who stamps petrol pump dispensers in Goa and how often?", "a": "The Assistant Controller, Legal Metrology verifies fuel dispensers; validity is 1 year {{Goa Legal Metrology FAQs}}. Apply on Goa Online {{Goa Legal Metrology site}}. Rules: [legal metrology](@equipment-metrology)." },
+    { "q": "How to get a petrol pump dealership in Goa, and where are the advertisements?", "a": "Only via an oil company's own advertisement on its site and in newspapers. Paying anyone is a fraud sign: [selection process](@dealership-process)." }
   ],
   "related": ["licences-peso", "equipment-metrology", "licences-pollution", "dealership-process", "licences"],
   "updated": "2026-12-17"
 }
 ---
-A petrol pump in Goa deals with three offices, one central and two the state's. Facts are as on 17 December 2026.
+Three offices handle a pump in Goa: one central, two state. Facts as on 17 December 2026.
 
 ## Which offices handle a pump in Goa?
 
@@ -23,7 +23,7 @@ A petrol pump in Goa deals with three offices, one central and two the state's. 
 |---|---|
 | Storage licence and plans | PESO's West Circle, Mumbai, which covers Goa; its sub-circles are Wardha and NAPES & TS {{PESO order 2 Aug 2021}} |
 | Dispenser verification and stamping | Department of Legal Metrology, Government of Goa {{Goa Legal Metrology site}} |
-| Pollution consent | Goa State Pollution Control Board: ask whether a pump that only dispenses needs it {{CPCB classification 2016}} |
+| Pollution consent | Goa State Pollution Control Board: ask in writing what intimation or consent applies {{CPCB classification 2025}} {{MoEFCC GSR 598(E) 8 Jul 2026}} |
 
 PESO's West Circle office is at A-1 and A-2 Wing, 5th Floor, C.G.O. Complex, CBD Belapur, Navi Mumbai 400614, phone (022) 27575946 {{PESO contact page}}.
 
@@ -33,19 +33,21 @@ The Assistant Controller, Legal Metrology verifies fuel dispensers and storage t
 
 ## What about the pollution board?
 
-The Goa State Pollution Control Board says it accepts only online applications made through the OCMMS portal {{GSPCB site}}. Whether a pump that only dispenses needs consent is for the board to answer: CPCB's 2016 list puts such outlets in the Green category and says they may be exempted from consent management {{CPCB classification 2016}}. Ask the board in writing and keep the reply. We state no fee.
+The Goa State Pollution Control Board takes online applications only via OCMMS {{GSPCB site}}. CPCB's 2016 list dropped fuel outlets that only dispense from Green with a remark on consent management {{CPCB classification 2016}}; its January 2025 list has no line for them {{CPCB classification 2025}}. As on 18 December 2026, the Environment Ministry's 8 July 2026 Air Act White schedule lists "Fuel dispensing unit only without automobile servicing, repairing and painting" {{MoEFCC GSR 598(E) 8 Jul 2026}} (see [pollution consent](@licences-pollution) for the Water Act list). Ask the board in writing and keep the reply; no fee stated.
 
 ## What is the same in every state?
 
-Siting guidelines: see [pollution consent](@licences-pollution). A dealership is applied for through an oil company's own advertisement, and paying anyone for one is a fraud sign: see [selection process](@dealership-process).
+Siting rules: [pollution consent](@licences-pollution). Dealerships come only via oil-company advertisements; paying anyone is a fraud sign: [selection process](@dealership-process).
 
 ## What this page does not cover
 
-State fuel tax, fire clearance, land-use and road-access permissions are not covered: we found no official page for them that we could cite as on today's date, so this page states none. Ask the district authority and your oil company.
+No citable official page was found for state fuel tax, fire, land-use or road permissions as on today's date, so none is stated. Ask the district authority and your oil company.
 
 ## Where this comes from
 
-- [PESO order on circle offices](https://peso.gov.in/web/sites/default/files/2023-09/JURISDICTION_OF_CIRCLE_OFFICES.pdf): which circle covers which state.
+- [PESO order on circle offices](https://peso.gov.in/web/sites/default/files/2023-09/JURISDICTION_OF_CIRCLE_OFFICES.pdf): circle coverage.
 - [PESO contact page](https://peso.gov.in/web/en/contact-us): circle addresses.
-- [Goa Legal Metrology FAQs](https://clm.goa.gov.in/faqs.html): who verifies, validity, how to apply.
-- [Goa State Pollution Control Board](https://www.goaspcb.gov.in/): how consent is applied for.
+- [Goa Legal Metrology FAQs](https://clm.goa.gov.in/faqs.html): verification and validity.
+- [Goa State Pollution Control Board](https://www.goaspcb.gov.in/): consent applications.
+- [CPCB classification 2025](https://oldwebsite.cpcb.gov.in/openpdffile.php?id=UHVibGljYXRpb25GaWxlLzQ3NTBfMTczOTM2MzIwOV9tZWRpYXBob3RvODQ1OC5wZGY=): January 2025 list.
+- [MoEFCC G.S.R. 598(E), 8 July 2026](https://egazette.gov.in/WriteReadData/2026/274367.pdf): Air Act White schedule.
