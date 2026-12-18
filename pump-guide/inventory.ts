@@ -1130,6 +1130,46 @@ export const PUMP_PAGES: PumpPage[] = [
     queries: ["lightning protection petrol pump", "lightning arrestor petrol station", "petrol pump thunderstorm safety", "canopy lightning"],
     brief: "Scope: Lightning protection for a petrol pump: what the standards ask. Sources: OISD standards on retail outlets (oisd.gov.in, read with curl and pdftotext); PESO conditions; BIS IS/IEC 62305 only if a bis.gov.in page states it. Only clauses opened that day. Link to earthing-and-bonding, oisd-standards-for-retail-outlets, flameproof-electrical-fittings",
   },
+  {
+    id: "safety-drills", pillar: "safety", path: `${P}/safety/mock-drills-and-training/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump mock drill", "petrol pump safety training", "fire mock drill petrol pump", "oisd mock drill retail outlet"],
+    brief: "Scope: Mock drills and safety training at a petrol pump: what OISD and PESO ask. Sources: OISD standards on retail outlets and emergency response (oisd.gov.in, read with curl and pdftotext); Petroleum Rules 2002 (peso.gov.in). Only clauses opened that day. Link to emergency-response-plan, oisd-standards-for-retail-outlets, fire-extinguishers",
+  },
+  {
+    id: "money-excise-duty", pillar: "money", path: `${P}/money/excise-duty-on-petrol-and-diesel/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["excise duty on petrol", "central excise duty on diesel per litre", "petrol excise duty latest", "petrol par excise duty kitni"],
+    brief: "Scope: Excise duty on petrol and diesel: the rates and who gets the money. Sources: CBIC / finance ministry notifications on the central excise duty rates (cbic.gov.in, incometaxindia or finmin sites); PIB; Parliament answers; PPAC price build-up. Figures only as stated, with date",
+  },
+  {
+    id: "licences-state-chandigarh", pillar: "licences", path: `${P}/licences/petrol-pump-licence-in-chandigarh/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump licence in chandigarh", "chandigarh petrol pump dealership", "chandigarh petrol pump noc"],
+    brief: "Scope: Petrol pump licence in Chandigarh: which offices handle it. Sources: peso.gov.in (circle office covering Chandigarh and its contact page; read with curl); Chandigarh administration legal metrology office and pollution control committee official sites (chandigarh.gov.in); cpcb.nic.in. Same pattern as the Tripura page; only facts opened on the day; no tax, fire or land rules unless an official page is found",
+  },
+  {
+    id: "licences-state-puducherry", pillar: "licences", path: `${P}/licences/petrol-pump-licence-in-puducherry/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump licence in puducherry", "pondicherry petrol pump dealership", "puducherry petrol bunk licence", "puducherry petrol pump noc"],
+    brief: "Scope: Petrol pump licence in Puducherry: which offices handle it. Sources: peso.gov.in (circle office covering Puducherry and its contact page; read with curl); Puducherry government legal metrology office and pollution control committee official sites (py.gov.in); cpcb.nic.in. Same pattern as the Tripura page; only facts opened on the day",
+  },
+  {
+    id: "licences-state-meghalaya", pillar: "licences", path: `${P}/licences/petrol-pump-licence-in-meghalaya/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump licence in meghalaya", "meghalaya petrol pump dealership", "shillong petrol pump licence", "meghalaya petrol pump noc"],
+    brief: "Scope: Petrol pump licence in Meghalaya: which offices handle it. Sources: peso.gov.in (circle office covering Meghalaya and its contact page; read with curl); Meghalaya legal metrology office and Meghalaya State Pollution Control Board official sites (meghalaya.gov.in); cpcb.nic.in. Same pattern as the Tripura page; only facts opened on the day",
+  },
+  {
+    id: "money-state-vat", pillar: "money", path: `${P}/money/state-vat-on-petrol-and-diesel/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["vat on petrol by state", "state vat on petrol and diesel", "petrol vat rate in india", "petrol par vat kitna"],
+    brief: "Scope: State VAT on petrol and diesel: how the rate differs by state. Sources: PPAC (ppac.gov.in) price build-up and state VAT rate tables; Parliament answers on state VAT; PIB. Show only rates the source states, with the date; no state ranking claims. Link to petrol-price-build-up, why-petrol-price-differs-by-state, excise-duty",
+  },
+  {
+    id: "customers-omc-helplines", pillar: "customers", path: `${P}/customers/oil-company-customer-helplines/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump complaint number", "indian oil toll free number", "bharat petroleum customer care", "hp petrol pump complaint number", "petrol pump complaint online"],
+    brief: "Scope: Oil company customer helplines for a petrol pump complaint. Sources: Hindustan Petroleum, Bharat Petroleum, Nayara, Jio-bp, Shell official customer-care pages (never link iocl.com; name Indian Oil in words only, cite a Parliament answer or consumer affairs page for it); consumerhelpline / consumeraffairs.nic.in; CPGRAMS (pgportal.gov.in). Numbers only as the official page shows them that day. Link to fuel-quality-complaint, short-delivery, overcharging-at-petrol-pump",
+  },
+  {
+    id: "fuels-crude-import-dependence", pillar: "fuels", path: `${P}/fuels/india-crude-oil-import-dependence/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["india crude oil import dependence", "how much oil does india import", "india oil import percentage", "india refining capacity"],
+    brief: "Scope: How much of India's crude oil is imported: petrol and diesel supply. Sources: PPAC (ppac.gov.in) import dependence and refining capacity tables; PIB; Parliament answers. Figures only as stated with year; no forecasts or opinions. Link to petrol-and-diesel-consumption-in-india, petrol-diesel-price-deregulation",
+  },
 ];
 
 applyTranslations(PUMP_PAGES, PUMP_TRANSLATIONS);
