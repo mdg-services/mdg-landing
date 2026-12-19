@@ -3,13 +3,13 @@
   "title": "Petrol pump licence in Uttarakhand: which offices handle it",
   "metaTitle": "Petrol pump licence in Uttarakhand: who handles it",
   "description": "Which PESO circle covers Uttarakhand, where its offices are, who handles legal metrology, and who decides pollution consent, with official pages, as on 16 December 2026.",
-  "answer": "For a petrol pump in Uttarakhand, the PESO office that covers the state is the Central Circle at Agra, with sub-circles at Allahabad and Dehradun {{PESO order 2 Aug 2021}}. The order does not say which sub-circle takes which state, so ask the Agra office. The state's Controller of Legal Metrology is at Dehradun {{Consumer Affairs controller list 2025}}. Whether a pump needs pollution consent is for the state's pollution board, so ask it in writing: CPCB's January 2025 list has no line for pumps that only dispense {{CPCB classification 2025}}.",
+  "answer": "For a petrol pump in Uttarakhand, PESO's Central Circle at Agra covers the state (sub-circles Allahabad and Dehradun; ask Agra which serves you) {{PESO order 2 Aug 2021}}. The state's Controller of Legal Metrology is at Dehradun {{Consumer Affairs controller list 2025}}. On pollution consent, ask the state board in writing: CPCB's January 2025 list omits fuel-only pumps {{CPCB classification 2025}}, while the Environment Ministry's 8 July 2026 White list includes fuel dispensing only without servicing {{MoEFCC GSR 598(E) 8 Jul 2026}}.",
   "faq": [
-    { "q": "How to get a petrol pump licence in Uttarakhand?", "a": "A pump's storage licence comes from PESO, whose Central Circle at Agra covers Uttarakhand {{PESO order 2 Aug 2021}}. Steps and papers are the same in every state: see [PESO licence](@licences-peso)." },
-    { "q": "Which PESO office covers Uttarakhand?", "a": "The Central Circle, Agra, which covers Uttar Pradesh and Uttarakhand, with sub-circles at Allahabad and Dehradun {{PESO order 2 Aug 2021}}. The circle office is at A-Wing, 2nd Floor Kendralaya, 63/4, Sanjay Place, Agra 282002; the Dehradun sub-circle is at 42/1, Indira Nagar, Dehradun 248006 {{PESO contact page}}." },
-    { "q": "What is the petrol pump licence price in Uttarakhand?", "a": "We did not find a fee on a page we could cite as on 16 December 2026, so this page states none. The current licence fees are on the PESO site: see [PESO licence](@licences-peso)." },
-    { "q": "Who handles legal metrology for petrol pumps in Uttarakhand?", "a": "The Controller of Legal Metrology (Weights & Measures), Government of Uttarakhand, 8-A, Bangali Library Road, Dehradun 248001 {{Consumer Affairs controller list 2025}}." },
-    { "q": "How to get a petrol pump dealership in Uttarakhand, and where are the advertisements?", "a": "A dealership comes only from an oil company's own advertisement, on that company's own site and in newspapers. Paying anyone for one is a fraud sign: see [selection process](@dealership-process)." }
+    { "q": "How to get a petrol pump licence in Uttarakhand?", "a": "PESO Central Circle, Agra issues the storage licence {{PESO order 2 Aug 2021}}. Steps match every state: [PESO licence](@licences-peso)." },
+    { "q": "Which PESO office covers Uttarakhand?", "a": "Central Circle, Agra (UP and Uttarakhand; sub-circles Allahabad, Dehradun) {{PESO order 2 Aug 2021}}; addresses below {{PESO contact page}}." },
+    { "q": "What is the petrol pump licence price in Uttarakhand?", "a": "No citable fee found as on 16 December 2026; check PESO's site: [PESO licence](@licences-peso)." },
+    { "q": "Who handles legal metrology for petrol pumps in Uttarakhand?", "a": "Controller of Legal Metrology, 8-A, Bangali Library Road, Dehradun 248001 {{Consumer Affairs controller list 2025}}." },
+    { "q": "How to get a petrol pump dealership in Uttarakhand, and where are the advertisements?", "a": "Only via an oil company's ad; paying anyone is a fraud sign: [selection process](@dealership-process)." }
   ],
   "related": ["licences-peso", "equipment-metrology", "licences-pollution", "dealership-process", "licences"],
   "updated": "2026-12-16"
@@ -23,7 +23,7 @@ A petrol pump in Uttarakhand deals with three offices, one central and two the s
 |---|---|
 | Storage licence and plans | PESO's Central Circle, Agra (Uttar Pradesh and Uttarakhand), with sub-circles at Allahabad and Dehradun {{PESO order 2 Aug 2021}} |
 | Dispenser verification and stamping | Controller of Legal Metrology (Weights & Measures), Government of Uttarakhand, Dehradun {{Consumer Affairs controller list 2025}} |
-| Pollution consent | The state's pollution board: ask whether a pump that only dispenses needs it {{CPCB classification 2025}} |
+| Pollution consent | The state's pollution board: ask in writing what intimation or consent applies {{CPCB classification 2025}} {{MoEFCC GSR 598(E) 8 Jul 2026}} |
 
 The 2021 order lists the sub-circles but does not say which state each one takes, so we do not say which sub-circle serves your district. Ask the Agra office, whose address is A-Wing, 2nd Floor Kendralaya, 63/4, Sanjay Place, Agra 282002, phone (0562) 2523266 {{PESO contact page}}. PESO's Dehradun sub-circle is at 42/1, Indira Nagar, Dehradun 248006 {{PESO contact page}}.
 
@@ -33,7 +33,7 @@ The Controller's address, 8-A, Bangali Library Road, Dehradun 248001, is in the 
 
 ## What about the pollution board?
 
-The board's main website did not open for us on 16 December 2026, so we leave it out. Its online consent portal opened {{Uttarakhand consent portal}}. Whether a pump that only dispenses needs consent is for the board to answer: CPCB's 2016 list said such outlets may be exempted from consent management {{CPCB classification 2016}}, but its January 2025 list has no line for them {{CPCB classification 2025}}. Ask the board in writing and keep the reply. We state no fee.
+The board's main site did not open on 16 December 2026; its consent portal did {{Uttarakhand consent portal}}. CPCB 2016 noted exemption {{CPCB classification 2016}}; Jan 2025 omits fuel-only pumps {{CPCB classification 2025}}. As on 19 December 2026, MoEFCC's 8 July 2026 Air Act White list covers "Fuel dispensing unit only without automobile servicing, repairing and painting" {{MoEFCC GSR 598(E) 8 Jul 2026}} ([pollution consent](@licences-pollution)). Ask in writing; no fee stated.
 
 ## What this page does not cover
 
@@ -45,3 +45,4 @@ State fuel tax, fire clearance and land and road permissions differ by state and
 - [PESO contact page](https://peso.gov.in/web/en/contact-us): circle and sub-circle addresses.
 - [Controllers of Legal Metrology, address list](https://consumeraffairs.gov.in/public/upload/files/Controller%20Address%20List%20with%20mail-IDs_1758534880.pdf): state controllers, as on 22 September 2025.
 - [Uttarakhand consent portal](https://ukocmms.nic.in/): pollution consent applications.
+- [CPCB classification, January 2025](https://oldwebsite.cpcb.gov.in/openpdffile.php?id=UHVibGljYXRpb25GaWxlLzQ3NTBfMTczOTM2MzIwOV9tZWRpYXBob3RvODQ1OC5wZGY=) and [MoEFCC G.S.R. 598(E), 8 July 2026](https://egazette.gov.in/WriteReadData/2026/274367.pdf): sector list and Air Act White schedule.
