@@ -1170,6 +1170,46 @@ export const PUMP_PAGES: PumpPage[] = [
     queries: ["india crude oil import dependence", "how much oil does india import", "india oil import percentage", "india refining capacity"],
     brief: "Scope: How much of India's crude oil is imported: petrol and diesel supply. Sources: PPAC (ppac.gov.in) import dependence and refining capacity tables; PIB; Parliament answers. Figures only as stated with year; no forecasts or opinions. Link to petrol-and-diesel-consumption-in-india, petrol-diesel-price-deregulation",
   },
+  {
+    id: "licences-state-arunachal", pillar: "licences", path: `${P}/licences/petrol-pump-licence-in-arunachal-pradesh/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump licence in arunachal pradesh", "petrol pump dealership arunachal pradesh", "arunachal pradesh petrol pump licence process", "arunachal petrol pump noc"],
+    brief: "Scope: Petrol pump licence in Arunachal Pradesh: which offices handle it. Sources: peso.gov.in (circle office covering Arunachal Pradesh: order of 2 Aug 2021 and contact page; read with curl); Arunachal Pradesh legal metrology office (official arunachal.gov.in site); Arunachal Pradesh State Pollution Control Board (official site); cpcb.nic.in. Same pattern as the Tripura page; only facts opened on the day; no state tax, fire or land rules unless an official page is found",
+  },
+  {
+    id: "licences-state-manipur", pillar: "licences", path: `${P}/licences/petrol-pump-licence-in-manipur/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump licence in manipur", "petrol pump dealership manipur", "manipur petrol pump licence process", "manipur petrol pump noc"],
+    brief: "Scope: Petrol pump licence in Manipur: which offices handle it. Sources: peso.gov.in (circle office covering Manipur: order of 2 Aug 2021 and contact page; read with curl); Manipur legal metrology office (official manipur.gov.in site); Pollution Control Board Manipur (official site); cpcb.nic.in. Same pattern as the Tripura page; only facts opened on the day; no state tax, fire or land rules unless an official page is found",
+  },
+  {
+    id: "licences-state-nagaland", pillar: "licences", path: `${P}/licences/petrol-pump-licence-in-nagaland/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump licence in nagaland", "petrol pump dealership nagaland", "nagaland petrol pump licence process", "nagaland petrol pump noc"],
+    brief: "Scope: Petrol pump licence in Nagaland: which offices handle it. Sources: peso.gov.in (circle office covering Nagaland: order of 2 Aug 2021 and contact page; read with curl); Nagaland legal metrology office (official nagaland.gov.in site); Nagaland Pollution Control Board (official site); cpcb.nic.in. Same pattern as the Tripura page; only facts opened on the day; no state tax, fire or land rules unless an official page is found",
+  },
+  {
+    id: "safety-ppe-at-pump", pillar: "safety", path: `${P}/safety/protective-equipment-for-pump-staff/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump safety shoes", "petrol pump staff safety equipment", "petrol pump uniform antistatic", "petrol pump safety equipment list"],
+    brief: "Scope: Safety shoes, clothing and protective gear for petrol pump staff: what the safety standards ask. Sources: OISD standards for retail outlets (oisd.gov.in; read with curl and pdftotext), the oil companies' own dealer safety guidelines on their official sites, BIS (bis.gov.in) for the safety footwear standard if named by OISD. Say what the standard asks for staff clothing, footwear, antistatic wear, gloves, eye protection at unloading; no product recommendations. Link to safety/oisd-standards-for-retail-outlets, running/staff-uniform, safety/tanker-unloading",
+  },
+  {
+    id: "customers-complain-to-government", pillar: "customers", path: `${P}/customers/complain-to-the-government-about-a-petrol-pump/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["petrol pump complaint number government", "petrol pump complaint online", "national consumer helpline petrol pump", "petrol pump complaint toll free number"],
+    brief: "Scope: Complain to the government about a petrol pump: CPGRAMS, National Consumer Helpline and consumer commission. Sources: consumerhelpline.gov.in (National Consumer Helpline 1915 and the NCH app); pgportal.gov.in (CPGRAMS); consumeraffairs.nic.in; e-daakhil.nic.in; petroleum.nic.in grievance page. Which door for which complaint (quantity, price, quality, behaviour, bill), what to keep as proof, and where the oil company's own helpline fits. No legal advice; no promised outcomes. Link to customers/oil-company-customer-helplines, customers/fuel-quality-complaint, customers/refund-and-consumer-court, customers/short-delivery",
+  },
+  {
+    id: "fuels-ethanol-blending-progress", pillar: "fuels", path: `${P}/fuels/ethanol-blending-in-petrol-year-wise/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["ethanol blending percentage in india year wise", "ethanol blending in petrol india", "ethanol supply year", "e20 target 2025"],
+    brief: "Scope: Ethanol blending in petrol in India: blending percentage year by year. Sources: PIB (pib.gov.in) releases and Parliament answers (sansad.in) on ethanol supply year blending; PPAC (ppac.gov.in) ethanol blending tables; petroleum.nic.in. Only figures the source states, each with its ethanol supply year; no forecasts or opinions. Link to fuels/e20-petrol, fuels/e27-and-e30-petrol, fuels/flex-fuel-and-e100, fuels/ethanol-free-petrol",
+  },
+  {
+    id: "money-crude-price-and-petrol-price", pillar: "money", path: `${P}/money/how-crude-oil-price-affects-petrol-price/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["crude oil price vs petrol price", "why petrol price not falling when crude falls", "indian basket crude price", "how crude price affects petrol price india"],
+    brief: "Scope: How crude oil price affects the petrol price at the pump. Sources: PPAC (ppac.gov.in) Indian basket crude price and price build-up pages; PIB and Parliament answers on retail fuel pricing; petroleum.nic.in. Explain with the source's own build-up figures and date: crude cost, refining, freight, dealer commission, excise, state VAT; a worked example only from a source's published build-up, labelled as of that date; no price forecasts. Link to money/petrol-price-build-up, customers/why-fuel-price-changes-daily, money/petrol-diesel-price-deregulation",
+  },
+  {
+    id: "fuels-refineries-in-india", pillar: "fuels", path: `${P}/fuels/refineries-in-india/`, hi: true, type: "Explainer", wave: 2,
+    queries: ["refineries in india", "list of refineries in india", "india refining capacity", "largest refinery in india"],
+    brief: "Scope: Oil refineries in India: how many there are and how much they can process. Sources: PPAC (ppac.gov.in) refinery list and installed capacity table; PIB; Parliament answers. The list and capacity only as the source states, with its date; no company ranking claims or opinions. Link to fuels/india-crude-oil-import-dependence, fuels/petrol-and-diesel-consumption-in-india, dealership/fuel-companies-in-india",
+  },
 ];
 
 applyTranslations(PUMP_PAGES, PUMP_TRANSLATIONS);
