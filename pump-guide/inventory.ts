@@ -103,7 +103,7 @@ export const PUMP_PAGES: PumpPage[] = [
   {
     id: "licences-pollution", pillar: "licences", path: `${P}/licences/pollution-consent/`, hi: true, type: "Explainer", wave: 1,
     queries: ["petrol pump pollution", "petrol pump pollution category", "petrol pump pollution certificate", "petrol pump pollution check", "petrol pump pollution challan"],
-    brief: "Pollution consent for a petrol pump: which law asks for it (Water Act 1974, Air Act 1981), that it is the State Pollution Control Board that gives it, what CPCB's categorisation says about petrol pumps (which category, with the list and date), the two consents (to establish and to operate), what the board looks at (waste water, oil-water separator, vapour, used oil), validity and renewal as the board says. Do not state the category from memory: open the current CPCB categorisation document and quote it. If states differ, say so. Sources: cpcb.nic.in, indiacode.nic.in.",
+    brief: "Pollution consent for a petrol pump: which law asks for it (Water Act 1974, Air Act 1981), that it is the State Pollution Control Board that gives it, what CPCB's January 2025 categorisation and MoEFCC White-category schedules G.S.R. 762(E) (17 Oct 2025) and G.S.R. 598(E) (8 Jul 2026) say about fuel-dispensing-only pumps, the written intimation step under G.S.R. 703(E), the two consents (to establish and to operate) where applicable, what the board looks at (waste water, oil-water separator, vapour, used oil), validity and renewal as the board says. Do not state the category from memory: open the current official documents and quote them. If states differ, say so. Sources: oldwebsite.cpcb.gov.in, egazette.gov.in, indiacode.nic.in.",
   },
   {
     id: "site", pillar: "site", path: `${P}/site/`, hi: true, type: "Pillar", wave: 1,
@@ -1053,17 +1053,17 @@ export const PUMP_PAGES: PumpPage[] = [
   {
     id: "licences-state-uttarakhand", pillar: "licences", path: `${P}/licences/petrol-pump-licence-in-uttarakhand/`, hi: true, type: "Explainer", wave: 2,
     queries: ["petrol pump dealership in uttarakhand", "petrol pump licence uttarakhand", "petrol pump dealer chayan uttarakhand"],
-    brief: "Scope: Petrol pump licence in Uttarakhand: which offices handle it. Sources: peso.gov.in circle office order of 2 Aug 2021 and contact page (read with curl); the state's official legal metrology office site; the state's official pollution board site; cpcb.nic.in 2016 classification. Same pattern as the Assam page; only facts opened on the day; no state tax, fire or land rules unless an official page is found",
+    brief: "Scope: Petrol pump licence in Uttarakhand: which offices handle it. Sources: peso.gov.in circle office order of 2 Aug 2021 and contact page (read with curl); the state's official legal metrology office site; the state's official pollution board site; CPCB January 2025 classification (oldwebsite.cpcb.gov.in) and MoEFCC White-category schedules G.S.R. 762(E) (17 Oct 2025) and G.S.R. 598(E) (8 Jul 2026) on egazette.gov.in. Same pattern as the Assam page; only facts opened on the day; no state tax, fire or land rules unless an official page is found",
   },
   {
     id: "licences-state-himachal-pradesh", pillar: "licences", path: `${P}/licences/petrol-pump-licence-in-himachal-pradesh/`, hi: true, type: "Explainer", wave: 2,
     queries: ["petrol pump dealership in himachal pradesh", "petrol pump licence himachal pradesh", "petrol pump himachal pradesh"],
-    brief: "Scope: Petrol pump licence in Himachal Pradesh: which offices handle it. Sources: peso.gov.in circle office order of 2 Aug 2021 and contact page (read with curl); the state's official legal metrology office site; the state's official pollution board site; cpcb.nic.in 2016 classification. Same pattern as the Assam page; only facts opened on the day; no state tax, fire or land rules unless an official page is found",
+    brief: "Scope: Petrol pump licence in Himachal Pradesh: which offices handle it. Sources: peso.gov.in circle office order of 2 Aug 2021 and contact page (read with curl); the state's official legal metrology office site; the state's official pollution board site; CPCB January 2025 classification (oldwebsite.cpcb.gov.in) and MoEFCC White-category schedules G.S.R. 762(E) (17 Oct 2025) and G.S.R. 598(E) (8 Jul 2026) on egazette.gov.in. Same pattern as the Assam page; only facts opened on the day; no state tax, fire or land rules unless an official page is found",
   },
   {
     id: "licences-state-jammu-kashmir", pillar: "licences", path: `${P}/licences/petrol-pump-licence-in-jammu-and-kashmir/`, hi: true, type: "Explainer", wave: 2,
     queries: ["petrol pump dealership jammu and kashmir", "petrol pump dealership in jammu", "petrol pump dealership advertisement jammu and kashmir"],
-    brief: "Scope: Petrol pump licence in Jammu and Kashmir: which offices handle it. Sources: peso.gov.in circle office order of 2 Aug 2021 and contact page (read with curl); the state's official legal metrology office site; the state's official pollution board site; cpcb.nic.in 2016 classification. Same pattern as the Assam page; only facts opened on the day; no state tax, fire or land rules unless an official page is found",
+    brief: "Scope: Petrol pump licence in Jammu and Kashmir: which offices handle it. Sources: peso.gov.in circle office order of 2 Aug 2021 and contact page (read with curl); the state's official legal metrology office site; the state's official pollution board site; CPCB January 2025 classification (oldwebsite.cpcb.gov.in) and MoEFCC White-category schedules G.S.R. 762(E) (17 Oct 2025) and G.S.R. 598(E) (8 Jul 2026) on egazette.gov.in. Same pattern as the Assam page; only facts opened on the day; no state tax, fire or land rules unless an official page is found",
   },
   {
     id: "money-cash-rules", pillar: "money", path: `${P}/money/cash-rules-for-petrol-pump-dealers/`, hi: true, type: "Explainer", wave: 2,
@@ -1143,17 +1143,17 @@ export const PUMP_PAGES: PumpPage[] = [
   {
     id: "licences-state-chandigarh", pillar: "licences", path: `${P}/licences/petrol-pump-licence-in-chandigarh/`, hi: true, type: "Explainer", wave: 2,
     queries: ["petrol pump licence in chandigarh", "chandigarh petrol pump dealership", "chandigarh petrol pump noc"],
-    brief: "Scope: Petrol pump licence in Chandigarh: which offices handle it. Sources: peso.gov.in (circle office covering Chandigarh and its contact page; read with curl); Chandigarh administration legal metrology office and pollution control committee official sites (chandigarh.gov.in); cpcb.nic.in. Same pattern as the Tripura page; only facts opened on the day; no tax, fire or land rules unless an official page is found",
+    brief: "Scope: Petrol pump licence in Chandigarh: which offices handle it. Sources: peso.gov.in (circle office covering Chandigarh and its contact page; read with curl); Chandigarh administration legal metrology office and pollution control committee official sites (chandigarh.gov.in); CPCB January 2025 classification (oldwebsite.cpcb.gov.in) and MoEFCC G.S.R. 598(E) (8 Jul 2026) on egazette.gov.in. Same pattern as the Tripura page; only facts opened on the day; no tax, fire or land rules unless an official page is found",
   },
   {
     id: "licences-state-puducherry", pillar: "licences", path: `${P}/licences/petrol-pump-licence-in-puducherry/`, hi: true, type: "Explainer", wave: 2,
     queries: ["petrol pump licence in puducherry", "pondicherry petrol pump dealership", "puducherry petrol bunk licence", "puducherry petrol pump noc"],
-    brief: "Scope: Petrol pump licence in Puducherry: which offices handle it. Sources: peso.gov.in (circle office covering Puducherry and its contact page; read with curl); Puducherry government legal metrology office and pollution control committee official sites (py.gov.in); cpcb.nic.in. Same pattern as the Tripura page; only facts opened on the day",
+    brief: "Scope: Petrol pump licence in Puducherry: which offices handle it. Sources: peso.gov.in (circle office covering Puducherry and its contact page; read with curl); Puducherry government legal metrology office and pollution control committee official sites (py.gov.in); CPCB January 2025 classification (oldwebsite.cpcb.gov.in) and MoEFCC G.S.R. 598(E) (8 Jul 2026) on egazette.gov.in. Same pattern as the Tripura page; only facts opened on the day",
   },
   {
     id: "licences-state-meghalaya", pillar: "licences", path: `${P}/licences/petrol-pump-licence-in-meghalaya/`, hi: true, type: "Explainer", wave: 2,
     queries: ["petrol pump licence in meghalaya", "meghalaya petrol pump dealership", "shillong petrol pump licence", "meghalaya petrol pump noc"],
-    brief: "Scope: Petrol pump licence in Meghalaya: which offices handle it. Sources: peso.gov.in (circle office covering Meghalaya and its contact page; read with curl); Meghalaya legal metrology office and Meghalaya State Pollution Control Board official sites (meghalaya.gov.in); cpcb.nic.in. Same pattern as the Tripura page; only facts opened on the day",
+    brief: "Scope: Petrol pump licence in Meghalaya: which offices handle it. Sources: peso.gov.in (circle office covering Meghalaya and its contact page; read with curl); Meghalaya legal metrology office and Meghalaya State Pollution Control Board official sites (meghalaya.gov.in); CPCB January 2025 classification (oldwebsite.cpcb.gov.in) and MoEFCC G.S.R. 598(E) (8 Jul 2026) on egazette.gov.in. Same pattern as the Tripura page; only facts opened on the day",
   },
   {
     id: "money-state-vat", pillar: "money", path: `${P}/money/state-vat-on-petrol-and-diesel/`, hi: true, type: "Explainer", wave: 2,
